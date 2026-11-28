@@ -6,7 +6,7 @@ Download one with Google Drive `download_file_content <id>`, save it here as src
 ## Batch Nov 19 (30 photos, added ~19:00Z; moved into the "ISSUE11 Images" folder at Megan's request, Nov 19)
 | id | title (short) | status |
 |---|---|---|
-| 1pWO-Dr_GauDK_Oi27BZ6AQJQI-Am7IWm | Ethereal experimental portrait 6cdb3945_3 | unused |
+| 1pWO-Dr_GauDK_Oi27BZ6AQJQI-Am7IWm | Ethereal experimental portrait 6cdb3945_3 | USED sunday-reset (src-glow-eyes-closed-megan.png) |
 | 1yqWtU1445QPW95aGBVM5aeX9oMwi8P4U | Ethereal experimental portrait f65993fa_1 | unused |
 | 1kHf3HQxSfCwfm2eaB1jqcENNCrpH0u2I | Ethereal experimental portrait f65993fa_0 | reserved: issue11.app landing (Nov 20) |
 | 1noov6So_s8Gzrnc0XghWIgm7jfksWw8p | Ethereal experimental portrait 26aea9e3_3 | unused |
@@ -18,7 +18,7 @@ Download one with Google Drive `download_file_content <id>`, save it here as src
 | 1-OvoeJM4Ww4KE8ojLP5AHck6pk68cuub | Fashion campaign, multiple exposures 3cdab0db_0 | unused |
 | 1BpiQdJWa1utzXk2_ab9twCplJAFKXHwT | Fashion campaign, multiple exposures 10a60116_1 | unused |
 | 1e6e7SWxdsfDlwt8X5idgX4rogBLLi8Rq | Dreamlike, woman on a sculpture 9a5dc81a_3 | USED personal-magazine |
-| 1aItHpIJTLAxP-njsuLHpX97bpYpD1WeW | Dreamlike, woman on a sculpture 763cc8d4_3 | unused |
+| 1aItHpIJTLAxP-njsuLHpX97bpYpD1WeW | Dreamlike, woman on a sculpture 763cc8d4_3 | unused (DON'T use: too close to the personal-magazine cover, Nov 28) |
 | 1vJEJM0iHYM0H7PiUYA9_Lvs4Koo6i3Jg | Dreamlike, woman on a sculpture ff92c64e_1 | reserved: issue11.app landing (Nov 20) |
 | 1MF73cF8P2zjwq9okbY7UJrVjYRYz_PF9 | Surreal couture, woman emerging 3833494e_0 | reserved: issue11.app landing (Nov 20) |
 | 18GBxGa8we5ngqUr-Fnqe8n_CrahZXPIs | Surreal couture, woman emerging 8abc4fe1_1 | unused |

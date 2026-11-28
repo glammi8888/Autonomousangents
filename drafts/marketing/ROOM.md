@@ -88,6 +88,12 @@ Hand-off by files, not by calling each other: new article URLs come from the AEO
 - 🖋 **The Editor (not run this round):** Wallpaper pack v1 done. Vision Board Kit + Journal Prompts wait on your layout pick.
 
 ## 5c. Cycle stand-up (latest first)
+**Cycle 32 · Nov 28, 22:25 UTC (daily, quiet Saturday)**
+- 🔎 SEO/AEO: end-of-year-reflection live (49); sunday-reset drafted; 3 new keywords tracked (118). The rank tracker shows the same numbers as Nov 22 (11 in the top 100), so no new reading until Search Console is connected (on Megan's list via OPS). The "vision board magazine" results are mostly shops (Amazon, Target, Michaels), so a buy-intent FAQ was added to that page.
+- 📌 Pinterest: viral watch. A "fear-setting 2027 plan" pin at a 12.9% save rate is a format worth testing in Megan's templates.
+- Everyone else: no change. Open with Megan (asked once each, not re-asking): `free` keyword conflict before the Dec 1 recheck (the ASO Scout will raise it then), $100 press release, "invite-only" wording.
+- 0 subagents. Silent day.
+
 **Cycle 31 · Nov 27, 22:25 UTC (daily)**
 - ✅ **Apple featuring nomination: SUBMITTED by Megan** (Megan: "Yes done the featuring nomination I said it 3 times Already"). I asked again on Nov 24–25 because I didn't check her chat confirmations. Removed from Waiting for good. Lesson logged.
 - 💰 **Pricing A** (Megan, Nov 27): Yearly $39.99 with a 1-week free trial, **founding members keep $39.99** ("founding members keep $39.99"). Monthly $9.99, no trial. From Jan 11, new subscribers pay $69.99/yr. Launch giveaway: one Offer Code (e.g. ISSUE100), 100 redemptions × 3 months free, announced Dec 11. **Updated in the drafts:** waitlist emails (last call now says "ends January 11"), week-1 social, Meta ad hooks ("then $69.99/yr" removed), Product Hunt copy. ⚠️ Live Meta ads still read "then $69.99/yr", so the Media Buyer should swap the text when the test is next touched.

@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-11-29 20:2x UTC · BLOCKED: no new input from Megan (photos, carousel feedback, pre-launch CTA).
 - 2026-11-29 16:2x UTC · BLOCKED: still no new photos or carousel feedback from Megan. Other rooms published sunday-reset and drafted how-to-make-a-magazine-cover, which will need pins once Megan unblocks.
 - 2026-11-29 12:2x UTC · BLOCKED: no new input since 08:2x (photos, carousel feedback, pre-launch CTA, article-pin style).
 - 2026-11-29 08:2x UTC · BLOCKED: same as 04:2x (photos, carousel feedback, pre-launch CTA, article-pin style). Nothing new from Megan since.

@@ -88,6 +88,15 @@ Hand-off by files, not by calling each other: new article URLs come from the AEO
 - 🖋 **The Editor (not run this round):** Wallpaper pack v1 done. Vision Board Kit + Journal Prompts wait on your layout pick.
 
 ## 5c. Cycle stand-up (latest first)
+**Cycle 33 · Nov 29, 22:25 UTC (daily)**
+- 🎉 First lead from Pinterest (Megan, today). The rebrand-kit form now uses a clear line instead of a checkbox (Megan: "You'll get the kit and the ISSUE11 letter. Unsubscribe anytime." / "No ticking"), so every kit sign-up is on the ISSUE11 letter list and gets the Dec 11 launch email.
+- 🖋 Editor: Journal Prompts kit reworked with Megan (new cover, "for future you"). Rules: kits may reuse library photos; covers mix the women shown ("we are not solely targeting black women").
+- 🔎 SEO/AEO: sunday-reset live (50); how-to-make-a-magazine-cover drafted; magazine-cluster FAQs added. The tracker still has nothing after Nov 28.
+- 📌 Pinterest: ⚠️ **blocked 4 runs in a row today** (no new photos, carousel feedback or pre-launch CTA from Megan). Each blocked run still costs usage.
+- 🩵 Product: Replit update verified (no sign-in, Supabase content, PDF download). App privacy-policy section drafted for Megan's OK.
+- 💡 Idea (usage + output): while the Pinterest agent waits on Megan, let it make pins only from already-approved favourite templates + approved article pins for the new articles (sunday-reset, magazine cluster), saved as "waiting for go" instead of logging "blocked". Or pause it until she sends photos. Traffic: keeps the Dec pipeline full before launch. Cost: same runs, now with output. Flag risk: none. Megan must: pick one.
+- 0 subagents.
+
 **Cycle 32 · Nov 28, 22:25 UTC (daily, quiet Saturday)**
 - 🔎 SEO/AEO: end-of-year-reflection live (49); sunday-reset drafted; 3 new keywords tracked (118). The rank tracker shows the same numbers as Nov 22 (11 in the top 100), so no new reading until Search Console is connected (on Megan's list via OPS). The "vision board magazine" results are mostly shops (Amazon, Target, Michaels), so a buy-intent FAQ was added to that page.
 - 📌 Pinterest: viral watch. A "fear-setting 2027 plan" pin at a 12.9% save rate is a format worth testing in Megan's templates.

@@ -7,7 +7,7 @@ Everything is designed in Claude Design. Fonts: Inter Tight only. Colours: flat 
 |---|---|---|---|
 | 1 | 2027 Manifestation Wallpaper Pack (8 phone + 2 laptop) | manifestation wallpaper, manifestation phone wallpaper, manifestation wallpaper laptop, future self wallpaper, dream life wallpaper, vision board wallpaper, 2027 vision board wallpaper | v1 in Claude Design: https://claude.ai/artifact/MZr3GzSS5YdENf5x4D3DrT |
 | 2 | 2027 Vision Board Kit (printable template + picture pack) | 2027 vision board template, ideas, pictures, aesthetic | Waiting on Megan's layout pick (Rebrand Kit canvas). Pin from early Dec (peak Dec–Jan). |
-| 3 | 2027 Personal Rebrand Kit | personal rebrand checklist, template, prompts | Live at issue11.app/rebrand-kit. Restyle after layout pick; retitle pins with these keywords. |
+| 3 | 2027 Personal Rebrand Kit | personal rebrand checklist, template, prompts | v3 LIVE Nov 29 (new design by Pinterest agent + The Editor, human copy, Megan's photos). Framer asset z72KGRhK0d8aTJZIT9BJI19M.pdf, publish a9f96d4d4, verified byte-identical. Source: drafts/issue11-gift/rebrand-kit/v3/full/. This is now the style template for every new lead magnet. |
 | 4 | 2027 Journaling Prompts + Letter from Future You | journaling prompts, manifestation journal, future self letter, future self journal, future self questions | Waiting on layout pick. Reuses FutureLetter page from the Rebrand Kit. |
 
 Delivery: same as the Rebrand Kit. Each freebie gets a Framer opt-in page (/wallpapers, /vision-board-kit, /journal-prompts) cloned from /rebrand-kit, with an email form and an optional newsletter tick box.
@@ -20,3 +20,11 @@ Logic (OK'd by Megan): 1) write 3–7 goals in her words (example chips) → 2) 
 Underneath: everything runs in the browser, and her goals and photos are never uploaded. Only her email is collected (same Framer form as the Rebrand Kit). No AI, no cost. The ISSUE11 logo is on every wallpaper (Megan: "And issue11 logo appears of course on each").
 Build: a Framer code component on issue11.app/wallpapers (like RebrandPrompts.tsx). The 8 static wallpapers become the examples and Pinterest pins.
 Screens: lead magnets canvas, row 3 (GenWrite → GenDone).
+
+## Nov 29: next lead magnets (Megan: "since it worked I think we are going to create a bunch more lead magnets to get more people to sign in" + her magazine keywords: "We need to rank for those search terms too")
+Ranked by demand and timing (Pinterest trends Nov 29 + Mangools US):
+1. 2027 Vision Board Kit (printable template + picture pack). Pinterest "2027 vision board" at its yearly peak now, gone by mid-January. Build first.
+2. Free Magazine Cover Template ("make a magazine cover of yourself"). magazine cover 29,100/mo KD 28; SERP = Canva #2 and Adobe #4 templates, a how-to #7, personalized covers #8, so a free template + how-to article fits it. Also feeds magazine template 1,700 and magazine layout 3,500. The most on-brand freebie we could make.
+3. Manifestation Wallpaper Pack (v1 exists). Wallpapers steady all year.
+4. Morning affirmations + self care printable for the early-January peak.
+Each gets: a Framer opt-in page cloned from /rebrand-kit, a matching blog article for the Google keyword, and pins from the Pinterest agent. Logic first (CLAUDE.md rule 12): Megan OKs this list before anything is designed.

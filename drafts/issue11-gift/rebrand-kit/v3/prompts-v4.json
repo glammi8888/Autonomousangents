@@ -1,0 +1,321 @@
+{
+ "_note": "v4 copy (Nov 29, 2026). Megan: \"please make the copy more human\" (after the light v3 pass). Kit name stays \"2027 Personal Rebrand Kit\" (Megan: \"No no the name kit should be the same\"). Changes vs v3 in COPY-EDIT-v4.md. Source for the Editor.",
+ "name": "the 2027 personal rebrand kit",
+ "subline": "rebrand your life",
+ "cover": {
+  "free": "free",
+  "lines": [
+   "30 chatgpt prompts to become your own dream girl",
+   "my 2027: the list",
+   "30 days of future you"
+  ],
+  "footer_left": "same girl, bigger dreams",
+  "footer_right": "issue11.app"
+ },
+ "letter": {
+  "headline": "Rebranding your whole life? Start with one page.",
+  "body": [
+   "Forget the 90-day plan with the color-coded tabs. Write one line. Do one small thing. Go to bed. That's honestly most of it.",
+   "Each prompt here comes from a method that actually helps people change habits. Paste it into ChatGPT, answer its questions like you'd answer a nosy friend, and keep what you write. It's yours.",
+   "Why now? Fresh starts make it easier to start something. A Monday, a birthday, January 1. Researchers even have a name for it: the fresh start effect. 2027 is a big one."
+  ],
+  "signoff": "Same girl, bigger dreams. ISSUE11",
+  "contents": [
+   "My 2027",
+   "Physical · looking hotter, feeling better",
+   "Money · business popping OFF",
+   "Love · my people, my circle",
+   "Fashion · dress for the life you want",
+   "Beauty · glowing up",
+   "Finances · $20,000 saved",
+   "30-day future self challenge"
+  ]
+ },
+ "my2027": {
+  "title": "My 2027:",
+  "intro": "Tick what you're already becoming. Or steal ours: rebranding my entire life · looking hotter · business popping OFF · $20,000 saved · becoming my own dream girl"
+ },
+ "tip": "Before you start: give ChatGPT the real stuff (your actual schedule, your budget, what you love). Never account numbers or anything private. If it gives you a generic answer, say: \"Interview me. One question at a time.\"",
+ "chapters": [
+  {
+   "word": "physical",
+   "subtitle": "looking hotter, feeling better",
+   "quote": "“Get my dream bod.”",
+   "cta": "Want your answers turned into a magazine about YOU?",
+   "cta_link": "Start your issue · issue11.app",
+   "prompts": [
+    {
+     "n": "01",
+     "title": "Future me has energy.",
+     "prompt": "Interview me, one question at a time, about my energy, sleep and how active I am right now. Then help me pick three priorities for 2027. Don’t assume weight loss is the goal.",
+     "why": "Goals about how you want to feel stick around longer than goals about a number on a scale."
+    },
+    {
+     "n": "02",
+     "title": "A workout I don't dread.",
+     "prompt": "Ask what workouts I've liked before, what puts me off, and if I like company, music or alone time. Give me three options and a two-week trial before I commit to anything.",
+     "why": "Two weeks is a trial, not a life sentence. Way less pressure."
+    },
+    {
+     "n": "03",
+     "title": "My 5-minute glow up morning.",
+     "prompt": "Here’s my normal morning: [paste]. Attach one small habit to something I already do every day. Give me a 2-minute version for bad days.",
+     "why": "Tie the new thing to something you already do. Keep it tiny so it works on your worst day too."
+    },
+    {
+     "n": "04",
+     "title": "Walk in like the cover star.",
+     "prompt": "Ask me about three moments I want to feel confident in. For each, help me pick one thing I control (outfit, pace, my first sentence) and a low-pressure way to practice.",
+     "why": "Confidence grows from small things you practice, not from waiting to feel ready."
+    },
+    {
+     "n": "05",
+     "title": "Make taking care of me easier.",
+     "prompt": "Ask about one habit I want and what makes it annoying to do now. Suggest one change to my space so it takes less effort. I’ll test it this week.",
+     "why": "If the vitamins are next to the coffee, you'll take them. Willpower is overrated."
+    }
+   ]
+  },
+  {
+   "word": "money",
+   "subtitle": "business popping OFF",
+   "quote": "“I'm in my building era.”",
+   "cta": "Your money goals, on your own cover.",
+   "cta_link": "Start your issue · issue11.app",
+   "prompts": [
+    {
+     "n": "06",
+     "title": "What does \"rich af\" mean for me?",
+     "prompt": "Ask what I earn now, what I want to earn in 2027, and what that money would make possible. Rough numbers are fine. Help me find a few realistic routes and separate facts from guesses.",
+     "why": "\"More money\" is a vibe. \"$85K by December\" is a plan."
+    },
+    {
+     "n": "07",
+     "title": "Okay, what do I actually bring?",
+     "prompt": "Interview me about the problems I solve and what people come to me for. If I downplay something, push me for the real example. Turn it into a skills list with proof.",
+     "why": "You forget your wins. Writing them down reminds you what you can do next."
+    },
+    {
+     "n": "08",
+     "title": "Ask for more. No 3-paragraph apology.",
+     "prompt": "Help me prepare to ask for a raise, a higher rate or a new offer. Draft my opening in my voice, then role-play it with me one reply at a time.",
+     "why": "Saying it out loud once makes the real conversation way less scary."
+    },
+    {
+     "n": "09",
+     "title": "Give my business idea a real shot.",
+     "prompt": "Use the WOOP method with me: my Wish, the best Outcome, my main inner Obstacle, then a Plan. End with a small, cheap test, a spending limit and a decision date.",
+     "why": "Dreaming is step one. Planning for what will trip you up is what gets it done (it's called WOOP, and it works)."
+    },
+    {
+     "n": "10",
+     "title": "If it doesn't happen, why?",
+     "prompt": "Pretend it's June 2027 and I gave up on [goal]. Ask me what went wrong, then help me plan around it now.",
+     "why": "Finding the problem now beats finding it in June."
+    }
+   ]
+  },
+  {
+   "word": "love",
+   "subtitle": "my people, my circle",
+   "quote": "“I keep my circle small.”",
+   "cta": "Your people deserve a page too.",
+   "cta_link": "Start your issue · issue11.app",
+   "prompts": [
+    {
+     "n": "11",
+     "title": "What my kind of love looks like.",
+     "prompt": "Ask about affection, communication, independence and how we handle disagreements. Help me sort needs, nice-to-haves and what I’m still figuring out. Include what I want to give, too.",
+     "why": "When you know what you want, the big decisions get a lot less confusing."
+    },
+    {
+     "n": "12",
+     "title": "Friends we actually see.",
+     "prompt": "Ask who I want to see more and what gets in the way. Help me write one if-then plan, like: “If it’s the first Sunday of the month, then I text [name] a plan.”",
+     "why": "\"If this, then that\" plans are weirdly good at making you follow through."
+    },
+    {
+     "n": "13",
+     "title": "Meet more of my people.",
+     "prompt": "Ask about my interests and places I already like. Suggest three settings where I’d see the same people often, plus a one-month experiment with easy conversation starters.",
+     "why": "Most friendships start by seeing the same faces over and over. Be a regular somewhere."
+    },
+    {
+     "n": "14",
+     "title": "Say no, kindly.",
+     "prompt": "I’m too grown to keep explaining myself. Help me write a short, kind way to set a boundary with [person]. Then play them, and give me feedback on how clear I was.",
+     "why": "Having the words ready makes it so much easier to say them."
+    },
+    {
+     "n": "15",
+     "title": "My inner critic is loud today.",
+     "prompt": "Here's what it's saying: [paste]. Help me check it: what's true, what's old news, and what my best friend would say.",
+     "why": "Checking a harsh thought against the facts takes some of the sting out (it's a CBT trick)."
+    }
+   ]
+  },
+  {
+   "word": "fashion",
+   "subtitle": "dress for the life you want",
+   "quote": "“In my main character era.”",
+   "cta": "Your style, front page.",
+   "cta_link": "Start your issue · issue11.app",
+   "prompts": [
+    {
+     "n": "16",
+     "title": "My three style words.",
+     "prompt": "Interview me about outfits I love, pins I save and how I want to feel getting dressed. Help me pick three style words, then test them on a workday, a weekend and a night out.",
+     "why": "What you wear changes how you show up. Pick words, not trends."
+    },
+    {
+     "n": "17",
+     "title": "Shop my closet first.",
+     "prompt": "Help me make new outfits from what I already own: [describe or share photos]. Start with my favorite pieces. Only list real gaps at the end.",
+     "why": "You already own outfits you love. Start there, then shop."
+    },
+    {
+     "n": "18",
+     "title": "A signature look that's so me.",
+     "prompt": "Using my favorite colors, shapes and pieces, give me three outfit formulas I’d happily wear on repeat, for different weather and plans.",
+     "why": "Every outfit you repeat says \"this is who I am now.\""
+    },
+    {
+     "n": "19",
+     "title": "A wish list with standards.",
+     "prompt": "Ask about my budget, my gaps and purchases I loved or regretted. Help me set rules an item has to pass, and a 48-hour pause for anything I’m unsure about.",
+     "why": "Wait 48 hours. If you still want it, it's probably a yes."
+    },
+    {
+     "n": "20",
+     "title": "Never \"nothing to wear\" again.",
+     "prompt": "Ask which moments make me feel like I have nothing to wear. Build outfit formulas for them from my closet, shoes and accessories included.",
+     "why": "Fewer tiny choices in the morning, more energy for the big ones."
+    }
+   ]
+  },
+  {
+   "word": "beauty",
+   "subtitle": "glowing up",
+   "quote": "“It's giving future you.”",
+   "cta": "Glowing up? Make it the cover story.",
+   "cta_link": "Start your issue · issue11.app",
+   "prompts": [
+    {
+     "n": "21",
+     "title": "My version of polished.",
+     "prompt": "Ask what makes me feel put together, what I’d happily skip, and how much time and money I want to spend. Build an everyday routine and a going-out version from what I already use.",
+     "why": "You'll stick to a routine you made up yourself."
+    },
+    {
+     "n": "22",
+     "title": "Edit my beauty routine.",
+     "prompt": "Here’s what I use: [list]. Sort it into love it, not sure, and could simplify. Don’t diagnose skin or hair concerns. Give me questions to ask a professional instead.",
+     "why": "Fewer steps, fewer excuses to skip it."
+    },
+    {
+     "n": "23",
+     "title": "Try something new with my look.",
+     "prompt": "I’m curious about [hair, makeup, color]. Suggest three ways to try it, starting with the easiest to undo.",
+     "why": "Start with the stuff that washes out. Low risk, high fun."
+    },
+    {
+     "n": "24",
+     "title": "Make getting ready fun again.",
+     "prompt": "Ask which parts of getting ready feel rushed. Pair my routine with something I love, like a playlist or podcast, and give me a 5-minute version for busy days.",
+     "why": "Pair it with something you love and you'll look forward to it."
+    },
+    {
+     "n": "25",
+     "title": "What my glow up really costs.",
+     "prompt": "Here are the treatments and products I’m considering: [list]. Map the full yearly cost, upkeep included, and help me fit what I’ll enjoy most into a budget I choose.",
+     "why": "Seeing the yearly total up front helps you spend on what you'll actually love."
+    }
+   ]
+  },
+  {
+   "word": "finances",
+   "subtitle": "$20,000 saved",
+   "quote": "“Money that feels calm.”",
+   "cta": "You just wrote your cover lines. Want to see the cover?",
+   "cta_link": "Start your issue · issue11.app",
+   "prompts": [
+    {
+     "n": "26",
+     "title": "Let's have a money date.",
+     "prompt": "Using rough totals (no account numbers), summarize what comes in, what goes out and what we still need to check. Give me one task for this week and a monthly money-date checklist.",
+     "why": "Ten calm minutes with your money beats a month of avoiding it."
+    },
+    {
+     "n": "27",
+     "title": "A budget with a life in it.",
+     "prompt": "Here’s my real spending: [paste]. Build a plan that covers the bills and makes room for fun. Ask what made past budgets hard to follow.",
+     "why": "A budget with zero fun lasts about a week. Leave room for it."
+    },
+    {
+     "n": "28",
+     "title": "What makes me hit \"buy\"?",
+     "prompt": "Ask me about three recent purchases: what was happening before, what I hoped to feel, and how I felt after. No judging. Help me add a pause only where I want one.",
+     "why": "Notice the moment right before you buy. That's where the habit lives."
+    },
+    {
+     "n": "29",
+     "title": "$20,000 saved. What's the plan?",
+     "prompt": "Break my savings goal of [$ amount] by [date] into a weekly number. Show me three places it could come from in this budget: [paste], with the tradeoffs. No promises.",
+     "why": "A weekly number feels doable. Watching it add up keeps you going."
+    },
+    {
+     "n": "30",
+     "title": "Put my 2027 on one page.",
+     "prompt": "Bring my plans for body, money, love, style, beauty and savings into one first-month plan with one main focus. Then write five cover lines for my 2027 issue, as if I’m on the cover of my own magazine.",
+     "why": "When you're the main story, the plan finally feels like yours."
+    }
+   ]
+  }
+ ],
+ "recap": "Before you close the chat, ask: \"Give me a quick recap in my own words: what I figured out, what I'm choosing, and what I'll try next.\"",
+ "challenge": {
+  "title": "30 days of future you.",
+  "intro": "One prompt a day. One line is plenty. Cross it off and feel smug.",
+  "days": [
+   "your 2027 in one word",
+   "describe a normal tuesday in 2027",
+   "what are you done tolerating?",
+   "one habit future you has",
+   "future you’s morning, hour by hour",
+   "what does home look like?",
+   "a letter from future you",
+   "what are you building?",
+   "who do you want around you?",
+   "what does money feel like?",
+   "dress for the life you want",
+   "one thing to start tonight",
+   "what would you try if no one watched?",
+   "your rebrand in 3 photos",
+   "what does rest look like?",
+   "a fear future you is over",
+   "one money action this week",
+   "where are you in 12 months?",
+   "what is more possible now?",
+   "your cover line for 2027",
+   "what are you proud of?",
+   "one small risk this week",
+   "what will you stop explaining?",
+   "a playlist for future you",
+   "what does future you say no to?",
+   "describe your ideal weekend",
+   "one boundary to keep",
+   "what changed this month?",
+   "what are you claiming?",
+   "read day 1 again"
+  ]
+ },
+ "back": {
+  "headline": "Want to create your own magazine based off YOU?",
+  "body": "ISSUE11 is the manifestation journal that feels like a magazine. Your 2027 list, your prompts and your cover story, all in one place. You're the cover star.",
+  "cta": "Start your issue at issue11.app"
+ },
+ "footer": {
+  "safety": "not therapy, medical or financial advice",
+  "web": "issue11.app"
+ }
+}

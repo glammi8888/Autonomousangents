@@ -162,7 +162,7 @@ def p_back(a):
 <img src="{a['logo']}" alt="ISSUE11" style="position: absolute; left: 56px; top: 56px; width: 300px; height: auto; display: block">
 <h1 style="position: absolute; left: 54px; top: 340px; width: 640px; margin: 0; font-size: 64px; font-weight: 500; letter-spacing: -0.05em; line-height: 0.95; text-wrap: balance">{e(B['headline'])}</h1>
 <div style="position: absolute; left: 56px; top: 640px; width: 520px; font-size: 17px; line-height: 1.42">{e(B['body'])}</div>
-<div style="position: absolute; left: 56px; top: 760px; background: {INK}; color: {PAPER}; padding: 14px 20px; font-size: 17px; font-weight: 600; letter-spacing: -0.02em">{e(B['cta'])} →</div>
+<a href="https://issue11.app" style="display: block; text-decoration: none; color: inherit; position: absolute; left: 56px; top: 760px; background: {INK}; color: {PAPER}; padding: 14px 20px; font-size: 17px; font-weight: 600; letter-spacing: -0.02em">{e(B['cta'])} →</a>
 {footer("", "10", a)}''', "p10")
 
 

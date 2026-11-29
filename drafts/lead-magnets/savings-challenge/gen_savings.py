@@ -205,7 +205,7 @@ def p_tips(a):
 <div style="position: absolute; left: 56px; right: 56px; top: 316px; display: flex; flex-direction: column">{rows}
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; border: 1.5px solid {INK}; padding: 11px 16px; margin-top: 18px">
 <div style="font-size: 15px; font-weight: 600; letter-spacing: -0.02em">Saving for something big? Make it the cover story.</div>
-<div style="font-size: 13px; font-weight: 500; white-space: nowrap">Start your issue · issue11.app →</div></div></div>
+<a href="https://issue11.app" style="display: block; text-decoration: none; color: inherit; font-size: 13px; font-weight: 500; white-space: nowrap">Start your issue · issue11.app →</a></div></div>
 {footer("07 small money tips · not financial advice", "07", a)}''', "p07")
 
 
@@ -214,7 +214,7 @@ def p_back(a):
     return page(f'''<img src="{a['back']}" alt="{ALT['back']}" style="position: absolute; left: 0; top: 0; width: 816px; height: 520px; object-fit: cover; object-position: 50% 30%; display: block; {PHOTO_FX}">
 <h1 style="position: absolute; left: 54px; top: 568px; width: 680px; margin: 0; font-size: 56px; font-weight: 500; letter-spacing: -0.05em; line-height: 0.95; ">Saving for it?<br>Put it on the cover.</h1>
 <div style="position: absolute; left: 56px; top: 698px; width: 560px; font-size: 16px; line-height: 1.4">ISSUE11 turns what you save on Pinterest into your own magazine, with one small action a week. It launches on the App Store on December 11, 2026.</div>
-<div style="position: absolute; left: 56px; top: 794px; background: {INK}; color: {PAPER}; padding: 14px 20px; font-size: 17px; font-weight: 600; letter-spacing: -0.02em">Start your issue at issue11.app →</div>
+<a href="https://issue11.app" style="display: block; text-decoration: none; color: inherit; position: absolute; left: 56px; top: 794px; background: {INK}; color: {PAPER}; padding: 14px 20px; font-size: 17px; font-weight: 600; letter-spacing: -0.02em">Start your issue at issue11.app →</a>
 {footer("the 2027 savings challenge · not financial advice", "08", a)}''', "p08")
 
 

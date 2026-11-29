@@ -188,7 +188,7 @@ def p_chapter(a, idx):
 {''.join(rows)}
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; border: 1.5px solid {INK}; padding: 11px 16px; margin-top: 4px">
 <div style="font-size: 15px; font-weight: 600; letter-spacing: -0.02em">{e(ch['cta'])}</div>
-<div style="font-size: 13px; font-weight: 500; white-space: nowrap">{e(ch['cta_link'])} →</div>
+<a href="https://issue11.app" style="display: block; text-decoration: none; color: inherit; font-size: 13px; font-weight: 500; white-space: nowrap">{e(ch['cta_link'])} →</a>
 </div>
 </div>
 {footer(f"{chap_no} {ch['word']} · prompts {lo}–{hi} · {COPY['footer']['safety']}", pno, a)}''', f"p{pno}")
@@ -218,7 +218,7 @@ def p_back(a):
     return page(f'''<img src="{a['back']}" alt="{ALT['back']}" style="position: absolute; left: 0; top: 0; width: 816px; height: 560px; object-fit: cover; object-position: 50% 30%; display: block; {PHOTO_FX}">
 <h1 style="position: absolute; left: 54px; top: 600px; width: 680px; margin: 0; font-size: 56px; font-weight: 500; letter-spacing: -0.05em; line-height: 0.95">{e(B['headline'])}</h1>
 <div style="position: absolute; left: 56px; top: 724px; width: 520px; font-size: 16px; line-height: 1.4">{e(B['body'])}</div>
-<div style="position: absolute; left: 56px; top: 800px; background: {INK}; color: {PAPER}; padding: 14px 20px; font-size: 17px; font-weight: 600; letter-spacing: -0.02em">{e(B['cta'])} →</div>
+<a href="https://issue11.app" style="display: block; text-decoration: none; color: inherit; position: absolute; left: 56px; top: 800px; background: {INK}; color: {PAPER}; padding: 14px 20px; font-size: 17px; font-weight: 600; letter-spacing: -0.02em">{e(B['cta'])} →</a>
 {footer("", "11", a)}''', "p11")
 
 

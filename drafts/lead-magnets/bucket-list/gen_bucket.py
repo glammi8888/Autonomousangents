@@ -171,7 +171,7 @@ def p_back(a):
 <img src="{a['logo']}" alt="ISSUE11" style="position: absolute; left: 56px; top: 56px; width: 150px; height: auto; display: block">
 <h1 style="position: absolute; left: 52px; top: 300px; width: 700px; margin: 0; font-size: 72px; font-weight: 500; letter-spacing: -0.05em; line-height: 0.95; text-wrap: balance">{e(B['headline'])}</h1>
 <div style="position: absolute; left: 56px; top: 560px; width: 540px; font-size: 18px; line-height: 1.45">{e(B['body'])}</div>
-<div style="position: absolute; left: 56px; top: 700px; background: {INK}; color: {PAPER}; padding: 14px 20px; font-size: 18px; font-weight: 600; letter-spacing: -0.02em">{e(B['cta'])} →</div>
+<a href="https://issue11.app" style="display: block; text-decoration: none; color: inherit; position: absolute; left: 56px; top: 700px; background: {INK}; color: {PAPER}; padding: 14px 20px; font-size: 18px; font-weight: 600; letter-spacing: -0.02em">{e(B['cta'])} →</a>
 {footer("", "11", a)}''', "p11")
 
 

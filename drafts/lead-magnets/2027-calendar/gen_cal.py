@@ -190,7 +190,7 @@ def p_back(a):
 <h1 style="position: absolute; left: 54px; top: 340px; width: 680px; margin: 0; font-size: 60px; font-weight: 500; letter-spacing: -0.05em; line-height: 0.95; text-wrap: balance">{e(B['headline'])}</h1>
 <div style="position: absolute; left: 56px; top: 600px; width: 560px; font-size: 18px; line-height: 1.4">{e(B['body'])}</div>
 <div style="position: absolute; left: 56px; top: 700px; width: 560px; font-size: 18px; line-height: 1.4; font-weight: 600">{e(B['launch'])}</div>
-<div style="position: absolute; left: 56px; top: 760px; background: {INK}; color: {PAPER}; padding: 14px 20px; font-size: 17px; font-weight: 600; letter-spacing: -0.02em">{e(B['cta'])} \u2192</div>
+<a href="https://issue11.app" style="display: block; text-decoration: none; color: inherit; position: absolute; left: 56px; top: 760px; background: {INK}; color: {PAPER}; padding: 14px 20px; font-size: 17px; font-weight: 600; letter-spacing: -0.02em">{e(B['cta'])} \u2192</a>
 {footer("", "16", a)}''', "p16")
 
 

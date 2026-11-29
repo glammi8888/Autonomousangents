@@ -34,3 +34,8 @@ Each gets: a Framer opt-in page cloned from /rebrand-kit, a matching blog articl
 2. Magazine Cover Template: "Pinterest is working on it" (another session owns it; don't duplicate).
 3. Wallpaper Pack: Megan "Are you sure about that one?". Recommendation: drop as an email-gated freebie (people expect wallpapers free on Pinterest; 680 Google searches/mo); use wallpapers as free pins that point to the kits, or a bonus inside a kit.
 4. Morning affirmations printable: Megan "are you sure about that one?". Recommendation: replace with the 2027 Journaling Prompts + Letter from Future You (journaling prompts 38,600/mo, matches ISSUE11 as a manifestation journal).
+
+## Nov 29 · CTA + links (Megan)
+- Megan, word for word: "Want to document your entire life transformation? You can create your own magazine on issue11.app". Used on the Journal Prompts back page.
+- Every kit's CTA button is now a clickable link to https://issue11.app in the PDF (they weren't before, including the live Rebrand Kit). The live Rebrand Kit PDF still needs a re-upload to get the link (waiting on Megan's OK).
+- TODO after the App Store listing is live (Dec 11+): Megan, word for word: "I think eventually we should add an app store button to click on whenever the app is launched". Add an official "Download on the App Store" badge linking to the real listing on every kit's back page, re-export and re-upload. Use Apple's badge as provided (marketing guidelines), only once the listing URL exists.

@@ -43,3 +43,4 @@ Phone (390 px): titles, chapter words, prompt titles and CTAs read without zoomi
 1. Contents list (from prompts-v4.json) still says "30-day future self challenge" while page 10 and the cover now say "30 days of future you". Copy owner should align `letter.contents[7]` (the generator picks it up on rebuild).
 2. Cover: "the 2027 personal rebrand kit" + subline "rebrand your life" repeats "rebrand". Keep, or drop the subline?
 3. Love: send the friends photo (3:4, faces whole) to replace the placeholder.
+- Nov 29: back page photo is now a real magazine (Megan: "last picture should be a magazine picture"): Drive indie-magazine-shades-7cb5ba37_2 (img/back-magazine-shades.jpg). Don't reuse it on a blog cover.

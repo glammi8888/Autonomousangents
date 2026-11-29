@@ -29,7 +29,7 @@ IMG = {
     "beauty": "../img/beauty-d50.jpg",
     "finances": "../../img/e29.jpg",
     "challenge": "../img/challenge-megan-multiface.jpg",
-    "back": "../../../../pinterest/color-test/drive/d35-hair.jpg",
+    "back": "../img/back-magazine-shades.jpg",
 }
 ALT = {
     "cover": "Woman in a cream sports set, one foot up on a pilates chair by a bright window",
@@ -42,7 +42,7 @@ ALT = {
     "beauty": "Close-up of glowing skin with blue eyeliner and glossy lips",
     "finances": "Woman in a white knit sitting calmly at a white desk",
     "challenge": "A row of repeated faces in a black knit",
-    "back": "Woman with long blonde hair flying, white sequin top, dark grey background",
+    "back": "An open magazine with a portrait of a woman in sunglasses on a shiny silver page",
 }
 POS = {"physical": "50% 30%", "money": "50% 25%", "love": "52% 30%", "fashion": "50% 25%", "beauty": "50% 30%",
        "finances": "55% 0%", "challenge": "50% 30%", "letter": "50% 30%", "my2027": "50% 40%"}
@@ -215,7 +215,7 @@ def p_challenge(a):
 # 11 back / CTA ----------------------------------------------------------------
 def p_back(a):
     B = COPY["back"]
-    return page(f'''<img src="{a['back']}" alt="{ALT['back']}" style="position: absolute; left: 0; top: 0; width: 816px; height: 560px; object-fit: cover; object-position: 50% 0%; display: block; {PHOTO_FX}">
+    return page(f'''<img src="{a['back']}" alt="{ALT['back']}" style="position: absolute; left: 0; top: 0; width: 816px; height: 560px; object-fit: cover; object-position: 50% 30%; display: block; {PHOTO_FX}">
 <h1 style="position: absolute; left: 54px; top: 600px; width: 680px; margin: 0; font-size: 56px; font-weight: 500; letter-spacing: -0.05em; line-height: 0.95">{e(B['headline'])}</h1>
 <div style="position: absolute; left: 56px; top: 724px; width: 520px; font-size: 16px; line-height: 1.4">{e(B['body'])}</div>
 <div style="position: absolute; left: 56px; top: 800px; background: {INK}; color: {PAPER}; padding: 14px 20px; font-size: 17px; font-weight: 600; letter-spacing: -0.02em">{e(B['cta'])} →</div>

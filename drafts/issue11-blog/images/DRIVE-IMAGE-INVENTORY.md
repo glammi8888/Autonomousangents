@@ -33,7 +33,7 @@ Download one with Google Drive `download_file_content <id>`, save it here as src
 | 1s0T7e22O_Bu4uD8tPsESax-evtMOmpkS | Mixed-media 5188de69_1 | unused |
 | 1mqASaBS9zraxHV5yZ3K6al8A4eaVNGna | Mixed-media 5188de69_3 | unused |
 | 1bVXY1dLmnzNhrHmIRZJ2jmETnuJmncje | Mixed-media e1ae4cb5_0 | unused (downloaded as src-collage-scissors-pink-megan.png; same scissors concept as magazine-collage, keep for a far-apart topic) |
-| 1vLGwXmuoY9OSoQJDCjSOXBDZha1_v2vr | Architectural, woman in a... 759a5c37_3 | unused |
+| 1vLGwXmuoY9OSoQJDCjSOXBDZha1_v2vr | Architectural, woman in a... 759a5c37_3 | USED: Journal Prompts p8 "dear me," (Nov 29) |
 | 1otWixZcQkJjxCkZrmYc0Yihy3GjE5oF3 | Architectural 759a5c37_1 | unused |
 | 1Uh1iGp9hBIhVcop0-HfslkL3lyDYMLPq | Architectural 8a165633_2 | reserved: issue11.app landing (Nov 20) |
 

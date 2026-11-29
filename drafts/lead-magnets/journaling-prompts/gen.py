@@ -16,9 +16,9 @@ LINE = "#8C8C8C"  # writing lines: mid grey, visible on a home printer, quieter 
 F = "'Inter Tight', Arial, sans-serif"
 PHOTO_FX = "filter: contrast(1.04) saturate(0.95)"
 
-IMG = {"logo": "img/logo-black.png", "cover": "img/cover-ethereal.jpg", "letter": "img/letter-d33.jpg"}
+IMG = {"logo": "img/logo-black.png", "cover": "img/cover-ethereal.jpg", "letter": "img/letter-stairs.jpg"}
 ALT = {"cover": "Woman with closed eyes and glossy skin in a shimmering silver top, dark background",
-       "letter": "Woman with long braids and red eyeliner in a red collar, looking straight ahead"}
+       "letter": "Woman in a long black gown climbing a red spiral staircase, seen from behind"}
 
 
 def smart(s):

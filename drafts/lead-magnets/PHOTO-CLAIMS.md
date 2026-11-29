@@ -20,7 +20,7 @@ Before using any photo in a lead magnet, check this file, the blog covers (draft
 - drafts/issue11-blog/images/megan-editorial-11.webp · Vision Board Kit · p6 picture pack (style) · 2026-11-29
 - drafts/issue11-blog/images/drive/art-magazine-float-fa7fc937.png (Drive art-magazine-float fa7fc937) · Vision Board Kit · p10 back · 2026-11-29
 - drafts/pinterest/color-test/drive/d34-curls.jpg (was Rebrand Kit cover option C, not picked) · 2027 Journaling Prompts · p1 cover · 2026-11-29
-- drafts/pinterest/color-test/drive/d33-red.jpg · 2027 Journaling Prompts · p8 letter from future you · 2026-11-29
+- ~~drafts/pinterest/color-test/drive/d33-red.jpg · 2027 Journaling Prompts · p8 letter from future you · 2026-11-29~~ RELEASED (Megan asked to change the "dear me," photo)
 - drafts/issue11-gift/rebrand-kit/img/n17.jpg · 2027 Calendar · p1 cover · 2026-11-29
 - drafts/pinterest/color-test/drive/d32-blue.jpg · 2027 Calendar · january · 2026-11-29
 - drafts/pinterest/color-test/drive/d45-suit.jpg · 2027 Calendar · march · 2026-11-29
@@ -35,3 +35,4 @@ Before using any photo in a lead magnet, check this file, the blog covers (draft
 - drafts/pinterest/color-test/drive/d37-bobcash.jpg · 2027 Savings Challenge · p7 small money tips · 2026-11-29
 - drafts/pinterest/color-test/drive/d36-cashpile.jpg · 2027 Savings Challenge · p8 back · 2026-11-29
 - Drive 1GVdE-hy_axaykuyQDflmJGradiFi9uAN (Ethereal 26aea9e3_2) · Journal Prompts · cover · 2026-11-29 (replaces d34-curls, released; Megan: "we are not solely targeting black women")
+- Drive 1vLGwXmuoY9OSoQJDCjSOXBDZha1_v2vr (Surreal architectural 759a5c37_3, red spiral staircase) · Journal Prompts · p8 "dear me," · 2026-11-29 (replaces d33-red)

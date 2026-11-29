@@ -116,9 +116,9 @@ if __name__ == "__main__":
     local = {"logo": "img/logo-black.png", "cover": "img/cover-d52.jpg", "beauty": "img/beauty-d50.jpg"}
     os.makedirs(out, exist_ok=True)
     pages = [("Cover", "Glow Up Kit v3 cover", cover), ("Beauty", "Glow Up Kit v3 beauty page", beauty)]
-    OPTS = [("A", "img/cover-A-d44.jpg", "Woman with long wet-look dark hair and dewy skin in a white jacket, light grey background"),
-            ("B", "img/cover-B-d34.jpg", "Woman with big glossy curls and dewy skin, light grey background"),
-            ("C", "img/cover-C-d35.jpg", "Woman flipping long blonde hair in a white glossy top, dark grey background")]
+    OPTS = [("A", "img/cover-A-megan-pilates.jpg", "Woman in a pink ribbed sports set posing on a pilates box, beige studio with reformer bars"),
+            ("B", "img/cover-B-d44.jpg", "Woman with long wet-look dark hair and dewy skin in a white jacket, light grey background"),
+            ("C", "img/cover-C-d34.jpg", "Woman with big glossy curls and dewy skin, light grey background")]
     for k, img, alt in OPTS:
         la = dict(local, cover=img, alt=alt, pos="50% 50%")
         if blobs is None:

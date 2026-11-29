@@ -42,5 +42,5 @@ Note: several are variations of one shoot (same prompt id, _0/_1/_2/_3). Treat v
 ## Older folder "ISSUE11 Images" (17VEpcesUnVJQSm5zFyeGaVXGx5naidoK)
 All used as of Nov 19 except: thanksgiving turkey woman (saved for a Thanksgiving article, src-thanksgiving-turkey-woman-megan.png).
 | 1BT_74dhL36fKWgv0vy_U9LXNe_Qgofw7 | Hands writing in journal, pink fur coat cc0406e9_2 | USED: Journal Prompts cover (Megan's pick, Nov 29) |
-| 15e14fmhNePNsdXwwXkMSdsjdPxRmmwGz | Open magazine, graduate spread 9b16049b_3 | unused (tried on Journal Prompts p8 Nov 29) |
+| 15e14fmhNePNsdXwwXkMSdsjdPxRmmwGz | Open magazine, graduate spread 9b16049b_3 | USED: cover how-to-make-a-magazine-cover (Nov 29) |
 | 1dWAXjeChxyCLjhKbRSpzPStfoJKVHmmm | Pink-haired editorial portrait e3b764ce_0 | USED: Journal Prompts p8 "dear me," (Megan's pick, Nov 29) |

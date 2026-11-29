@@ -37,7 +37,7 @@ def cover(a):
 </div>
 <h1 style="position: absolute; left: 50px; top: 176px; margin: 0; font-size: 112px; font-weight: 600; letter-spacing: -0.065em; line-height: 0.84">the 2027 life<br>glow up kit</h1>
 <div style="position: absolute; left: 56px; top: 382px; font-size: 26px; font-weight: 300; font-style: italic; letter-spacing: -0.02em">rebrand your life</div>
-<img src="{a['cover']}" alt="Woman with big dark curly hair in a cream knit, soft grey studio background" style="position: absolute; left: 0; top: 436px; width: 816px; height: 486px; object-fit: cover; object-position: 50% 18%; display: block; filter: contrast(1.04) saturate(0.95)">
+<img src="{a['cover']}" alt="{a.get('alt', 'Woman with big dark curly hair in a cream knit, soft grey studio background')}" style="position: absolute; left: 0; top: 436px; width: 816px; height: 486px; object-fit: cover; object-position: {a.get('pos', '50% 18%')}; display: block; filter: contrast(1.04) saturate(0.95)">
 <div style="position: absolute; left: 56px; right: 56px; top: 944px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; font-size: 15px; line-height: 1.25; font-weight: 500; letter-spacing: -0.01em">
 <div><span style="font-weight: 700">30 chatgpt prompts</span> to become your own dream girl</div>
 <div><span style="font-weight: 700">my 2027:</span> the list</div>
@@ -116,6 +116,16 @@ if __name__ == "__main__":
     local = {"logo": "img/logo-black.png", "cover": "img/cover-d52.jpg", "beauty": "img/beauty-d50.jpg"}
     os.makedirs(out, exist_ok=True)
     pages = [("Cover", "Glow Up Kit v3 cover", cover), ("Beauty", "Glow Up Kit v3 beauty page", beauty)]
+    OPTS = [("A", "img/cover-A-d44.jpg", "Woman with long wet-look dark hair and dewy skin in a white jacket, light grey background"),
+            ("B", "img/cover-B-d34.jpg", "Woman with big glossy curls and dewy skin, light grey background"),
+            ("C", "img/cover-C-d35.jpg", "Woman flipping long blonde hair in a white glossy top, dark grey background")]
+    for k, img, alt in OPTS:
+        la = dict(local, cover=img, alt=alt, pos="50% 50%")
+        if blobs is None:
+            open(os.path.join(out, f"cover-option-{k}.html"), "w").write(LOCAL_HEAD.format(t=f"Glow Up Kit v3 cover {k}") + cover(la) + "</body></html>")
+        elif img in blobs:
+            da = {kk: blobs[vv] for kk, vv in local.items()}; da.update(cover=blobs[img], alt=alt, pos="50% 50%")
+            open(os.path.join(out, f"CoverOption{k}.dc.html"), "w").write(DC.format(t=f"Glow Up Kit v3 cover option {k}", body=cover(da)))
     if blobs is None:
         for name, title, fn in pages:
             open(os.path.join(out, f"sample-{name.lower()}.html"), "w").write(LOCAL_HEAD.format(t=title) + fn(local) + "</body></html>")

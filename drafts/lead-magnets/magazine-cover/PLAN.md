@@ -41,7 +41,7 @@ Pins: the cover maker's own covers become pins ("magazine cover template, free" 
 | Step | What she sees | What she can do | Where it goes |
 |---|---|---|---|
 | 1 · Photo | "put yourself on the cover." | upload her own photo or pick one of ours | next |
-| 2 · Cover lines | 3 blank lines with example chips ("the year i saved $10k" · "soft life era" · "she booked the trip") | write up to 3 cover lines in her words | next |
+| 2 · Cover lines | 3 blank lines with example chips ("the year i saved $10k" · "soft life era" · "booked the trip") | write up to 3 cover lines in her words | next |
 | 3 · Look | 4 looks: y2k · minimal · editorial · birthday issue | pick one, plus a color | live preview |
 | 4 · Download | her cover with the ISSUE11 masthead | email (one field) + newsletter tick (optional) → download as phone wallpaper or print (US Letter) | thank-you |
 | 5 · Thank you | "this is the cover. make the whole issue in the app." | App Store button (once live) or waitlist before launch | ISSUE11 app |
@@ -53,3 +53,6 @@ Pins: the cover maker's own covers become pins ("magazine cover template, free" 
 2. The cutouts PDF (page 2): copy and layout, the fastest to ship.
 3. Cover maker screens, then the build.
 4. The two blog posts, using covers made in the tool.
+
+## ✅ Logic approved by Megan, Nov 29, 2026
+Megan: "yes change it that is fine". Example chip "she booked the trip" → "booked the trip". Builder: OPS Manager room (holds the Framer connector), not the Pinterest agent (it makes pins from the finished covers). Order: cover maker first (rank before Dec 11 launch), cutouts PDF after launch. Next: screens for Megan's look, then the Framer code component build, publish, Visual QA.

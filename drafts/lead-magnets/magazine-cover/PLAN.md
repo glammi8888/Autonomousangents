@@ -60,3 +60,9 @@ Megan: "yes change it that is fine". Example chip "she booked the trip" → "boo
 ## 🔁 Builder changed (Megan, Nov 29, word for word)
 "it needs to be in a separate conversation. I will have the pinterest agent do it". The Pinterest agent owns the cover maker (design + build) in its own conversation. Megan's feedback on the Manager's first draft: "what is this SLOP", "it needs to look like OUR BRAND", "the onboarding isn't designed yet" → do NOT use the onboarding V3 design or generic fonts; design from the live app screens / issue11.app / design/magazine/MISE-EN-PAGE.md, show her the cover looks before building, run design/VISUAL-QA.md. The Manager's draft (claude.ai/artifact/PYNrm3raWotzuwULNZzbSz, private) is rejected; don't reuse it.
 Megan also wants many lead magnets ("i realize we got an email from a lead magnet so i want to create a bunch so we get a bunch of leads from them"); first lead came in Nov 29.
+
+## Prototype v1 (Nov 29)
+Megan: "keep it mind i want it to look like the landing page too, and the design of the app ui/ux wise. it needs to match and be coherent".
+Working prototype: https://claude.ai/artifact/RLGtNXnhG9Vovd5jC3BVK1. Source (images left out): `prototype/cover-maker.template.html`. To rebuild it, the logo and sample photos e25/e37/e34 are embedded as data URIs.
+Matches issue11.app: Inter Tight, near-black #0C0E0D on #F4F4F2, white header with the black "Get on the guest list" button, black footer, short sentence-case headlines ending in a period, pink #E0217F accent. Matches the app: white step cards with radius 16, thumbnails with the chosen one outlined (like the app's Layout picker), black full-width button.
+The 4 looks render on canvas in the browser. The phone wallpaper keeps the top 20% calm for the clock. The logo is always at the top, never bottom-right, never over the face on the default photos. The email is not sent in the prototype; in Framer it goes through the kit's form with a hidden "source" field.

@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-11-29 16:2x UTC · BLOCKED: still no new photos or carousel feedback from Megan. Other rooms published sunday-reset and drafted how-to-make-a-magazine-cover, which will need pins once Megan unblocks.
 - 2026-11-29 12:2x UTC · BLOCKED: no new input since 08:2x (photos, carousel feedback, pre-launch CTA, article-pin style).
 - 2026-11-29 08:2x UTC · BLOCKED: same as 04:2x (photos, carousel feedback, pre-launch CTA, article-pin style). Nothing new from Megan since.
 - 2026-11-29 04:2x UTC · BLOCKED: viral watch already done today; article pins on hold, QUEUE briefs need new photos, carousels wait on Megan's feedback and the pre-launch CTA, no analytics yet. Lead magnet work is ongoing in this session (cover maker v4, 2027 calendar copy).

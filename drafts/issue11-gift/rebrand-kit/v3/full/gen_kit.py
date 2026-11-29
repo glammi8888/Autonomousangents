@@ -45,7 +45,7 @@ ALT = {
     "back": "Woman with long blonde hair flying, white sequin top, dark grey background",
 }
 POS = {"physical": "50% 30%", "money": "50% 25%", "love": "52% 30%", "fashion": "50% 25%", "beauty": "50% 30%",
-       "finances": "55% 35%", "challenge": "50% 30%", "letter": "50% 30%", "my2027": "50% 40%"}
+       "finances": "55% 0%", "challenge": "50% 30%", "letter": "50% 30%", "my2027": "50% 40%"}
 
 # chapter word sizes, measured so the word fits beside the 196 px photo (max 168 px)
 WORD_SIZE = {}
@@ -59,6 +59,11 @@ def smart(s):
     s = re.sub(r'(^|[\s(\[:])"', "\\1\u201c", s)
     s = s.replace('"', "\u201d")
     return s
+
+
+def nest(s):
+    """Typesetting only: quotes inside a quoted prompt become single quotes."""
+    return re.sub(r'"([^"]*)"', "\u2018\\1\u2019", s)
 
 
 def e(s):
@@ -94,7 +99,7 @@ def framed(src, alt, pos, w, h, style):
 def p_cover(a):
     c = COPY["cover"]
     name = COPY["name"]  # "the 2027 personal rebrand kit"
-    l1, l2 = name.rsplit(" rebrand ", 1)[0], "rebrand " + name.rsplit(" rebrand ", 1)[1]
+    l1, l2 = name.rsplit(" Rebrand ", 1)[0], "Rebrand " + name.rsplit(" Rebrand ", 1)[1]
     leads = [("30 chatgpt prompts", c["lines"][0]), ("my 2027:", c["lines"][1]), ("30 days", c["lines"][2])]
     cl = "".join(f'<div><span style="font-weight: 700">{e(b)}</span>{e(full[len(b):])}</div>' for b, full in leads)
     return page(f'''<div style="position: absolute; left: 56px; top: 44px; right: 56px; display: flex; justify-content: space-between; align-items: flex-start">
@@ -102,7 +107,7 @@ def p_cover(a):
 <div style="font-size: 64px; font-weight: 600; letter-spacing: -0.06em; line-height: 0.8; color: {PINK_TXT}; margin-top: 10px">{e(c['free'])}</div>
 </div>
 <h1 data-fit="704" style="position: absolute; left: 50px; top: 176px; margin: 0; font-size: 98px; font-weight: 600; letter-spacing: -0.065em; line-height: 0.84; white-space: nowrap">{e(l1)}<br>{e(l2)}</h1>
-<div style="position: absolute; left: 56px; top: 376px; font-size: 26px; font-weight: 300; font-style: italic; letter-spacing: -0.02em">{e(COPY['subline'])}</div>
+<div style="position: absolute; left: 56px; top: 352px; font-size: 26px; font-weight: 300; font-style: italic; letter-spacing: -0.02em">{e(COPY['subline'])}</div>
 <img src="{a['cover']}" alt="{ALT['cover']}" style="position: absolute; left: 0; top: 436px; width: 816px; height: 486px; object-fit: cover; object-position: 50% 50%; display: block; {PHOTO_FX}">
 <div style="position: absolute; left: 56px; right: 56px; top: 944px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; font-size: 15px; line-height: 1.25; font-weight: 500; letter-spacing: -0.01em">{cl}</div>
 <div style="position: absolute; left: 56px; right: 56px; bottom: 32px; display: flex; justify-content: space-between; font-size: 10px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">
@@ -121,7 +126,7 @@ def p_letter(a):
     return page(f'''<div style="position: absolute; left: 560px; top: 0; width: 256px; height: 560px; background: {LILAC}"></div>
 {framed(a['letter'], ALT['letter'], POS['letter'], 200, 250, 'left: 588px; top: 48px')}
 <div style="position: absolute; left: 588px; top: 318px; width: 200px; font-size: 13px; line-height: 1.38"><span style="font-weight: 600">{e(COPY['tip'].split(':', 1)[0])}:</span>{e(COPY['tip'].split(':', 1)[1])}</div>
-<h1 style="position: absolute; left: 54px; top: 48px; width: 470px; margin: 0; font-size: 60px; font-weight: 500; letter-spacing: -0.05em; line-height: 0.95">{e(L['headline'])}</h1>
+<h1 style="position: absolute; left: 54px; top: 48px; width: 470px; margin: 0; font-size: 60px; font-weight: 500; letter-spacing: -0.05em; line-height: 0.95; text-wrap: balance">{e(L['headline'])}</h1>
 <div style="position: absolute; left: 56px; top: 300px; width: 420px; font-size: 15px; line-height: 1.4">{body}
 <p style="margin: 18px 0 0; font-size: 15px"><span style="font-weight: 600">{e(so[0])}</span> {e(so[1])}</p></div>
 <div style="position: absolute; left: 56px; right: 56px; top: 580px; border-bottom: 1px solid {INK}">{rows}</div>
@@ -131,13 +136,15 @@ def p_letter(a):
 # 03 My 2027 printable -----------------------------------------------------
 def p_my2027(a):
     M = COPY["my2027"]
-    intro = M["intro"]
-    lines = "".join(f'''<div style="display: flex; align-items: center; gap: 14px; height: 44px; border-bottom: 1px solid {INK}">
-<div style="width: 18px; height: 18px; border: 1.5px solid {INK}; border-radius: 50%; flex: 0 0 18px"></div></div>''' for _ in range(11))
+    first, rest_ = M["intro"].split(". ", 1)
+    head, items = rest_.split(": ", 1)
+    intro_html = e(first + ".") + "<br>" + e(head + ":") + " " + " · ".join(f'<span style="white-space: nowrap">{e(i)}</span>' for i in items.split(" · "))
+    lines = "".join(f'''<div style="display: flex; align-items: center; gap: 14px; height: 49px; border-bottom: 1px solid {INK}">
+<div style="width: 18px; height: 18px; border: 1.5px solid {INK}; border-radius: 50%; flex: 0 0 18px"></div></div>''' for _ in range(12))
     return page(f'''<h1 style="position: absolute; left: 48px; top: 40px; margin: 0; font-size: 144px; font-weight: 600; letter-spacing: -0.065em; line-height: 0.8; text-transform: lowercase; white-space: nowrap">{e(M['title'])}</h1>
 {framed(a['my2027'], ALT['my2027'], POS['my2027'], 150, 188, 'right: 56px; top: 40px; outline: 1px solid ' + INK)}
-<div style="position: absolute; left: 56px; top: 220px; width: 520px; font-size: 15px; line-height: 1.4">{e(intro)}</div>
-<div style="position: absolute; left: 56px; right: 56px; top: 330px; border-top: 1px solid {INK}">{lines}</div>
+<div style="position: absolute; left: 56px; top: 220px; width: 520px; font-size: 15px; line-height: 1.4">{intro_html}</div>
+<div style="position: absolute; left: 56px; right: 56px; top: 316px; border-top: 1px solid {INK}">{lines}</div>
 {footer("01 my 2027 · printable", "03", a)}''', "p03")
 
 
@@ -154,7 +161,7 @@ def p_chapter(a, idx):
 <div style="font-size: 19px; font-weight: 600; color: {PINK_TXT}; letter-spacing: -0.02em; line-height: 1.2">{p['n']}</div>
 <div style="display: flex; flex-direction: column; gap: 3px">
 <div style="font-size: 19px; font-weight: 600; letter-spacing: -0.025em; line-height: 1.2">{e(p['title'])}</div>
-<div style="font-size: 15px; font-weight: 400; line-height: 1.36">“{e(p['prompt'])}”</div>
+<div style="font-size: 15px; font-weight: 400; line-height: 1.36">“{e(nest(p['prompt']))}”</div>
 <div style="font-size: 12px; font-weight: 400; line-height: 1.35; color: {GREY_TXT}"><span style="font-weight: 600; color: {INK}">why it works:</span> {e(p['why'])}</div>
 </div></div>''')
     extra = ""
@@ -174,8 +181,8 @@ def p_chapter(a, idx):
     pno = f"{idx + 4:02d}"
     return page(f'''<div style="position: absolute; left: 0; top: 0; width: 816px; height: 294px; background: {tint}"></div>
 <h1 style="position: absolute; {wside}; top: 40px; margin: 0; font-size: {size}px; font-weight: 600; letter-spacing: -0.065em; line-height: 0.8; white-space: nowrap; text-align: {align}">{e(ch['word'])}</h1>
-<div style="position: absolute; {side}; top: 196px; font-size: 30px; font-weight: 500; letter-spacing: -0.04em; line-height: 1; text-align: {align}">{e(ch['subtitle'])}</div>
-<div style="position: absolute; {side}; top: 240px; font-size: 24px; font-weight: 300; font-style: italic; letter-spacing: -0.02em; text-align: {align}">{e(ch['quote'])}</div>
+<div style="position: absolute; {side}; top: 206px; font-size: 30px; font-weight: 500; letter-spacing: -0.04em; line-height: 1; text-align: {align}">{e(ch['subtitle'])}</div>
+<div style="position: absolute; {side}; top: 248px; font-size: 24px; font-weight: 300; font-style: italic; letter-spacing: -0.02em; text-align: {align}">{e(ch['quote'])}</div>
 {framed(a[key], ALT[key], POS[key], 196, 245, photo_side + '; top: 40px')}
 <div class="flow" style="position: absolute; left: 56px; right: 56px; top: 312px; display: flex; flex-direction: column">
 {''.join(rows)}
@@ -198,20 +205,20 @@ def p_challenge(a):
 <div style="position: absolute; right: 8px; top: 9px; width: 13px; height: 13px; border: 1.2px solid {INK}; border-radius: 50%"></div>
 </div>''' for i, d in enumerate(C["days"]))
     return page(f'''<div style="position: absolute; left: 44px; top: 28px; font-size: 220px; font-weight: 600; letter-spacing: -0.07em; line-height: 0.8">{e(big)}</div>
-<div style="position: absolute; left: 300px; top: 60px; width: 260px; font-size: 44px; font-weight: 500; letter-spacing: -0.05em; line-height: 0.95">{e(rest)}</div>
+<div style="position: absolute; left: 300px; top: 60px; width: 270px; font-size: 44px; text-wrap: balance; font-weight: 500; letter-spacing: -0.05em; line-height: 0.95">{e(rest)}</div>
 <div style="position: absolute; left: 56px; top: 236px; width: 480px; font-size: 15px; line-height: 1.4">{e(C['intro'])}</div>
 {framed(a['challenge'], ALT['challenge'], POS['challenge'], 160, 200, 'right: 56px; top: 40px; outline: 1px solid ' + INK)}
 <div style="position: absolute; left: 56px; right: 56px; top: 288px; height: 636px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(6, 1fr); border-top: 1px solid {INK}; border-left: 1px solid {INK}">{cells}</div>
-{footer("08 " + rest.rstrip('.') + " · printable", "10", a)}''', "p10")
+{footer("08 " + title.rstrip('.') + " · printable", "10", a)}''', "p10")
 
 
 # 11 back / CTA ----------------------------------------------------------------
 def p_back(a):
     B = COPY["back"]
-    return page(f'''<img src="{a['back']}" alt="{ALT['back']}" style="position: absolute; left: 0; top: 0; width: 816px; height: 560px; object-fit: cover; object-position: 50% 14%; display: block; {PHOTO_FX}">
+    return page(f'''<img src="{a['back']}" alt="{ALT['back']}" style="position: absolute; left: 0; top: 0; width: 816px; height: 560px; object-fit: cover; object-position: 50% 0%; display: block; {PHOTO_FX}">
 <h1 style="position: absolute; left: 54px; top: 600px; width: 680px; margin: 0; font-size: 56px; font-weight: 500; letter-spacing: -0.05em; line-height: 0.95">{e(B['headline'])}</h1>
 <div style="position: absolute; left: 56px; top: 724px; width: 520px; font-size: 16px; line-height: 1.4">{e(B['body'])}</div>
-<div style="position: absolute; left: 56px; top: 830px; background: {INK}; color: {PAPER}; padding: 14px 20px; font-size: 17px; font-weight: 600; letter-spacing: -0.02em">{e(B['cta'])} →</div>
+<div style="position: absolute; left: 56px; top: 800px; background: {INK}; color: {PAPER}; padding: 14px 20px; font-size: 17px; font-weight: 600; letter-spacing: -0.02em">{e(B['cta'])} →</div>
 {footer("", "11", a)}''', "p11")
 
 
@@ -274,8 +281,9 @@ if __name__ == "__main__":
         WORD_SIZE.update(json.load(open(ws)))
     if len(sys.argv) > 1 and sys.argv[1] == "dc":
         blobs = json.load(open(sys.argv[2]))
-        a = {k: blobs[v] for k, v in IMG.items()}
-        out = os.path.join(HERE, "canvas"); os.makedirs(out, exist_ok=True)
+        a = {k: blobs[v] for k, v in IMG.items() if v in blobs}
+        a.setdefault("logo_white", a["logo"])
+        out = sys.argv[3] if len(sys.argv) > 3 else os.path.join(HERE, "canvas", "project"); os.makedirs(out, exist_ok=True)
         names = ["Kit01Cover", "Kit02Letter", "Kit03My2027", "Kit04Physical", "Kit05Money", "Kit06Love", "Kit07Fashion", "Kit08Beauty", "Kit09Finances", "Kit10Challenge", "Kit11Back"]
         for n, fn in zip(names, PAGES):
             open(os.path.join(out, n + ".dc.html"), "w").write(DC.format(t="Rebrand Kit v3 " + n[5:].lower(), body=fn(a)))
@@ -284,8 +292,8 @@ if __name__ == "__main__":
     pages = [fn(a) for fn in PAGES]
     kit_css = '''@page{size:8.5in 11in;margin:0}
 .kit-page{margin:24px auto;box-shadow:0 2px 14px rgba(0,0,0,.12)}
-@media print{html,body{background:#fff}.kit-page{margin:0;box-shadow:none;break-after:page}.kit-page:last-child{break-after:auto}}'''
-    open(os.path.join(HERE, "kit-v3.html"), "w").write(doc("2027 Personal Rebrand Kit v3 (review draft)", "\n".join(pages), kit_css))
+@media print{html,body{background:#fff}img{filter:none!important}.kit-page{margin:0;box-shadow:none;break-after:page}.kit-page:last-child{break-after:auto}}'''
+    open(os.path.join(HERE, "kit-v3.html"), "w").write(doc("2027 Personal Rebrand Kit", "\n".join(pages), kit_css))
     open(os.path.join(HERE, "measure.html"), "w").write(doc("measure", "\n".join(pages), "", MEASURE))
     pd = os.path.join(HERE, "pages"); os.makedirs(pd, exist_ok=True)
     for i, p in enumerate(pages, 1):

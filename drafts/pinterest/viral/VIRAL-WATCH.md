@@ -6,6 +6,27 @@ carousels (Apify `apify~instagram-hashtag-scraper`, type Sidecar). The Pinterest
 flag and its like counts are mostly 0, so it isn't used for this. Raw data sits next to this file
 (`<date>-viral-carousels.json`). We copy **formats and hooks**, never someone's content, photos or wording.
 
+## 2026-11-29 · 11 TikTok slideshows + 23 Instagram carousels (searches: healing era, new chapter, affirmations that work, 2027 reset, how to manifest, soft girl era, level up)
+
+**Top performers**
+| Views / likes | Saves / comments | Format | Link |
+|---|---|---|---|
+| 12.5M views | 141k saves (1.1%) | TikTok, "uncomfortable, but necessary" journal prompts, healing era | tiktok.com/@werenotreallystrangers/video/7637603244805524749 |
+| 1.6M views | 79k saves (4.9%) | TikTok, the 3-6-9 method as a how-to (when + how many times) | tiktok.com/@sunmoonrisingx333/video/7641428131278081310 |
+| 129k views | 10.3k saves (**8.0%**) | TikTok, "weekly tasks to become your best self by 2027", a numbered series ("new series!!") | tiktok.com/@awitsalisa/video/7680231850115140871 |
+| 154k views | 11.4k saves (7.4%) | TikTok, a short list of affirmations, "everything always works out in my favor" | tiktok.com/@.lovebgss/video/7663120950799404301 |
+| 2.5k views | 257 saves (**10.3%**) | TikTok, "get honest with yourself before the new year" prompts, small account | tiktok.com/@theintentionalmrs/video/7712072710788009234 |
+| 13.6k likes | 715 comments | IG, "you don't need a perfect journal to change your year. you need one page you actually open." | instagram.com/p/DgH8AjuiKad/ |
+| 3.4k likes | 281 comments | IG, "the ultimate 2027 to-do list", 12 months, boring stuff + nice stuff | instagram.com/p/DgQbV0SE_e0/ |
+| 701 likes | 238 comments | IG, "copy this exact system before December starts", 45 min, one notebook | instagram.com/p/DgFc8QGD_Hk/ |
+
+**Patterns that win (formats to borrow)**
+1. **Honest prompts before the new year save best again (10.3%)**, 4th day running for journaling. "Uncomfortable but necessary" got 12.5M views: people want prompts that sting a little. → Pillar 3 carousel: "uncomfortable questions to ask yourself before 2027", 3 prompts, last one about the first action. Links to new-year-journal-prompts.
+2. **A weekly series toward 2027 (8.0%)** turns one post into a reason to follow. → Pillar 2: "week 1 of your 2027 rebrand", one small action per week, from the free kit prompts. Fits the kit carousel.
+3. **"One page you actually open" beats the perfect-journal fantasy** (715 comments). That's belief 2 (process, not a pretty plan). → Pillar 1 cover idea: "you don't need a perfect manifestation journal. you need one page you open." Our own words, not theirs.
+4. **"Copy this system before December" + a time box (45 min)** gets comments far above its likes. → December angle for the vision board articles: a timed "do it this sunday" carousel.
+5. **The 3-6-9 how-to still pulls (4.9%).** → Only with our point of view: the method plus the action that goes with it.
+
 ## 2026-11-28 · 15 TikTok slideshows + 14 Instagram carousels (searches: dream life, 2027 goals, glow up challenge, manifestation journal, main character energy, self care sunday, vision board party)
 
 **Top performers**

@@ -1,0 +1,98 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-29T12:00:00Z"
+ },
+ "title": "2027 Savings Challenge",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "01 cover",
+   "paper": "letter"
+  },
+  "Save02Pick.dc.html": {
+   "x": 896,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "02 pick your challenge",
+   "paper": "letter"
+  },
+  "Save03Mini.dc.html": {
+   "x": 1792,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "03 the $500 one",
+   "paper": "letter"
+  },
+  "Save04Friday.dc.html": {
+   "x": 2688,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "04 every friday in 2027",
+   "paper": "letter"
+  },
+  "Save05Payday.dc.html": {
+   "x": 3584,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "05 $2,027 on payday",
+   "paper": "letter"
+  },
+  "Save06Goal.dc.html": {
+   "x": 4480,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "06 what i'm saving for",
+   "paper": "letter"
+  },
+  "Save07Tips.dc.html": {
+   "x": 5376,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "07 small money tips",
+   "paper": "letter"
+  },
+  "Save08Back.dc.html": {
+   "x": 6272,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "08 back",
+   "paper": "letter"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Save02Pick.dc.html",
+  "Save03Mini.dc.html",
+  "Save04Friday.dc.html",
+  "Save05Payday.dc.html",
+  "Save06Goal.dc.html",
+  "Save07Tips.dc.html",
+  "Save08Back.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -300,
+   "text": "2027 Savings Challenge \u00b7 draft v1",
+   "kind": "title1",
+   "maxW": 7088
+  }
+ },
+ "designSystems": []
+}

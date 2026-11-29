@@ -219,7 +219,7 @@ def p_back(a):
 
 
 PAGES = [p_cover, p_pick, p_mini, p_friday, p_payday, p_goal, p_tips, p_back]
-NAMES = ["Save01Cover", "Save02Pick", "Save03Mini", "Save04Friday", "Save05Payday", "Save06Goal", "Save07Tips", "Save08Back"]
+NAMES = ["Main", "Save02Pick", "Save03Mini", "Save04Friday", "Save05Payday", "Save06Goal", "Save07Tips", "Save08Back"]
 
 
 def fonts(pre):
@@ -267,7 +267,7 @@ if __name__ == "__main__":
         a = {k: blobs[v] for k, v in IMG.items()}
         out = os.path.join(HERE, "canvas", "project"); os.makedirs(out, exist_ok=True)
         for n, fn in zip(NAMES, PAGES):
-            open(os.path.join(out, n + ".dc.html"), "w").write(DC.format(t="2027 Savings Challenge " + n[6:].lower(), body=fn(a)))
+            open(os.path.join(out, n + ".dc.html"), "w").write(DC.format(t="2027 Savings Challenge " + (n[6:].lower() or "cover"), body=fn(a)))
         sys.exit()
     a = dict(IMG)
     pages = [fn(a) for fn in PAGES]

@@ -34,3 +34,4 @@ Before using any photo in a lead magnet, check this file, the blog covers (draft
 - drafts/pinterest/color-test/drive/d39-sky.jpg · 2027 Savings Challenge · p1 cover · 2026-11-29
 - drafts/pinterest/color-test/drive/d37-bobcash.jpg · 2027 Savings Challenge · p7 small money tips · 2026-11-29
 - drafts/pinterest/color-test/drive/d36-cashpile.jpg · 2027 Savings Challenge · p8 back · 2026-11-29
+- Drive 1GVdE-hy_axaykuyQDflmJGradiFi9uAN (Ethereal 26aea9e3_2) · Journal Prompts · cover · 2026-11-29 (replaces d34-curls, released; Megan: "we are not solely targeting black women")

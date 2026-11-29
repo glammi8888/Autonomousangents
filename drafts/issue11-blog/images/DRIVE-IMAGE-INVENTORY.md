@@ -10,7 +10,7 @@ Download one with Google Drive `download_file_content <id>`, save it here as src
 | 1yqWtU1445QPW95aGBVM5aeX9oMwi8P4U | Ethereal experimental portrait f65993fa_1 | unused |
 | 1kHf3HQxSfCwfm2eaB1jqcENNCrpH0u2I | Ethereal experimental portrait f65993fa_0 | reserved: issue11.app landing (Nov 20) |
 | 1noov6So_s8Gzrnc0XghWIgm7jfksWw8p | Ethereal experimental portrait 26aea9e3_3 | unused |
-| 1GVdE-hy_axaykuyQDflmJGradiFi9uAN | Ethereal experimental portrait 26aea9e3_2 | unused |
+| 1GVdE-hy_axaykuyQDflmJGradiFi9uAN | Ethereal experimental portrait 26aea9e3_2 | USED Journal Prompts lead magnet cover |
 | 1zvHqTR_eQht-BfB_4xoV0UtM0x4spyby | Ethereal experimental portrait 26aea9e3_0 | unused |
 | 1zUV1USKw9HKWvC36--fcsj2hyz5vB55f | Ethereal experimental portrait 73ef8af1_0 | unused |
 | 1m4dKT7UR2kHBskeTHC5SQGL_hNOfwB_w | Fashion campaign, multiple exposures 2881c378_1 | USED end-of-year-reflection (src-multiple-exposures-walk-megan.png) |

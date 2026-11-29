@@ -16,9 +16,9 @@ LINE = "#8C8C8C"  # writing lines: mid grey, visible on a home printer, quieter 
 F = "'Inter Tight', Arial, sans-serif"
 PHOTO_FX = "filter: contrast(1.04) saturate(0.95)"
 
-IMG = {"logo": "img/logo-black.png", "cover": "img/cover-pinkfur.jpg", "letter": "img/letter-mag-grad.jpg"}
+IMG = {"logo": "img/logo-black.png", "cover": "img/cover-pinkfur.jpg", "letter": "img/letter-pinkhair.jpg"}
 ALT = {"cover": "Hands with pink nails writing in an open journal, pink fur coat",
-       "letter": "Open magazine spread of a smiling graduate in a cap and gown, arms raised"}
+       "letter": "Woman with a pink bob, hair blurred in motion, light grey background"}
 
 
 def smart(s):

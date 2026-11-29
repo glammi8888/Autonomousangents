@@ -37,6 +37,7 @@ Before using any photo in a lead magnet, check this file, the blog covers (draft
 - ~~Drive 1GVdE-hy_axaykuyQDflmJGradiFi9uAN (Ethereal 26aea9e3_2) · Journal Prompts · cover~~ RELEASED Nov 29 (Megan's pink fur photo took the cover) · 2026-11-29 (replaces d34-curls, released; Megan: "we are not solely targeting black women")
 - ~~Drive 1vLGwXmuoY9OSoQJDCjSOXBDZha1_v2vr (red spiral staircase) · Journal Prompts · p8~~ RELEASED Nov 29 (Megan wanted a magazine)
 - Drive 1BT_74dhL36fKWgv0vy_U9LXNe_Qgofw7 (hands-writing cc0406e9_2, pink fur + journal, Megan's pick) · Journal Prompts · cover · 2026-11-29
-- Drive 15e14fmhNePNsdXwwXkMSdsjdPxRmmwGz (magazine spread, graduate 9b16049b_3) · Journal Prompts · p8 "dear me," · 2026-11-29 (Megan: "im thinking a magazine maybe")
+- ~~Drive 15e14fmhNePNsdXwwXkMSdsjdPxRmmwGz (magazine spread, graduate 9b16049b_3) · Journal Prompts · p8~~ RELEASED Nov 29
+- Drive 1dWAXjeChxyCLjhKbRSpzPStfoJKVHmmm (pink-haired editorial e3b764ce_0) · Journal Prompts · p8 "dear me," · 2026-11-29 (Megan: "actually i like this one with pink hair")
 
 Rule (Megan, Nov 29, word for word): "they dont have to be unused for the lead magnets". Lead magnet photos may reuse images already used elsewhere; still log them here.

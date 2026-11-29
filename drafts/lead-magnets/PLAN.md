@@ -28,3 +28,9 @@ Ranked by demand and timing (Pinterest trends Nov 29 + Mangools US):
 3. Manifestation Wallpaper Pack (v1 exists). Wallpapers steady all year.
 4. Morning affirmations + self care printable for the early-January peak.
 Each gets: a Framer opt-in page cloned from /rebrand-kit, a matching blog article for the Google keyword, and pins from the Pinterest agent. Logic first (CLAUDE.md rule 12): Megan OKs this list before anything is designed.
+
+## Nov 29 decisions (Megan, word for word)
+1. Vision Board Kit: "yes you can start working on it with pinterest subagent". Started Nov 29 (Pinterest agent, logic + full draft in drafts/lead-magnets/vision-board-kit/).
+2. Magazine Cover Template: "Pinterest is working on it" (another session owns it; don't duplicate).
+3. Wallpaper Pack: Megan "Are you sure about that one?". Recommendation: drop as an email-gated freebie (people expect wallpapers free on Pinterest; 680 Google searches/mo); use wallpapers as free pins that point to the kits, or a bonus inside a kit.
+4. Morning affirmations printable: Megan "are you sure about that one?". Recommendation: replace with the 2027 Journaling Prompts + Letter from Future You (journaling prompts 38,600/mo, matches ISSUE11 as a manifestation journal).

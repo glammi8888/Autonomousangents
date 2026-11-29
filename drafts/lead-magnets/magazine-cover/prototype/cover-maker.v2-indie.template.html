@@ -1,0 +1,446 @@
+<title>ISSUE11 Cover Maker</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap">
+<style>
+/* Layout: issue11.app page shell (white header, off-white ground, black footer) around a two-column maker: live cover left, 4 steps right. */
+:root{
+  --ink:#0C0E0D; --page:#F4F4F2; --paper:#FFFFFF; --line:#E3E3DF; --muted:rgba(12,14,13,.6);
+  --pink:#E0217F; --pink-text:#C2207E; --blush:#FCD2DD;
+  --sans:"Inter Tight",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--page);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.site{background:var(--paper);position:sticky;top:env(safe-area-inset-top,0px);z-index:5;border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:10px}
+header.site img{height:40px;width:auto;display:block}
+nav{display:flex;align-items:center;gap:28px;font-size:15px;font-weight:500}
+nav a{text-decoration:none}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;border:0;border-radius:6px;padding:12px 18px;font:600 15px var(--sans);text-decoration:none;cursor:pointer}
+@media (max-width:820px){nav a.nl{display:none}}
+.hero{padding-block:56px 28px}
+.hero h1{font-size:clamp(44px,7vw,76px);line-height:.95;letter-spacing:-.055em;font-weight:600;margin:0;text-wrap:balance;max-width:12ch}
+.hero p{font-size:18px;max-width:560px;margin:18px 0 0}
+.maker{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;padding-block:20px 64px;align-items:start}
+@media (max-width:860px){.maker{grid-template-columns:minmax(0,1fr);gap:24px}}
+.stage{position:sticky;top:calc(env(safe-area-inset-top,0px) + 76px);display:grid;gap:12px;justify-items:center}
+@media (max-width:860px){.stage{position:static}}
+.stage canvas{width:auto;height:auto;max-width:min(460px,100%);max-height:78vh;display:block;box-shadow:0 18px 50px rgba(12,14,13,.18);border-radius:3px;background:#ddd}
+.stage .fmt{font-size:13px;color:var(--muted);font-weight:500}
+.steps{display:grid;gap:14px;min-width:0}
+.step{background:var(--paper);border-radius:16px;padding:22px;display:grid;gap:14px}
+.step h2{margin:0;font-size:28px;letter-spacing:-.045em;font-weight:600;line-height:1;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.step h2 span{font-size:13px;letter-spacing:0;color:var(--muted);font-weight:500}
+.hint{margin:0;color:var(--muted);font-size:15px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.photos button{border:2px solid transparent;padding:0;border-radius:4px;overflow:hidden;cursor:pointer;aspect-ratio:3/4;background:#ddd}
+.photos button img{width:100%;height:100%;object-fit:cover;display:block}
+.photos button[aria-pressed="true"]{border-color:var(--ink);outline:2px solid var(--paper);outline-offset:-4px}
+.upload{display:grid;place-items:center;text-align:center;font:600 14px var(--sans);border:1.5px dashed #BDBDB6!important;background:var(--page)!important;line-height:1.2;padding:8px!important}
+input[type=text],input[type=email]{width:100%;font:500 16px var(--sans);padding:14px 14px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+.lines{display:grid;gap:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--page);border-radius:22px;padding:8px 13px;font:500 14px var(--sans);cursor:pointer;color:var(--ink)}
+.chip:hover{border-color:var(--ink)}
+.looks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+@media (max-width:520px){.looks{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.stage canvas{touch-action:none;cursor:grab}
+.field{display:grid;gap:6px;font-size:14px;font-weight:500}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.look{border:0;background:none;padding:0;cursor:pointer;text-align:left;font:500 15px var(--sans);color:var(--muted);display:grid;gap:6px}
+.look canvas{width:100%;height:auto;display:block;border:2px solid transparent;border-radius:3px;box-shadow:0 4px 14px rgba(12,14,13,.12)}
+.look[aria-pressed="true"]{color:var(--ink)}
+.look[aria-pressed="true"] canvas{border-color:var(--ink)}
+.swatches{display:flex;gap:10px}
+.sw{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);cursor:pointer;padding:0}
+.sw[aria-pressed="true"]{outline:2px solid var(--ink);outline-offset:3px}
+label.small{font-size:14px;font-weight:500;display:grid;gap:6px;width:100%}
+input[type=range]{width:100%;accent-color:var(--ink)}
+.seg{display:inline-flex;background:var(--page);border-radius:22px;padding:4px}
+.seg button{border:0;background:none;border-radius:18px;padding:9px 14px;font:600 14px var(--sans);cursor:pointer;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.tick{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--muted)}
+.tick input{margin-top:3px;width:16px;height:16px;accent-color:var(--ink)}
+.go{width:100%;justify-content:center;padding:16px;font-size:16px;border-radius:8px}
+.fine{font-size:13px;color:var(--muted);margin:0}
+.err{color:var(--pink-text);font-size:14px;margin:0}
+.result{display:grid;gap:14px;justify-items:start}
+.result img{width:100%;max-width:340px;border-radius:3px;box-shadow:0 10px 30px rgba(12,14,13,.18)}
+.thanks{background:var(--ink);color:#fff;border-radius:16px;padding:26px;display:grid;gap:14px;width:100%}
+.thanks p{margin:0;font-size:30px;letter-spacing:-.045em;line-height:1.02;font-weight:600}
+.thanks .pill{background:#fff;color:var(--ink);justify-self:start}
+.proto{font-size:12px;color:var(--muted);background:var(--page);border-radius:6px;padding:8px 10px;margin:0}
+section.more{padding-block:20px 72px;display:grid;gap:48px}
+section.more h2{font-size:clamp(34px,5vw,56px);letter-spacing:-.05em;line-height:.98;font-weight:600;margin:0 0 18px;text-wrap:balance}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:760px){.how{grid-template-columns:minmax(0,1fr)}}
+.how div{background:var(--paper);border-radius:16px;padding:22px}
+.how b{display:block;font-size:20px;letter-spacing:-.03em;margin-bottom:6px}
+.how p{margin:0;color:var(--muted)}
+.faq{display:grid;gap:10px;max-width:760px}
+details{background:var(--paper);border-radius:12px;padding:16px 20px}
+summary{font-weight:600;font-size:17px;cursor:pointer}
+details p{margin:10px 0 0;color:var(--muted)}
+footer{background:var(--ink);color:#fff}
+footer .wrap{padding-block:48px;display:grid;gap:22px}
+footer img{width:150px;height:auto;filter:invert(1)}
+footer p{margin:0;color:rgba(255,255,255,.7);font-size:15px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header class="site"><div class="wrap">
+  <img src="__LOGO__" alt="ISSUE11">
+  <nav><a class="nl" href="https://issue11.app/#how-it-works">How it works</a><a class="nl" href="https://issue11.app/#inside">Inside the app</a><a class="nl" href="https://issue11.app/#faq">FAQ</a><a class="nl" href="https://issue11.app/blog">Blog</a>
+  <a class="pill" href="https://issue11.app/">Get on the guest list</a></nav>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <h1>Put yourself on the cover.</h1>
+  <p>Make the cover of your 2027 issue. Write your goals as cover lines, pick a look and save it as a phone wallpaper or a print. It's free and your photo never leaves your phone.</p>
+</div>
+
+<div class="wrap maker">
+  <div class="stage">
+    <canvas id="cover" width="1020" height="1320" aria-label="Your magazine cover preview"></canvas>
+    <div class="fmt" id="fmtLabel">Print · US Letter</div>
+  </div>
+
+  <div class="steps">
+    <div class="step">
+      <h2>Your photo <span>1 of 5</span></h2>
+      <p class="hint">A photo where your face is clear works best. Or use one of ours.</p>
+      <div class="photos" id="photos">
+        <button class="upload" id="uploadBtn" type="button">Upload a photo</button>
+      </div>
+      <input type="file" id="file" accept="image/*" hidden>
+      <p class="hint">Drag the photo on the cover to frame it.</p>
+      <label class="small" for="zoom">Zoom
+        <input type="range" id="zoom" min="100" max="300" value="100">
+      </label>
+      <label class="small" hidden>
+      </label>
+    </div>
+
+    <div class="step">
+      <h2>Your words <span>2 of 5</span></h2>
+      <p class="hint">Write your 2027 like it already happened.</p>
+      <div class="lines">
+        <label class="field" for="title">Title<input type="text" id="title" maxlength="40" value="the year i saved $10k"></label>
+        <label class="field" for="s1">Subtitles<input type="text" id="s1" maxlength="34" value="soft life era" aria-label="Subtitle 1"></label>
+        <input type="text" id="s2" maxlength="34" value="she booked the trip" aria-label="Subtitle 2">
+        <input type="text" id="s3" maxlength="34" value="" placeholder="one more (optional)" aria-label="Subtitle 3">
+        <label class="field" for="issue">Issue name<input type="text" id="issue" maxlength="26" value="the 2027 issue"></label>
+        <label class="field" for="word">Big word<input type="text" id="word" maxlength="10" value="2027" placeholder="your word of the year"></label>
+      </div>
+      <div class="chips" id="chips"></div>
+    </div>
+
+    <div class="step">
+      <h2>Your look <span>3 of 5</span></h2>
+      <div class="looks" id="looks"></div>
+      <div class="row" style="justify-content:space-between">
+        <div class="swatches" id="swatches"></div>
+      </div>
+    </div>
+
+    <div class="step">
+      <h2>Stickers <span>4 of 5</span></h2>
+      <p class="hint">Add as many as you like.</p>
+      <div class="chips" id="stickers"></div>
+    </div>
+
+    <div class="step" id="getStep">
+      <h2>Get your cover <span>5 of 5</span></h2>
+      <div class="seg" role="group" aria-label="Format">
+        <button type="button" id="fPrint" aria-pressed="true">Print</button>
+        <button type="button" id="fPhone" aria-pressed="false">Phone wallpaper</button>
+      </div>
+      <form id="form" novalidate class="lines">
+        <input type="email" id="email" placeholder="Your email" autocomplete="email" aria-label="Your email">
+        <label class="tick" for="news"><input type="checkbox" id="news"> Yes, also send me the ISSUE11 newsletter. Unsubscribe anytime.</label>
+        <p class="err" id="err" hidden>Add your email so we can send your cover.</p>
+        <button class="pill go" type="submit">Get my cover</button>
+        <p class="fine">Free. Your cover appears right here. We only email you our newsletter if you tick the box. See our Privacy page.</p>
+        <p class="proto">Prototype for review: the email isn't sent anywhere yet.</p>
+      </form>
+      <div class="result" id="result" hidden>
+        <img id="out" alt="Your finished ISSUE11 cover">
+        <p class="hint" id="saveHint">Press and hold the cover to save it.</p>
+        <div class="thanks">
+          <p>This is the cover. Make the whole issue in the app.</p>
+          <a class="pill" href="https://issue11.app/">Get on the guest list</a>
+        </div>
+        <button class="chip" type="button" id="again">Make another one</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="wrap more">
+  <div>
+    <h2>How to make a magazine cover of yourself.</h2>
+    <div class="how">
+      <div><b>Pick a photo.</b><p>One where you look like you. Good light helps more than a good camera.</p></div>
+      <div><b>Write your title.</b><p>Your goals for 2027, written like they already happened. Add a few subtitles. Short reads best.</p></div>
+      <div><b>Choose a look.</b><p>Big word, gallery, pink band, split or a birthday issue. Then save it as a wallpaper or print it.</p></div>
+    </div>
+  </div>
+  <div>
+    <h2>Questions.</h2>
+    <div class="faq">
+      <details><summary>Is it really free?</summary><p>Yes. Your cover appears right after you add your email.</p></details>
+      <details><summary>Do you keep my photo?</summary><p>No. The cover is made on your phone or computer. Your photo is never uploaded and we never see it.</p></details>
+      <details><summary>What size is it?</summary><p>The print is US Letter. The phone wallpaper fits an iPhone screen and leaves room for the clock.</p></details>
+      <details><summary>Can I make one for a birthday?</summary><p>Yes. Pick the birthday issue look and write lines about the year you want.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <img src="__LOGO__" alt="ISSUE11">
+  <p>ISSUE11 turns your vision board into a personal magazine, with one small step at your own pace.</p>
+  <p>© 2026 ISSUE11</p>
+</div></footer>
+
+<script>
+const LOGO_SRC="__LOGO__";
+const SAMPLES=__SAMPLES__;
+const CHIPS=["the girl who finally started","rich in every way","my best year yet","she said yes to herself","the apartment issue","fluent by december"];
+const COLORS=[["Black","#0C0E0D"],["Pink","#E0217F"],["Blush","#FCD2DD"],["White","#FFFFFF"]];
+const LOOKS=[["bigword","Big word"],["gallery","Gallery"],["band","Pink band"],["split","Split"],["birthday","Birthday"]];
+const S={img:null,zoom:1,ox:0,oy:0,look:"bigword",color:"#E0217F",fmt:"print",title:"",subs:["","",""],issue:"",issueEdited:false,word:"2027",stickers:[]};
+const $=id=>document.getElementById(id);
+const logo=new Image(); logo.src=LOGO_SRC;
+// ---- image helpers ----
+const procCache=new Map();
+function srcW(i){return i.naturalWidth||i.width} function srcH(i){return i.naturalHeight||i.height}
+function processed(img,kind,ink){
+  // kind: "riso" (two-ink duotone) or "copy" (photocopy black and white)
+  if(!img||!srcW(img)) return img;
+  const key=(img.src||"up")+"|"+kind+"|"+ink+"|"+srcW(img);
+  if(procCache.has(key)) return procCache.get(key);
+  const s=Math.min(1,700/srcW(img)),w=Math.round(srcW(img)*s),h=Math.round(srcH(img)*s);
+  const c=document.createElement("canvas");c.width=w;c.height=h;const x=c.getContext("2d");x.drawImage(img,0,0,w,h);
+  const d=x.getImageData(0,0,w,h),p=d.data;
+  const n=parseInt(ink.slice(1),16),ir=n>>16,ig=n>>8&255,ib=n&255;
+  let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+  for(let i=0;i<p.length;i+=4){
+    let g=(0.3*p[i]+0.59*p[i+1]+0.11*p[i+2])/255;
+    if(kind==="copy"){g=(g-.5)*1.9+.5+(rnd()-.5)*.22;g=g<.18?0:g>.82?1:g;const v=Math.max(0,Math.min(255,g*255));p[i]=p[i+1]=p[i+2]=v}
+    else{g=Math.max(0,Math.min(1,(g-.5)*1.35+.55+(rnd()-.5)*.08));const k=1-g; // ink amount
+      p[i]=255-(255-ir)*k;p[i+1]=255-(255-ig)*k;p[i+2]=255-(255-ib)*k}
+  }
+  x.putImageData(d,0,0);procCache.set(key,c);return c;
+}
+function cover(ctx,img,x,y,w,h,st,alpha){
+  if(!img||!srcW(img)){ctx.fillStyle="#cfcfca";ctx.fillRect(x,y,w,h);return}
+  const z=(st&&st.zoom)||1,r=Math.max(w/srcW(img),h/srcH(img))*z,iw=srcW(img)*r,ih=srcH(img)*r;
+  const mx=(iw-w)/2,my=(ih-h)/2,ox=Math.max(-1,Math.min(1,(st&&st.ox)||0)),oy=Math.max(-1,Math.min(1,(st&&st.oy)||0));
+  ctx.save();ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();if(alpha!=null)ctx.globalAlpha=alpha;
+  ctx.drawImage(img,x-mx+ox*mx,y-my+oy*my,iw,ih);ctx.restore();
+}
+function wrap(ctx,text,maxW){
+  const words=text.split(/\s+/).filter(Boolean),out=[];let cur="";
+  for(const w of words){const t=cur?cur+" "+w:w;if(ctx.measureText(t).width>maxW&&cur){out.push(cur);cur=w}else cur=t}
+  if(cur)out.push(cur);return out;
+}
+function F(w,s){return `${w} ${s}px "Inter Tight"`}
+function txt(ctx,s,x,y,font,color,align){ctx.font=font;ctx.fillStyle=color;ctx.textAlign=align||"left";ctx.fillText(s,x,y)}
+function barcode(ctx,x,y,w,h,ink,paper){
+  ctx.fillStyle=paper;ctx.fillRect(x,y,w,h);
+  let seed=11,bx=x+w*.08;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+  ctx.fillStyle=ink;
+  while(bx<x+w*.92){const bw=w*(.012+rnd()*.03);if(rnd()>.4)ctx.fillRect(bx,y+h*.1,bw,h*.62);bx+=bw+w*.012}
+  txt(ctx,"0 2027 11 00001 1",x+w/2,y+h*.93,F(600,h*.16),ink,"center");
+}
+function lum(hex){const n=parseInt(hex.slice(1),16);return (0.299*(n>>16)+0.587*(n>>8&255)+0.114*(n&255))/255}
+const tint={};
+function tinted(col){
+  if(tint[col]) return tint[col];
+  const c=document.createElement("canvas");c.width=logo.naturalWidth;c.height=logo.naturalHeight;
+  const x=c.getContext("2d");x.drawImage(logo,0,0);x.globalCompositeOperation="source-in";x.fillStyle=col;x.fillRect(0,0,c.width,c.height);
+  return tint[col]=c;
+}
+function mast(ctx,c,x,y,w,rot){
+  if(!(logo.complete&&logo.naturalWidth))return w*.77;
+  const h=w*logo.naturalHeight/logo.naturalWidth;
+  ctx.save();ctx.translate(x,y);if(rot)ctx.rotate(rot);ctx.drawImage(tinted(c),0,0,w,h);ctx.restore();return h;
+}
+function plusList(ctx,items,x,yTop,size,color,maxW){
+  let y=yTop;ctx.font=F(700,size);
+  for(const t of items){for(const r of wrap(ctx,"+ "+t,maxW)){txt(ctx,r,x,y,F(700,size),color);y+=size*1.15}}
+  return y;
+}
+
+// ---- indie art-book looks ----
+function blurb(st){
+  const t=(st.title||"").trim(),s=st.subs.map(x=>x.trim()).filter(Boolean);
+  return [t&&("in this issue. "+t+"."),...s.map(x=>x+"."),"this is the year you wrote before it happened.","every page is yours: the plans, the small actions and the proof that it worked.","made with issue11, the manifestation magazine you art direct yourself.","issue11.app"].filter(Boolean).join(" ");
+}
+function tiny(ctx,text,x,y,w,maxH,size,color,weight){
+  ctx.font=F(weight||500,size);const rows=wrap(ctx,text,w);let yy=y;
+  for(const r of rows){if(yy>y+maxH)break;txt(ctx,r,x,yy,F(weight||500,size),color);yy+=size*1.22}
+  return yy;
+}
+function fitFont(ctx,s,w,maxS,weight){let f=maxS;ctx.font=F(weight,f);while(ctx.measureText(s).width>w&&f>4){f*=.96;ctx.font=F(weight,f)}return f}
+function draw(ctx,W,H,st){
+  const phone=H/W>1.8,u=W/100,top=phone?H*.19:0,bot=phone?H*.04:0;
+  const title=(st.title||"").trim(),subs=st.subs.map(t=>t.trim()).filter(Boolean),issue=(st.issue||"").trim();
+  const acc=st.color==="#0C0E0D"?"#E0217F":st.color, INK="#0C0E0D", PAGE="#FBFBF9";
+  const accInk=lum(acc)<.6?"#FFFFFF":INK, word=(st.word||"2027").trim()||"2027";
+  ctx.textBaseline="alphabetic";
+  const B=blurb(st);
+  if(st.look==="bigword"){
+    ctx.fillStyle=PAGE;ctx.fillRect(0,0,W,H);
+    mast(ctx,INK,5*u,top+3.5*u,12*u);
+    txt(ctx,issue,W-5*u,top+6*u,F(600,2.2*u),INK,"right");
+    const fs=fitFont(ctx,word,90*u,42*u,800),wb=top+13*u+fs*.74;
+    txt(ctx,word,5*u,wb,F(800,fs),acc,"left");
+    const px=29*u,py=wb-fs*.22,pw=66*u,ph=H-bot-7*u-py;
+    cover(ctx,st.img,px,py,pw,ph,st);
+    let y=wb+4*u;ctx.fillStyle=acc;ctx.fillRect(5*u,y-2*u,9*u,1.4*u);y+=2*u;
+    ctx.font=F(800,3.6*u);for(const r of wrap(ctx,title,21*u)){txt(ctx,r,5*u,y,F(800,3.6*u),INK);y+=3.5*u}
+    y+=1.5*u;ctx.font=F(700,2.1*u);for(const s of subs)for(const r of wrap(ctx,"+ "+s,21*u)){txt(ctx,r,5*u,y,F(700,2.1*u),acc);y+=2.5*u}
+    y+=2*u;tiny(ctx,B,5*u,y,21*u,(H-bot-17*u)-y,1.45*u,INK);
+    barcode(ctx,5*u,H-bot-14*u,17*u,7*u,INK,PAGE);
+  } else if(st.look==="gallery"){
+    ctx.fillStyle=PAGE;ctx.fillRect(0,0,W,H);
+    const px=33*u,py=top+6*u,pw=62*u,ph=H-bot-12*u-py;
+    cover(ctx,st.img,px,py,pw,ph,st);
+    ctx.fillStyle=acc;ctx.fillRect(5*u,top+6*u,10*u,1.6*u);
+    let y=top+11*u;txt(ctx,issue,5*u,y,F(700,2.2*u),acc);y+=4*u;
+    y=tiny(ctx,B,5*u,y,24*u,22*u,1.45*u,acc)+3*u;
+    const by=H-bot-12*u;let ty=by-26*u;
+    ctx.font=F(800,4.6*u);const rows=wrap(ctx,title,25*u);ty=by-rows.length*4.5*u-subs.length*2.6*u-14*u;
+    for(const r of rows){txt(ctx,r,5*u,ty,F(800,4.6*u),INK);ty+=4.5*u}
+    ty+=1.2*u;for(const s of subs)for(const r of wrap(ctx,"+ "+s,25*u)){txt(ctx,r,5*u,ty,F(700,2.1*u),INK);ty+=2.6*u}
+    mast(ctx,INK,5*u,by-3*u,13*u);
+    txt(ctx,"N°01 · free",W-5*u,H-bot-6*u,F(600,1.8*u),INK,"right");
+  } else if(st.look==="band"){
+    cover(ctx,st.img,0,0,W,H,st);
+    ctx.fillStyle=acc;ctx.fillRect(0,0,15*u,H);ctx.fillRect(W-2.6*u,0,2.6*u,H);
+    tiny(ctx,B+" "+B,1.6*u,top+5*u,11.8*u,H-bot-top-26*u,1.25*u,accInk,600);
+    barcode(ctx,1.6*u,H-bot-12*u,11.8*u,9*u,INK,"#FFFFFF");
+    mast(ctx,"#FFFFFF",19*u,top+4*u,14*u);
+    txt(ctx,issue,W-6*u,top+7*u,F(700,2.2*u),"#FFFFFF","right");
+    let g=ctx.createLinearGradient(0,H*.55,0,H);g.addColorStop(0,"rgba(0,0,0,0)");g.addColorStop(1,"rgba(0,0,0,.55)");ctx.fillStyle=g;ctx.fillRect(15*u,H*.55,W-17.6*u,H*.45);
+    ctx.font=F(800,8*u);const rows=wrap(ctx,title,72*u);let y=H-bot-6*u-(rows.length-1)*7.8*u;
+    let sy=y-9*u-subs.length*3*u;for(const s of subs){txt(ctx,"+ "+s,19*u,sy,F(700,2.8*u),"#FFFFFF");sy+=3.2*u}
+    rows.forEach((r,i)=>txt(ctx,r,19*u,y+i*7.8*u,F(800,8*u),"#FFFFFF"));
+  } else if(st.look==="split"){
+    ctx.fillStyle="#FFFFFF";ctx.fillRect(0,0,W,H);
+    cover(ctx,st.img,0,0,49.3*u,H,st);
+    cover(ctx,st.img,50.7*u,0,49.3*u,H,{...st,zoom:(st.zoom||1)*1.9});
+    const bx=3*u,by=top+3*u,bw=30*u;
+    let y=by+3*u;ctx.font=F(800,3.3*u);const rows=wrap(ctx,title,bw-4*u);
+    const bh=12*u+rows.length*3.3*u+subs.length*2.4*u+16*u;
+    ctx.fillStyle="#FFFFFF";ctx.fillRect(bx,by,bw,bh);
+    const lh=mast(ctx,INK,bx+2*u,y-1*u,11*u);y+=lh+2*u;
+    for(const r of rows){txt(ctx,r,bx+2*u,y,F(800,3.3*u),INK);y+=3.3*u}
+    y+=.8*u;for(const s of subs){txt(ctx,"+ "+s,bx+2*u,y,F(700,1.9*u),acc);y+=2.4*u}
+    tiny(ctx,B,bx+2*u,y+1.5*u,bw-4*u,by+bh-y-4*u,1.3*u,INK);
+    txt(ctx,issue,W-4*u,H-bot-4*u,F(700,2*u),"#FFFFFF","right");
+  } else { // birthday
+    const bg=st.color==="#0C0E0D"?"#FCD2DD":st.color, ink=lum(bg)<.5?"#FFFFFF":INK;
+    ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+    const fsw=fitFont(ctx,word,92*u,40*u,800);
+    txt(ctx,word,W/2,top+10*u+fsw*.74,F(800,fsw),lum(bg)<.5?"rgba(255,255,255,.22)":"rgba(12,14,13,.1)","center");
+    mast(ctx,ink,5*u,top+4*u,13*u);
+    const head=st.issueEdited&&issue?issue:"the birthday issue.";
+    const hs=fitFont(ctx,head,62*u,6*u,800);txt(ctx,head,W-5*u,top+8*u,F(800,hs),ink,"right");
+    ctx.font=F(800,6*u);const tRows=wrap(ctx,title,88*u);
+    const textH=tRows.length*6*u+subs.length*3*u+16*u;
+    const py=top+16*u,ph=Math.min(W*.6*1.25,H-bot-py-textH),pw=ph/1.25,px=(W-pw)/2;
+    ctx.save();ctx.translate(px+pw/2,py+ph/2);ctx.rotate(-.025);ctx.fillStyle="#FFFFFF";ctx.fillRect(-pw/2-1.5*u,-ph/2-1.5*u,pw+3*u,ph+6*u);cover(ctx,st.img,-pw/2,-ph/2,pw,ph,st);ctx.restore();
+    let y=py+ph+10*u;tRows.forEach(r=>{txt(ctx,r,5*u,y,F(800,6*u),ink);y+=6*u});
+    y+=.5*u;for(const s of subs){txt(ctx,"+ "+s,5*u,y,F(700,2.8*u),ink);y+=3.2*u}
+    barcode(ctx,W-19*u,H-bot-9.5*u,14*u,6.5*u,INK,"#FFFFFF");
+  }
+  drawStickers(ctx,W,H,u,top,bot,st,acc);
+}
+const STICKERS=[
+ ["issue","2027 issue","burst"],["free","free","circle"],["era","new era","pill"],["ltd","limited edition","circle"],
+ ["soft","the soft life issue","tape"],["main","main character","pill"],["did","she did that","burst"],["heart","♥","heart"],["tab","N°01","tab"],["yellow","free · N°01","yellow"]];
+const SLOTS=[[.87,.17],[.87,.84],[.87,.5],[.13,.86],[.87,.67],[.13,.62],[.6,.92],[.87,.33],[.35,.92],[.13,.35]];
+function drawStickers(ctx,W,H,u,top,bot,st,acc){
+  const on=STICKERS.filter(s=>st.stickers.includes(s[0]));
+  on.forEach((s,i)=>{
+    const [sx,sy]=SLOTS[st.stickers.indexOf(s[0])%SLOTS.length];
+    const x=W*sx,y=top+(H-top-bot)*sy,label=s[1],kind=s[2];
+    const fill=i%2?"#FFFFFF":acc, ink=lum(fill)<.6?"#FFFFFF":"#0C0E0D";
+    ctx.save();ctx.translate(x,y);ctx.rotate((i%2?.12:-.1));
+    if(kind==="burst"){const R=8.5*u;ctx.beginPath();for(let k=0;k<32;k++){const r=k%2?R*.8:R,a=k*Math.PI/16;ctx.lineTo(Math.cos(a)*r,Math.sin(a)*r)}ctx.closePath();ctx.fillStyle=fill;ctx.fill();
+      const w=label.split(" ");txt(ctx,w[0],0,w.length>1?-.4*u:1.6*u,F(800,w[0].length>4?3.6*u:5*u),ink,"center");if(w[1])txt(ctx,w.slice(1).join(" "),0,3.8*u,F(700,2.6*u),ink,"center")}
+    else if(kind==="circle"){const R=7*u;ctx.beginPath();ctx.arc(0,0,R,0,7);ctx.fillStyle=fill;ctx.fill();ctx.lineWidth=.5*u;ctx.strokeStyle=ink;ctx.beginPath();ctx.arc(0,0,R*.84,0,7);ctx.stroke();
+      const w=label.split(" ");if(w.length>1){txt(ctx,w[0],0,-.2*u,F(800,2.7*u),ink,"center");txt(ctx,w.slice(1).join(" "),0,2.9*u,F(800,2.7*u),ink,"center")}else txt(ctx,label,0,1.5*u,F(800,4.4*u),ink,"center")}
+    else if(kind==="pill"){ctx.font=F(800,3.4*u);const tw=ctx.measureText(label).width;ctx.fillStyle=fill;ctx.beginPath();ctx.roundRect(-tw/2-2.4*u,-3.4*u,tw+4.8*u,5.6*u,2.8*u);ctx.fill();txt(ctx,label,0,1.1*u,F(800,3.4*u),ink,"center")}
+    else if(kind==="tape"){ctx.font=F(800,3*u);const tw=ctx.measureText(label).width;ctx.globalAlpha=.92;ctx.fillStyle=fill;ctx.fillRect(-tw/2-2.5*u,-3.2*u,tw+5*u,5.2*u);ctx.globalAlpha=1;txt(ctx,label,0,.9*u,F(800,3*u),ink,"center")}
+    else if(kind==="tab"){ctx.fillStyle=acc;ctx.fillRect(-6*u,-2.4*u,12*u,3.6*u);txt(ctx,label,0,.4*u,F(800,2.4*u),lum(acc)<.6?"#FFFFFF":"#0C0E0D","center")}
+    else if(kind==="yellow"){ctx.fillStyle="#F7E43A";ctx.fillRect(-7*u,-6*u,14*u,12*u);txt(ctx,label,0,-2.6*u,F(800,1.9*u),"#0C0E0D","center");barcode(ctx,-5.6*u,-1.6*u,11.2*u,6.6*u,"#0C0E0D","#F7E43A")}
+    else {ctx.fillStyle=fill;ctx.font=F(800,14*u);txt(ctx,"♥",0,4*u,F(800,14*u),fill,"center")}
+    ctx.restore();
+  });
+}
+
+const big=$("cover"),bctx=big.getContext("2d");
+function size(){return S.fmt==="phone"?[1170,2532]:[1020,1320]}
+function render(){
+  const [w,h]=size();if(big.width!==w){big.width=w;big.height=h}
+  bctx.clearRect(0,0,w,h);draw(bctx,w,h,S);
+  document.querySelectorAll(".look canvas").forEach(c=>{const x=c.getContext("2d");x.clearRect(0,0,c.width,c.height);draw(x,c.width,c.height,{...S,look:c.dataset.look})});
+  $("fmtLabel").textContent=S.fmt==="phone"?"Phone wallpaper · 1170 × 2532":"Print · US Letter";
+}
+// photos
+SAMPLES.forEach((src,i)=>{
+  const b=document.createElement("button");b.type="button";b.setAttribute("aria-pressed",i===0);b.setAttribute("aria-label","Sample photo "+(i+1));
+  const im=new Image();im.src=src;im.alt="";b.appendChild(im);
+  b.onclick=()=>{S.img=im;S.ox=0;S.oy=0;press("#photos button",b);render()};
+  $("photos").appendChild(b);if(i===0){S.img=im;im.onload=render}
+});
+function press(sel,el){document.querySelectorAll(sel).forEach(x=>x.setAttribute("aria-pressed",x===el))}
+$("uploadBtn").onclick=()=>$("file").click();
+$("file").onchange=e=>{const f=e.target.files[0];if(!f)return;const im=new Image();im.onload=()=>{S.img=im;press("#photos button",null);render()};im.src=URL.createObjectURL(f)};
+$("zoom").oninput=e=>{S.zoom=e.target.value/100;render()};
+S.title=$("title").value;$("title").oninput=e=>{S.title=e.target.value;render()};
+["s1","s2","s3"].forEach((id,i)=>{S.subs[i]=$(id).value;$(id).oninput=e=>{S.subs[i]=e.target.value;render()}});
+S.issue=$("issue").value;$("issue").oninput=e=>{S.issue=e.target.value;S.issueEdited=true;render()};
+$("word").oninput=e=>{S.word=e.target.value;render()};
+CHIPS.forEach(t=>{const c=document.createElement("button");c.type="button";c.className="chip";c.textContent="+ "+t;
+  c.onclick=()=>{const i=S.subs.findIndex(x=>!x.trim());const k=i<0?2:i;S.subs[k]=t;$(["s1","s2","s3"][k]).value=t;render()};$("chips").appendChild(c)});
+STICKERS.forEach(([k,label])=>{const c=document.createElement("button");c.type="button";c.className="chip";c.textContent=label;c.setAttribute("aria-pressed",S.stickers.includes(k));
+  c.onclick=()=>{const i=S.stickers.indexOf(k);if(i<0)S.stickers.push(k);else S.stickers.splice(i,1);c.setAttribute("aria-pressed",i<0);render()};$("stickers").appendChild(c)});
+// drag to frame the photo on the big cover
+(()=>{let drag=null;
+ big.addEventListener("pointerdown",e=>{drag={x:e.clientX,y:e.clientY,ox:S.ox,oy:S.oy};big.setPointerCapture(e.pointerId)});
+ big.addEventListener("pointermove",e=>{if(!drag)return;const r=big.getBoundingClientRect(),z=Math.max(1.05,S.zoom);
+   S.ox=Math.max(-1,Math.min(1,drag.ox+(e.clientX-drag.x)/r.width*2.2*z));S.oy=Math.max(-1,Math.min(1,drag.oy+(e.clientY-drag.y)/r.height*2.2*z));render()});
+ ["pointerup","pointercancel"].forEach(n=>big.addEventListener(n,()=>drag=null));
+})();
+LOOKS.forEach(([k,n])=>{const b=document.createElement("button");b.type="button";b.className="look";b.setAttribute("aria-pressed",k===S.look);
+  const c=document.createElement("canvas");c.width=204;c.height=264;c.dataset.look=k;b.append(c,n);
+  b.onclick=()=>{S.look=k;press(".look",b);render()};$("looks").appendChild(b)});
+COLORS.forEach(([n,h])=>{const b=document.createElement("button");b.type="button";b.className="sw";b.style.background=h;b.title=n;b.setAttribute("aria-label",n);b.setAttribute("aria-pressed",h===S.color);
+  b.onclick=()=>{S.color=h;press(".sw",b);render()};$("swatches").appendChild(b)});
+$("fPrint").onclick=()=>{S.fmt="print";$("fPrint").setAttribute("aria-pressed",true);$("fPhone").setAttribute("aria-pressed",false);render()};
+$("fPhone").onclick=()=>{S.fmt="phone";$("fPhone").setAttribute("aria-pressed",true);$("fPrint").setAttribute("aria-pressed",false);render()};
+$("form").addEventListener("submit",e=>{
+  e.preventDefault();const v=$("email").value.trim();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){$("err").hidden=false;$("email").focus();return}
+  $("err").hidden=true;
+  const [w,h]=S.fmt==="phone"?[1170,2532]:[2550,3300];
+  const c=document.createElement("canvas");c.width=w;c.height=h;draw(c.getContext("2d"),w,h,S);
+  $("out").src=c.toDataURL("image/jpeg",.92);$("form").hidden=true;$("result").hidden=false;
+});
+$("again").onclick=()=>{$("result").hidden=true;$("form").hidden=false};
+logo.onload=render;
+document.fonts.load('800 40px "Inter Tight"').then(()=>document.fonts.load('700 40px "Inter Tight"')).then(render,render);
+render();
+</script>

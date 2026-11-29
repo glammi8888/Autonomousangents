@@ -71,3 +71,11 @@ The 4 looks render on canvas in the browser. The phone wallpaper keeps the top 2
 Megan: "the magazine layouts need to be worked on, maybe more like an Indie magazine look" + 9 reference spreads ("this is what i'm talking about when i say indie vibes"): white space, framed photos, tiny text columns, small pink color tabs, side barcodes, one giant colored word overlapped by the photo, pink edge bands, split photos.
 Also asked for: framing ("the ability to frame their picture perfectly on the cover"), a smaller logo, custom text ("the ability to write custom text too for titles and subtitles") and more stickers ("more sticker options (2027 issue)").
 v2 has 5 looks: Big word · Gallery · Pink band · Split · Birthday. Drag the photo on the cover plus a zoom slider. The logo is about 30% smaller. Fields: title, 3 subtitles, issue name, big word (her word of the year). 10 stickers you can toggle (2027 issue, free, new era, limited edition, the soft life issue, main character, she did that, heart, N°01 tab, yellow barcode label); they sit at the edges, never in the center, and start off.
+
+## Prototype v3 (Nov 29): classic magazine covers
+Megan sent a board of real covers (fashion, birthday, i-D, Dazed-style) and wrote: "i guess we need to make the covers look more like this".
+v3 looks: Classic (tall serif masthead, italic serif cover lines down the left) · Loud (heavy condensed masthead and title) · Bold serif (heavy serif masthead, uppercase serif title, a column of tiny text) · Side (masthead running down the left edge, script-like italic serif title bottom-right) · Birthday (red, BIRTHDAY serif masthead, script title, side list).
+The masthead is her own word ("Masthead" field, her word of the year), because the wavy ISSUE11 logo is stacked and can't span a cover. The ISSUE11 logo stays small on every cover, never bottom-right. No real magazine names or logos.
+Fonts: Bodoni Moda, Anton and Pinyon Script (Google Fonts, OFL) inside the covers only; the page itself stays Inter Tight. This is an exception to "Inter Tight only" and needs Megan's OK.
+Upgrade for the Framer build: in-browser person cutout (a free segmentation model) so her head can sit in front of the masthead like real covers. It's not possible in the artifact preview.
+v2 (indie art-book looks) is kept in prototype/cover-maker.v2-indie.template.html.

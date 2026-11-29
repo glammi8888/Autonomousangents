@@ -1,7 +1,7 @@
 <title>ISSUE11 Cover Maker</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Anton&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Pinyon+Script&display=swap">
 <style>
 /* Layout: issue11.app page shell (white header, off-white ground, black footer) around a two-column maker: live cover left, 4 steps right. */
 :root{
@@ -137,7 +137,7 @@ footer p{margin:0;color:rgba(255,255,255,.7);font-size:15px}
         <input type="text" id="s2" maxlength="34" value="she booked the trip" aria-label="Subtitle 2">
         <input type="text" id="s3" maxlength="34" value="" placeholder="one more (optional)" aria-label="Subtitle 3">
         <label class="field" for="issue">Issue name<input type="text" id="issue" maxlength="26" value="the 2027 issue"></label>
-        <label class="field" for="word">Big word<input type="text" id="word" maxlength="10" value="2027" placeholder="your word of the year"></label>
+        <label class="field" for="word">Masthead<input type="text" id="word" maxlength="10" value="2027" placeholder="your word of the year works great"></label>
       </div>
       <div class="chips" id="chips"></div>
     </div>
@@ -189,7 +189,7 @@ footer p{margin:0;color:rgba(255,255,255,.7);font-size:15px}
     <div class="how">
       <div><b>Pick a photo.</b><p>One where you look like you. Good light helps more than a good camera.</p></div>
       <div><b>Write your title.</b><p>Your goals for 2027, written like they already happened. Add a few subtitles. Short reads best.</p></div>
-      <div><b>Choose a look.</b><p>Big word, gallery, pink band, split or a birthday issue. Then save it as a wallpaper or print it.</p></div>
+      <div><b>Choose a look.</b><p>Classic, loud, bold serif, side or a birthday issue. Then save it as a wallpaper or print it.</p></div>
     </div>
   </div>
   <div>
@@ -214,9 +214,9 @@ footer p{margin:0;color:rgba(255,255,255,.7);font-size:15px}
 const LOGO_SRC="__LOGO__";
 const SAMPLES=__SAMPLES__;
 const CHIPS=["the girl who finally started","rich in every way","my best year yet","she said yes to herself","the apartment issue","fluent by december"];
-const COLORS=[["Black","#0C0E0D"],["Pink","#E0217F"],["Blush","#FCD2DD"],["White","#FFFFFF"]];
-const LOOKS=[["bigword","Big word"],["gallery","Gallery"],["band","Pink band"],["split","Split"],["birthday","Birthday"]];
-const S={img:null,zoom:1,ox:0,oy:0,look:"bigword",color:"#E0217F",fmt:"print",title:"",subs:["","",""],issue:"",issueEdited:false,word:"2027",stickers:[]};
+const COLORS=[["White","#FFFFFF"],["Pink","#E0217F"],["Blush","#FCD2DD"],["Yellow","#F7E43A"],["Red","#B5121B"],["Black","#0C0E0D"]];
+const LOOKS=[["classic","Classic"],["loud","Loud"],["serif","Bold serif"],["side","Side"],["birthday","Birthday"]];
+const S={img:null,zoom:1,ox:0,oy:0,look:"classic",color:"#FFFFFF",fmt:"print",title:"",subs:["","",""],issue:"",issueEdited:false,word:"2027",stickers:[]};
 const $=id=>document.getElementById(id);
 const logo=new Image(); logo.src=LOGO_SRC;
 // ---- image helpers ----
@@ -291,81 +291,81 @@ function tiny(ctx,text,x,y,w,maxH,size,color,weight){
   return yy;
 }
 function fitFont(ctx,s,w,maxS,weight){let f=maxS;ctx.font=F(weight,f);while(ctx.measureText(s).width>w&&f>4){f*=.96;ctx.font=F(weight,f)}return f}
+function FF(fam,w,s,it){return `${it?"italic ":""}${w} ${s}px ${fam}`}
+const SERIF='"Bodoni Moda",Didot,"Times New Roman",serif', COND='Anton,"Arial Narrow",Impact,sans-serif', SCRIPT='"Pinyon Script","Snell Roundhand",cursive';
+function fitF(ctx,s,w,maxS,font){let f=maxS;ctx.font=font(f);while(ctx.measureText(s).width>w&&f>4){f*=.97;ctx.font=font(f)}return f}
+function linesUp(ctx,arr,x,y,size,font,color,align,lead){ // draws arr upward ending at y
+  for(let i=arr.length-1;i>=0;i--){ctx.font=font;ctx.fillStyle=color;ctx.textAlign=align||"left";ctx.fillText(arr[i],x,y);y-=size*(lead||1.05)}return y}
+function shade(ctx,W,H,y0,y1,a,up){const g=ctx.createLinearGradient(0,y0,0,y1);g.addColorStop(0,`rgba(0,0,0,${up?a:0})`);g.addColorStop(1,`rgba(0,0,0,${up?0:a})`);ctx.fillStyle=g;ctx.fillRect(0,Math.min(y0,y1),W,Math.abs(y1-y0))}
 function draw(ctx,W,H,st){
   const phone=H/W>1.8,u=W/100,top=phone?H*.19:0,bot=phone?H*.04:0;
   const title=(st.title||"").trim(),subs=st.subs.map(t=>t.trim()).filter(Boolean),issue=(st.issue||"").trim();
-  const acc=st.color==="#0C0E0D"?"#E0217F":st.color, INK="#0C0E0D", PAGE="#FBFBF9";
-  const accInk=lum(acc)<.6?"#FFFFFF":INK, word=(st.word||"2027").trim()||"2027";
+  const M=((st.word||"").trim()||"2027").toUpperCase();
+  const acc=st.color==="#0C0E0D"?"#FFFFFF":st.color, WHITE="#FFFFFF", INK="#0C0E0D";
   ctx.textBaseline="alphabetic";
-  const B=blurb(st);
-  if(st.look==="bigword"){
-    ctx.fillStyle=PAGE;ctx.fillRect(0,0,W,H);
-    mast(ctx,INK,5*u,top+3.5*u,12*u);
-    txt(ctx,issue,W-5*u,top+6*u,F(600,2.2*u),INK,"right");
-    const fs=fitFont(ctx,word,90*u,42*u,800),wb=top+13*u+fs*.74;
-    txt(ctx,word,5*u,wb,F(800,fs),acc,"left");
-    const px=29*u,py=wb-fs*.22,pw=66*u,ph=H-bot-7*u-py;
-    cover(ctx,st.img,px,py,pw,ph,st);
-    let y=wb+4*u;ctx.fillStyle=acc;ctx.fillRect(5*u,y-2*u,9*u,1.4*u);y+=2*u;
-    ctx.font=F(800,3.6*u);for(const r of wrap(ctx,title,21*u)){txt(ctx,r,5*u,y,F(800,3.6*u),INK);y+=3.5*u}
-    y+=1.5*u;ctx.font=F(700,2.1*u);for(const s of subs)for(const r of wrap(ctx,"+ "+s,21*u)){txt(ctx,r,5*u,y,F(700,2.1*u),acc);y+=2.5*u}
-    y+=2*u;tiny(ctx,B,5*u,y,21*u,(H-bot-17*u)-y,1.45*u,INK);
-    barcode(ctx,5*u,H-bot-14*u,17*u,7*u,INK,PAGE);
-  } else if(st.look==="gallery"){
-    ctx.fillStyle=PAGE;ctx.fillRect(0,0,W,H);
-    const px=33*u,py=top+6*u,pw=62*u,ph=H-bot-12*u-py;
-    cover(ctx,st.img,px,py,pw,ph,st);
-    ctx.fillStyle=acc;ctx.fillRect(5*u,top+6*u,10*u,1.6*u);
-    let y=top+11*u;txt(ctx,issue,5*u,y,F(700,2.2*u),acc);y+=4*u;
-    y=tiny(ctx,B,5*u,y,24*u,22*u,1.45*u,acc)+3*u;
-    const by=H-bot-12*u;let ty=by-26*u;
-    ctx.font=F(800,4.6*u);const rows=wrap(ctx,title,25*u);ty=by-rows.length*4.5*u-subs.length*2.6*u-14*u;
-    for(const r of rows){txt(ctx,r,5*u,ty,F(800,4.6*u),INK);ty+=4.5*u}
-    ty+=1.2*u;for(const s of subs)for(const r of wrap(ctx,"+ "+s,25*u)){txt(ctx,r,5*u,ty,F(700,2.1*u),INK);ty+=2.6*u}
-    mast(ctx,INK,5*u,by-3*u,13*u);
-    txt(ctx,"N°01 · free",W-5*u,H-bot-6*u,F(600,1.8*u),INK,"right");
-  } else if(st.look==="band"){
-    cover(ctx,st.img,0,0,W,H,st);
-    ctx.fillStyle=acc;ctx.fillRect(0,0,15*u,H);ctx.fillRect(W-2.6*u,0,2.6*u,H);
-    tiny(ctx,B+" "+B,1.6*u,top+5*u,11.8*u,H-bot-top-26*u,1.25*u,accInk,600);
-    barcode(ctx,1.6*u,H-bot-12*u,11.8*u,9*u,INK,"#FFFFFF");
-    mast(ctx,"#FFFFFF",19*u,top+4*u,14*u);
-    txt(ctx,issue,W-6*u,top+7*u,F(700,2.2*u),"#FFFFFF","right");
-    let g=ctx.createLinearGradient(0,H*.55,0,H);g.addColorStop(0,"rgba(0,0,0,0)");g.addColorStop(1,"rgba(0,0,0,.55)");ctx.fillStyle=g;ctx.fillRect(15*u,H*.55,W-17.6*u,H*.45);
-    ctx.font=F(800,8*u);const rows=wrap(ctx,title,72*u);let y=H-bot-6*u-(rows.length-1)*7.8*u;
-    let sy=y-9*u-subs.length*3*u;for(const s of subs){txt(ctx,"+ "+s,19*u,sy,F(700,2.8*u),"#FFFFFF");sy+=3.2*u}
-    rows.forEach((r,i)=>txt(ctx,r,19*u,y+i*7.8*u,F(800,8*u),"#FFFFFF"));
-  } else if(st.look==="split"){
-    ctx.fillStyle="#FFFFFF";ctx.fillRect(0,0,W,H);
-    cover(ctx,st.img,0,0,49.3*u,H,st);
-    cover(ctx,st.img,50.7*u,0,49.3*u,H,{...st,zoom:(st.zoom||1)*1.9});
-    const bx=3*u,by=top+3*u,bw=30*u;
-    let y=by+3*u;ctx.font=F(800,3.3*u);const rows=wrap(ctx,title,bw-4*u);
-    const bh=12*u+rows.length*3.3*u+subs.length*2.4*u+16*u;
-    ctx.fillStyle="#FFFFFF";ctx.fillRect(bx,by,bw,bh);
-    const lh=mast(ctx,INK,bx+2*u,y-1*u,11*u);y+=lh+2*u;
-    for(const r of rows){txt(ctx,r,bx+2*u,y,F(800,3.3*u),INK);y+=3.3*u}
-    y+=.8*u;for(const s of subs){txt(ctx,"+ "+s,bx+2*u,y,F(700,1.9*u),acc);y+=2.4*u}
-    tiny(ctx,B,bx+2*u,y+1.5*u,bw-4*u,by+bh-y-4*u,1.3*u,INK);
-    txt(ctx,issue,W-4*u,H-bot-4*u,F(700,2*u),"#FFFFFF","right");
+  if(st.look==="classic"){
+    cover(ctx,st.img,0,0,W,H,st);shade(ctx,W,H,0,top+30*u,.3,true);shade(ctx,W,H,H*.55,H,.5);
+    const fs=fitF(ctx,M,92*u,40*u,f=>FF(SERIF,500,f)),mb=top+2*u+fs*.8;
+    txt(ctx,M,W/2,mb,FF(SERIF,500,fs),acc,"center");
+    txt(ctx,issue,4*u,mb+3.6*u,F(600,2*u),WHITE,"left");txt(ctx,"N°01 · free",W-4*u,mb+3.6*u,F(600,2*u),WHITE,"right");
+    // cover lines down the left
+    let y=H*.5;ctx.font=FF(SERIF,600,7.4*u,1);
+    for(const r of wrap(ctx,title,46*u)){txt(ctx,r,4*u,y,FF(SERIF,600,7.4*u,1),acc);y+=7*u}
+    y+=2*u;for(const s of subs){ctx.font=F(800,2.6*u);for(const r of wrap(ctx,s.toUpperCase(),34*u)){txt(ctx,r,4*u,y,F(800,2.6*u),WHITE);y+=3*u}y+=1.4*u}
+    mast(ctx,WHITE,4*u,H-bot-25*u,11*u);barcode(ctx,4*u,H-bot-12*u,14*u,7*u,INK,WHITE);
+  } else if(st.look==="loud"){
+    cover(ctx,st.img,0,0,W,H,st);shade(ctx,W,H,H*.45,H,.55);
+    const mc=st.color==="#0C0E0D"?"#E0217F":st.color;
+    const fs=fitF(ctx,M,94*u,46*u,f=>FF(COND,400,f)),mb=top+1.5*u+fs*.86;
+    txt(ctx,M,W/2,mb,FF(COND,400,fs),mc,"center");
+    mast(ctx,WHITE,W-15*u,mb+2*u,11*u);
+    ctx.font=FF(COND,400,12*u);const rows=wrap(ctx,title.toUpperCase(),92*u);
+    let y=H-bot-(phone?16:20)*u-(rows.length-1)*11*u;
+    rows.forEach((r,i)=>{txt(ctx,r,4*u,y+i*11*u,FF(COND,400,12*u),i%2?WHITE:mc,"left")});
+    let sy=H-bot-(phone?8:12)*u;ctx.font=F(800,2.2*u);
+    subs.forEach((s,i)=>txt(ctx,s.toUpperCase(),4*u+i*0,sy+i*2.6*u,F(800,2.2*u),WHITE,"left"));
+    txt(ctx,"FREE",W-4*u,H-bot-13.5*u,F(800,2.2*u),WHITE,"right");barcode(ctx,W-18*u,H-bot-12*u,14*u,7*u,INK,WHITE);
+  } else if(st.look==="side"){
+    cover(ctx,st.img,0,0,W,H,st);shade(ctx,W,H,H*.6,H,.45);
+    const mc=st.color==="#0C0E0D"?"#E0217F":st.color;
+    ctx.save();ctx.translate(3*u,top+4*u);ctx.rotate(Math.PI/2);
+    const fs=fitF(ctx,M,(H-top-bot)*.62,30*u,f=>F(800,f));txt(ctx,M,0,0,F(800,fs),mc,"left");ctx.restore();
+    mast(ctx,WHITE,W-16*u,top+4*u,12*u);
+    txt(ctx,issue,W-4*u,top+16*u,F(600,2*u),WHITE,"right");
+    ctx.font=FF(SERIF,800,13*u,1);const rows=wrap(ctx,title,70*u);
+    linesUp(ctx,rows,W-4*u,H-bot-6*u,12*u,FF(SERIF,800,13*u,1),mc,"right",.95);
+    let y=H*.42;subs.forEach(s=>{ctx.font=F(800,2.5*u);for(const r of wrap(ctx,s,30*u)){txt(ctx,r,W-4*u,y,F(800,2.5*u),WHITE,"right");y+=3*u}y+=1.4*u});
+    barcode(ctx,W-18*u,top+20*u,14*u,7*u,INK,WHITE);
+  } else if(st.look==="serif"){
+    cover(ctx,st.img,0,0,W,H,st);shade(ctx,W,H,H*.5,H,.6);
+    const mc=st.color==="#0C0E0D"?"#F7E43A":st.color;
+    const fs=fitF(ctx,M,96*u,44*u,f=>FF(SERIF,900,f)),mb=top+fs*.74;
+    txt(ctx,M,W/2,mb,FF(SERIF,900,fs),mc,"center");
+    mast(ctx,WHITE,4*u,mb+3*u,11*u);
+    ctx.font=FF(SERIF,700,9*u);const rows=wrap(ctx,title.toUpperCase(),60*u);
+    let y=H-bot-(phone?24:26)*u-(rows.length-1)*8.4*u;
+    rows.forEach((r,i)=>txt(ctx,r,4*u,y+i*8.4*u,FF(SERIF,700,9*u),WHITE,"left"));
+    tiny(ctx,blurb(st),4*u,y+(rows.length-1)*8.4*u+4*u,44*u,12*u,1.5*u,WHITE,500);
+    let sy=H*.45;subs.forEach(s=>{ctx.font=F(700,2.2*u);for(const r of wrap(ctx,s,22*u)){txt(ctx,r,W-4*u,sy,F(700,2.2*u),WHITE,"right");sy+=2.7*u}sy+=1.4*u});
+    txt(ctx,"FREE · N°01",W-4*u,H-bot-13.5*u,F(700,1.9*u),WHITE,"right");barcode(ctx,W-18*u,H-bot-12*u,14*u,7*u,INK,WHITE);
   } else { // birthday
-    const bg=st.color==="#0C0E0D"?"#FCD2DD":st.color, ink=lum(bg)<.5?"#FFFFFF":INK;
+    const bg=st.color==="#0C0E0D"||st.color==="#FFFFFF"?"#B5121B":st.color, ink=lum(bg)<.55?WHITE:INK;
     ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
-    const fsw=fitFont(ctx,word,92*u,40*u,800);
-    txt(ctx,word,W/2,top+10*u+fsw*.74,F(800,fsw),lum(bg)<.5?"rgba(255,255,255,.22)":"rgba(12,14,13,.1)","center");
-    mast(ctx,ink,5*u,top+4*u,13*u);
-    const head=st.issueEdited&&issue?issue:"the birthday issue.";
-    const hs=fitFont(ctx,head,62*u,6*u,800);txt(ctx,head,W-5*u,top+8*u,F(800,hs),ink,"right");
-    ctx.font=F(800,6*u);const tRows=wrap(ctx,title,88*u);
-    const textH=tRows.length*6*u+subs.length*3*u+16*u;
-    const py=top+16*u,ph=Math.min(W*.6*1.25,H-bot-py-textH),pw=ph/1.25,px=(W-pw)/2;
-    ctx.save();ctx.translate(px+pw/2,py+ph/2);ctx.rotate(-.025);ctx.fillStyle="#FFFFFF";ctx.fillRect(-pw/2-1.5*u,-ph/2-1.5*u,pw+3*u,ph+6*u);cover(ctx,st.img,-pw/2,-ph/2,pw,ph,st);ctx.restore();
-    let y=py+ph+10*u;tRows.forEach(r=>{txt(ctx,r,5*u,y,F(800,6*u),ink);y+=6*u});
-    y+=.5*u;for(const s of subs){txt(ctx,"+ "+s,5*u,y,F(700,2.8*u),ink);y+=3.2*u}
-    barcode(ctx,W-19*u,H-bot-9.5*u,14*u,6.5*u,INK,"#FFFFFF");
+    const head=(st.issueEdited&&issue?issue:"birthday").toUpperCase();
+    const fs=fitF(ctx,head,92*u,32*u,f=>FF(SERIF,500,f)),mb=top+2*u+fs*.8;
+    const px=18*u,py=mb+7*u,pw=W-22*u,ph=H-bot-py-4*u;
+    cover(ctx,st.img,px,py,pw,ph,st);
+    txt(ctx,head,W/2,mb,FF(SERIF,500,fs),ink,"center");
+    txt(ctx,"the 2027 issue",4*u,mb+4*u,F(600,2*u),ink,"left");txt(ctx,"N°01",W-4*u,mb+4*u,F(600,2*u),ink,"right");
+    let y=py+6*u;subs.forEach(s=>{ctx.font=F(700,1.8*u);for(const r of wrap(ctx,s.toUpperCase(),11*u)){txt(ctx,r,4*u,y,F(700,1.8*u),ink,"left");y+=2.2*u}y+=2*u});
+    ctx.font=FF(SCRIPT,400,14*u);const rows=wrap(ctx,title,70*u);
+    shade(ctx,W,H,H*.7,H,.35);
+    linesUp(ctx,rows,W-5*u,H-bot-8*u,12*u,FF(SCRIPT,400,14*u),WHITE,"right",.9);
+    mast(ctx,ink,4*u,H-bot-22*u,10*u);barcode(ctx,4*u,H-bot-11*u,12*u,6*u,INK,WHITE);
   }
-  drawStickers(ctx,W,H,u,top,bot,st,acc);
+  drawStickers(ctx,W,H,u,top,bot,st,st.color==="#0C0E0D"?"#E0217F":st.color);
 }
+
 const STICKERS=[
  ["issue","2027 issue","burst"],["free","free","circle"],["era","new era","pill"],["ltd","limited edition","circle"],
  ["soft","the soft life issue","tape"],["main","main character","pill"],["did","she did that","burst"],["heart","♥","heart"],["tab","N°01","tab"],["yellow","free · N°01","yellow"]];
@@ -441,6 +441,6 @@ $("form").addEventListener("submit",e=>{
 });
 $("again").onclick=()=>{$("result").hidden=true;$("form").hidden=false};
 logo.onload=render;
-document.fonts.load('800 40px "Inter Tight"').then(()=>document.fonts.load('700 40px "Inter Tight"')).then(render,render);
+Promise.all(['800 40px "Inter Tight"','700 40px "Inter Tight"','40px Anton','500 40px "Bodoni Moda"','900 40px "Bodoni Moda"','italic 600 40px "Bodoni Moda"','700 40px "Bodoni Moda"','italic 800 40px "Bodoni Moda"','40px "Pinyon Script"'].map(f=>document.fonts.load(f))).then(render,render);
 render();
 </script>

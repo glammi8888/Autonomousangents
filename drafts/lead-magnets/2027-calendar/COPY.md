@@ -51,7 +51,7 @@ Check issue11 on the App Store.
 - **H1:** free 2027 calendar printable
 - **Under the H1:** 12 months. one question and one small action each. print it and start.
 - **What's inside:** the full year on one page · 12 month pages · a question and an action for each month · room for notes
-- **Form:** your email · "send me the calendar" · newsletter tick (optional) · consent line: "we'll email you the calendar and the occasional ISSUE11 note. unsubscribe anytime."
+- **Form:** your email · "send me the calendar" · no tick box · line under the button: "You'll get the calendar and the ISSUE11 letter. Unsubscribe anytime." (Megan, Nov 29)
 - **Hidden field:** source (pin id from the utm_content of the link)
 - **FAQ:**
   - *is it really free?* yes. you get the PDF right after you sign up.

@@ -33,7 +33,7 @@ Download one with Google Drive `download_file_content <id>`, save it here as src
 | 1s0T7e22O_Bu4uD8tPsESax-evtMOmpkS | Mixed-media 5188de69_1 | unused |
 | 1mqASaBS9zraxHV5yZ3K6al8A4eaVNGna | Mixed-media 5188de69_3 | unused |
 | 1bVXY1dLmnzNhrHmIRZJ2jmETnuJmncje | Mixed-media e1ae4cb5_0 | unused (downloaded as src-collage-scissors-pink-megan.png; same scissors concept as magazine-collage, keep for a far-apart topic) |
-| 1vLGwXmuoY9OSoQJDCjSOXBDZha1_v2vr | Architectural, woman in a... 759a5c37_3 | USED: Journal Prompts p8 "dear me," (Nov 29) |
+| 1vLGwXmuoY9OSoQJDCjSOXBDZha1_v2vr | Architectural, woman in a... 759a5c37_3 | unused (tried on Journal Prompts p8, swapped Nov 29) |
 | 1otWixZcQkJjxCkZrmYc0Yihy3GjE5oF3 | Architectural 759a5c37_1 | unused |
 | 1Uh1iGp9hBIhVcop0-HfslkL3lyDYMLPq | Architectural 8a165633_2 | reserved: issue11.app landing (Nov 20) |
 
@@ -42,3 +42,4 @@ Note: several are variations of one shoot (same prompt id, _0/_1/_2/_3). Treat v
 ## Older folder "ISSUE11 Images" (17VEpcesUnVJQSm5zFyeGaVXGx5naidoK)
 All used as of Nov 19 except: thanksgiving turkey woman (saved for a Thanksgiving article, src-thanksgiving-turkey-woman-megan.png).
 | 1BT_74dhL36fKWgv0vy_U9LXNe_Qgofw7 | Hands writing in journal, pink fur coat cc0406e9_2 | USED: Journal Prompts cover (Megan's pick, Nov 29) |
+| 15e14fmhNePNsdXwwXkMSdsjdPxRmmwGz | Open magazine, graduate spread 9b16049b_3 | USED: Journal Prompts p8 "dear me," (Nov 29) |

@@ -16,9 +16,9 @@ LINE = "#8C8C8C"  # writing lines: mid grey, visible on a home printer, quieter 
 F = "'Inter Tight', Arial, sans-serif"
 PHOTO_FX = "filter: contrast(1.04) saturate(0.95)"
 
-IMG = {"logo": "img/logo-black.png", "cover": "img/cover-pinkfur.jpg", "letter": "img/letter-stairs.jpg"}
+IMG = {"logo": "img/logo-black.png", "cover": "img/cover-pinkfur.jpg", "letter": "img/letter-mag-grad.jpg"}
 ALT = {"cover": "Hands with pink nails writing in an open journal, pink fur coat",
-       "letter": "Woman in a long black gown climbing a red spiral staircase, seen from behind"}
+       "letter": "Open magazine spread of a smiling graduate in a cap and gown, arms raised"}
 
 
 def smart(s):
@@ -139,7 +139,7 @@ def p_guide(a):
 <h1 style="position: absolute; left: 48px; top: 46px; margin: 0; font-size: 124px; font-weight: 600; letter-spacing: -0.065em; line-height: 0.8; white-space: nowrap">{e(G['word'])}</h1>
 <div style="position: absolute; left: 56px; top: 186px; width: 400px; font-size: 30px; font-weight: 500; letter-spacing: -0.04em; line-height: 1.0; text-wrap: balance">{e(G['sub'])}</div>
 <div style="position: absolute; left: 56px; top: 270px; font-size: 24px; font-weight: 300; font-style: italic; letter-spacing: -0.02em">{e(G['intro'])}</div>
-{framed(a['letter'], ALT['letter'], '50% 30%', 264, 330, 'right: 56px; top: 40px')}
+{framed(a['letter'], ALT['letter'], '50% 50%', 264, 330, 'right: 56px; top: 40px')}
 <div class="flow" style="position: absolute; left: 56px; right: 56px; top: 440px; border-bottom: 1px solid {INK}">{steps}</div>
 {footer(G['label'], "08", a)}''', "p08")
 

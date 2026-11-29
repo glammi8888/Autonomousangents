@@ -126,6 +126,18 @@ if __name__ == "__main__":
         elif img in blobs:
             da = {kk: blobs[vv] for kk, vv in local.items()}; da.update(cover=blobs[img], alt=alt, pos="50% 50%")
             open(os.path.join(out, f"CoverOption{k}.dc.html"), "w").write(DC.format(t=f"Glow Up Kit v3 cover option {k}", body=cover(da)))
+    FINAL = ("img/cover-final.jpg", "Woman in a cream latex sports set, one foot up on a pilates chair by a bright window, white wall and reformer bars")
+    fa = dict(local, cover=FINAL[0], alt=FINAL[1], pos="50% 50%")
+    phys = lambda a: f'''<div style="width: 600px; height: 750px; background: {LILAC}; display: flex; align-items: center; justify-content: center; font-family: {F}">
+<div style="background: {PAPER}; padding: 6px"><img src="{a['phys']}" alt="Woman in a pink ribbed sports set on a pilates box, beige studio" style="width: 392px; height: 490px; object-fit: cover; object-position: 50% 30%; display: block; filter: contrast(1.04) saturate(0.95)"></div>
+</div>'''
+    if blobs is None:
+        open(os.path.join(out, "cover-final.html"), "w").write(LOCAL_HEAD.format(t="Glow Up Kit v3 cover final") + cover(fa) + "</body></html>")
+        open(os.path.join(out, "physical-photo.html"), "w").write(LOCAL_HEAD.format(t="Physical photo") + phys({"phys": "img/physical-megan-pilates.jpg"}) + "</body></html>")
+    elif FINAL[0] in blobs:
+        da = {kk: blobs[vv] for kk, vv in local.items()}; da.update(cover=blobs[FINAL[0]], alt=FINAL[1], pos="50% 50%")
+        open(os.path.join(out, "CoverFinal.dc.html"), "w").write(DC.format(t="Glow Up Kit v3 cover final", body=cover(da)))
+        open(os.path.join(out, "PhysicalPhoto.dc.html"), "w").write(DC.format(t="Physical page photo", body=phys({"phys": blobs["img/physical-megan-pilates.jpg"]})).replace('"width":816,"height":1056', '"width":600,"height":750'))
     if blobs is None:
         for name, title, fn in pages:
             open(os.path.join(out, f"sample-{name.lower()}.html"), "w").write(LOCAL_HEAD.format(t=title) + fn(local) + "</body></html>")

@@ -1,0 +1,141 @@
+{
+  "name": "2027 journal prompts",
+  "cover": {
+    "title": ["2027 journal", "prompts"],
+    "subline": "the honest ones",
+    "free": "free",
+    "lines": [["30 honest prompts", " for looking back and planning ahead"], ["a letter from future you", ", guided and printable"], ["10 minutes", " and a pen to start"]],
+    "footer_left": "same girl, bigger dreams",
+    "footer_right": "issue11.app"
+  },
+  "howto": {
+    "headline": "Pick one prompt. Write for ten minutes.",
+    "steps": [
+      "Skip around. Start with the page that pulls you.",
+      "Set a timer for 10 minutes. Write until it rings.",
+      "Write your first answer. Then ask yourself \"why?\" once.",
+      "Circle one line you want to keep.",
+      "Save the letter from future you for last."
+    ],
+    "side": "messy is fine. nobody reads this.",
+    "tip": "Printing at home? Each prompt has two lines to start you off. Keep going in your notebook.",
+    "contents": [
+      ["03", "2026 · looking back"],
+      ["04", "You · journal prompts for self discovery"],
+      ["05", "Ouch · the uncomfortable ones"],
+      ["06", "Money · money, work and time"],
+      ["07", "2027 · journal prompts for your future self"],
+      ["08", "Dear me · how to write a letter from future you"],
+      ["09", "Your letter from future you (printable)"]
+    ]
+  },
+  "sections": [
+    {
+      "word": "2026",
+      "sub": "looking back",
+      "line": "before you plan the next one.",
+      "label": "01 2026 · looking back",
+      "prompts": [
+        "What did 2026 teach you that you didn't want to learn?",
+        "Which plan did you drop this year? Are you sad about it or relieved?",
+        "Open your camera roll to any month. What was going on that you didn't post?",
+        "What did you keep doing in 2026 only because you'd already started?",
+        "Which text or call this year changed something for you?",
+        "What did you get better at without anyone noticing?",
+        "Finish this: \"In 2026 I finally...\""
+      ]
+    },
+    {
+      "word": "you",
+      "sub": "journal prompts for self discovery",
+      "line": "same girl, bigger dreams.",
+      "label": "02 you · self discovery",
+      "prompts": [
+        "What do you do when nobody needs anything from you?",
+        "What do you pretend to like? What do you pretend not to like?",
+        "Which part of your life feels like yours right now? Which part feels borrowed?",
+        "What can you talk about for an hour without checking your phone?",
+        "What do you defend every time someone teases you about it?",
+        "If you didn't have to explain yourself to anyone, what would you change first?"
+      ]
+    },
+    {
+      "word": "ouch",
+      "sub": "the uncomfortable ones",
+      "line": "the ones you want to skip.",
+      "label": "03 ouch · the uncomfortable ones",
+      "prompts": [
+        "Where do you say \"I'm fine\" when you aren't?",
+        "What do you complain about every month but keep the same? What do you get from keeping it?",
+        "Whose approval are you still working for? Do they know?",
+        "Which goal have you blamed on bad timing for more than a year?",
+        "What would the people closest to you say you avoid? Would they be right?",
+        "What are you scared will happen if you get what you want?"
+      ],
+      "note": "Some of these can stir things up. Go slow and skip any you're not ready for. If something heavy comes up, talk to someone you trust or a licensed therapist. In the US you can call or text 988 any time."
+    },
+    {
+      "word": "money",
+      "sub": "money, work and time",
+      "line": "minding my business.",
+      "label": "04 money · work and time",
+      "prompts": [
+        "What did you spend money on this year that you'd buy again tomorrow?",
+        "Which number makes you nervous to say out loud? Write it here.",
+        "Which hour of your week feels the most wasted? Who is it for?",
+        "What do you charge, earn or ask for that you know is too low?",
+        "Pick a 2027 money number. What's one boring thing that gets you closer?"
+      ]
+    },
+    {
+      "word": "2027",
+      "sub": "journal prompts for your future self",
+      "line": "you, one year from now.",
+      "label": "05 2027 · future self",
+      "prompts": [
+        "What's on future you's calendar for a Thursday in March 2027?",
+        "What will future you have stopped apologizing for?",
+        "Which small habit would future you thank you for starting in January?",
+        "What does future you want you to stop worrying about?",
+        "What's on your 2027 list that you're scared to want?",
+        "Write one action for this week, with a day, a time and a place."
+      ]
+    }
+  ],
+  "letter_guide": {
+    "word": "dear me,",
+    "sub": "how to write a letter from future you",
+    "intro": "Write it now. Read it next December.",
+    "steps": [
+      ["Date it December 2027.", "Write it at the top, like the year already happened."],
+      ["Write as future you.", "Past tense. \"This year I...\""],
+      ["Add real details.", "A street, a number, a name, a song."],
+      ["Keep the hard parts in.", "What got in the way and what you did about it."],
+      ["End with one ask.", "One thing future you wants you to do this week."],
+      ["Fold it and date the outside.", "Write \"open December 2027\" on the back. Put a reminder in your phone."]
+    ],
+    "label": "06 dear me · letter from future you"
+  },
+  "letter": {
+    "date": "December ____, 2027",
+    "greeting": "Dear me,",
+    "starters": [
+      "I'm writing this from",
+      "This year I'm proudest of",
+      "It got hard when",
+      "Here's what I did about it:",
+      "I stopped",
+      "Money feels",
+      "The people around me",
+      "This week, please"
+    ],
+    "signoff": "Love, me",
+    "label": "07 your letter from future you · printable"
+  },
+  "back": {
+    "headline": "Want your answers to look like a magazine?",
+    "body": "ISSUE11 is the manifestation journal that feels like a magazine. You write. The Editor lays out the page. It launches on the App Store on December 11, 2026.",
+    "cta": "Start your issue at issue11.app"
+  },
+  "footer_safety": "for reflection, not therapy"
+}

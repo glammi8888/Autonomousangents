@@ -1,0 +1,55 @@
+</script><pre id="measure">p01 footTop=1012
+p01 h1right=516 h1bottom=370
+p02 footTop=955
+p02 blockBottom=475
+p02 blockBottom=924
+p02 h1right=694 h1bottom=174
+p03 footTop=955
+p03 blockBottom=881
+p03 h1right=221 h1bottom=178
+p04 footTop=955
+p04 blockBottom=881
+p04 h1right=764 h1bottom=178
+p05 footTop=955
+p05 blockBottom=881
+p05 h1right=717 h1bottom=127
+p06 footTop=955
+p06 blockBottom=881
+p06 h1right=764 h1bottom=178
+p07 footTop=955
+p07 blockBottom=881
+p07 h1right=687 h1bottom=146
+p08 footTop=955
+p08 h1right=715 h1bottom=146
+p09 footTop=955
+p09 blockBottom=908
+p09 h1right=453 h1bottom=219
+p10 footTop=955
+p10 blockBottom=403
+p10 blockBottom=403
+p10 blockBottom=403
+p10 blockBottom=403
+p10 blockBottom=403
+p10 blockBottom=533
+p10 blockBottom=533
+p10 blockBottom=533
+p10 blockBottom=533
+p10 blockBottom=533
+p10 blockBottom=663
+p10 blockBottom=663
+p10 blockBottom=663
+p10 blockBottom=663
+p10 blockBottom=663
+p10 blockBottom=793
+p10 blockBottom=793
+p10 blockBottom=793
+p10 blockBottom=793
+p10 blockBottom=793
+p10 blockBottom=923
+p10 blockBottom=923
+p10 blockBottom=923
+p10 blockBottom=923
+p10 blockBottom=923
+p10 h1right=611 h1bottom=199
+p11 footTop=955
+p11 h1right=752 h1bottom=505</pre></body></html>

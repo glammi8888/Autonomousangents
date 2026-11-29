@@ -1,0 +1,312 @@
+{
+  "name": "the 2027 vision board kit",
+  "cover": {
+    "free": "free",
+    "title": [
+      "the 2027",
+      "vision board kit"
+    ],
+    "subline": "pictures, words and a next step",
+    "lines": [
+      [
+        "2 boards",
+        " to print"
+      ],
+      [
+        "the picture pack",
+        " to cut out"
+      ],
+      [
+        "next steps",
+        " for every picture"
+      ]
+    ],
+    "footer_left": "same girl, bigger dreams",
+    "footer_right": "issue11.app"
+  },
+  "howto": {
+    "headline": "Your board needs a next step.",
+    "intro": "A lot of boards go up in January and get ignored by March. This one comes with a plan for every picture.",
+    "steps": [
+      "Print the pages you want on US Letter, at 100%.",
+      "Pick a board: nine boxes, or one big picture with smaller ones around it.",
+      "Cut out the pictures and words that feel like you. Skip the rest.",
+      "Add your own photos and Pinterest saves.",
+      "Fill in page 9: one small action for each picture."
+    ],
+    "tip": "Tip: print your Pinterest saves 4 to a page, then trim them to fit the boxes.",
+    "signoff": "Same girl, bigger dreams. ISSUE11",
+    "contents": [
+      [
+        "03",
+        "Nine boxes · the board"
+      ],
+      [
+        "04",
+        "Big picture · the board"
+      ],
+      [
+        "05",
+        "Picture pack · money + soft life"
+      ],
+      [
+        "06",
+        "Picture pack · glow up + style"
+      ],
+      [
+        "07",
+        "Picture pack · the rest of your life"
+      ],
+      [
+        "08",
+        "Words to cut out"
+      ],
+      [
+        "09",
+        "Next steps"
+      ],
+      [
+        "10",
+        "Your board, in print"
+      ]
+    ],
+    "footer": "how to use it · contents"
+  },
+  "nine": {
+    "title": "nine boxes",
+    "intro": "One picture for each part of your life. Your word for 2027 goes in the middle.",
+    "labels": [
+      "body",
+      "money",
+      "home",
+      "love",
+      "my word:",
+      "work",
+      "style",
+      "travel",
+      "rest"
+    ],
+    "footer": "01 nine boxes · printable"
+  },
+  "open": {
+    "title": "big picture",
+    "intro": "The goal that matters most goes in the big box. Smaller wishes go around it.",
+    "big_label": "the one that matters most",
+    "words_label": "3 words for my year:",
+    "footer": "02 big picture · printable"
+  },
+  "packs": [
+    {
+      "word": "money",
+      "subtitle": "+ soft life",
+      "quote": "\"I wake up to money\"",
+      "photos": [
+        "mj02",
+        "mj10",
+        "mj01",
+        "e13",
+        "mj13",
+        "mj15"
+      ],
+      "footer": "03 picture pack 1 of 3 · cut on the dotted lines"
+    },
+    {
+      "word": "glow up",
+      "subtitle": "+ style",
+      "quote": "\"i only get richer and prettier\"",
+      "photos": [
+        "d43",
+        "n16",
+        "d33",
+        "d47",
+        "d52",
+        "ed11"
+      ],
+      "footer": "04 picture pack 2 of 3 · cut on the dotted lines"
+    },
+    {
+      "word": "your life",
+      "subtitle": "travel, home, body, friends, work, rest",
+      "quote": "\"I have big plans.\"",
+      "photos": [
+        "NEED: travel · plane window",
+        "NEED: home · bright room",
+        "NEED: body · pilates or a walk",
+        "NEED: friends · 2 to 3 laughing",
+        "NEED: work · laptop + coffee",
+        "NEED: rest · bath or flowers"
+      ],
+      "footer": "05 picture pack 3 of 3 · cut on the dotted lines"
+    }
+  ],
+  "words": {
+    "title": "words",
+    "intro": "Cut out the ones that sound like you. Leave the ones that don't.",
+    "chips": [
+      [
+        "2027",
+        "xl"
+      ],
+      [
+        "soft life",
+        "xl"
+      ],
+      [
+        "glow up",
+        "xl"
+      ],
+      [
+        "lock in",
+        "l"
+      ],
+      [
+        "same girl, bigger dreams",
+        "l"
+      ],
+      [
+        "protect my peace",
+        "l"
+      ],
+      [
+        "my building era",
+        "l"
+      ],
+      [
+        "new chapter",
+        "l"
+      ],
+      [
+        "travel",
+        "l"
+      ],
+      [
+        "home",
+        "l"
+      ],
+      [
+        "money",
+        "l"
+      ],
+      [
+        "love",
+        "l"
+      ],
+      [
+        "friends",
+        "l"
+      ],
+      [
+        "rest",
+        "l"
+      ],
+      [
+        "i have big plans.",
+        "m"
+      ],
+      [
+        "main character energy",
+        "m"
+      ],
+      [
+        "it all worked out",
+        "m"
+      ],
+      [
+        "i am iconic",
+        "m"
+      ],
+      [
+        "dream life is on its way",
+        "m"
+      ],
+      [
+        "i'm the art director of my life.",
+        "m"
+      ],
+      [
+        "my nervous system is calm",
+        "m"
+      ],
+      [
+        "i have all the time in the world",
+        "m"
+      ],
+      [
+        "the right people, places, and moments find me",
+        "m"
+      ],
+      [
+        "i'm the girl who always makes it work",
+        "m"
+      ],
+      [
+        "2027 is the year i lifemaxx",
+        "m"
+      ],
+      [
+        "i am my own dream girl",
+        "m"
+      ],
+      [
+        "i wake up to money",
+        "m"
+      ],
+      [
+        "savings",
+        "s"
+      ],
+      [
+        "passport",
+        "s"
+      ],
+      [
+        "healthy",
+        "s"
+      ],
+      [
+        "yes",
+        "s"
+      ],
+      [
+        "my era",
+        "s"
+      ]
+    ],
+    "footer": "words to cut out"
+  },
+  "next": {
+    "title": "next steps",
+    "intro": "A picture on a wall can't do it for you. Give each one a small action you can do this week, small enough for a bad day. When it's done, tick it and write the next one.",
+    "head": [
+      "the picture",
+      "one small action",
+      "by when"
+    ],
+    "examples": [
+      [
+        "travel",
+        "open a savings pot called \"trip\" and put $20 in it",
+        "friday"
+      ],
+      [
+        "body",
+        "book one class you'd like",
+        "sunday"
+      ],
+      [
+        "home",
+        "clear one shelf",
+        "tonight"
+      ]
+    ],
+    "footer": "06 next steps · printable"
+  },
+  "back": {
+    "headline": "Want your board to turn into a magazine?",
+    "body": [
+      "ISSUE11 turns your vision board into a personal magazine, with one small step at your own pace.",
+      "It launches on the App Store on December 11, 2026."
+    ],
+    "cta": "Get on the guest list at issue11.app"
+  }
+}

@@ -1,0 +1,125 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-29T03:30:00Z"
+ },
+ "title": "2027 Bucket List",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "01 cover",
+   "paper": "letter"
+  },
+  "BL02HowItWorks.dc.html": {
+   "x": 896,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "02 how it works + contents",
+   "paper": "letter"
+  },
+  "BL03Go.dc.html": {
+   "x": 1792,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "03 go",
+   "paper": "letter"
+  },
+  "BL04Try.dc.html": {
+   "x": 2688,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "04 try",
+   "paper": "letter"
+  },
+  "BL05People.dc.html": {
+   "x": 3584,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "05 with your people",
+   "paper": "letter"
+  },
+  "BL06Solo.dc.html": {
+   "x": 4480,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "06 solo",
+   "paper": "letter"
+  },
+  "BL07MakeLearn.dc.html": {
+   "x": 0,
+   "y": 1176,
+   "w": 816,
+   "h": 1056,
+   "title": "07 make + learn",
+   "paper": "letter"
+  },
+  "BL08Seasons.dc.html": {
+   "x": 896,
+   "y": 1176,
+   "w": 816,
+   "h": 1056,
+   "title": "08 every season",
+   "paper": "letter"
+  },
+  "BL09MyList.dc.html": {
+   "x": 1792,
+   "y": 1176,
+   "w": 816,
+   "h": 1056,
+   "title": "09 my 2027 bucket list (printable)",
+   "paper": "letter"
+  },
+  "BL10Bingo.dc.html": {
+   "x": 2688,
+   "y": 1176,
+   "w": 816,
+   "h": 1056,
+   "title": "10 bingo (printable)",
+   "paper": "letter"
+  },
+  "BL11Back.dc.html": {
+   "x": 3584,
+   "y": 1176,
+   "w": 816,
+   "h": 1056,
+   "title": "11 back",
+   "paper": "letter"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "BL02HowItWorks.dc.html",
+  "BL03Go.dc.html",
+  "BL04Try.dc.html",
+  "BL05People.dc.html",
+  "BL06Solo.dc.html",
+  "BL07MakeLearn.dc.html",
+  "BL08Seasons.dc.html",
+  "BL09MyList.dc.html",
+  "BL10Bingo.dc.html",
+  "BL11Back.dc.html"
+ ],
+ "notes": {
+  "n1": {
+   "x": 0,
+   "y": -300,
+   "text": "The 2027 Bucket List \u00b7 free printable \u00b7 US Letter \u00b7 review draft",
+   "kind": "title1",
+   "maxW": 5296
+  }
+ },
+ "designSystems": []
+}

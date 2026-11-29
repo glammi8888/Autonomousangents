@@ -3,3 +3,34 @@ Before using any photo in a lead magnet, check this file, the blog covers (draft
 
 ## Claimed
 - Rebrand Kit v3 (live): all photos in drafts/issue11-gift/rebrand-kit/v3/img/ incl. src-megan-*.webp, back-magazine-shades.jpg (Drive indie-magazine-shades-7cb5ba37_2).
+- Rebrand Kit v3 (live), also uses these from drafts/issue11-gift/rebrand-kit/img/: e4.jpg (letter), e20.jpg (my 2027), l23.jpg (love), e29.jpg (finances). Note added by the Vision Board Kit agent, Nov 29.
+- drafts/pinterest/color-test/drive/d35-hair.jpg · Vision Board Kit · p1 cover · 2026-11-29
+- drafts/pinterest/color-test/drive/d44-wethair.jpg · Vision Board Kit · p2 how to use · 2026-11-29
+- brand/imagery/mj-02.webp · Vision Board Kit · p5 picture pack (money) · 2026-11-29
+- brand/imagery/mj-15.webp · Vision Board Kit · p5 picture pack (money) · 2026-11-29
+- brand/imagery/mj-13.webp · Vision Board Kit · p5 picture pack (money) · 2026-11-29
+- brand/imagery/mj-01.webp · Vision Board Kit · p5 picture pack (money) · 2026-11-29
+- brand/imagery/mj-10.webp · Vision Board Kit · p5 picture pack (money) · 2026-11-29
+- drafts/issue11-gift/rebrand-kit/img/e13.jpg (= megan-editorial-13, pink car) · Vision Board Kit · p5 picture pack · 2026-11-29
+- drafts/pinterest/color-test/drive/d33-red.jpg · Vision Board Kit · p6 picture pack (glow up) · 2026-11-29
+- drafts/pinterest/color-test/drive/d52-bighair.jpg · Vision Board Kit · p6 picture pack (glow up) · 2026-11-29 (was the first Rebrand Kit sample cover, replaced, never live)
+- drafts/pinterest/color-test/drive/d43-earring.jpg · Vision Board Kit · p6 picture pack (glow up) · 2026-11-29
+- drafts/pinterest/color-test/drive/d47-pinkmoney.jpg · Vision Board Kit · p6 picture pack (style) · 2026-11-29
+- drafts/issue11-gift/rebrand-kit/img/n16.jpg · Vision Board Kit · p6 picture pack (style) · 2026-11-29
+- drafts/issue11-blog/images/megan-editorial-11.webp · Vision Board Kit · p6 picture pack (style) · 2026-11-29
+- drafts/issue11-blog/images/drive/art-magazine-float-fa7fc937.png (Drive art-magazine-float fa7fc937) · Vision Board Kit · p10 back · 2026-11-29
+- drafts/pinterest/color-test/drive/d34-curls.jpg (was Rebrand Kit cover option C, not picked) · 2027 Journaling Prompts · p1 cover · 2026-11-29
+- drafts/pinterest/color-test/drive/d33-red.jpg · 2027 Journaling Prompts · p8 letter from future you · 2026-11-29
+- drafts/issue11-gift/rebrand-kit/img/n17.jpg · 2027 Calendar · p1 cover · 2026-11-29
+- drafts/pinterest/color-test/drive/d32-blue.jpg · 2027 Calendar · january · 2026-11-29
+- drafts/pinterest/color-test/drive/d45-suit.jpg · 2027 Calendar · march · 2026-11-29
+- drafts/issue11-gift/rebrand-kit/img/e21.jpg · 2027 Calendar · april · 2026-11-29
+- drafts/issue11-gift/rebrand-kit/img/e27.jpg · 2027 Calendar · september · 2026-11-29
+- drafts/pinterest/color-test/drive/d49-redhair.jpg · 2027 Calendar · august · 2026-11-29
+- drafts/issue11-gift/rebrand-kit/img/n14.jpg · 2027 Calendar · november · 2026-11-29
+- drafts/issue11-gift/rebrand-kit/img/n18.jpg · 2027 Calendar · december · 2026-11-29
+- drafts/issue11-blog/images/drive/travel-tropical-58688bd0.png · 2027 Bucket List · p1 cover · 2026-11-29
+- drafts/issue11-blog/images/drive/travel-agave-0832cda7.png · 2027 Bucket List · p3 go · 2026-11-29
+- drafts/pinterest/color-test/drive/d39-sky.jpg · 2027 Savings Challenge · p1 cover · 2026-11-29
+- drafts/pinterest/color-test/drive/d37-bobcash.jpg · 2027 Savings Challenge · p7 small money tips · 2026-11-29
+- drafts/pinterest/color-test/drive/d36-cashpile.jpg · 2027 Savings Challenge · p8 back · 2026-11-29

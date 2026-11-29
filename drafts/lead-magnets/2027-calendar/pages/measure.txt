@@ -1,0 +1,47 @@
+    const ft = p.lastElementChild; out.push(p.id + ' footTop=' + Math.round(ft.getBoundingClientRect().top - pr.top));
+    p.querySelectorAll('.flow').forEach(f => out.push(p.id + ' flowBottom=' + Math.round(f.getBoundingClientRect().bottom - pr.top)));
+    p.querySelectorAll('h1').forEach(h => out.push(p.id + ' h1right=' + Math.round(h.getBoundingClientRect().right - pr.left) + ' h1bottom=' + Math.round(h.getBoundingClientRect().bottom - pr.top)));
+</script><pre id="measure">p01 footTop=1012
+p01 h1right=553 h1bottom=384
+p02 footTop=955
+p02 h1right=694 h1bottom=170
+p03 footTop=955
+p03 h1right=353 h1bottom=156
+p04 footTop=955
+p04 flowBottom=914
+p04 h1right=441 h1bottom=153
+p05 footTop=955
+p05 flowBottom=940
+p05 h1right=545 h1bottom=164
+p06 footTop=955
+p06 flowBottom=940
+p06 h1right=426 h1bottom=164
+p07 footTop=955
+p07 flowBottom=914
+p07 h1right=287 h1bottom=164
+p08 footTop=955
+p08 flowBottom=940
+p08 h1right=305 h1bottom=164
+p09 footTop=955
+p09 flowBottom=914
+p09 h1right=295 h1bottom=164
+p10 footTop=955
+p10 flowBottom=940
+p10 h1right=240 h1bottom=164
+p11 footTop=955
+p11 flowBottom=914
+p11 h1right=456 h1bottom=164
+p12 footTop=955
+p12 flowBottom=940
+p12 h1right=504 h1bottom=129
+p13 footTop=955
+p13 flowBottom=940
+p13 h1right=505 h1bottom=164
+p14 footTop=955
+p14 flowBottom=940
+p14 h1right=527 h1bottom=139
+p15 footTop=955
+p15 flowBottom=914
+p15 h1right=531 h1bottom=139
+p16 footTop=955
+p16 h1right=734 h1bottom=454</pre></body></html>

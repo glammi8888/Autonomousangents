@@ -1,0 +1,63 @@
+{
+  "name": "the 2027 calendar",
+  "cover": {
+    "free": "free",
+    "title": "2027",
+    "deck": "12 fresh starts",
+    "sub": "a printable calendar for your wall",
+    "lines": ["the full year on one page", "one question and one small step every month"],
+    "footer_left": "same girl, bigger dreams",
+    "footer_right": "issue11.app"
+  },
+  "howto": {
+    "headline": "Print it. Stick it where you'll see it.",
+    "body": [
+      "Every month has one line, one question and one small step.",
+      "Write your answer under the question. Take the step when you're ready.",
+      "Missed a month? Start again on the 1st."
+    ]
+  },
+  "glance": {
+    "title": "2027",
+    "deck": "the full year",
+    "question": "your word for 2027:"
+  },
+  "months": [
+    {"line": "pick your word.", "question": "what do you want this year to feel like?", "step": "write your word on a sticky note and put it on your mirror."},
+    {"line": "be your own valentine.", "question": "what would you do this month if you were your favorite person?", "step": "take yourself on a date."},
+    {"line": "look at the number.", "question": "what amount would help you breathe easier?", "step": "open your bank app and look at the balance."},
+    {"line": "make some room.", "question": "what are you still carrying that isn't yours?", "step": "clear one drawer and mute one group chat."},
+    {"line": "check your saves.", "question": "which picture you saved feels closer than it did in january?", "step": "print it and stick it next to this page."},
+    {"line": "halfway there.", "question": "what's working?", "step": "keep that. drop one thing that isn't."},
+    {"line": "make it easy.", "question": "where are you making life harder than it needs to be?", "step": "plan one slow day and protect it."},
+    {"line": "glow up season.", "question": "how do you want to walk into fall?", "step": "book the appointment you keep putting off."},
+    {"line": "start it badly.", "question": "what would future you thank you for starting now?", "step": "give it 10 minutes today."},
+    {"line": "plan for the hard part.", "question": "what could get in the way? what will you do then?", "step": "write your plan b. then go back to plan a."},
+    {"line": "notice what came true.", "question": "what happened this year that you forgot to celebrate?", "step": "write down five of them."},
+    {"line": "look how far you came.", "question": "who were you in january?", "step": "write january you a letter."}
+  ],
+  "back": {
+    "headline": "Want to create your own magazine based off YOU?",
+    "body": "ISSUE11 is the manifestation journal that feels like a magazine. Your 2027 list, prompts and cover story in one place. You're the cover star.",
+    "launch": "It launches on the App Store on December 11, 2026.",
+    "cta": "issue11.app"
+  },
+  "holidays": {
+    "1-1": "new year's day",
+    "1-18": "mlk day",
+    "2-14": "valentine's day",
+    "2-15": "presidents' day",
+    "5-9": "mother's day",
+    "5-31": "memorial day",
+    "6-19": "juneteenth",
+    "6-20": "father's day",
+    "7-4": "independence day",
+    "9-6": "labor day",
+    "10-31": "halloween",
+    "11-11": "veterans day",
+    "11-25": "thanksgiving",
+    "12-24": "christmas eve",
+    "12-25": "christmas",
+    "12-31": "new year's eve"
+  }
+}

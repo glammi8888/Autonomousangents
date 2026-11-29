@@ -34,5 +34,6 @@ Before using any photo in a lead magnet, check this file, the blog covers (draft
 - drafts/pinterest/color-test/drive/d39-sky.jpg · 2027 Savings Challenge · p1 cover · 2026-11-29
 - drafts/pinterest/color-test/drive/d37-bobcash.jpg · 2027 Savings Challenge · p7 small money tips · 2026-11-29
 - drafts/pinterest/color-test/drive/d36-cashpile.jpg · 2027 Savings Challenge · p8 back · 2026-11-29
-- Drive 1GVdE-hy_axaykuyQDflmJGradiFi9uAN (Ethereal 26aea9e3_2) · Journal Prompts · cover · 2026-11-29 (replaces d34-curls, released; Megan: "we are not solely targeting black women")
+- ~~Drive 1GVdE-hy_axaykuyQDflmJGradiFi9uAN (Ethereal 26aea9e3_2) · Journal Prompts · cover~~ RELEASED Nov 29 (Megan's pink fur photo took the cover) · 2026-11-29 (replaces d34-curls, released; Megan: "we are not solely targeting black women")
 - Drive 1vLGwXmuoY9OSoQJDCjSOXBDZha1_v2vr (Surreal architectural 759a5c37_3, red spiral staircase) · Journal Prompts · p8 "dear me," · 2026-11-29 (replaces d33-red)
+- Drive 1BT_74dhL36fKWgv0vy_U9LXNe_Qgofw7 (hands-writing cc0406e9_2, pink fur + journal, Megan's pick) · Journal Prompts · cover · 2026-11-29

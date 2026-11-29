@@ -16,8 +16,8 @@ LINE = "#8C8C8C"  # writing lines: mid grey, visible on a home printer, quieter 
 F = "'Inter Tight', Arial, sans-serif"
 PHOTO_FX = "filter: contrast(1.04) saturate(0.95)"
 
-IMG = {"logo": "img/logo-black.png", "cover": "img/cover-ethereal.jpg", "letter": "img/letter-stairs.jpg"}
-ALT = {"cover": "Woman with closed eyes and glossy skin in a shimmering silver top, dark background",
+IMG = {"logo": "img/logo-black.png", "cover": "img/cover-pinkfur.jpg", "letter": "img/letter-stairs.jpg"}
+ALT = {"cover": "Hands with pink nails writing in an open journal, pink fur coat",
        "letter": "Woman in a long black gown climbing a red spiral staircase, seen from behind"}
 
 

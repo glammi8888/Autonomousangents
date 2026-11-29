@@ -1,0 +1,55 @@
+# Ranking for "magazine cover": the cover maker + 3 pages (Nov 29, 2026)
+
+Megan, Nov 29: "I wonder if we could make lead magnets for manifestation magazines or personal magazines" / "Or offer free magazine templates and then send them to issue11 app" / "Ok we need to rank for those".
+Copy rules: short, human, no eyebrows, no Oxford comma, no em dashes, no AI tells (Megan, Nov 29).
+
+## What people search
+**Google US (Mangools, Nov 29):**
+| Keyword | Searches a month | Difficulty |
+|---|---|---|
+| magazine cover | 29,200 | 27 |
+| magazine layout | 3,600 | 36 |
+| magazine template | 1,800 | 52 |
+| magazine collage | 1,600 | 20 |
+| magazine cover template | 1,500 | 53 |
+| vision board magazine | 1,400 | 21 |
+| magazine template free | 650 | 51 |
+| make your own magazine | 490 | 59 |
+| magazine cover maker | 340 | 46 |
+| custom magazine cover | 310 | |
+| fake magazine cover | 250 | |
+| personal magazine | 220 | |
+
+**Google's page 1 for "magazine cover":** cover galleries (coverjunkie, dossiermag), free template sites (Canva, Adobe Express), personalized cover shops (yourcover, Nations Photo Lab) and an AI overview. Several of the top 10 have very few referring domains (dossiermag has 1, yourcover 31, coverjunkie 82). So a real tool plus a gallery of our own covers can compete.
+
+**Pinterest search bar suggests:** magazine cover ideas · aesthetic · birthday · y2k / 2000s / vintage · template editable · personal magazine cover ideas · personal magazine template · **vision board magazine cutouts printable** · vision board magazine words / letters · magazine collage ideas · magazine layout aesthetic.
+
+## The plan: 4 pages, one funnel
+| # | Page | Main keyword | What it is |
+|---|---|---|---|
+| 1 | issue11.app/magazine-cover-maker | magazine cover template · magazine cover maker · personal magazine cover · custom magazine cover | The free tool (logic below). Email to download. |
+| 2 | issue11.app/vision-board-magazine-cutouts | vision board magazine · vision board magazine cutouts printable | A free printable PDF of magazine-style words, letters and headlines to cut out. Email-gated. Fits inside the Vision Board Kit too. |
+| 3 | blog: magazine cover ideas | magazine cover ideas · y2k magazine cover · birthday magazine cover | A gallery of covers we made in the tool, by look (y2k, 2000s, minimal, birthday). Every image links to the maker. |
+| 4 | blog: magazine collage ideas | magazine collage · magazine collage ideas | How to make one for your vision board. Links to the cutouts. |
+
+Each page gets real content above the form (what's inside, examples, how-to, FAQ + FAQPage schema), same as the kit (Megan, Nov 14).
+Pins: the cover maker's own covers become pins ("magazine cover template, free" · "put yourself on a magazine cover" · "2027 magazine cover ideas").
+
+**Trust flag:** never use real magazine names or logos (Vogue, Forbes and so on) in the tool, the templates or the titles, even though people search them. Every cover says ISSUE11. That keeps us safe on trademarks.
+
+## The cover maker: logic (for Megan's OK before any screens)
+| Step | What she sees | What she can do | Where it goes |
+|---|---|---|---|
+| 1 · Photo | "put yourself on the cover." | upload her own photo or pick one of ours | next |
+| 2 · Cover lines | 3 blank lines with example chips ("the year i saved $10k" · "soft life era" · "she booked the trip") | write up to 3 cover lines in her words | next |
+| 3 · Look | 4 looks: y2k · minimal · editorial · birthday issue | pick one, plus a color | live preview |
+| 4 · Download | her cover with the ISSUE11 masthead | email (one field) + newsletter tick (optional) → download as phone wallpaper or print (US Letter) | thank-you |
+| 5 · Thank you | "this is the cover. make the whole issue in the app." | App Store button (once live) or waitlist before launch | ISSUE11 app |
+
+**Underneath:** it all runs in her browser. Her photo and words are never uploaded; only her email is sent (same Framer form as the kit, with a hidden "source" field). No AI and no cost. The ISSUE11 logo is on every cover (Megan, Nov 14). Built as a Framer code component, like the wallpaper maker.
+
+## Order (easiest first)
+1. Megan OKs this logic.
+2. The cutouts PDF (page 2): copy and layout, the fastest to ship.
+3. Cover maker screens, then the build.
+4. The two blog posts, using covers made in the tool.

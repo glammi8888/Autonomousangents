@@ -79,21 +79,21 @@ Rules (Megan's words where they exist):
 Photo per section (`img/…` = `drafts/issue11-gift/rebrand-kit/img/`, `drive/…` = `drafts/pinterest/color-test/drive/`):
 | Page | Photo | Why | Status |
 |---|---|---|---|
-| Cover | `drafts/pinterest/color-test/drive/d52-bighair.jpg` (crop in `v3/img/cover-d52.jpg`, focus 50% 18%) | glowing skin, big hair, warm colour on a light ground; the whole-life glow up | used in sample |
+| Cover | **Megan's photo** `v3/img/src-megan-cover-final.webp` (crop `v3/img/cover-final.jpg`: x 270, y 10, 900×536; the window AC unit's maker logo is cropped out, only a plain grille sliver stays bottom-left) | her pick ("actually this one as a cover"): pilates, cream set, bright window = the body + life glow up | **final** |
 | Editor's letter + contents | `drafts/issue11-gift/rebrand-kit/img/e4.jpg` (writing in a notebook) | "start on one page" | proposed |
 | My 2027 (printable) | small framed `img/e20.jpg` (closet) | the dream-life list | proposed |
-| Physical | no good fit in the library (no movement or energy shot). Stopgap `img/e35.jpg` (outdoors, sky) | **ask Megan for a shot** (below) | missing |
-| Money | `img/e27.jpg` (at a desk with a notebook, "building era") | work, not cash beds | proposed |
+| Physical | **Megan's photo** `v3/img/src-megan-pilates-cover.webp` (crop `v3/img/physical-megan-pilates.jpg`: x 290, 742×928 portrait, face whole, body down to the box) | pink sports set on a pilates box = energy, a workout you actually like | **final** |
+| Money | **Megan's photo** `v3/img/src-megan-inside-black-shadow.webp` (crop `v3/img/money-megan-shadow.jpg`: x 160, 742×928) | black turtleneck, hand on hip, half-shadow power pose = "business popping OFF", "I'm in my building era" | **final** |
 | Love | `img/l19.jpg` (two people walking, backs to camera) | a couple; the chapter is "my people, my circle", so **ask Megan for a friends shot** | stopgap |
-| Fashion | `img/n17.jpg` (fur coat, street) + optional `img/e22.jpg` closet | dress for the life you want | proposed |
+| Fashion | **Megan's photo** `v3/img/src-megan-inside-yellow-knit.webp` (crop `v3/img/fashion-megan-yellow.jpg`: x 490, 742×928; most of the vacuum and the boots cropped out, the black nozzle she holds has no marks) | yellow knit, gloves, space buns = a styled look, "dress for the life you want" | **final** |
 | Beauty | `drafts/pinterest/color-test/drive/d50-blueclose.jpg` (crop in `v3/img/beauty-d50.jpg`); spares d51, d31, `img/e10.jpg` | makeup close-up = beauty | used in sample |
 | Finances | `img/e29.jpg` (calm, at a white desk) | "money that feels calm"; spare `brand/imagery/mj-15.webp` (cash in clouds, no face) | proposed |
-| 30-day challenge (printable) | none, or one small framed `drive/d44-wethair.jpg` | keep it printable | proposed |
+| 30-day future self challenge (printable) | **Megan's photo** `v3/img/src-megan-inside-multi-face.webp` (crop `v3/img/challenge-megan-multiface.jpg`: x 400, 742×928), small and framed so the page stays printable | a row of repeated faces = you, day after day, turning into future you | **final** |
 | Back / CTA | `drive/d35-hair.jpg` (hair flip, dark grey ground; text on the empty upper-left) | the "cover star" feeling | proposed |
-Avoid: `drive/d41-shoulder.jpg` (bare back), the cash-bed shots (m24–m28, d36, d42, d46) outside Money, and `e36` (the old cover, which ties v3 to the look Megan wants gone).
+Each photo goes on ONE asset only. Cover options B (`v3/img/cover-B-d44.jpg`) and C (`v3/img/cover-C-d34.jpg`) were alternatives Megan didn't pick, and option A's photo now belongs to Physical. Avoid: `drive/d52-bighair.jpg` (first sample cover, replaced), `drive/d41-shoulder.jpg` (bare back), the cash-bed shots (m24–m28, d36, d42, d46) outside Money, and `e36` (the old cover, which ties v3 to the look Megan wants gone).
 
 Photos to ask Megan for (she offered: "If you need a specific type of imagery thst correlates with the content please let me know and I'll create them"):
-1. **Physical:** one woman, colour, full face visible, walking or stretching outdoors in a sporty set, soft daylight, empty sky or wall above her head. Portrait 3:4.
+1. ~~Physical~~: done, Megan sent the pilates-box photo (Nov 29).
 2. **Love ("my people, my circle"):** 2–3 friends laughing at a table or on a street at night, faces whole, colour. Portrait 3:4.
 
 ## 6. No eyebrows (new rule)
@@ -145,7 +145,10 @@ Don't
 - Megan's name, personal goals or details anywhere in the kit.
 - "become her", promised outcomes or dates, "it's not X, it's Y", the word "move" (Megan: "no \"move\" word it's been replaced by \"action\"").
 
-## 10. Copy suggestions (need Megan's OK; not applied except the name in the samples)
+## 10. Copy
+The copy pass is done (Megan, Nov 29: "ok and let's make sure the copy sounds human"). The Editor builds from `v3/prompts-v3.json`, and every change is listed in `v3/COPY-EDIT.md`. The notes below are kept for history.
+
+### Earlier copy suggestions
 1. **Name:** cover says "the 2027 life glow up kit" + "rebrand your life" (her Nov 14 rename). The PDF file name should follow: `2027-Life-Glow-Up-Kit.pdf`. The landing page link must be updated when the new PDF is uploaded.
 2. **Day 17** "one money move this week" → "one money action this week" (her Nov 26 rule bans "move").
 3. **CTA after Dec 11:** "Start your issue · issue11.app" → point to the App Store once the app is live (check it's listed first).
@@ -154,7 +157,7 @@ Don't
 
 ## 11. Handoff checklist for the Editor (step 2)
 - Reuse `gen_samples.py` patterns. Pages are `.dc.html` artboards at 816×1056 on the same canvas (Tp9NTYBDAJ2foZP3z7eCFr) or the old kit canvas, Megan's pick. Read the live canvas before publishing and never overwrite her edits.
-- Copy comes from `drafts/issue11-gift/rebrand-kit/prompts.json` / `kit.html` exactly. Only the changes Megan approves from §10.
+- Copy comes from `v3/prompts-v3.json` (human copy pass, see `v3/COPY-EDIT.md`). The Beauty sample still shows the old line for prompt 21's "why"; use the JSON.
 - Export the PDF as US Letter with bleed, check fonts are embedded (Inter Tight upright + italic), under 8 MB.
 - Visual QA every page, then a phone contact sheet for Megan.
 - The live PDF and /rebrand-kit change only after Megan's OK.

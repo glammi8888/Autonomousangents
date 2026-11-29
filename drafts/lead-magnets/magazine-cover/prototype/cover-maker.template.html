@@ -1,0 +1,338 @@
+<title>ISSUE11 Cover Maker</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap">
+<style>
+/* Layout: issue11.app page shell (white header, off-white ground, black footer) around a two-column maker: live cover left, 4 steps right. */
+:root{
+  --ink:#0C0E0D; --page:#F4F4F2; --paper:#FFFFFF; --line:#E3E3DF; --muted:rgba(12,14,13,.6);
+  --pink:#E0217F; --pink-text:#C2207E; --blush:#FCD2DD;
+  --sans:"Inter Tight",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--page);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.site{background:var(--paper);position:sticky;top:env(safe-area-inset-top,0px);z-index:5;border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:10px}
+header.site img{height:40px;width:auto;display:block}
+nav{display:flex;align-items:center;gap:28px;font-size:15px;font-weight:500}
+nav a{text-decoration:none}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;border:0;border-radius:6px;padding:12px 18px;font:600 15px var(--sans);text-decoration:none;cursor:pointer}
+@media (max-width:820px){nav a.nl{display:none}}
+.hero{padding-block:56px 28px}
+.hero h1{font-size:clamp(44px,7vw,76px);line-height:.95;letter-spacing:-.055em;font-weight:600;margin:0;text-wrap:balance;max-width:12ch}
+.hero p{font-size:18px;max-width:560px;margin:18px 0 0}
+.maker{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;padding-block:20px 64px;align-items:start}
+@media (max-width:860px){.maker{grid-template-columns:minmax(0,1fr);gap:24px}}
+.stage{position:sticky;top:calc(env(safe-area-inset-top,0px) + 76px);display:grid;gap:12px;justify-items:center}
+@media (max-width:860px){.stage{position:static}}
+.stage canvas{width:auto;height:auto;max-width:min(460px,100%);max-height:78vh;display:block;box-shadow:0 18px 50px rgba(12,14,13,.18);border-radius:3px;background:#ddd}
+.stage .fmt{font-size:13px;color:var(--muted);font-weight:500}
+.steps{display:grid;gap:14px;min-width:0}
+.step{background:var(--paper);border-radius:16px;padding:22px;display:grid;gap:14px}
+.step h2{margin:0;font-size:28px;letter-spacing:-.045em;font-weight:600;line-height:1;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.step h2 span{font-size:13px;letter-spacing:0;color:var(--muted);font-weight:500}
+.hint{margin:0;color:var(--muted);font-size:15px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.photos button{border:2px solid transparent;padding:0;border-radius:4px;overflow:hidden;cursor:pointer;aspect-ratio:3/4;background:#ddd}
+.photos button img{width:100%;height:100%;object-fit:cover;display:block}
+.photos button[aria-pressed="true"]{border-color:var(--ink);outline:2px solid var(--paper);outline-offset:-4px}
+.upload{display:grid;place-items:center;text-align:center;font:600 14px var(--sans);border:1.5px dashed #BDBDB6!important;background:var(--page)!important;line-height:1.2;padding:8px!important}
+input[type=text],input[type=email]{width:100%;font:500 16px var(--sans);padding:14px 14px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+.lines{display:grid;gap:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--page);border-radius:22px;padding:8px 13px;font:500 14px var(--sans);cursor:pointer;color:var(--ink)}
+.chip:hover{border-color:var(--ink)}
+.looks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.look{border:0;background:none;padding:0;cursor:pointer;text-align:left;font:500 15px var(--sans);color:var(--muted);display:grid;gap:6px}
+.look canvas{width:100%;height:auto;display:block;border:2px solid transparent;border-radius:3px;box-shadow:0 4px 14px rgba(12,14,13,.12)}
+.look[aria-pressed="true"]{color:var(--ink)}
+.look[aria-pressed="true"] canvas{border-color:var(--ink)}
+.swatches{display:flex;gap:10px}
+.sw{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);cursor:pointer;padding:0}
+.sw[aria-pressed="true"]{outline:2px solid var(--ink);outline-offset:3px}
+label.small{font-size:14px;font-weight:500;display:grid;gap:6px;width:100%}
+input[type=range]{width:100%;accent-color:var(--ink)}
+.seg{display:inline-flex;background:var(--page);border-radius:22px;padding:4px}
+.seg button{border:0;background:none;border-radius:18px;padding:9px 14px;font:600 14px var(--sans);cursor:pointer;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.tick{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--muted)}
+.tick input{margin-top:3px;width:16px;height:16px;accent-color:var(--ink)}
+.go{width:100%;justify-content:center;padding:16px;font-size:16px;border-radius:8px}
+.fine{font-size:13px;color:var(--muted);margin:0}
+.err{color:var(--pink-text);font-size:14px;margin:0}
+.result{display:grid;gap:14px;justify-items:start}
+.result img{width:100%;max-width:340px;border-radius:3px;box-shadow:0 10px 30px rgba(12,14,13,.18)}
+.thanks{background:var(--ink);color:#fff;border-radius:16px;padding:26px;display:grid;gap:14px;width:100%}
+.thanks p{margin:0;font-size:30px;letter-spacing:-.045em;line-height:1.02;font-weight:600}
+.thanks .pill{background:#fff;color:var(--ink);justify-self:start}
+.proto{font-size:12px;color:var(--muted);background:var(--page);border-radius:6px;padding:8px 10px;margin:0}
+section.more{padding-block:20px 72px;display:grid;gap:48px}
+section.more h2{font-size:clamp(34px,5vw,56px);letter-spacing:-.05em;line-height:.98;font-weight:600;margin:0 0 18px;text-wrap:balance}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:760px){.how{grid-template-columns:minmax(0,1fr)}}
+.how div{background:var(--paper);border-radius:16px;padding:22px}
+.how b{display:block;font-size:20px;letter-spacing:-.03em;margin-bottom:6px}
+.how p{margin:0;color:var(--muted)}
+.faq{display:grid;gap:10px;max-width:760px}
+details{background:var(--paper);border-radius:12px;padding:16px 20px}
+summary{font-weight:600;font-size:17px;cursor:pointer}
+details p{margin:10px 0 0;color:var(--muted)}
+footer{background:var(--ink);color:#fff}
+footer .wrap{padding-block:48px;display:grid;gap:22px}
+footer img{width:150px;height:auto;filter:invert(1)}
+footer p{margin:0;color:rgba(255,255,255,.7);font-size:15px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header class="site"><div class="wrap">
+  <img src="__LOGO__" alt="ISSUE11">
+  <nav><a class="nl" href="https://issue11.app/#how-it-works">How it works</a><a class="nl" href="https://issue11.app/#inside">Inside the app</a><a class="nl" href="https://issue11.app/#faq">FAQ</a><a class="nl" href="https://issue11.app/blog">Blog</a>
+  <a class="pill" href="https://issue11.app/">Get on the guest list</a></nav>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <h1>Put yourself on the cover.</h1>
+  <p>Make the cover of your 2027 issue. Write your goals as cover lines, pick a look and save it as a phone wallpaper or a print. It's free and your photo never leaves your phone.</p>
+</div>
+
+<div class="wrap maker">
+  <div class="stage">
+    <canvas id="cover" width="1020" height="1320" aria-label="Your magazine cover preview"></canvas>
+    <div class="fmt" id="fmtLabel">Print · US Letter</div>
+  </div>
+
+  <div class="steps">
+    <div class="step">
+      <h2>Your photo <span>1 of 4</span></h2>
+      <p class="hint">A photo where your face is clear works best. Or use one of ours.</p>
+      <div class="photos" id="photos">
+        <button class="upload" id="uploadBtn" type="button">Upload a photo</button>
+      </div>
+      <input type="file" id="file" accept="image/*" hidden>
+      <label class="small" for="posY">Move the photo up or down
+        <input type="range" id="posY" min="0" max="100" value="30">
+      </label>
+    </div>
+
+    <div class="step">
+      <h2>Your cover lines <span>2 of 4</span></h2>
+      <p class="hint">Write your 2027 like it already happened.</p>
+      <div class="lines">
+        <input type="text" id="l1" maxlength="34" value="the year i saved $10k" aria-label="Cover line 1">
+        <input type="text" id="l2" maxlength="34" value="soft life era" aria-label="Cover line 2">
+        <input type="text" id="l3" maxlength="34" value="she booked the trip" aria-label="Cover line 3">
+      </div>
+      <div class="chips" id="chips"></div>
+    </div>
+
+    <div class="step">
+      <h2>Your look <span>3 of 4</span></h2>
+      <div class="looks" id="looks"></div>
+      <div class="row" style="justify-content:space-between">
+        <div class="swatches" id="swatches"></div>
+      </div>
+    </div>
+
+    <div class="step" id="getStep">
+      <h2>Get your cover <span>4 of 4</span></h2>
+      <div class="seg" role="group" aria-label="Format">
+        <button type="button" id="fPrint" aria-pressed="true">Print</button>
+        <button type="button" id="fPhone" aria-pressed="false">Phone wallpaper</button>
+      </div>
+      <form id="form" novalidate class="lines">
+        <input type="email" id="email" placeholder="Your email" autocomplete="email" aria-label="Your email">
+        <label class="tick" for="news"><input type="checkbox" id="news"> Yes, also send me the ISSUE11 newsletter. Unsubscribe anytime.</label>
+        <p class="err" id="err" hidden>Add your email so we can send your cover.</p>
+        <button class="pill go" type="submit">Get my cover</button>
+        <p class="fine">Free. Your cover appears right here. We only email you our newsletter if you tick the box. See our Privacy page.</p>
+        <p class="proto">Prototype for review: the email isn't sent anywhere yet.</p>
+      </form>
+      <div class="result" id="result" hidden>
+        <img id="out" alt="Your finished ISSUE11 cover">
+        <p class="hint" id="saveHint">Press and hold the cover to save it.</p>
+        <div class="thanks">
+          <p>This is the cover. Make the whole issue in the app.</p>
+          <a class="pill" href="https://issue11.app/">Get on the guest list</a>
+        </div>
+        <button class="chip" type="button" id="again">Make another one</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="wrap more">
+  <div>
+    <h2>How to make a magazine cover of yourself.</h2>
+    <div class="how">
+      <div><b>Pick a photo.</b><p>One where you look like you. Good light helps more than a good camera.</p></div>
+      <div><b>Write three cover lines.</b><p>Your goals for 2027, written like they already happened. Short reads best.</p></div>
+      <div><b>Choose a look.</b><p>Editorial, minimal, y2k or a birthday issue. Then save it as a wallpaper or print it.</p></div>
+    </div>
+  </div>
+  <div>
+    <h2>Questions.</h2>
+    <div class="faq">
+      <details><summary>Is it really free?</summary><p>Yes. Your cover appears right after you add your email.</p></details>
+      <details><summary>Do you keep my photo?</summary><p>No. The cover is made on your phone or computer. Your photo is never uploaded and we never see it.</p></details>
+      <details><summary>What size is it?</summary><p>The print is US Letter. The phone wallpaper fits an iPhone screen and leaves room for the clock.</p></details>
+      <details><summary>Can I make one for a birthday?</summary><p>Yes. Pick the birthday issue look and write lines about the year you want.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <img src="__LOGO__" alt="ISSUE11">
+  <p>ISSUE11 turns your vision board into a personal magazine, with one small step at your own pace.</p>
+  <p>© 2026 ISSUE11</p>
+</div></footer>
+
+<script>
+const LOGO_SRC="__LOGO__";
+const SAMPLES=__SAMPLES__;
+const CHIPS=["the girl who finally started","rich in every way","my best year yet","she said yes to herself","the apartment issue","fluent by december"];
+const COLORS=[["Black","#0C0E0D"],["Pink","#E0217F"],["Blush","#FCD2DD"],["White","#FFFFFF"]];
+const LOOKS=[["editorial","Editorial"],["minimal","Minimal"],["y2k","Y2K"],["birthday","Birthday issue"]];
+const S={img:null,posY:.3,look:"editorial",color:"#E0217F",fmt:"print",lines:["","",""]};
+const $=id=>document.getElementById(id);
+const logo=new Image(); logo.src=LOGO_SRC;
+const tint={};
+function tinted(col){ // logo recolored, cached
+  if(tint[col]) return tint[col];
+  const c=document.createElement("canvas");c.width=logo.naturalWidth;c.height=logo.naturalHeight;
+  const x=c.getContext("2d");x.drawImage(logo,0,0);x.globalCompositeOperation="source-in";x.fillStyle=col;x.fillRect(0,0,c.width,c.height);
+  return tint[col]=c;
+}
+function lum(hex){const n=parseInt(hex.slice(1),16);return (0.299*(n>>16)+0.587*(n>>8&255)+0.114*(n&255))/255}
+function cover(ctx,img,x,y,w,h,py){
+  if(!img) {ctx.fillStyle="#cfcfca";ctx.fillRect(x,y,w,h);return}
+  const r=Math.max(w/img.naturalWidth,h/img.naturalHeight),iw=img.naturalWidth*r,ih=img.naturalHeight*r;
+  ctx.save();ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();
+  ctx.drawImage(img,x+(w-iw)/2,y+(h-ih)*py,iw,ih);ctx.restore();
+}
+function wrap(ctx,text,maxW){
+  const words=text.split(/\s+/).filter(Boolean),out=[];let cur="";
+  for(const w of words){const t=cur?cur+" "+w:w;if(ctx.measureText(t).width>maxW&&cur){out.push(cur);cur=w}else cur=t}
+  if(cur)out.push(cur);return out;
+}
+function textBlock(ctx,lines,x,yBottom,maxW,sizes,colors,align){
+  // draws cover lines upward from yBottom; returns top y
+  const blocks=[];
+  lines.forEach((t,i)=>{if(!t.trim())return;const s=sizes[i]||sizes[sizes.length-1];ctx.font=`${i===0?800:700} ${s}px "Inter Tight"`;blocks.push({rows:wrap(ctx,t,maxW),s,i})});
+  let y=yBottom;
+  for(let b=blocks.length-1;b>=0;b--){
+    const {rows,s,i}=blocks[b];ctx.font=`${i===0?800:700} ${s}px "Inter Tight"`;ctx.fillStyle=colors[i]||colors[colors.length-1];ctx.textAlign=align||"left";
+    for(let r=rows.length-1;r>=0;r--){ctx.fillText(rows[r],x,y);y-=s*0.98}
+    y-=s*0.42;
+  }
+  return y;
+}
+function draw(ctx,W,H,st){
+  const phone=H/W>1.8, u=W/100, top=phone?H*0.2:0; // keep the lock-screen clock area calm
+  const lines=st.lines.map(t=>t.trim()).filter(Boolean);
+  const col=st.color, dark=lum(col)<0.5;
+  ctx.textBaseline="alphabetic";
+  const mast=(c,x,y,w)=>{const lw=w,lh=lw*logo.naturalHeight/logo.naturalWidth;if(logo.complete&&logo.naturalWidth)ctx.drawImage(tinted(c),x,y,lw,lh);return lh};
+  const issueTag=(c,x,y,a)=>{ctx.font=`600 ${3*u}px "Inter Tight"`;ctx.fillStyle=c;ctx.textAlign=a;ctx.fillText("the 2027 issue",x,y)};
+  if(st.look==="editorial"){
+    cover(ctx,st.img,0,0,W,H,st.posY);
+    let g=ctx.createLinearGradient(0,top,0,top+H*.3);g.addColorStop(0,"rgba(0,0,0,.35)");g.addColorStop(1,"rgba(0,0,0,0)");ctx.fillStyle=g;ctx.fillRect(0,0,W,top+H*.3);
+    g=ctx.createLinearGradient(0,H*.55,0,H);g.addColorStop(0,"rgba(0,0,0,0)");g.addColorStop(1,"rgba(0,0,0,.62)");ctx.fillStyle=g;ctx.fillRect(0,H*.55,W,H*.45);
+    const lc=(col==="#0C0E0D")?"#FFFFFF":col;
+    mast(lc,6*u,top+5*u,30*u);issueTag("#FFFFFF",W-6*u,top+9*u,"right");
+    textBlock(ctx,lines,6*u,H-(phone?14:7)*u,82*u,[8.6*u,5.4*u,5.4*u],[lc,"#FFFFFF","#FFFFFF"]);
+  } else if(st.look==="minimal"){
+    ctx.fillStyle="#F4F4F2";ctx.fillRect(0,0,W,H);
+    const lh=mast(col==="#FFFFFF"||col==="#FCD2DD"?"#0C0E0D":col,7*u,top+6*u,30*u);
+    issueTag("#0C0E0D",W-7*u,top+10*u,"right");
+    const py=top+6*u+lh+5*u, ph=(H-py)*(phone?.66:.58);
+    cover(ctx,st.img,7*u,py,W-14*u,ph,st.posY);
+    ctx.font=`800 ${7.2*u}px "Inter Tight"`;
+    const c1=(col==="#FFFFFF"||col==="#FCD2DD")?"#0C0E0D":col;
+    textBlock(ctx,lines,7*u,H-(phone?12:7)*u,86*u,[7.2*u,4.6*u,4.6*u],[c1,"#0C0E0D","#0C0E0D"]);
+  } else if(st.look==="y2k"){
+    cover(ctx,st.img,0,0,W,H,st.posY);
+    const lc=col==="#0C0E0D"?"#E0217F":col;
+    ctx.save();ctx.translate(6*u,top+5*u);ctx.rotate(-.04);mast(lc,0,0,32*u);ctx.restore();
+    // star burst
+    const cx=W-15*u, cy=top+55*u, R=11*u;
+    ctx.save();ctx.translate(cx,cy);ctx.rotate(-.2);ctx.beginPath();
+    for(let i=0;i<32;i++){const r=i%2?R*.78:R;const a=i*Math.PI/16;ctx.lineTo(Math.cos(a)*r,Math.sin(a)*r)}
+    ctx.closePath();ctx.fillStyle=lc;ctx.fill();ctx.fillStyle=lum(lc)<.6?"#FFFFFF":"#0C0E0D";ctx.textAlign="center";
+    ctx.font=`800 ${5.6*u}px "Inter Tight"`;ctx.fillText("2027",0,1.2*u);ctx.font=`700 ${2.4*u}px "Inter Tight"`;ctx.fillText("issue",0,4.6*u);ctx.restore();
+    // sticker lines
+    let y=H-(phone?16:9)*u;
+    for(let i=lines.length-1;i>=0;i--){
+      const s=i===0?6.4*u:4.4*u;ctx.font=`800 ${s}px "Inter Tight"`;
+      const rows=wrap(ctx,lines[i],76*u);
+      for(let r=rows.length-1;r>=0;r--){
+        const tw=ctx.measureText(rows[r]).width,pad=s*.38;
+        ctx.save();ctx.translate(6*u,y);ctx.rotate(i%2?-.025:.02);
+        ctx.fillStyle=i===0?lc:"#FFFFFF";ctx.beginPath();ctx.roundRect(-pad*.2,-s*.95,tw+pad*1.6,s*1.3,s*.65);ctx.fill();
+        ctx.fillStyle=(i===0&&lum(lc)<.6)?"#FFFFFF":"#0C0E0D";ctx.textAlign="left";ctx.fillText(rows[r],pad*.6,0);ctx.restore();
+        y-=s*1.55;
+      }
+    }
+  } else { // birthday
+    const bg=col==="#0C0E0D"?"#FCD2DD":col;
+    ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+    const ink=lum(bg)<.5?"#FFFFFF":"#0C0E0D";
+    const lh=mast(ink,6*u,top+5*u,24*u);
+    let fs=10*u;const room=W-6*u-24*u-6*u-5*u;ctx.font=`800 ${fs}px "Inter Tight"`;
+    while(ctx.measureText("the birthday").width>room&&fs>4*u){fs-=.2*u;ctx.font=`800 ${fs}px "Inter Tight"`}
+    ctx.fillStyle=ink;ctx.textAlign="right";
+    ctx.fillText("the birthday",W-6*u,top+5*u+fs*.9);ctx.fillText("issue.",W-6*u,top+5*u+fs*1.85);
+    const py=top+5*u+lh+12*u, ph=(H-py)*(phone?.64:.52);
+    cover(ctx,st.img,6*u,py,W-12*u,ph,st.posY);
+    textBlock(ctx,lines,6*u,H-(phone?12:6)*u,88*u,[6.6*u,4.4*u,4.4*u],[ink,ink,ink]);
+  }
+}
+const big=$("cover"),bctx=big.getContext("2d");
+function size(){return S.fmt==="phone"?[1170,2532]:[1020,1320]}
+function render(){
+  const [w,h]=size();if(big.width!==w){big.width=w;big.height=h}
+  bctx.clearRect(0,0,w,h);draw(bctx,w,h,S);
+  document.querySelectorAll(".look canvas").forEach(c=>{const x=c.getContext("2d");x.clearRect(0,0,c.width,c.height);draw(x,c.width,c.height,{...S,look:c.dataset.look})});
+  $("fmtLabel").textContent=S.fmt==="phone"?"Phone wallpaper · 1170 × 2532":"Print · US Letter";
+}
+// photos
+SAMPLES.forEach((src,i)=>{
+  const b=document.createElement("button");b.type="button";b.setAttribute("aria-pressed",i===0);b.setAttribute("aria-label","Sample photo "+(i+1));
+  const im=new Image();im.src=src;im.alt="";b.appendChild(im);
+  b.onclick=()=>{S.img=im;press("#photos button",b);render()};
+  $("photos").appendChild(b);if(i===0){S.img=im;im.onload=render}
+});
+function press(sel,el){document.querySelectorAll(sel).forEach(x=>x.setAttribute("aria-pressed",x===el))}
+$("uploadBtn").onclick=()=>$("file").click();
+$("file").onchange=e=>{const f=e.target.files[0];if(!f)return;const im=new Image();im.onload=()=>{S.img=im;press("#photos button",null);render()};im.src=URL.createObjectURL(f)};
+$("posY").oninput=e=>{S.posY=e.target.value/100;render()};
+["l1","l2","l3"].forEach((id,i)=>{S.lines[i]=$(id).value;$(id).oninput=e=>{S.lines[i]=e.target.value;render()}});
+CHIPS.forEach(t=>{const c=document.createElement("button");c.type="button";c.className="chip";c.textContent="+ "+t;
+  c.onclick=()=>{const i=S.lines.findIndex(x=>!x.trim());const k=i<0?2:i;S.lines[k]=t;$(["l1","l2","l3"][k]).value=t;render()};$("chips").appendChild(c)});
+LOOKS.forEach(([k,n])=>{const b=document.createElement("button");b.type="button";b.className="look";b.setAttribute("aria-pressed",k===S.look);
+  const c=document.createElement("canvas");c.width=255;c.height=330;c.dataset.look=k;b.append(c,n);
+  b.onclick=()=>{S.look=k;press(".look",b);render()};$("looks").appendChild(b)});
+COLORS.forEach(([n,h])=>{const b=document.createElement("button");b.type="button";b.className="sw";b.style.background=h;b.title=n;b.setAttribute("aria-label",n);b.setAttribute("aria-pressed",h===S.color);
+  b.onclick=()=>{S.color=h;press(".sw",b);render()};$("swatches").appendChild(b)});
+$("fPrint").onclick=()=>{S.fmt="print";$("fPrint").setAttribute("aria-pressed",true);$("fPhone").setAttribute("aria-pressed",false);render()};
+$("fPhone").onclick=()=>{S.fmt="phone";$("fPhone").setAttribute("aria-pressed",true);$("fPrint").setAttribute("aria-pressed",false);render()};
+$("form").addEventListener("submit",e=>{
+  e.preventDefault();const v=$("email").value.trim();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){$("err").hidden=false;$("email").focus();return}
+  $("err").hidden=true;
+  const [w,h]=S.fmt==="phone"?[1170,2532]:[2550,3300];
+  const c=document.createElement("canvas");c.width=w;c.height=h;draw(c.getContext("2d"),w,h,S);
+  $("out").src=c.toDataURL("image/jpeg",.92);$("form").hidden=true;$("result").hidden=false;
+});
+$("again").onclick=()=>{$("result").hidden=true;$("form").hidden=false};
+logo.onload=render;
+document.fonts.load('800 40px "Inter Tight"').then(()=>document.fonts.load('700 40px "Inter Tight"')).then(render,render);
+render();
+</script>

@@ -41,3 +41,6 @@ Generator: hp.js. Same pink journal style. Each = her hook + 3 things to do (val
 | HP02-attract | ready to attract your dream life? | 2027 Vision Board Kit · issue11.app/vision-board-kit (not live yet) |
 | HP03-potential | looking to achieve your highest potential? | Life Glow Up Kit · https://issue11.app/rebrand-kit?utm_source=pinterest&utm_medium=organic&utm_campaign=rebrand-kit&utm_content=hp03 (live) |
 | HP04-dreamgirl | want to be your own dream girl? | Life Glow Up Kit · same link with utm_content=hp04 (post 72h apart from HP03) |
+
+## All pins → the Life Glow Up Kit (Megan, Nov 30: "Yes I agree" / "Get the free life glow up kit" / "And then 30 ChatGPT prompts right ?")
+Every daily prompt pin and hook pin now points to the one live lead magnet: https://issue11.app/rebrand-kit?utm_source=pinterest&utm_medium=organic&utm_campaign=rebrand-kit&utm_content=<pin id>. Button: "get the free life glow up kit →" (HP04: "get my free life glow up kit →"). Small lines mention "30 chatgpt prompts" (the kit has 30 ChatGPT prompts, the 2027 list and the 30-day challenge). Megan's hooks stay as written. Switch the daily prompts to the Journal Prompts kit later if Megan wants, once its page is live.

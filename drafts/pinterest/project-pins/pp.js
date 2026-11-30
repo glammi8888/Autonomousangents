@@ -29,9 +29,9 @@ const PINS = [
     ['days 31–60', ['add a second habit', 'save something every week', 'clean out my closet']],
     ['days 61–90', ['start the thing i keep talking about', 'tell someone my plan', 'look back at day 1']]]],
   ['PP06-own-dream-girl', 'Becoming My Own Dream Girl', [
-    ['her mornings', ['up before everyone', 'coffee, no scrolling', 'pilates or a walk']],
-    ['her money', ['a savings goal she actually hits', 'no online shopping after 10pm', 'knows her numbers']],
-    ['her energy', ['says no without guilt', 'leaves when it’s not fun anymore', 'keeps her promises to herself']]]],
+    ['mornings', ['up before everyone', 'coffee, no scrolling', 'pilates or a walk']],
+    ['money', ['a savings goal i actually hit', 'no online shopping after 10pm', 'know my numbers']],
+    ['energy', ['say no without guilt', 'leave when it’s not fun anymore', 'keep my promises to myself']]]],
   ['PP07-woman-i-want-to-be', 'The Woman I Want to Be', [
     ['she is', ['calm when things go wrong', 'honest even when it’s awkward', 'soft but not a pushover']],
     ['she has', ['her own money', 'a home that feels like her', 'friends who clap for her']],

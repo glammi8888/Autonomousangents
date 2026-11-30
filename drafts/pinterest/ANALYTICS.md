@@ -1,6 +1,25 @@
 # Pinterest analytics (newest first)
 Numbers come only from Megan's screenshots or Pinterest/Metricool exports. Never estimate.
 
+## 2026-11-30 · Megan's screenshot: Top Pins by impressions, last 30 days (Oct 31 to Nov 30, organic)
+Megan: "I realize the pins that perform best are the ones creating value for the user look".
+| # | Pin | Impressions |
+|---|---|---|
+| 1 | Project: Personal Rebrand: how to rebr… (notes list) | 2,648 |
+| 2 | Letter to my future self: 5 journal prompts (notes list) | 199 |
+| 3 | How to glow up in 2027: my glow up notes (notes list) | 147 |
+| 4 | 369 method example: how the 369 manif… (notes list) | 114 |
+| 5 | My 2027 vision: claim it (glow up list) (notes list) | 111 |
+| 6 | ISSUE11: Manifestation Journal & Vision B… (photo) | 107 |
+| 7 | Manifestation tips for beginners (how to…) (notes list) | 100 |
+| 8 | My face card is absolutely lethal: glow up… (photo + sticker) | 99 |
+| 9 | $10,000 a month with ease: money affirm… (type) | 99 |
+| 10 | How to rebrand yourself (rebranding my e…) (notes list) | 72 |
+| 11 | ISSUE11: Manifestation Journal & Vision B… (logo) | 70 |
+| 12 | Rich and … 2027 … board ideas (collage) | 65 |
+| 13 | 111 angel number meaning: new beginnings (photo) | 62 |
+Reading: 7 of the top 10 give the reader the actual content on the pin (a list, prompts, steps, an example). The #1 pin has 13x the impressions of #2. These are impressions, not outbound clicks; clicks are still unknown.
+
 ## Metricool running record (brand 7995906, pulled 2026-11-19 by OPS)
 Megan, Nov 17: Pinterest's own Analytics went to 0 right after claiming issue11.app / adding the Pinterest Tag ("well now it's all 0" · "not cool"). This table is our independent record. Labels for PIEV01/02/05/07 match the Nov 15 numbers logged earlier (4 impressions, 1 follower, 3 pin clicks, 1 save); PIEV06/PIEV09 are kept by ID. "–" = Metricool returned no value for that day.
 | Day | PIEV01 impressions | PIEV02 followers | PIEV05 pin clicks | PIEV06 | PIEV07 saves | PIEV09 |

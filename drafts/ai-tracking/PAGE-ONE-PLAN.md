@@ -371,3 +371,4 @@ Megan, Nov 13: "I also would like you to give me a projection daily" · "Time pr
 - 2026-11-30 · (Glammi worker, 07:09Z block) Light block: no change. AI monitor Dec 1 run next.
 - 2026-11-30 · (Glammi worker, 13:09Z block) Light block: no change. AI monitor Dec 1 run next.
 - 2026-11-30 · (Glammi worker, 19:09Z block) Light block: no change. AI monitor Dec 1 run next.
+- 2026-11-30 · (Glammi worker) Cadence changed per Megan ("you can just run 1x -2x per day"): twice a day, 05:43 + 17:43 UTC. Next run Dec 1 05:43Z (AI monitor readout).

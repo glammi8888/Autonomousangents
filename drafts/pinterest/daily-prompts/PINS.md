@@ -8,19 +8,23 @@ Status: **waiting for Megan's go**. Post one a day. Nothing is scheduled.
 **Board:** Journal Prompts. **Title (keyword first):** "Journal prompts for 2027: #<N> <first words of the prompt>". **Description:** "daily journal prompt #<N>: <prompt> save it for tonight. 30 more honest prompts in the free 2027 journal prompts."
 72h rule: the same link can't repeat within 72 hours, so the daily series needs its own landing page (issue11.app/journal-prompts) before it runs every day. Until then, rotate between the journaling-prompts, new-year-journal-prompts and december-january-journal-prompts posts.
 
-| Pin | Prompt | Section |
+## v2 prompts (Megan, Nov 30: "Let's make the prompts transformative too and about creating their lives" / "And maybe creating a way to make them curious too")
+New prompts about creating her life, tagged with ISSUE11's flow (desire, imagine, embody, become); most end with a small action. Our own words, written for the series (the kit's reflective prompts stay in the kit).
+Curiosity line above the button rotates: "tomorrow: #N+1. it's a harder one." / "page 5 of the kit is the uncomfortable one. start there if you dare." / "the kit ends with a letter from future you. what will she say?" (both kit facts checked against journaling-prompts/LOGIC.md). The "tomorrow" line is only true if the pins go out daily in order; if the schedule slips, swap it for one of the other two.
+
+| Pin | Prompt | Tag |
 |---|---|---|
-| JP01 | what did 2026 cost you that nobody saw? | looking back |
-| JP02 | when do you feel most like yourself? when did you last feel that way? | self-discovery |
-| JP03 | what story about yourself are you tired of telling? | the honest ones |
-| JP04 | what will future you have stopped apologizing for? | future self |
-| JP05 | what did you survive this year that you never gave yourself credit for? | looking back |
-| JP06 | what would feeling safe with money look like on a normal tuesday? | money |
-| JP07 | which part of you do you hide so people stay comfortable? | self-discovery |
-| JP08 | what do you want so much it scares you to write it down? | future self |
-| JP09 | where do you say "i'm fine" when you're not? | the honest ones |
-| JP10 | what would your younger self love about your life today? | self-discovery |
-| JP11 | which fear do you want to be smaller by next december? | future self |
-| JP12 | who showed up for you when you didn't ask? did you tell them? | looking back |
-| JP13 | what do you secretly think you don't deserve to earn? | money |
-| JP14 | what's one kind thing you can do for yourself this week? pick a day. | future self |
+| JP01 | if your life were a magazine, what would the 2027 cover say? | imagine |
+| JP02 | describe a normal tuesday in your dream life. which part can you have this week? | imagine |
+| JP03 | what do you want so much it scares you to write it down? write it anyway. | desire |
+| JP04 | what would the 2027 you stop doing tomorrow? | embody |
+| JP05 | what's one decision future you would make today? make it. | become |
+| JP06 | what would you try if you knew you couldn't embarrass yourself? | desire |
+| JP07 | what's the smallest action that would make you trust yourself again? | embody |
+| JP08 | what does rich feel like to you? where can you feel it for 10 minutes today? | embody |
+| JP09 | write the first line of your 2027 story. | imagine |
+| JP10 | which habit belongs to the old you? what replaces it this week? | become |
+| JP11 | what would your dream life thank you for doing today? | become |
+| JP12 | which corner of your home would future you redo first? start there. | embody |
+| JP13 | who are you when you stop asking for permission? | desire |
+| JP14 | what one thing, done every day for 30 days, would change everything? pick it. | become |

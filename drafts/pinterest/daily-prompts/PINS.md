@@ -28,3 +28,7 @@ Curiosity line above the button rotates: "tomorrow: #N+1. it's a harder one." / 
 | JP12 | which corner of your home would future you redo first? start there. | embody |
 | JP13 | who are you when you stop asking for permission? | desire |
 | JP14 | what one thing, done every day for 30 days, would change everything? pick it. | become |
+
+## CTA v3 (Megan, Nov 30: "If you're looking to transform your life / Download the XXX by clicking the link" / "And it should connect to the lead magnet" / "If you're looking to transform your life for good?")
+On the pin: "if you're looking to transform your life for good?" + black button "download the free 2027 journal prompts →" + small line "link on this pin · <curiosity line>".
+**Link = the lead magnet:** https://issue11.app/journal-prompts?utm_source=pinterest&utm_medium=organic&utm_campaign=journal-prompts&utm_content=jp<NN>. The pins can't go up until that page is live (Megan's go on the kit page, built from /rebrand-kit). The blog fallback above is only for testing.

@@ -15,7 +15,7 @@ const PINS = [
     'get the free life glow up kit →', 'then write your 2027 list in the kit'],
   ['HP03-potential', 'looking to achieve your highest potential?', 'start with these 3 this week:',
     ['pick the one area of your life you’d rebrand first', 'write who you are in it by december 2027', 'spend 10 minutes on it today'],
-    'get the free life glow up kit →', '30 chatgpt prompts, each built on a real habit method'],
+    'get the free life glow up kit →', '30 chatgpt prompts on real habit methods'],
   ['HP04-dreamgirl', 'want to be your own dream girl?', 'she starts small:',
     ['she protects her mornings', 'she saves before she spends', 'she does the thing scared'],
     'get my free life glow up kit →', 'write your 2027 list, then start day 1'],
@@ -30,8 +30,10 @@ li{display:flex;gap:18px;list-style:none;font-weight:700;font-size:48px;line-hei
 <div style="position:absolute;left:160px;right:70px;top:170px;font-weight:900;font-size:104px;line-height:.98;letter-spacing:-.05em;text-wrap:balance">${hook}</div>
 <div id="lead" style="position:absolute;left:150px;font-family:'Homemade Apple',cursive;font-size:52px;color:${PINK};white-space:nowrap">${lead}</div>
 <ul id="list" style="position:absolute;left:160px;right:70px;display:grid;gap:26px">${items.map(i => `<li><b>+</b><span>${i}</span></li>`).join('')}</ul>
-<div style="position:absolute;left:160px;bottom:122px;display:inline-flex;white-space:nowrap;background:#0D0D0D;color:#fff;border-radius:60px;padding:24px 36px;font-weight:800;font-size:36px">${btn}</div>
-<div style="position:absolute;left:160px;right:70px;bottom:62px;font-weight:600;font-size:27px">link on this pin · ${sub}</div>
+<div style="position:absolute;left:160px;right:70px;bottom:60px;display:flex;flex-direction:column;align-items:flex-start;gap:22px">
+<div style="display:inline-flex;white-space:nowrap;background:#0D0D0D;color:#fff;border-radius:60px;padding:24px 36px;font-weight:800;font-size:36px">${btn}</div>
+<div style="font-weight:600;font-size:27px;line-height:1.3">link on this pin · ${sub}</div>
+</div>
 </div><script>document.fonts.ready.then(()=>{const h=document.querySelector('.pin > div:nth-of-type(2)').getBoundingClientRect().bottom;
 const l=document.getElementById('lead');l.style.top=(h+50)+'px';document.getElementById('list').style.top=(h+50+l.offsetHeight+40)+'px';document.body.dataset.ready=1})</script></body></html>`;
 (async () => {

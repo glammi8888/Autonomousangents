@@ -27,7 +27,7 @@ const PROMPTS = [ // Megan, Nov 30: "Let's make the prompts transformative too a
   ['who are you when you stop asking for permission?', 'desire'],
   ['what one thing, done every day for 30 days, would change everything? pick it.', 'become'],
 ];
-const CURIOUS = n => [`tomorrow: #${n + 1}, a harder one`, '30 chatgpt prompts + a 30-day challenge', '30 chatgpt prompts, each built on a real habit method'][n === 14 ? 2 : (n - 1) % 3];
+const CURIOUS = n => [`tomorrow: #${n + 1}, a harder one`, '30 chatgpt prompts + a 30-day challenge', 'built on real habit methods'][n === 14 ? 2 : (n - 1) % 3];
 const pin = (n, text, tag, g) => {
   const [paper, line, ink, acc] = g;
   const size = text.length > 70 ? 78 : text.length > 55 ? 86 : text.length > 42 ? 96 : 110;
@@ -39,9 +39,11 @@ background:${paper} repeating-linear-gradient(to bottom,transparent 0 63px,${lin
 <img src="${LOGO}" style="position:absolute;left:160px;top:60px;height:60px;${ink === '#FFFFFF' ? 'filter:invert(1)' : ''}">
 <div style="position:absolute;left:150px;top:170px;font-family:'Homemade Apple',cursive;font-weight:400;font-size:76px;white-space:nowrap;color:${acc}">journal prompt #${n}</div>
 <div style="position:absolute;left:160px;right:80px;top:390px;font-weight:800;font-size:${size}px;line-height:1.02;letter-spacing:-.04em;text-wrap:balance">${text}</div>
-<div style="position:absolute;left:160px;right:80px;bottom:235px;font-weight:800;font-size:46px;line-height:1.12">if you’re looking to transform your life for good?</div>
-<div style="position:absolute;left:160px;bottom:122px;display:inline-flex;align-items:center;gap:14px;white-space:nowrap;background:${ink};color:#FFFFFF;border-radius:60px;padding:24px 36px;font-weight:800;font-size:36px">get the free life glow up kit →</div>
-<div style="position:absolute;left:160px;right:80px;bottom:62px;font-weight:600;font-size:27px">link on this pin · ${CURIOUS(n)}</div>
+<div style="position:absolute;left:160px;right:80px;bottom:60px;display:flex;flex-direction:column;align-items:flex-start;gap:22px">
+<div style="font-weight:800;font-size:46px;line-height:1.12">if you’re looking to transform your life for good?</div>
+<div style="display:inline-flex;white-space:nowrap;background:${ink};color:#FFFFFF;border-radius:60px;padding:24px 36px;font-weight:800;font-size:36px">get the free life glow up kit →</div>
+<div style="font-weight:600;font-size:27px;line-height:1.3">link on this pin · ${CURIOUS(n)}</div>
+</div>
 </div></body></html>`;
 };
 (async () => {

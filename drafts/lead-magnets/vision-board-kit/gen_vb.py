@@ -19,6 +19,7 @@ IMG = {k: f"img/{v}.jpg" for k, v in {
     "cover": "cover-d35", "howto": "howto-d44", "back": "back-magazine-float",
     "mj02": "pack-mj02", "mj15": "pack-mj15", "mj13": "pack-mj13", "mj01": "pack-mj01", "mj10": "pack-mj10", "e13": "pack-e13",
     "d33": "pack-d33", "d50": "pack-d50", "d41": "pack-d41", "d47": "pack-d47", "n16": "pack-n16", "d38": "pack-d38",
+    "e14": "pack-e14", "e22": "pack-e22", "walk": "pack-walk", "l19": "pack-l19", "e4": "pack-e4", "d46": "pack-d46",
 }.items()}
 IMG["logo"] = "img/logo-black.png"
 
@@ -38,11 +39,17 @@ ALT = {
     "d47": "Woman in a glossy pink jacket on a pile of pink money",
     "n16": "Woman in a brown fur coat on a city street at night",
     "d38": "Woman in a white fur coat holding cash, close-up",
+    "e14": "A pink chrome sports car",
+    "e22": "A bright dream closet with chandeliers and a fur rug",
+    "walk": "Woman in a long white coat walking",
+    "l19": "A couple walking hand in hand, seen from behind",
+    "e4": "A man in white writing in a big notebook",
+    "d46": "Woman resting on a bed covered in cash",
 }
 # focal points (object-position): faces kept whole, checked in Visual QA
 POS = {"cover": "50% 18%", "howto": "50% 20%", "back": "50% 50%",
        "mj02": "50% 45%", "mj15": "50% 50%", "mj13": "40% 40%", "mj01": "55% 45%", "mj10": "55% 40%", "e13": "40% 50%",
-       "d33": "50% 25%", "d50": "50% 30%", "d41": "88% 25%", "d47": "50% 20%", "n16": "50% 45%", "d38": "50% 25%"}
+       "d33": "50% 25%", "d50": "50% 30%", "d41": "88% 25%", "d47": "50% 20%", "n16": "50% 45%", "d38": "50% 25%", "e14": "45% 50%", "e22": "50% 60%", "walk": "60% 40%", "l19": "50% 30%", "e4": "50% 35%", "d46": "55% 40%"}
 
 
 def smart(s):

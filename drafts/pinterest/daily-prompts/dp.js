@@ -11,22 +11,22 @@ const FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?fa
 const GROUNDS = [ // all pink (Megan, Nov 30: "I like the original pin in pink")
   ['#FCD2DD', 'rgba(224,33,127,.18)', '#0D0D0D', PINK],
 ];
-const PROMPTS = [ // Megan, Nov 30: "Let's make the prompts transformative too and about creating their lives". Tags = DESIRE → IMAGINE → EMBODY → BECOME.
-  ['if your life were a magazine, what would the 2027 cover say?', 'imagine'],
-  ['describe a normal tuesday in your dream life. which part can you have this week?', 'imagine'],
-  ['what do you want so much it scares you to write it down? write it anyway.', 'desire'],
-  ['what would the 2027 you stop doing tomorrow?', 'embody'],
-  ['what\'s one decision future you would make today? make it.', 'become'],
-  ['what would you try if you knew you couldn\'t embarrass yourself?', 'desire'],
-  ['what\'s the smallest action that would make you trust yourself again?', 'embody'],
-  ['what does rich feel like to you? where can you feel it for 10 minutes today?', 'embody'],
-  ['write the first line of your 2027 story.', 'imagine'],
-  ['which habit belongs to the old you? what replaces it this week?', 'become'],
-  ['what would your dream life thank you for doing today?', 'become'],
-  ['which corner of your home would future you redo first? start there.', 'embody'],
-  ['who are you when you stop asking for permission?', 'desire'],
-  ['what one thing, done every day for 30 days, would change everything? pick it.', 'become'],
-  ['who would you be if your family, your friends and the internet had no say?', 'desire'], // Megan, Nov 30
+const PROMPTS = [ // Megan's own 15 prompts, Nov 30 (she wrote these after "still sounds AI"). Word for word.
+  ["what did you imagine your life would look like by now? do you still want that life?", ''],
+  ["what part of yourself do you miss the most?", ''],
+  ["whose life makes you a little jealous? what does she have that you secretly want?", ''],
+  ["what dream did you give up on because it felt unrealistic?", ''],
+  ["if nothing changed in the next five years, what would you regret the most?", ''],
+  ["how much of your personality is actually just you trying to be liked?", ''],
+  ["when was the last time you felt genuinely excited about your future?", ''],
+  ["what would make you fall in love with your everyday life?", ''],
+  ["what have you convinced yourself you don’t need because you’re afraid you’ll never have it?", ''],
+  ["what would you pursue if you didn’t feel like you were already behind in life?", ''],
+  ["what would your younger self be proud of? what would she wish you hadn’t given up on?", ''],
+  ["what are you accepting in your life that you would never want for someone you love?", ''],
+  ["if you could reinvent yourself without having to explain it to anyone, what would change?", ''],
+  ["what would make you genuinely proud of yourself a year from now, even if nobody else noticed?", ''],
+  ["what kind of woman have you always wanted to become but never fully allowed yourself to be?", ''],
 ];
 const CURIOUS = n => [`tomorrow: #${n + 1}, a harder one`, '30 chatgpt prompts + a 30-day challenge', 'built on real habit methods'][n === 14 ? 2 : (n - 1) % 3];
 const pin = (n, text, tag, g) => {

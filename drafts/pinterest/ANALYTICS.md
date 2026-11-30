@@ -1,6 +1,24 @@
 # Pinterest analytics (newest first)
 Numbers come only from Megan's screenshots or Pinterest/Metricool exports. Never estimate.
 
+## 2026-11-30 · Megan's screenshot: Top Pins by engagements, last 30 days (Oct 31 to Nov 30, organic)
+| # | Pin | Engagements | Engagement rate (vs impressions screenshot) |
+|---|---|---|---|
+| 1 | Project: Personal Rebrand (notes list) | 194 | 7.3% (194 / 2,648) |
+| 2 | How to glow up in 2027: my glow up notes (notes list) | 19 | 12.9% (19 / 147) |
+| 3 | My 2027 vision: claim it (glow up list) (notes list) | 14 | 12.6% (14 / 111) |
+| 4 | $10,000 a month with ease: money affirm… (type) | 14 | 14.1% (14 / 99) |
+| 5 | I am my own dream girl: self love affirmati… (photo) | 13 | |
+| 6 | Letter to my future self: 5 journal prompts (notes list) | 10 | 5.0% (10 / 199) |
+| 7 | Winter arc rules for women: the 90-day pla… (photo) | 9 | |
+| 8 | Hot and rich all 2027: glow up checklist (photo cover) | 9 | |
+| 9 | How to rebrand yourself (notes list) | 8 | 11.1% (8 / 72) |
+| 10 | My face card is absolutely lethal (photo + sticker) | 7 | 7.1% (7 / 99) |
+| 11 | Body tea, face tea, hair tea: self care ideas (list) | 6 | |
+| 12 | How to lifemaxx 2027 (notes list) | 6 | |
+| 13 | Unlimited shopping budget: 2027 new yea… (photo) | 5 | |
+Reading: list pins also lead on engagements (6 of the top 10). Smaller pins engage at 11 to 14%, so the content works; reach is what's missing. Pins in both top 10s: Personal Rebrand, glow up notes, 2027 vision list, $10,000 affirmation, 5 journal prompts, face card. Outbound clicks still not shown.
+
 ## 2026-11-30 · Megan's screenshot: Top Pins by impressions, last 30 days (Oct 31 to Nov 30, organic)
 Megan: "I realize the pins that perform best are the ones creating value for the user look".
 | # | Pin | Impressions |

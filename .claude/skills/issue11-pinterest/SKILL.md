@@ -105,6 +105,7 @@ Megan, Nov 26: "Also it needs to match the lexicon of our audience". Full source
   This is the genre, never another magazine's logo or layout.
 
 ## 3. Rejected (don't bring back without asking)
+- Value pins v1 (Nov 30): serif masthead + portrait photo + list (style A) and big type list on pastel (style B). Megan: "I don't like the last 8 pins". The pink lined-paper journal style is what she likes.
 - **Black-box hook text on the pin** (Megan: "i don't think i like the captions unfortunately").
   Curiosity goes in the **Pinterest title and description**, unless she approves a new on-pin hook look.
 - Phone-notes **article** pins (Megan: "the pins are so bad"). Article pins stay on hold until she

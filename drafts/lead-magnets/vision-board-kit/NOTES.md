@@ -34,3 +34,6 @@ Phone (390 px): display words, headlines, CTAs and photos read without zooming; 
 ## Needs Megan
 1. Six photos for page 7 (portrait 3:4, colour, faces whole, no logos or readable signs): travel (a plane window: the top "2027 vision board pictures" pin is one, 2,869 reactions), home (a bright calm room), body (pilates or a walk outside), friends (2 to 3 laughing), work (laptop + coffee at a café or her own desk), rest (a bath or flowers).
 2. OK the copy and the page list, then the Framer opt-in page /vision-board-kit can be cloned from /rebrand-kit.
+
+## Nov 30 · page 6 photo mix (Megan: "less black girls, still a few but not the majority")
+Swapped d52, d43 and ed11 for d50 (blue eyeliner close-up), d41 (blonde hair, crop moved right so the face shows) and d38 (fur and cash). Page 6 now: d41, n16, d33, d47, d50, d38 (2 of 6 Black women). PDF, PNGs and contact sheet rebuilt. The Claude Design canvas board VB06PackGlowUp still shows the old photos; regenerate it with `python3 gen_vb.py dc blobs.json` after uploading the 3 new photos to the canvas.

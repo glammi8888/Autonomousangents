@@ -41,3 +41,4 @@ Before using any photo in a lead magnet, check this file, the blog covers (draft
 - Drive 1dWAXjeChxyCLjhKbRSpzPStfoJKVHmmm (pink-haired editorial e3b764ce_0) · Journal Prompts · p8 "dear me," · 2026-11-29 (Megan: "actually i like this one with pink hair")
 
 Rule (Megan, Nov 29, word for word): "they dont have to be unused for the lead magnets". Lead magnet photos may reuse images already used elsewhere; still log them here.
+- 2026-11-30 · Vision Board Kit p6 (glow up) swap, Megan: "less black girls, still a few but not the majority". Out: d52-bighair, d43-earring, megan-editorial-11 (released). In: drafts/pinterest/color-test/drive/d50-blueclose.jpg, d41-shoulder.jpg, d38-cashface.jpg (lead magnets may reuse library photos, Megan Nov 29). Page 6 is now 2 of 6 Black women (d33, d47).

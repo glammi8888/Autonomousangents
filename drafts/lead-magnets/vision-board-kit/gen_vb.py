@@ -18,7 +18,7 @@ PHOTO_FX = "filter: contrast(1.04) saturate(0.95)"
 IMG = {k: f"img/{v}.jpg" for k, v in {
     "cover": "cover-d35", "howto": "howto-d44", "back": "back-magazine-float",
     "mj02": "pack-mj02", "mj15": "pack-mj15", "mj13": "pack-mj13", "mj01": "pack-mj01", "mj10": "pack-mj10", "e13": "pack-e13",
-    "d33": "pack-d33", "d52": "pack-d52", "d43": "pack-d43", "d47": "pack-d47", "n16": "pack-n16", "ed11": "pack-ed11",
+    "d33": "pack-d33", "d50": "pack-d50", "d41": "pack-d41", "d47": "pack-d47", "n16": "pack-n16", "d38": "pack-d38",
 }.items()}
 IMG["logo"] = "img/logo-black.png"
 
@@ -33,16 +33,16 @@ ALT = {
     "mj10": "Woman in a pink suit lounging in a pink vault full of cash",
     "e13": "A rose-gold chrome sports car",
     "d33": "Woman with long braids, red eyeliner and a red glossy top on a red background",
-    "d52": "Woman with big curly hair in a cream knit turtleneck",
-    "d43": "Woman with glowing skin and a crystal earring",
+    "d50": "Woman with glowing skin and blue eyeliner, close-up",
+    "d41": "Woman with long blonde hair over a bare shoulder",
     "d47": "Woman in a glossy pink jacket on a pile of pink money",
     "n16": "Woman in a brown fur coat on a city street at night",
-    "ed11": "Woman in a white puff-sleeve top and pearls lying on cash",
+    "d38": "Woman in a white fur coat holding cash, close-up",
 }
 # focal points (object-position): faces kept whole, checked in Visual QA
 POS = {"cover": "50% 18%", "howto": "50% 20%", "back": "50% 50%",
        "mj02": "50% 45%", "mj15": "50% 50%", "mj13": "40% 40%", "mj01": "55% 45%", "mj10": "55% 40%", "e13": "40% 50%",
-       "d33": "50% 25%", "d52": "50% 30%", "d43": "50% 0%", "d47": "50% 20%", "n16": "50% 45%", "ed11": "50% 20%"}
+       "d33": "50% 25%", "d50": "50% 30%", "d41": "88% 25%", "d47": "50% 20%", "n16": "50% 45%", "d38": "50% 25%"}
 
 
 def smart(s):

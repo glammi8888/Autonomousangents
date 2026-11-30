@@ -6,6 +6,26 @@ carousels (Apify `apify~instagram-hashtag-scraper`, type Sidecar). The Pinterest
 flag and its like counts are mostly 0, so it isn't used for this. Raw data sits next to this file
 (`<date>-viral-carousels.json`). We copy **formats and hooks**, never someone's content, photos or wording.
 
+## 2026-11-30 · 20 TikTok slideshows + 42 Instagram carousels (searches: december reset, vision board party, manifest 2027, money mindset, self love journal, that girl morning, new year new me)
+
+**Top performers**
+| Views / likes | Saves / comments | Format | Link |
+|---|---|---|---|
+| 1.8M views | 120k saves (**6.6%**) | TikTok, "1 month left: start preparing for next year now", a December plan | tiktok.com/@yournotionfriend/video/7442331131703315720 |
+| 565k views | 31k saves (5.5%) | TikTok, "that girl" morning steps | tiktok.com/@.thatgirl_11/video/7602048522657090823 |
+| 4.2M views | 81k saves (1.9%) | TikTok, "how to become that girl", a numbered series | tiktok.com/@chloexci/video/7329148203889200417 |
+| 17.9k likes | **1,392 comments** | IG, "how to do a hard reset on your life (in the next 30 days)" + "comment tracker and I'll send it" | instagram.com/p/DWtTPfajkWj/ |
+| 22.2k likes | 113 comments | IG, "30 things to add to your 2027 bucket list" (3rd time in the watch) | instagram.com/p/DeovqayDPRg/ |
+| 8.9k likes | 21 comments | IG, "feeling like you wasted this year or fell behind on your goals?" | instagram.com/p/DdFCvVelRBv/ |
+| 5.6k likes | 34 comments | IG, "how to make a 2027 vision board that actually works for you" | instagram.com/p/DgFVLFuI3AV/ |
+
+**Patterns that win (formats to borrow)**
+1. **"There's one month left. Start now." (6.6% saves on 1.8M views).** December itself is the hook this week. → Pillar 3 carousel: "one month left of 2026. here's what to do with it.", 4 small December actions and the 2027 calendar as the CTA. Fits the calendar lead magnet.
+2. **"Hard reset in 30 days" + a freebie for a comment (1,392 comments).** A lead magnet offered inside the carousel pulls comments. On Pinterest the version is "get the free one, link on this pin". → The Glow Up Kit's 30-day challenge as "your 30-day hard reset". Pillar 2.
+3. **The "fell behind this year?" hook works again.** It's the same comparison hook Megan picked ("See others living their best lives while you're falling behind?"). → Use it as the cover for pillar 3: "feeling like you wasted 2026? read this."
+4. **The 2027 bucket list keeps showing up (3 days now).** It backs the bucket list lead magnet Megan OK'd.
+5. **"A vision board that actually works"** is our belief 2 (process, not a pretty picture). → Pins for the Vision Board Kit when it's ready.
+
 ## 2026-11-29 · 11 TikTok slideshows + 23 Instagram carousels (searches: healing era, new chapter, affirmations that work, 2027 reset, how to manifest, soft girl era, level up)
 
 **Top performers**

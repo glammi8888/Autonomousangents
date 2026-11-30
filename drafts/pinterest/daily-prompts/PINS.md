@@ -32,3 +32,12 @@ Curiosity line above the button rotates: "tomorrow: #N+1. it's a harder one." / 
 ## CTA v3 (Megan, Nov 30: "If you're looking to transform your life / Download the XXX by clicking the link" / "And it should connect to the lead magnet" / "If you're looking to transform your life for good?")
 On the pin: "if you're looking to transform your life for good?" + black button "download the free 2027 journal prompts →" + small line "link on this pin · <curiosity line>".
 **Link = the lead magnet:** https://issue11.app/journal-prompts?utm_source=pinterest&utm_medium=organic&utm_campaign=journal-prompts&utm_content=jp<NN>. The pins can't go up until that page is live (Megan's go on the kit page, built from /rebrand-kit). The blog fallback above is only for testing.
+
+## Hook pins (Megan, Nov 30: "We should Create pins around that too" + her 4 hooks)
+Generator: hp.js. Same pink journal style. Each = her hook + 3 things to do (value on the pin) + the free download that fits. Status: waiting for Megan's go; CTA wording is being reviewed by the copy writer agent (Megan: "Not sure the cta needs to be more compelling").
+| Pin | Hook | Lead magnet + link |
+|---|---|---|
+| HP01-transform | looking to transform your life for good? | 2027 Journal Prompts · issue11.app/journal-prompts (not live yet) |
+| HP02-attract | ready to attract your dream life? | 2027 Vision Board Kit · issue11.app/vision-board-kit (not live yet) |
+| HP03-potential | looking to achieve your highest potential? | Life Glow Up Kit · https://issue11.app/rebrand-kit?utm_source=pinterest&utm_medium=organic&utm_campaign=rebrand-kit&utm_content=hp03 (live) |
+| HP04-dreamgirl | want to be your own dream girl? | Life Glow Up Kit · same link with utm_content=hp04 (post 72h apart from HP03) |

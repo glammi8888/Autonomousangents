@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-11-30 12:2x UTC · BLOCKED: same as 04:2x (waiting on Megan's MOFU carousel/hook pick and photos). Viral watch done today.
 - 2026-11-30 08:2x UTC · BLOCKED: same as 04:2x (waiting on Megan's MOFU carousel/hook pick and photos). Viral watch done today.
 - 2026-11-30 04:2x UTC · BLOCKED: viral watch already done today; QUEUE pins need photos, carousels wait on Megan's MOFU pick (PRC/CAR14/CAR15 + 5 hooks, asked in chat), and she rejected the last winning-pin remakes. Live work this session: her 15 journal prompts rescheduled Dec 1–15.
 - 2026-11-30 00:2x UTC · Viral watch: "one month left, start now" December slideshow saved 6.6% on 1.8M views; "hard reset in 30 days" + freebie got 1,392 comments; 2027 bucket list shows up a 3rd day. All fit the calendar and bucket list lead magnets. Other jobs still wait on Megan.

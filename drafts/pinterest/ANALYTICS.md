@@ -15,7 +15,7 @@ Megan: "Those are the saves".
 | Manifestation tips for beginners (notes list) | 2 |
 | Letter to my future self: 5 journal prompts (notes list) | 2 |
 | I am my own dream girl · Body tea, face tea, hair tea · My face card · Rich and stylish 2027 vision board ideas | 1 each |
-Reading: list pins have 38 of the 49 saves shown (78%). "Project: Personal Rebrand" alone has 25.
+Reading: list pins have 38 of the 48 saves shown (79%). "Project: Personal Rebrand" alone has 25.
 
 ## 2026-11-30 · Megan's screenshot: Top Pins by engagements, last 30 days (Oct 31 to Nov 30, organic)
 | # | Pin | Engagements | Engagement rate (vs impressions screenshot) |

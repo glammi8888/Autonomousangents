@@ -40,7 +40,7 @@ background:${paper} repeating-linear-gradient(to bottom,transparent 0 63px,${lin
 <div style="position:absolute;left:150px;top:170px;font-family:'Homemade Apple',cursive;font-weight:400;font-size:76px;white-space:nowrap;color:${acc}">journal prompt #${n}</div>
 <div style="position:absolute;left:160px;right:80px;top:390px;font-weight:800;font-size:${size}px;line-height:1.02;letter-spacing:-.04em;text-wrap:balance">${text}</div>
 <div style="position:absolute;left:160px;right:80px;bottom:235px;font-weight:800;font-size:46px;line-height:1.12">if you’re looking to transform your life for good?</div>
-<div style="position:absolute;left:160px;bottom:122px;display:inline-flex;align-items:center;gap:14px;white-space:nowrap;background:${ink};color:#FFFFFF;border-radius:60px;padding:24px 36px;font-weight:800;font-size:36px">download the free 2027 journal prompts →</div>
+<div style="position:absolute;left:160px;bottom:122px;display:inline-flex;align-items:center;gap:14px;white-space:nowrap;background:${ink};color:#FFFFFF;border-radius:60px;padding:24px 36px;font-weight:800;font-size:36px">get all 29 prompts free →</div>
 <div style="position:absolute;left:160px;right:80px;bottom:62px;font-weight:600;font-size:27px">link on this pin · ${CURIOUS(n)}</div>
 </div></body></html>`;
 };

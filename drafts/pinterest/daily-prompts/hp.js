@@ -9,16 +9,16 @@ const FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?fa
 const PINS = [
   ['HP01-transform', 'looking to transform your life for good?', 'start with these 3 tonight:',
     ['write down what you’re done tolerating', 'pick one thing future you does daily', 'do it once before bed'],
-    'download the free 2027 journal prompts →', '29 honest prompts + a letter from future you'],
+    'get the 29 free prompts →', 'including the uncomfortable ones'],
   ['HP02-attract', 'ready to attract your dream life?', 'start with these 3 tonight:',
     ['write how your dream life feels, not just what’s in it', 'find 5 pictures that match that feeling', 'add one small action next to each one'],
-    'download the free 2027 vision board kit →', 'the vision board that comes with a plan'],
+    'get the free vision board kit →', 'every picture gets one small action and a date'],
   ['HP03-potential', 'looking to achieve your highest potential?', 'start with these 3 this week:',
     ['pick the one area of your life you’d rebrand first', 'write who you are in it by december 2027', 'spend 10 minutes on it today'],
-    'download the free 2027 life glow up kit →', '30 prompts + a 30-day challenge'],
+    'get the free glow up kit →', '30 prompts, each built on a real habit method'],
   ['HP04-dreamgirl', 'want to be your own dream girl?', 'she starts small:',
     ['she protects her mornings', 'she saves before she spends', 'she does the thing scared'],
-    'download the free 2027 life glow up kit →', 'body, money, love, style and more'],
+    'get my free glow up kit →', 'write your 2027 list, then start day 1'],
 ];
 const html = ([id, hook, lead, items, btn, sub]) => `<html><head>${FONTS}<style>*{box-sizing:border-box;margin:0;padding:0}
 .pin{width:1000px;height:1500px;position:relative;overflow:hidden;font-family:"Inter Tight",sans-serif;color:#0D0D0D;

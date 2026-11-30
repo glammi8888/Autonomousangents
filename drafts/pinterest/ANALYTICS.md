@@ -1,6 +1,22 @@
 # Pinterest analytics (newest first)
 Numbers come only from Megan's screenshots or Pinterest/Metricool exports. Never estimate.
 
+## 2026-11-30 · Megan's screenshot: Top Pins by saves, last 30 days
+Megan: "Those are the saves".
+| Pin | Saves |
+|---|---|
+| Project: Personal Rebrand (notes list) | 25 |
+| $10,000 a month with ease (type) | 4 |
+| My 2027 vision: claim it (notes list) | 3 |
+| How to rebrand yourself (notes list) | 2 |
+| How to glow up in 2027: my glow up notes (notes list) | 2 |
+| ISSUE11: Manifestation Journal & Vision Bo… (photo) | 2 |
+| How to lifemaxx 2027 (notes list) | 2 |
+| Manifestation tips for beginners (notes list) | 2 |
+| Letter to my future self: 5 journal prompts (notes list) | 2 |
+| I am my own dream girl · Body tea, face tea, hair tea · My face card · Rich and stylish 2027 vision board ideas | 1 each |
+Reading: list pins have 38 of the 49 saves shown (78%). "Project: Personal Rebrand" alone has 25.
+
 ## 2026-11-30 · Megan's screenshot: Top Pins by engagements, last 30 days (Oct 31 to Nov 30, organic)
 | # | Pin | Engagements | Engagement rate (vs impressions screenshot) |
 |---|---|---|---|

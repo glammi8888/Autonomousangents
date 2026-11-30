@@ -26,7 +26,7 @@ const PROMPTS = [ // Megan, Nov 30: "Let's make the prompts transformative too a
   ['which corner of your home would future you redo first? start there.', 'embody'],
   ['who are you when you stop asking for permission?', 'desire'],
   ['what one thing, done every day for 30 days, would change everything? pick it.', 'become'],
-  ['who would you be if nobody expected anything from you?', 'desire'], // Megan, Nov 30
+  ['who would you be if your family, your friends and the internet had no say?', 'desire'], // Megan, Nov 30
 ];
 const CURIOUS = n => [`tomorrow: #${n + 1}, a harder one`, '30 chatgpt prompts + a 30-day challenge', 'built on real habit methods'][n === 14 ? 2 : (n - 1) % 3];
 const pin = (n, text, tag, g) => {

@@ -87,6 +87,7 @@ Megan, Nov 26: "Also it needs to match the lexicon of our audience". Full source
 - Never place text over a face. Never cut off a face. Run Visual QA (phone 390px + 236px feed) before showing anything.
 
 ## 2. What wins (approved)
+- **Value on the pin itself (Megan, Nov 30: "the pins that perform best are the ones creating value for the user").** Put the actual list, prompts, steps or example on the pin, readable without clicking. Last 30 days: "Project: Personal Rebrand" list 2,648 impressions, 13x the next pin; 7 of the top 10 are list pins (drafts/pinterest/ANALYTICS.md). A hook alone isn't enough: give something worth saving.
 - **Phone-notes pins** are the winning static format. The first pin ("personal rebrand 🩷", a notes
   screenshot) got 10x the impressions of others.
 - **Orbit motion pins** (Megan: "This is excellent!", "looks really freakin cool"): one person cut

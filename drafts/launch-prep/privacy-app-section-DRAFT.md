@@ -1,5 +1,5 @@
 # DRAFT · issue11.app/privacy · add the ISSUE11 app (Nov 29, 2026)
-Status: **DRAFT, needs Megan's OK** (user data = her approval, CLAUDE.md rule 4). Apple needs the privacy policy to cover the app before the Dec 4 submission (Guideline 5.1.1).
+Status: **APPROVED by Megan Nov 30 ("2. Yes") and PUBLISHED on issue11.app/privacy (section 2, kept "an AI provider"; sections renumbered to 11).**
 Facts checked against the live build (Replit replit.md + app package.json, Nov 29): no accounts, no analytics/ads/tracking SDKs, personal data stays on the phone, AI only after consent and nothing saved on our server, RevenueCat anonymous ID, Supabase read-only, local notifications, photo access only when you add a photo.
 
 ## Changes to the page (only these; the website sections stay as they are)

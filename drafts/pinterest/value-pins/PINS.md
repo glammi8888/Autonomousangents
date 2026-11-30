@@ -1,6 +1,6 @@
 # Value pins v1 (Nov 30): new versions of the winners in our new styles
 Megan, Nov 30: "the pins that perform best are the ones creating value for the user" / "yes make new versions in our new styles". Each pin carries the full list. Two styles per topic: A = serif masthead + portrait photo + list beside it; B = big type list on color, no photo. Source lists: the winning batch1 pins (our own copy). Generator: vp.js.
-Status: **waiting for Megan's go**. Nothing is scheduled or uploaded.
+Status: **REJECTED by Megan, Nov 30 ("I don't like the last 8 pins")**. Do not schedule. Photos d51, d40, d42, d31 are released for other pins.
 
 | Pin | Based on (last 30 days) | Pin title (keyword first) | Link | Board |
 |---|---|---|---|---|

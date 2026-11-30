@@ -13,8 +13,9 @@ Megan, word for word: "Remember goal is 100,000 per Month" · "Millions of pin v
 ## 2. This week's numbers (week of Nov 15, 2026)
 | Metric | Number | Source / date |
 |---|---|---|
-| issue11.app visits | **6–8 a day** (≈180–240/month), source not confirmed | Megan, Nov 18 (Framer). Waiting for a Framer Analytics → Sources screenshot |
+| issue11.app visitors (weekly, real hostname only) | **19** (Nov 23–29) vs 56 the week before · 46 pageviews · 3 form submits from 2 people · sources: Pinterest 4, Instagram 2, Facebook 0 | Weekly results report, Nov 30 (PAGE-ONE-PLAN.md) |
 | Pinterest (30 days to Nov 22) | **1,140 impressions** (+70% vs Nov 20) · 177 engagements · 29 saves · 6 outbound clicks · audience 31 | Megan's screenshot, Nov 22 (ANALYTICS.md) |
+| Google (Search Console, Nov 1–30) | 52 pages indexed, 0 'crawled – not indexed' · 0 clicks yet · **'how to stop overthinking' (15,700/mo) avg position 8.3 = page 1** · magazine collage #14 · vision board magazines #19 | Search Console via Mangools, Nov 30 |
 | Google rankings (ISSUE11) | **10 keywords in the top 100** (5 on Nov 22, 0 on Nov 16): vision board magazine #27 · best manifestation app #47 · career vision board #58 · how to rebrand yourself #61 · how to manifest a job #62 · … | SERPWatcher, Nov 24 |
 | Pinterest outbound clicks | not available: Pinterest doesn't show outbound clicks (Megan, Nov 18) | use Framer Sources + utm_source=pinterest instead |
 | Email/waitlist sign-ups this month (leading indicator) | **1 lead-magnet sign-up, from Pinterest** 🎉 (Megan, Nov 29: "first lead guys !!!"); waitlist total still missing | Megan; never store the person's email in the repo |
@@ -88,6 +89,16 @@ Hand-off by files, not by calling each other: new article URLs come from the AEO
 - 🖋 **The Editor (not run this round):** Wallpaper pack v1 done. Vision Board Kit + Journal Prompts wait on your layout pick.
 
 ## 5c. Cycle stand-up (latest first)
+**Cycle 34 · Nov 30, 22:25 UTC (daily, Sunday)**
+- 🖋 Editor: ✅ **D3 done. Vision Board Kit + 2027 Journal Prompts are live** (issue11.app/vision-board-kit, /journal-prompts), plus a **/free-kits** page linked in the header. These are the biggest New Year searches (vision board ideas 43,400/mo, journal prompts 38,200/mo). The QUEUE rule ("no pins until live") is lifted for both.
+- 🔎 SEO/AEO: **Search Console connected** (Megan). 52 pages indexed, nothing rejected. **First page-1 position: "how to stop overthinking" avg #8.3.** Megan: "ok 2 a day", so ISSUE11 goes to 2 articles/day from Dec 1, with guardrails. how-to-make-a-magazine-cover live; best-vision-board-apps publishes Dec 1.
+- 📊 Weekly (real, issue11.app only): **19 visitors** (56 the week before), 3 form submits from 2 people, Pinterest the top source (4). Facebook 0, so there's no sign yet that the $10/day Meta test is delivering; asked Megan.
+- 📌 Pinterest: blocked 3 runs today, but 8 "Project:" list pins (Megan's titles) in phone-notes format are now waiting for her go. Handoff below: kit pins from approved templates, so the next runs have work.
+- 💸 Media Buyer: competitor ad watch Nov 30 (Richfest pushing "actually works" again; not for us).
+- 📱 ASO: App Store Connect paste sheet ready (Megan: "Perfect go ahead"). App privacy section live.
+- Megan's new rule: analytics review every Sunday.
+- 0 subagents.
+
 **Cycle 33 · Nov 29, 22:25 UTC (daily)**
 - 🎉 First lead from Pinterest (Megan, today). The rebrand-kit form now uses a clear line instead of a checkbox (Megan: "You'll get the kit and the ISSUE11 letter. Unsubscribe anytime." / "No ticking"), so every kit sign-up is on the ISSUE11 letter list and gets the Dec 11 launch email.
 - 🖋 Editor: Journal Prompts kit reworked with Megan (new cover, "for future you"). Rules: kits may reuse library photos; covers mix the women shown ("we are not solely targeting black women").

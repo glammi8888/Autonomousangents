@@ -53,7 +53,8 @@ SCREENS = [
          caption="Rehearse your next step."),
     dict(n=6, label="06 / YOUR PRINT", screen="6-print.jpg", bg="bg-black-pink-glow.jpg", dark=True,
          caption="40 pages. Print it. Hold it.",
-         note="Make one for you, or as a gift.\n(Printed Issue sold separately)"),
+         note="Make one for you, or as a gift.\n(Printed Issue sold separately)",
+         print_img="print-spread-megan.webp"),  # Megan's printed-spread photo, Dec 1
 ]
 CAPTION_SIZE = 150      # screens 2-6
 HERO_MAX = 340          # screen 1: largest size that fits the width, capped here
@@ -285,9 +286,24 @@ def build(cfg, pano=None):
             photo = crop_frac(photo, cfg["bg_box"])
         im.paste(cover(photo, (W, H - top)), (0, top))
 
+    phx = (W - ph.width) // 2
+    if cfg.get("print_img"):
+        # Screen 6: the printed magazine is the hero; a smaller phone sits
+        # bottom-right, overlapping the corner of the spread.
+        spread = Image.open(HERE / "assets" / cfg["print_img"]).convert("RGB")
+        sw_ = 1500   # bleeds off both sides, like a magazine on a table
+        spread = spread.resize((sw_, round(sw_ * spread.height / spread.width)), Image.LANCZOS)
+        sx, sy = (W - sw_) // 2, 900
+        ssh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(ssh).rectangle((0, sy + 30, W, sy + spread.height + 24), fill=(0, 0, 0, 150))
+        ssh = ssh.filter(ImageFilter.GaussianBlur(30))
+        im.paste(ssh, (0, 0), ssh)
+        im.paste(spread, (sx, sy))
+        k = 0.74
+        ph = ph.resize((round(ph.width * k), round(ph.height * k)), Image.LANCZOS)
+        phx, py = (W - ph.width) // 2 + 150, H - PHONE_BOTTOM - ph.height
     # Soft shadow under the phone.
     sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    phx = (W - ph.width) // 2
     ImageDraw.Draw(sh).rounded_rectangle(
         (phx + 10, py + 30, phx + ph.width - 10, py + ph.height + 20), 130, fill=(0, 0, 0, 120))
     sh = sh.filter(ImageFilter.GaussianBlur(36))

@@ -460,7 +460,7 @@ Tools: CapCut (free), Descript, Captions.ai, Premiere Pro
 ## ISSUE11 / Glammi Studio overrides (added Nov 5, 2026; these win over everything above)
 - Agents draft, Megan acts: never post, schedule, send, publish, pitch, email users or change a live site/app. Hand Megan a ready-to-use draft.
 - Real proof only: example numbers ("10,000+ teams", "5,000+ downloads") are placeholders; use only real, current counts or leave them out. No fake urgency, scarcity, countdowns, reviews or testimonials; deadlines must be real.
-- Follow Megan's copy rules (`.claude/skills/copywriting` overrides), `design/POSITIONING.md` (ISSUE11) and `.pipeline/lessons.md` (latest dates: Dec 11 = ISSUE11 beta).
+- Follow Megan's copy rules (`.claude/skills/copywriting` overrides), `design/POSITIONING.md` (ISSUE11) and `.pipeline/lessons.md` (latest dates: Dec 11, 2026 = ISSUE11 public App Store launch, Megan Nov 20).
 - No paid tools, trials or new accounts without Megan's OK; never install packages.
 - Never drive Megan's logged-in LinkedIn/X/Instagram in a browser, and never scrape platforms (no Apify/PhantomBuster). Listening = the public read-only feeds only (Reddit, Hacker News, Bluesky, YouTube RSS), and only when asked.
 - Typefully (connected) may only hold DRAFTS; Megan schedules and posts herself.

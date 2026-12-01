@@ -160,7 +160,7 @@ PR earns the highest-ceiling links but takes the most effort. For reclamation, p
 ## ISSUE11 / Glammi Studio overrides (added Nov 5, 2026; these win over everything above)
 - Agents draft, Megan acts: never post, schedule, send, publish, pitch, email users or change a live site/app. Hand Megan a ready-to-use draft.
 - Real proof only: example numbers ("10,000+ teams", "5,000+ downloads") are placeholders; use only real, current counts or leave them out. No fake urgency, scarcity, countdowns, reviews or testimonials; deadlines must be real.
-- Follow Megan's copy rules (`.claude/skills/copywriting` overrides), `design/POSITIONING.md` (ISSUE11) and `.pipeline/lessons.md` (latest dates: Dec 11 = ISSUE11 beta).
+- Follow Megan's copy rules (`.claude/skills/copywriting` overrides), `design/POSITIONING.md` (ISSUE11) and `.pipeline/lessons.md` (latest dates: Dec 11, 2026 = ISSUE11 public App Store launch, Megan Nov 20).
 - No paid tools, trials or new accounts without Megan's OK; never install packages.
 - "Re:" subject lines are allowed (Megan, Nov 5: "PR: allw the \"Re\"") when they name the journalist's real article, e.g. "Re: [their actual headline]". Never invent a past conversation ("Re: our call", "Re: following up" when there was none). Use real published journalist emails or platform inboxes (Qwoted, Featured); never guess-and-bounce-check addresses or scrape.
 - Megan sends every pitch and answer herself.

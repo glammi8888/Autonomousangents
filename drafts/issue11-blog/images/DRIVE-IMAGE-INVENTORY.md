@@ -31,7 +31,7 @@ Download one with Google Drive `download_file_content <id>`, save it here as src
 | 1IsNfdjeMyqABYWUDH264gPmmuHk-K9cw | Mixed-media, woman physically... 6b2981f4_1 | USED magazine-collage |
 | 11muk_mOZu1OS1CesnMBEytRfqVkQfHYp | Mixed-media 73d63faf_2 | USED: cover best-vision-board-apps (Nov 30) |
 | 1s0T7e22O_Bu4uD8tPsESax-evtMOmpkS | Mixed-media 5188de69_1 | unused |
-| 1mqASaBS9zraxHV5yZ3K6al8A4eaVNGna | Mixed-media 5188de69_3 | unused |
+| 1mqASaBS9zraxHV5yZ3K6al8A4eaVNGna | Mixed-media 5188de69_3 | USED Dec 1: cover magazine-layout-ideas |
 | 1bVXY1dLmnzNhrHmIRZJ2jmETnuJmncje | Mixed-media e1ae4cb5_0 | unused (downloaded as src-collage-scissors-pink-megan.png; same scissors concept as magazine-collage, keep for a far-apart topic) |
 | 1vLGwXmuoY9OSoQJDCjSOXBDZha1_v2vr | Architectural, woman in a... 759a5c37_3 | unused (tried on Journal Prompts p8, swapped Nov 29) |
 | 1otWixZcQkJjxCkZrmYc0Yihy3GjE5oF3 | Architectural 759a5c37_1 | unused |

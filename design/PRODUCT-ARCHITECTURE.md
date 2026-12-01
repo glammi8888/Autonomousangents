@@ -1,5 +1,7 @@
 # ISSUE11 Product Architecture (LOCKED by Megan, Oct 3, 2026)
 
+> **Launch note (Megan, Dec 1, 2026):** v1 launches WITHOUT Audio ("I think we need to remove audio sessions from our first launch" → "Do it"). Audio stays in the architecture and returns in v1.1. Hide it in the app, briefs, screenshots and store text until then.
+
 > **Rename (Megan, Oct 21, 2026): "The Editor is good".** Lucky Star is now called **the Editor** everywhere in the app and copy. Older text below keeps the old name. Onboarding screen 34 ("Meet Lucky Star") still waits for Megan's OK (onboarding is locked).
 
 

@@ -18,7 +18,7 @@ Design the ISSUE11 paywall: ONE iPhone screen (390 × 844), no scrolling. Make i
   - no card picked: use A.
 Small line under it: "Built for: [her answer to 'A year from now…']" (e.g. "Built for: I took real steps").
 
-**What you get (3 short lines max, no feature list):** your vision board as a magazine you open every day · one small action at your pace · audio to rehearse the steps · 40 pages you can print.
+**What you get (3 short lines max, no feature list):** your vision board as a magazine you open every day · journal prompts that become pages · one small action at your pace · 40 pages you can print. (No audio at launch, Megan Dec 1: don't mention audio or sessions.)
 
 **Plans (prices load live from the App Store; show these as the example values):**
 - Yearly, preselected: "1 week free, then $39.99/year" with a small tag "Founding member price". Optional tiny line "about $3.33/month" (Megan hasn't approved this one yet; show it in one version only).

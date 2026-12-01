@@ -51,10 +51,10 @@ SCREENS = [
     dict(n=4, label="04 / FOCUS", screen="3-focus.jpg", bg="bg-pink-torn-paper.jpg", dark=False,
          bg_box=(0.42, 0.22, 1.0, 0.80), caption="One small action. Your pace.",
          note="Your Editor suggests. You choose."),
-    dict(n=5, label="05 / AUDIO", screen="1-home.jpg", bg="bg-clippings-wall.jpg", dark=False,
+    dict(n=5, label="05 / LAYOUT", screen="5-layout.jpg", bg="bg-clippings-wall.jpg", dark=False,
          bg_box=(0.0, 0.0, 1.0, 0.62),  # leaves out the red magazine headlines
-         caption="Listen. Rehearse your next step.",
-         note="Guided audio sessions."),
+         caption="Lay it out like a magazine.",
+         note="Pick a layout. It prints like this."),  # Megan Dec 1: no audio at launch
     dict(n=6, label="06 / YOUR PRINT", screen="6-print-magazine.jpg", bg="bg-polaroids-covered.jpg", dark=True,
          bg_box=(0.36, 0.0, 0.92, 0.62),  # polaroid wall; keeps edge faces out
          caption="40 pages. Print it. Hold it.",

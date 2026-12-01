@@ -3,7 +3,7 @@ Paste everything below the line into Claude Design. Content = Megan's locked V3 
 
 ---
 
-IMPORTANT: this is the LONG onboarding (37 screens in Part A + 14 in Part B). Ignore any earlier short or 13-screen version.
+IMPORTANT: this is the LONG onboarding (36 screens in Part A + 14 in Part B). No audio at launch: don't design any audio, listening or session screens. Ignore any earlier short or 13-screen version.
 
 Design the full ISSUE11 onboarding for iPhone (390 × 844): the main flow (Part A) and the magazine-maker branch (Part B). One question per screen. It must look like the ISSUE11 app and issue11.app: Inter Tight only, ink #0D0D0D on paper #F3F3F1, white #FFFFFF, grey text #5E5E5E, the pale pink gradient #F4E4E4 → #F0D0D8, sharp full-bleed editorial photos, the wavy ISSUE11 wordmark, 54px pill buttons (ink fill, white text; outline for secondary). Magazine first, never a productivity app. Big confident headlines in capitals, short sub-lines. Every screen: thin progress bar at the top and a back arrow (except screen 1). Wherever possible, show her cover changing as she answers.
 
@@ -15,7 +15,8 @@ Copy rules: speak to "you", say "action" never "move", no "becoming her", no pro
 - No sign-in: screen 38 "Save your Issue" is removed. Everything stays on the phone.
 - New screen 4b "HOW DID YOU HEAR ABOUT US?"
 - New "YOUR PACE" choice on screen 30 (Daily · Every 3 days · Weekly · Monthly), and screen 33's reminders follow it.
-- Build EVERY screen below, 1 to 36 in order (plus 4b). This is the full, long onboarding. There is no short version: do not skip, merge or shorten screens.
+- No audio in the launch version (Megan, Dec 1): screen 29 is removed, screen 23's step 2 is now the journal, the loader no longer mentions a session. Audio comes back in a later update.
+- Build EVERY screen below, 1 to 36 in order (plus 4b, minus 29). This is the full, long onboarding. There is no short version: do not skip, merge or shorten screens.
 
 ## Part A · Main flow
 
@@ -48,7 +49,7 @@ PART 3 · THE PAIN, THEN THE WAY OUT
 20 **Desired outcome:** "A YEAR FROM NOW, WHAT WOULD MAKE YOU SAY “I ACTUALLY DID IT”?" · I stuck with it · I finally feel clear · I took real steps · I can see how far I've come · I'm proud of who I am
 21 **Goals feel:** "HOW DO YOU WANT YOUR GOALS TO FEEL?" · Exciting, not stressful · Simple, not overwhelming · Achievable, not out of reach · Motivating, not pressuring · Calm, not anxious
 22 **Before / after:** "HERE'S WHAT CHANGES." / "Your Issue + your actions in the app solve this:" built only from the pain cards she said yes to: Going back to old habits → A practice you actually stick to · A vision board you forget → A magazine you open every day · Feeling delulu → Real steps, no fake affirmations · Waiting for life to start → One action at your pace · Watching content → Doing · Not knowing how → Knowing exactly what's next
-23 **How it works:** "YOU CAN'T CONTROL THE OUTCOME. YOU ARE IN CONTROL OF THE PROCESS." · Step 1 · Your Issue: see exactly what you're working toward · Step 2 · Audio: rehearse the steps, not just the dream · Step 3 · One small action at your pace: act on it in real life · Step 4 · Proof: see that it's working · pink line "YOUR ISSUE + YOUR ACTIONS = YOUR WAY THERE" · button "BUILD MY ISSUE"
+23 **How it works:** "YOU CAN'T CONTROL THE OUTCOME. YOU ARE IN CONTROL OF THE PROCESS." · Step 1 · Your Issue: see exactly what you're working toward · Step 2 · Your journal: write a few lines, they become pages · Step 3 · One small action at your pace: act on it in real life · Step 4 · Proof: see that it's working · pink line "YOUR ISSUE + YOUR ACTIONS = YOUR WAY THERE" · button "BUILD MY ISSUE"
 
 PART 4 · BUILD HER ISSUE
 24 **First step:** "YOUR MAGAZINE IS YOUR FIRST STEP." / "You can't get to a life you can't see. Let's make it clear, then make it happen." → BUILD MY ISSUE
@@ -56,7 +57,7 @@ PART 4 · BUILD HER ISSUE
 26 **Your cover:** "PICK YOUR COVER." · Cream on Red · Noir · Over a photo
 27 **Dream sentence:** "DESCRIBE YOUR DREAM LIFE IN ONE SENTENCE." / "This becomes your cover story." mic + tap-to-use examples
 28 **Past proof:** "NAME ONE THING YOU ALREADY MADE HAPPEN." / "Your first proof. It opens your Issue." Skip allowed
-29 **Practice:** "HOW DO YOU WANT TO PRACTICE?" · Listen · Watch · Both + 5 / 10 / 15 min
+29 ~~Practice~~ REMOVED for launch (no audio in v1; Megan, Dec 1). Skip from 28 to 30.
 30 **First action + YOUR PACE:** "ONE SMALL ACTION THIS WEEK?" / "Something small the future you would do." 3 suggestions + Write my own → "This becomes your first action." Then "YOUR PACE" · Daily · Every 3 days · Weekly (preselected) · Monthly
 31 **Day 1:** big "1", a row of days with today ticked: "YOUR ISSUE STARTS TODAY."
 32 **Your icon:** "PICK YOUR ICON." (app icon picker)
@@ -65,7 +66,7 @@ PART 4 · BUILD HER ISSUE
 35 **Bridge (her words back):** "YOU SAID YOU START STRONG, THEN STOP." / "This time you'll have one small action at your pace and proof that you're changing." → START MY ISSUE (line changes with the pain card she picked)
 
 PART 5 · STARTED → SNEAK PEEK → PAY
-36 **Started:** honest loader (~3 s, each line ticks): "Putting your name on the cover…" → "Setting your first action…" → "Choosing tonight's session for you…", then "WE'VE STARTED YOUR FIRST ISSUE." timeline: Today · your cover ✓ · This week · your first action · In 30 days · your first proof · A year from now · your 4th Issue. Button "SEE MY SNEAK PEEK" → paywall (separate brief)
+36 **Started:** honest loader (~3 s, each line ticks): "Putting your name on the cover…" → "Setting your first action…" → "Laying out page 1…", then "WE'VE STARTED YOUR FIRST ISSUE." timeline: Today · your cover ✓ · This week · your first action · In 30 days · your first proof · A year from now · your 4th Issue. Button "SEE MY SNEAK PEEK" → paywall (separate brief)
 
 
 ## Part B · Magazine-maker branch (starts when she taps "I just want to make my magazine 💗" on screen 1)

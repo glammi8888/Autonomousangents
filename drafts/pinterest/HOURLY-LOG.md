@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-01 20:2x UTC · HOLD: same as 16:2x (KN01–06 wait for Megan's go; app pins wait on real magazine photos).
 - 2026-12-01 16:2x UTC · HOLD: 6 kit pins (KN01–06) already wait for Megan's go; not adding more until she reviews them. Magazine app pins wait on real ISSUE11 magazine photos.
 - 2026-12-01 12:2x UTC · Job 2 (kit pins): KN04 self discovery prompts → /journal-prompts, KN05 2027 goals that aren't "lose weight" → /rebrand-kit, KN06 Project: Vision Board Night → /vision-board-kit. Notes format, QA passed. Waiting for Megan's go.
 - 2026-12-01 08:2x UTC · Job 2 (kit pins, per the Nov 30 handoff): made KN01–KN03 in the notes format: journal prompts for 2027 + money journal prompts → /journal-prompts, Project: My 2027 Vision Board → /vision-board-kit. Lines from the kits' own copy. Visual QA passed. Waiting for Megan's go (kit-pins/PINS.md).

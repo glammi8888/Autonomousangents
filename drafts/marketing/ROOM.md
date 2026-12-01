@@ -393,3 +393,4 @@ Both have an "ISSUE11 overrides" block. Scan log: .claude/vendor/INSTALLED-SKILL
 - Megan, Dec 1: "I like the wordmark on black background" → the app icon is the **Wordmark on black**, not the Crystal portrait. Use design/app-icon/icon-wordmark-black-1024.png on the press page and in the press kit.
 - Megan, Dec 1: **no audio at launch** ("remove audio sessions from our first launch" → "Do it"). Remove meditations/sessions/audio from the press page and press release. Print $29.99 is confirmed.
 - Then publish only after Megan says "publish".
+- Dec 1 (OPS): the designed press release + fact sheet PDFs (drafts/pr/press-kit/) are updated: no meditations, own pace, icon line, clean screens (no "Sessions"), Wordmark icon. Still to do by this room: the Framer press page (branch "press-page-draft") must use the same clean screens (list in drafts/pr/PRESS-DESIGN-BRIEF-for-Pinterest-agent-2026-12-01.md) and the Wordmark icon before Megan says "publish".

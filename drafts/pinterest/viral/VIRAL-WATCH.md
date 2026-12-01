@@ -6,6 +6,12 @@ carousels (Apify `apify~instagram-hashtag-scraper`, type Sidecar). The Pinterest
 flag and its like counts are mostly 0, so it isn't used for this. Raw data sits next to this file
 (`<date>-viral-carousels.json`). We copy **formats and hooks**, never someone's content, photos or wording.
 
+## 2026-12-01 · Megan's pick #2: "Vogue magazine tutorial" pin (app promo format)
+Megan: "this too omg" (pinterest.com/pin/862650503655367107, a TikTok screenshot).
+What it is: a real printed personal magazine on a desk next to a laptop, a "reply to comment" bubble ("this idea is very nice, i want to do the same for my friend!! how you did pleassse?") and a big red label "magazine tutorial". Title: "how to make magazine, diy best friend gifts, cute birthday ideas".
+Why it works: real proof (a printed magazine in real life), social proof (someone asking how), and a how-to promise. Searches: make a magazine, custom magazine, diy best friend gift.
+ISSUE11 version: a photo of a REAL printed ISSUE11 magazine on a desk (Megan's print proof), a comment bubble in our own words, and "how i made my own magazine" → steps (make your cover, add your pages, print it) → ISSUE11. Never use Vogue or any real magazine brand; never copy their photo.
+
 ## 2026-12-01 · Megan's pick: "birthday magazine" template pin (app promo format)
 Megan: "This would be an excellent way to promote the app" (pinterest.com/pin/1140184830660199458, an Etsy-style printable "Vogue birthday magazine" listing).
 What it is: big serif "BIRTHDAY MAGAZINE" headline, one full cover (photo + cover lines + "21 birthday"), and 3 inside-page thumbnails beside it ("have you seen her?", "lila's bag", "who's that girl?").

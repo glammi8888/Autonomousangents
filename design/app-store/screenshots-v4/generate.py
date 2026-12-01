@@ -254,12 +254,11 @@ def build(cfg, pano=None):
         # Megan, Dec 1: the "o" and "u" in the huge "You." sat too close, so the
         # hero word gets looser tracking than the other lines.
         if cfg.get("lines") and ln == cfg["lines"][0]:
-            # Hero word: per-letter advances (no kerning) with a fixed gap.
-            f_ = font(sz, weight); x = MARGIN - round(sz * 0.02)
-            for ch in ln:
-                d.text((x, y), ch, font=f_, fill=fg)
-                # Optical pairs: tuck the "o" under the "Y", open the "o"/"u" gap.
-                x += d.textlength(ch, font=f_) + {"Y": -0.09, "o": 0.025}.get(ch, -0.035) * sz
+            # Hero word: the font's own kerning with light, even tracking
+            # (Megan, Dec 1: tight "ou", then uneven pairs looked weird).
+            # One draw call so the font's own kerning applies to every pair
+            # (per-letter drawing put the "o" unkerned next to a kerned "u").
+            d.text((MARGIN - round(sz * 0.02), y), ln, font=font(sz, weight), fill=fg)
         else:
             text_tracked(d, (MARGIN - round(sz * 0.02), y), ln, font(sz, weight), fg, -0.045 * sz)
         y += round(sz * 0.98)

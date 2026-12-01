@@ -6,6 +6,18 @@ carousels (Apify `apify~instagram-hashtag-scraper`, type Sidecar). The Pinterest
 flag and its like counts are mostly 0, so it isn't used for this. Raw data sits next to this file
 (`<date>-viral-carousels.json`). We copy **formats and hooks**, never someone's content, photos or wording.
 
+## 2026-12-01 · Megan's pick #3: open magazine spread on a table (app promo format)
+Megan: "This too" (her screenshot of a pin by chia18, 60 likes).
+What it is: a real printed personal magazine lying open on a wooden table. Left page: "WHO'S THAT GIRL?" in big serif + a short story written about her (her style, her laugh, why her friends love her) + a candid photo. Right page: "MEET THE BIRTHDAY GIRL", a goofy candid photo and her name as a handwritten signature. Related pin underneath: an open spread "GIRL, YOU GOT THIS".
+Why it works: it looks like a real magazine, but every word is about one girl. Funny candid photo + editorial type = personal and premium at once.
+ISSUE11 version: an open ISSUE11 spread, e.g. "who's that girl? (the 2027 edition)" written about who she's becoming + "meet the girl who did it" with her photo and signature. This is the app's whole promise in one image. Needs a REAL photo of a printed or on-screen ISSUE11 spread (no rendered mockups). Never copy their photos or text.
+
+## App promo pin series (from Megan's 3 picks, Dec 1)
+1. Cover + 3 inside pages (birthday magazine listing) → shows what you get.
+2. "How i made my own magazine" tutorial with a comment bubble → shows you can do it.
+3. Open spread on a table ("who's that girl?") → shows how it feels.
+All three need real ISSUE11 magazine photos from Megan. Destination: the free kit until launch, then the App Store (to confirm with Megan).
+
 ## 2026-12-01 · Megan's pick #2: "Vogue magazine tutorial" pin (app promo format)
 Megan: "this too omg" (pinterest.com/pin/862650503655367107, a TikTok screenshot).
 What it is: a real printed personal magazine on a desk next to a laptop, a "reply to comment" bubble ("this idea is very nice, i want to do the same for my friend!! how you did pleassse?") and a big red label "magazine tutorial". Title: "how to make magazine, diy best friend gifts, cute birthday ideas".

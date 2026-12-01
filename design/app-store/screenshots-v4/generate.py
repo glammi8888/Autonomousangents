@@ -51,10 +51,9 @@ SCREENS = [
     dict(n=5, label="05 / AUDIO", screen="1-home.jpg", bg="bg-clippings-wall.jpg", dark=False,
          bg_box=(0.0, 0.0, 1.0, 0.62),  # leaves out the red magazine headlines
          caption="Rehearse your next step."),
-    dict(n=6, label="06 / YOUR PRINT", screen="6-print.jpg", bg="bg-black-pink-glow.jpg", dark=True,
+    dict(n=6, label="06 / YOUR PRINT", screen="6-print-magazine.jpg", bg="bg-black-pink-glow.jpg", dark=True,
          caption="40 pages. Print it. Hold it.",
-         note="Make one for you, or as a gift.\n(Printed Issue sold separately)",
-         print_img="print-spread-megan.webp"),  # Megan's printed-spread photo, Dec 1
+         note="Make one for you, or as a gift.\n(Printed Issue sold separately)"),
 ]
 CAPTION_SIZE = 150      # screens 2-6
 HERO_MAX = 340          # screen 1: largest size that fits the width, capped here

@@ -52,3 +52,9 @@ mark.note { background: var(--hl); color: var(--ink); padding: 1px 4px; font-wei
 
 .photo { position: absolute; background-size: cover; background-repeat: no-repeat; }
 .foot { position: absolute; left: 40px; right: 40px; bottom: 22px; display: flex; justify-content: space-between; font-size: 8.5px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--grey); }
+
+/* Dec 1 (OPS): blurred shadows render as grey boxes in Preview/iOS PDF viewers. Print = crisp outline only. */
+@media print {
+  .phone { box-shadow: 0 0 0 1.3px #a9a9ab !important; }
+  mark.ph { box-shadow: none !important; }
+}

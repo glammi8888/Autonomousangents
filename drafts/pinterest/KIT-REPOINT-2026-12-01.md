@@ -92,3 +92,6 @@ UTM pattern: `?utm_source=pinterest&utm_medium=organic&utm_campaign=<kit>&utm_co
 | 2026-12-22 08:19 | how-to-glow-up | /rebrand-kit | 448878075 | -6837880560691034544 | Glow up quote: my face card is absolutely lethal. The free life glow up kit is on the pin. | Glow up quote: my face card is absolutely lethal. Glow up tips and checklist for 2027. |
 | 2026-12-22 14:43 | new-year-vision-board | /vision-board-kit | 448878115 | -4023301425060689302 | Rich and stylish 2027, for your new year vision board. The free 2027 vision board kit is on the pin. | Rich and stylish 2027. New year vision board ideas to make it real. |
 | 2026-12-22 20:07 | word-of-the-year-ideas | /rebrand-kit | 448878147 | 1570850984029340309 | Word of the year idea for 2027: iconic. I am iconic. Grab the free life glow up kit, link on the pin. | Word of the year idea for 2027: iconic. I am iconic. More word of the year ideas. |
+
+## Dec 23–24 last 5 (Megan, Dec 1: "No brand logos are fine")
+Switched from draft to live and re-pointed to kits. New ids: 448912649 (Dec 23 08:19 → vision-board-kit), 448912687 (Dec 23 14:43 → rebrand-kit, "becoming her" removed: "soft life affirmation"), 448912720 (Dec 23 20:07), 448912760 (Dec 24 08:19), 448912789 (Dec 24 14:43) → rebrand-kit.

@@ -1,45 +1,83 @@
-# ISSUE11 launch press release · DRAFT v1 (Oct 25, 2026)
-Made by 🩶 Manager for Megan (💜 PR Lead is paused). Megan approves every word and sends it. Facts from design/POSITIONING.md, design/V1-SIMPLIFIED.md, design/PRINT-PURCHASE.md. Quotes are built from Megan's own lines and need her OK. Nothing invented: no user numbers, ratings or press mentions. [BRACKETS] = Megan fills.
+# ISSUE11 launch press release · FINAL DRAFT v2 (Dec 1, 2026)
+💜 PR Lead for Megan. Skills: growth-apple (press-media), public-relations, copywriting, launch. Map: graphs/marketing.
+Megan approves every word and sends it herself. Nothing here has been sent, posted or submitted.
+Sources: lessons.md (Dec 11 public launch, Pricing A Nov 27, founding date Jan 11, ISSUE100, public name Megan Scott Manolova, "an AI provider" rule), design/POSITIONING.md, drafts/landing/COPY-DIRECTION-2026-11-20.md, drafts/aso/2026-11-30-APP-STORE-CONNECT-PASTE.md (what the build does), drafts/launch-prep/apple-featuring-nomination.md (approved founder lines).
+[BRACKETS] = Megan fills or confirms. Everything else is ready to paste.
 
 ---
 
-**FOR IMMEDIATE RELEASE** · [or: EMBARGOED UNTIL December 11, 2026, 9:00 AM ET]
+**EMBARGOED UNTIL FRIDAY, DECEMBER 11, 2026, 9:00 AM ET**
+(After the embargo lifts, swap this line for: FOR IMMEDIATE RELEASE)
 
-# ISSUE11 launches on iPhone: a creative studio for the life you want, where an AI Editor turns your dreams into a personal magazine
+# ISSUE11 launches on iPhone: the app that turns your vision board into a personal magazine
 
-*The process-focused manifestation app helps women close the gap between the life they picture and the small steps that make it real, and lets them print the result as a 40-page magazine.*
+*Made for women who keep beautiful vision boards and want their life to move too. ISSUE11 turns her saves and her own words into a magazine about the life she wants, with one small action a week.*
 
-**[CITY], December 11, 2026** · ISSUE11, a new iPhone app from founder Megan [LAST NAME], launches today on the App Store. ISSUE11 is a process-focused manifestation app that turns your dreams into a personal magazine and helps you take the small steps that make them real.
+**[CITY], December 11, 2026** · ISSUE11, a new iPhone app from designer and founder Megan Scott Manolova, is available today on the App Store. ISSUE11 turns your vision board into a personal magazine, with one small step at your own pace.
 
-Many women can describe the life they want in detail, but the vision ends up scattered across screenshots, Pinterest boards, Notes app lists and journals they stopped opening. ISSUE11 brings it into one place and makes it something she can see, hold and come back to.
+Every December, vision boards fill Pinterest and TikTok. Then January gets busy and the board turns into a lock screen. ISSUE11 calls its answer the new way of manifestation: picture the life you want, then give it a place in your actual week.
+
+Before ISSUE11 was an app, it was a printed magazine Megan designed about the life she wanted and kept on her coffee table. The app lets anyone make her own.
 
 **How it works**
-- **Your Issue:** a personal, 40-page editorial magazine about the life she's creating. The Editor, ISSUE11's built-in AI, lays out the pages from her own words and the images she chooses. Her words stay her own.
-- **One small move a week:** instead of to-do lists or streaks, ISSUE11 suggests one achievable step each week. When she takes it, the proof becomes a page in her Issue.
-- **Guided audio:** visualizations, affirmations and subliminal sessions, voiced by the founder over soft, musical soundscapes.
-- **Journal:** she writes straight onto a magazine page and chooses what goes into her Issue.
-- **Print:** when her Issue is complete, she can order a printed copy right from the app ($29.99, free standard shipping in the US).
+- **My saves:** bring the Pinterest saves, screenshots and photos you've been collecting.
+- **Your Issue:** your images and your own words become a 40-page personal magazine, with you on the cover when you add your photo. The Editor, ISSUE11's optional AI, lays out the pages. It never rewrites what you write.
+- **One small action:** pick one small action a week, or set your own pace (daily, every few days or monthly). There are no streaks to break and you can skip any week.
+- **Journal:** prompts that write straight onto your magazine pages.
+- **Meditations:** short musical meditations for when you want to picture it again. [CONFIRM: audio sessions recorded and in the Dec 11 build. If not, cut this line.]
+- **Print:** order your finished Issue as a printed magazine on issue11.app for $29.99 with free standard shipping in the US. [CONFIRM: print checkout live on Dec 11. If not, change to "coming soon".]
 
-"I designed my future self. Now I'm building my way toward her," said Megan [LAST NAME], founder of ISSUE11. "[MEGAN: one or two sentences in your own words on why you built it, e.g. the coffee-table magazine that kept your vision alive.] ISSUE11 isn't about wishing harder. It's about rehearsing the woman you're becoming, one small step at a time, and seeing the evidence pile up."
+**Private by design.** ISSUE11 has no accounts. Journal entries and photos stay on the phone. The Editor asks before it runs, sends requests to an AI provider only with consent and can be turned off anytime.
 
-Megan brings a background in fashion design and hospitality: her design work was featured in ELLE Belgium and Vogue Italia, and she worked with Pam Hogg in London. She designed ISSUE11 herself and built it as a non-developer founder using AI tools. [MEGAN: confirm which of these you want public.]
+"Long story short: it's like Pinterest meets a habit tracker, except your progress becomes a personalized magazine," said Megan Scott Manolova, founder of ISSUE11. "[QUOTE FROM MEGAN: one or two sentences in your own words on why you built it. Suggested source: your coffee-table magazine story.]"
 
-**Availability**
-ISSUE11 is available today on the App Store for iPhone [link]. Membership is $9.99 per month [MEGAN: add yearly price / free trial once decided]. Printed Issues are $29.99 with free standard shipping in the US.
+**Availability and pricing**
+ISSUE11 is available now on the App Store for iPhone: [APP STORE LINK].
+- Yearly: $39.99 with a 1-week free trial. Founding members who subscribe before January 11, 2027 keep $39.99 a year. After that date, the yearly price for new members is $69.99.
+- Monthly: $9.99, no trial.
+- Launch offer: from December 11, the code ISSUE100 gives 3 months free to the first 100 people who redeem it. [CONFIRM: the code is created in App Store Connect and works.]
+- Printed Issue: $29.99 on issue11.app, free standard shipping in the US.
 
 **About ISSUE11**
-ISSUE11 is a creative studio for the life you want. The app turns women's dreams into a personal editorial magazine and helps them take the small, consistent steps that make those dreams real. Learn more at [issue11 website].
+ISSUE11 is an iPhone app that turns your vision board into a personal magazine, with one small step at your own pace. It was founded and designed by Megan Scott Manolova. Learn more at https://issue11.app.
 
 **Media contact**
-[Name] · [email] · [phone]
-Press kit, app screenshots and founder photos: [link]
+Megan Scott Manolova · megan@issue11.app
+Press kit (icon, screenshots, founder photo): [PRESS KIT LINK]
 
 ###
 
 ---
 
 ## Notes for Megan (not part of the release)
-- **Timing:** send under embargo about 1 week before Dec 11. (Dec 11 is the public App Store launch, Megan Nov 20; there is no separate beta announcement.)
-- **Personal story:** the postpartum part of your story is yours to share or not. This draft leaves it out; add it only if you want it public. Never frame ISSUE11 as help for depression or mental health.
-- **Claims check:** no promised outcomes ("designed to", "helps", not "will make you"). No user numbers until real ones exist.
-- **Before sending:** App Store link live, website live, press kit (screenshots, logo, 2 founder photos), and a media contact email.
+
+### What changed from v1 (Oct 25)
+- Date and status: public App Store launch Fri Dec 11 (not a beta), embargo 9:00 AM ET.
+- Pricing A (Nov 27): $39.99/yr with 1-week trial, founding members keep $39.99 before Jan 11, 2027, then $69.99 for new members · $9.99/mo, no trial · ISSUE100.
+- Your approved line (Nov 24) leads, plus "the new way of manifestation" (Nov 20).
+- Cut: "voiced by the founder" audio (not recorded yet as of Nov 29), "subliminal", "rehearsing the woman you're becoming" (you said "becoming her" is overused), and the quote we had built for you. The quote now uses only your own words plus a [QUOTE FROM MEGAN] slot.
+- Added: privacy paragraph (true for this build: no accounts, data on the phone, AI only with consent). The AI service is never named.
+- Your name: "Megan Scott Manolova" (your Nov 7 rule). No city, daughter or other personal details. Your design credits (ELLE Belgium, Vogue Italia, Pam Hogg) are left out. Add them only if you want them public.
+
+### Press kit block (what to attach or link)
+Put these in one shared folder (Google Drive "anyone with the link can view") or a page at issue11.app/press. The link goes in the release and every pitch. No attachments in cold emails.
+1. **App icon**, 1024 × 1024 PNG, no rounded corners.
+2. **3 to 5 screenshots, real ones only**, taken on TestFlight: Home cover · Your Issue · Journal · My saves · one action. Before use: read every line for your name ("Good morning, Megan" must say the user's name or "you"). No October mockups.
+3. **Founder photo**, only if you want one public: one headshot 800 × 800 or bigger. Optional: a photo of your original coffee-table magazine (journalists love the real object).
+4. **Fact sheet**, copy-paste from this release: name, launch date, price lines, iPhone only, website, contact.
+5. Optional: a 30 to 60 second screen recording of the magazine reveal.
+
+### Where to send (free first)
+1. **Direct pitches** to the 18 verified outlets in `drafts/pr/2026-12-01-launch-pitches.md` (free, and it's what gets coverage).
+2. **issue11.app/press** page with the release and kit (free; site publishing is already allowed).
+3. **Journalist request platforms**, free tiers: Qwoted, Featured, HARO / SourceBottle (already on the authority list). Answer requests about manifestation, vision boards, New Year goals and women founders through December.
+4. **Product Hunt** on Dec 11 (copy ready in `drafts/launch-prep/2026-11-26-launch-spike/PRODUCT-HUNT.md`).
+5. **PRLog** free tier (a hosted copy for search and backlinks; small journalist reach).
+6. **Paid wire (~$100 to $150), your call.** For example EIN Presswire (reviews list it from about $99 to $149 per release; check their own pricing page before paying). It gets syndicated copies, not real journalists reading it. My recommendation: skip it for Dec 11, put the money into the $150 Search Ads test, and revisit if we have real numbers to announce in January.
+
+### Before it goes out
+- [ ] App approved and released (manual release, Thu Dec 10 recommended) and the App Store link works.
+- [ ] [CONFIRM] lines above resolved (meditations, print, ISSUE100).
+- [ ] Quote filled in your words, or the second sentence deleted.
+- [ ] Press kit link works in a private browser window.
+- [ ] Checked: no em dashes, no outcome promises, no numbers we don't have, no AI or tool names.

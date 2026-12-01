@@ -13,7 +13,7 @@ Copy rules: speak to "you", say "action" never "move", no "becoming her", no pro
 - No sign-in: screen 38 "Save your Issue" is removed. Everything stays on the phone.
 - New screen 4b "HOW DID YOU HEAR ABOUT US?"
 - New "YOUR PACE" choice on screen 30 (Daily · Every 3 days · Weekly · Monthly), and screen 33's reminders follow it.
-- ★ marks the 13 screens in the short launch version (Megan, Dec 1). Design ALL screens, but finish the ★ ones first.
+- Megan, Dec 1: "let's do full V3". The launch build uses the full flow below. (★ marks an earlier short-version idea; ignore it.)
 
 ## Part A · Main flow
 

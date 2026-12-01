@@ -216,12 +216,3 @@ The only place the full route list lives; stanzas carry the short form.
   discards accumulated social proof and is almost never recoverable. Default ✅; flip to 🔴 only
   if a reset is planned or happened — then route to `app-store/ratings-mechanics` to stop it.
 - Stable IDs. New items get new numbers; retired items keep their row with status `retired`.
-
-## ISSUE11 / Glammi Studio overrides (added Dec 1, 2026; these win over everything above)
-- Agents draft, Megan acts: never post, schedule, send, publish, pitch, email, spend, or change App Store Connect, a live site or the app. Hand Megan a ready-to-use draft.
-- Real numbers only: example figures in this skill are placeholders. Use our real data (Framer, Search Console via Mangools, Pinterest screenshots, App Store Connect/RevenueCat after launch) or write "missing". No fake urgency, scarcity, reviews, testimonials, bots or review swaps; deadlines must be real (founding rate ends Jan 11, 2027; ISSUE100 = 100 codes).
-- Referral incentives, paid acquisition and anything touching subscriptions/payments need Megan's OK (Production Safety Rule in CLAUDE.md).
-- Dates and facts: Dec 11, 2026 = public App Store launch (Fri). Prices: CURRENT FACTS in .pipeline/lessons.md. Never name the AI provider to users.
-- Follow Megan's copy rules (.claude/skills/copywriting overrides), design/POSITIONING.md and her lexicon; humanize everything.
-- Scripts (growth-marketer/scripts/*.py) are local math only (stdlib); run them with python3 -I. Never install packages or connect new tools without Megan's OK.
-- Read graphs/marketing/GRAPH_REPORT.md first (graphify).

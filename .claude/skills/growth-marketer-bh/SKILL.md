@@ -1,5 +1,5 @@
 ---
-name: growth-marketer
+name: growth-marketer-bh
 description: >
   Growth marketing covering experimentation, funnel optimization, acquisition
   channels, retention, and viral growth. Use when designing A/B experiments,
@@ -218,12 +218,17 @@ def growth_forecast(current_users, monthly_growth_rate, months):
 | `scripts/viral_coefficient_calculator.py` | Calculate K-factor, branching factor, and improvement scenarios | `python scripts/viral_coefficient_calculator.py --invites 5000 --conversions 800 --users 2000` |
 | `scripts/experiment_prioritizer.py` | Prioritize growth experiments using ICE or RICE scoring | `python scripts/experiment_prioritizer.py experiments.json --framework ice --demo` |
 
+---
 
-## ISSUE11 / Glammi Studio overrides (added Dec 1, 2026; these win over everything above)
-- Agents draft, Megan acts: never post, schedule, send, publish, pitch, email, spend, or change App Store Connect, a live site or the app. Hand Megan a ready-to-use draft.
-- Real numbers only: example figures in this skill are placeholders. Use our real data (Framer, Search Console via Mangools, Pinterest screenshots, App Store Connect/RevenueCat after launch) or write "missing". No fake urgency, scarcity, reviews, testimonials, bots or review swaps; deadlines must be real (founding rate ends Jan 11, 2027; ISSUE100 = 100 codes).
-- Referral incentives, paid acquisition and anything touching subscriptions/payments need Megan's OK (Production Safety Rule in CLAUDE.md).
-- Dates and facts: Dec 11, 2026 = public App Store launch (Fri). Prices: CURRENT FACTS in .pipeline/lessons.md. Never name the AI provider to users.
-- Follow Megan's copy rules (.claude/skills/copywriting overrides), design/POSITIONING.md and her lexicon; humanize everything.
-- Scripts (growth-marketer/scripts/*.py) are local math only (stdlib); run them with python3 -I. Never install packages or connect new tools without Megan's OK.
-- Read graphs/marketing/GRAPH_REPORT.md first (graphify).
+## ISSUE11 overrides (added by OPS, Dec 1 2026; everything above is the original, only `name:` changed from `growth-marketer` to `growth-marketer-bh`). These win.
+- **iPhone only.** Public App Store launch: **Fri Dec 11, 2026**.
+- **Prices:** Yearly **$39.99** founding price with a **1-week free trial** (rises to **$69.99** for new subscribers on **Jan 11, 2027**); Monthly **$9.99**. Never invent other prices, discounts or promo codes.
+- **No accounts or sign-in.** Skip any advice that assumes sign-up, login, email capture inside the app, account deletion flows or per-user referral links.
+- **Magazine-first.** ISSUE11 is never a productivity, task-management, goal-setting, habit-tracker or chatbot app. Ignore examples about streaks, checklists, tasks or "time saved"; keep the magazine as the hero (see design/PRODUCT-ARCHITECTURE.md, design/POSITIONING.md).
+- **Honest claims only.** No fake reviews, testimonials, download counts, ratings, press logos, traction numbers or "as featured in" unless real and verified. No outcome promises. Benchmarks in this skill are generic examples, not our numbers.
+- **Copy rules:** say "action", never "move"; speak to "you".
+- **Agents draft, Megan acts.** Agents never publish to the App Store or TestFlight, never submit to App Store Connect, never send pitches/emails/posts, and never spend money (ads, tools, services). Megan does, or explicitly approves.
+- CLAUDE.md rules (Production Safety Rule, rule 7 scan-before-install) always win over this skill.
+- **License:** MIT + Commons Clause (LICENSE kept). Internal use only; never resell this skill or a service built mainly on it.
+- **Scripts** (`scripts/*.py`) are Python standard library only, read a file you pass them, and print results: no network. Run with `python3 -I`. The inline sample-size snippet needs scipy: don't install it, use `experiment_prioritizer.py`'s built-in calculation instead.
+- **Benchmarks are SaaS/web examples** (D30 30%, activation 40%, "Referral $10 credit"). Not our targets and never quoted as our numbers. No referral credits or paid incentives without Megan's OK.

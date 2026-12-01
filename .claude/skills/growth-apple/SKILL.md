@@ -1,5 +1,5 @@
 ---
-name: apple-growth
+name: growth-apple
 description: Growth skills for indie Apple developers — user acquisition, analytics interpretation, press/media outreach, community building, and indie business operations. Also covers the stage-by-stage store-growth audit and the post-launch store-signals loop. Use when user asks about growing their app, auditing growth levers, understanding metrics, getting press coverage, or running an indie dev business.
 allowed-tools: [Read, Glob, Grep, AskUserQuestion, WebSearch]
 last_verified: 2026-07-16
@@ -52,12 +52,19 @@ Business fundamentals for indie app developers. Covers business entity setup (LL
 3. Ask clarifying questions about the user's app, audience, and current metrics
 4. Provide actionable guidance tailored to their specific situation
 
+---
 
-## ISSUE11 / Glammi Studio overrides (added Dec 1, 2026; these win over everything above)
-- Agents draft, Megan acts: never post, schedule, send, publish, pitch, email, spend, or change App Store Connect, a live site or the app. Hand Megan a ready-to-use draft.
-- Real numbers only: example figures in this skill are placeholders. Use our real data (Framer, Search Console via Mangools, Pinterest screenshots, App Store Connect/RevenueCat after launch) or write "missing". No fake urgency, scarcity, reviews, testimonials, bots or review swaps; deadlines must be real (founding rate ends Jan 11, 2027; ISSUE100 = 100 codes).
-- Referral incentives, paid acquisition and anything touching subscriptions/payments need Megan's OK (Production Safety Rule in CLAUDE.md).
-- Dates and facts: Dec 11, 2026 = public App Store launch (Fri). Prices: CURRENT FACTS in .pipeline/lessons.md. Never name the AI provider to users.
-- Follow Megan's copy rules (.claude/skills/copywriting overrides), design/POSITIONING.md and her lexicon; humanize everything.
-- Scripts (growth-marketer/scripts/*.py) are local math only (stdlib); run them with python3 -I. Never install packages or connect new tools without Megan's OK.
-- Read graphs/marketing/GRAPH_REPORT.md first (graphify).
+## ISSUE11 overrides (added by OPS, Dec 1 2026; everything above is the original, only `name:` changed from `growth` to `growth-apple`). These win.
+- **iPhone only.** Public App Store launch: **Fri Dec 11, 2026**.
+- **Prices:** Yearly **$39.99** founding price with a **1-week free trial** (rises to **$69.99** for new subscribers on **Jan 11, 2027**); Monthly **$9.99**. Never invent other prices, discounts or promo codes.
+- **No accounts or sign-in.** Skip any advice that assumes sign-up, login, email capture inside the app, account deletion flows or per-user referral links.
+- **Magazine-first.** ISSUE11 is never a productivity, task-management, goal-setting, habit-tracker or chatbot app. Ignore examples about streaks, checklists, tasks or "time saved"; keep the magazine as the hero (see design/PRODUCT-ARCHITECTURE.md, design/POSITIONING.md).
+- **Honest claims only.** No fake reviews, testimonials, download counts, ratings, press logos, traction numbers or "as featured in" unless real and verified. No outcome promises. Benchmarks in this skill are generic examples, not our numbers.
+- **Copy rules:** say "action", never "move"; speak to "you".
+- **Agents draft, Megan acts.** Agents never publish to the App Store or TestFlight, never submit to App Store Connect, never send pitches/emails/posts, and never spend money (ads, tools, services). Megan does, or explicitly approves.
+- CLAUDE.md rules (Production Safety Rule, rule 7 scan-before-install) always win over this skill.
+- **App Store Connect:** we have no `asc-metadata` MCP connected. Never connect App Store Connect to any tool without Megan's OK. Never call `setup_analytics_reports` or any other ASC write. Megan reads App Store Connect herself; ask her for numbers.
+- **Missing siblings:** the `/apple:*` commands, SwiftShip and the sibling skills it routes to (`app-store/*`, `generators/*`, `monetization/*`, `legal/*`) are NOT installed. Route instead to our installed skills: aso, aso-specialist, paywalls, pricing, launch, public-relations, onboarding, analytics, ads-apple, social, emails.
+- **Files:** don't create `.planning/`, `ROADMAP.md`, `SIGNALS.md` or `GROWTH.md` at the repo root. Save scorecards and ledgers under `drafts/growth/`.
+- **Facts that change:** re-verify Apple rules before relying on them (e.g. indie-business says Small Business Program enrollment is automatic; Apple requires you to apply). indie-business is not tax or legal advice.
+- **Press / community:** pitches are drafts Megan sends; follow-ups only as a real reply to a real thread. No revenue or subscriber numbers shared publicly without Megan's OK. Scheduling = Typefully/Metricool drafts only.

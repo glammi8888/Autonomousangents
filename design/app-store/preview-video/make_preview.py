@@ -12,7 +12,7 @@ import os
 # progress becomes a personalized magazine." Social cut uses it as is; the App Store
 # cut drops the other brand name (Apple rejects other companies' names in metadata).
 APPSTORE = os.environ.get("CUT", "appstore") == "appstore"
-END_LINE = ("A habit tracker where your progress becomes a personalized magazine." if APPSTORE
+END_LINE = ("ISSUE11 turns your vision board into a personal magazine, with one small step at your own pace." if APPSTORE
             else "It\u2019s like Pinterest meets a habit tracker, except your progress becomes a personalized magazine.")
 OUT = Path(__file__).resolve().parent / ("issue11-preview-886x1920.mp4" if APPSTORE else "issue11-social-886x1920.mp4")
 W, H, FPS = 886, 1920, 30

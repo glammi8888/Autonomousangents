@@ -19,6 +19,7 @@ Files: PRODUCT-HUNT.md · APPLE-SEARCH-ADS.md · CREATORS.md (this folder) · wa
 | **Fri Dec 11, 12:01 AM PT** | Product Hunt live → paste the first comment | Megan |
 | 7:00 to 8:00 AM | Reply to comments · send waitlist email 2 · Instagram + LinkedIn launch post · start Apple Search Ads ($10/day if OK'd) | Megan |
 | Dec 11 | Create creator Offer Codes in App Store Connect → send codes to every yes | Megan |
+| **Dec 11, once the app is live** | Create the public **ISSUE100** code (Megan, Dec 1: "we need to create the ISSUE100 code"). App Store Connect → ISSUE11 → Subscriptions → Yearly → Subscription Prices → **+** → Create Offer Codes · eligibility: new subscribers · **Free, 3 months** · then Offer Codes tab → Create Custom Codes → `ISSUE100`, **redemption limit 100**, expiry Mar 31, 2027. Codes can take up to 1 hour to work; test it once on your phone. It is already printed in the press release, fact sheet and press page. Same screen as CREATORS.md §6. | Megan |
 | All day Dec 11 | Replies every 30 to 60 min (Product Hunt, DMs, comments) · pins go out with the App Store link | Megan · Metricool |
 | Sat Dec 12 | Thank-yous · Product Hunt link into the coverage log · first Search Ads screenshot | Megan · Growth reads |
 | Dec 12 to 18 | "Best vision board apps" roundup emails (Nov 24 kit §6) | Megan sends |

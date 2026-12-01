@@ -67,11 +67,11 @@ def captioned(gen, text, y=None):
         yield out
 # Order from the ASO review: hook first (cover), Print last, 3-5 s per shot.
 clips = [
-    lambda: captioned(still_clip(V4 / "2-issue.jpg", 3.5, 1.0, 1.05), "You. On the cover.", 300),
-    lambda: captioned(still_clip(V4 / "4-journal.jpg", 3.2), "Prompts that become pages.", 170),
+    lambda: captioned(still_clip(V4 / "2-issue.jpg", 3.5, 1.0, 1.0), "You. On the cover.", 300),
+    lambda: captioned(still_clip(V4 / "4-journal.jpg", 3.2, 1.0, 1.0), "Prompts that become pages.", 170),
     lambda: captioned(scroll_clip(S / "EX1Images-content.jpg", S / "EX1Images-overlay.png", 5.0, 0.4), "Your vision board, as a magazine.", 1250),
     lambda: captioned(scroll_clip(S / "MH2Home-content.jpg", S / "MH2Home-overlay.png", 4.0, 0.3, max_y=700), "Listen. Rehearse your next step.", 330),
-    lambda: captioned(still_clip(V4 / "6-print-magazine.jpg", 4.0, 1.0, 1.05), "40 pages. Print it. Hold it.", 1050),
+    lambda: captioned(still_clip(V4 / "6-print-magazine.jpg", 4.0, 1.0, 1.0), "40 pages. Print it. Hold it.", 1050),
 ]
 p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
     "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",

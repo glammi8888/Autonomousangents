@@ -35,7 +35,7 @@ Ultimately, ISSUE11 wants more women to look back on their lives with pride in e
 - **One small action:** pick one small action at your own pace (daily, every 3 days, weekly or monthly). There are no streaks to break and you can skip any week.
 - **Journal:** prompts that write straight onto your magazine pages.
 - **Your icon:** pick the app icon that lives on your home screen, from the ISSUE11 wordmark to magazine covers.
-- **Print:** order your finished Issue as a printed magazine on issue11.app for $29.99 with free standard shipping in the US. [CONFIRM: print checkout live on Dec 11. If not, change to "coming soon".]
+- **Print:** order your finished Issue as a printed magazine on issue11.app for $29.99 with free standard shipping in the US.
 
 **Private by design.** ISSUE11 has no accounts. Journal entries and photos stay on the phone. The Editor asks before it runs, sends requests to an AI provider only with consent and can be turned off anytime.
 
@@ -87,7 +87,7 @@ Put these in one shared folder (Google Drive "anyone with the link can view") or
 
 ### Before it goes out
 - [ ] App approved and released (manual release, Thu Dec 10 recommended) and the App Store link works.
-- [ ] [CONFIRM] lines above resolved (print, ISSUE100). Meditations cut Dec 1: no audio at launch (Megan).
+- [ ] [CONFIRM] lines above resolved (ISSUE100). ✅ Print confirmed by Megan Dec 1. Meditations cut Dec 1: no audio at launch (Megan).
 - [ ] Quote filled in your words, or the second sentence deleted.
 - [ ] Press kit link works in a private browser window.
 - [ ] Checked: no em dashes, no outcome promises, no numbers we don't have, no AI or tool names.

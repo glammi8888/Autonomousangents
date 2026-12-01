@@ -61,17 +61,50 @@ def captioned(gen, text, y=None):
     ImageDraw.Draw(shadow).rounded_rectangle((sx + 10, top + 24, sx + sw_ - 10, top + sh_ + 14), 60, fill=(0, 0, 0, 70))
     shadow = shadow.filter(ImageFilter.GaussianBlur(30))
     base = base.convert("RGBA"); base.alpha_composite(shadow); base = base.convert("RGB")
-    for f in gen:
+    head = base.crop((0, 0, W, top - 10))
+    blank = Image.new("RGB", head.size, PAPER)
+    for idx, f in enumerate(gen):
         out = base.copy()
+        if idx < 5 and text != "You. On the cover.":   # first frame = poster, fully visible   # TikTok-style pop: headline slides up into place
+            k = (idx + 1) / 5
+            out.paste(blank, (0, 0))
+            out.paste(Image.blend(blank, head, k).crop((0, 0, W, head.height - round(36 * (1 - k)))), (0, round(36 * (1 - k))))
         out.paste(f.resize((sw_, sh_), Image.LANCZOS), (sx, top), m)
         yield out
-# Order from the ASO review: hook first (cover), Print last, 3-5 s per shot.
+
+LOGO = R / "design/app-store/screenshots-v4/assets/logo.png"
+def end_card(secs, line):
+    """Closing card: Megan's approved short description (Nov 21, word for word)."""
+    from PIL import ImageOps
+    im = Image.new("RGB", (W, H), PAPER); d = ImageDraw.Draw(im)
+    src = Image.open(LOGO).convert("L"); lw = 640
+    lg = src.resize((lw, round(lw * src.height / src.width)), Image.LANCZOS)
+    im.paste(Image.new("RGB", lg.size, INK), ((W - lw) // 2, 520), ImageOps.invert(lg))
+    fo = cfont(66); words, lines, cur = line.split(), [], ""
+    for w_ in words:
+        t = (cur + " " + w_).strip()
+        if d.textlength(t, font=fo) <= W - 150: cur = t
+        else: lines.append(cur); cur = w_
+    lines.append(cur)
+    y = 520 + lg.height + 110
+    for ln in lines:
+        d.text((W // 2, y), ln, font=fo, fill=INK, anchor="mt"); y += 80
+    for _ in range(round(secs * FPS)):
+        yield im
+# Megan Dec 1: "edited like a TikTok" + "a bit more fast paced": hard cuts,
+# 1.3-2.5 s beats, headline pops in on every cut. No zooms. Only screens
+# without the old "gym" sample text.
+C5 = S / "c5-new-page-layout.jpg"; C2 = S / "c2-explore-saved.jpg"; X3 = S / "x3-listen.jpg"
 clips = [
-    lambda: captioned(still_clip(V4 / "2-issue.jpg", 3.5, 1.0, 1.0), "You. On the cover.", 300),
-    lambda: captioned(still_clip(V4 / "4-journal.jpg", 3.2, 1.0, 1.0), "Prompts that become pages.", 170),
-    lambda: captioned(scroll_clip(S / "EX1Images-content.jpg", S / "EX1Images-overlay.png", 5.0, 0.4), "Your vision board, as a magazine.", 1250),
-    lambda: captioned(scroll_clip(S / "MH2Home-content.jpg", S / "MH2Home-overlay.png", 4.0, 0.3, max_y=700), "Listen. Rehearse your next step.", 330),
-    lambda: captioned(still_clip(V4 / "6-print-magazine.jpg", 4.0, 1.0, 1.0), "40 pages. Print it. Hold it.", 1050),
+    lambda: captioned(still_clip(V4 / "2-issue.jpg", 1.8, 1.0, 1.0), "You. On the cover."),
+    lambda: captioned(still_clip(C5, 1.4, 1.0, 1.0), "Laid out like a magazine."),
+    lambda: captioned(scroll_clip(S / "EX1Images-content.jpg", S / "EX1Images-overlay.png", 2.4, 0.15), "Save what you love."),
+    lambda: captioned(still_clip(C2, 1.4, 1.0, 1.0), "Sorted into boards for you."),
+    lambda: captioned(still_clip(V4 / "4-journal.jpg", 1.6, 1.0, 1.0), "Prompts that become pages."),
+    lambda: captioned(still_clip(X3, 1.5, 1.0, 1.0), "Listen. Rehearse your next step."),
+    lambda: captioned(scroll_clip(S / "MH2Home-content.jpg", S / "MH2Home-overlay.png", 2.2, 0.15, max_y=700), "Open it every day."),
+    lambda: captioned(still_clip(V4 / "6-print-magazine.jpg", 2.4, 1.0, 1.0), "40 pages. Print it. Hold it."),
+    lambda: end_card(2.6, "Pinterest meets a habit tracker, with your own magazine as the reward."),
 ]
 p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
     "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
@@ -79,7 +112,7 @@ p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-
     "-c:a", "aac", "-b:a", "128k", str(OUT)], stdin=subprocess.PIPE)
 last, count = None, 0
 for mk in clips:
-    gen = mk() if last is None else xfade(last, mk())
+    gen = mk()   # hard cuts
     for f in gen:
         last = f
         p.stdin.write(f.tobytes()); count += 1

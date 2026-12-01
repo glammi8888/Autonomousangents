@@ -43,21 +43,25 @@ SCREENS = [
          caption="You. On the cover.", lines=["You.", "On the cover."], size=None,
          note="Your own 40-page magazine.", pill="1 week free on Yearly"),
     dict(n=2, label="02 / SAVE", screen="5-explore.jpg", pano=1,
-         caption="Your vision board, as a magazine."),
+         caption="Your vision board, as a magazine.",
+         note="Save images. They become your pages."),
     dict(n=3, label="03 / WRITE", screen="4-journal.jpg", pano=2,
-         caption="Journal prompts that become pages."),
+         caption="Journal prompts that become pages.",
+         note="Write. Tap \u201cAdd to my issue.\u201d"),
     dict(n=4, label="04 / FOCUS", screen="3-focus.jpg", bg="bg-pink-torn-paper.jpg", dark=False,
-         bg_box=(0.42, 0.22, 1.0, 0.80), caption="One small action. Your pace."),
+         bg_box=(0.42, 0.22, 1.0, 0.80), caption="One small action. Your pace.",
+         note="Your Editor suggests. You choose."),
     dict(n=5, label="05 / AUDIO", screen="1-home.jpg", bg="bg-clippings-wall.jpg", dark=False,
          bg_box=(0.0, 0.0, 1.0, 0.62),  # leaves out the red magazine headlines
-         caption="Listen. Rehearse your next step."),
+         caption="Listen. Rehearse your next step.",
+         note="Guided audio sessions."),
     dict(n=6, label="06 / YOUR PRINT", screen="6-print-magazine.jpg", bg="bg-polaroids-covered.jpg", dark=True,
          bg_box=(0.36, 0.0, 0.92, 0.62),  # polaroid wall; keeps edge faces out
          caption="40 pages. Print it. Hold it.",
          note="Make one for you, or as a gift.\n(Printed Issue sold separately)"),
 ]
 CAPTION_SIZE = 150      # screens 2-6
-HERO_MAX = 320          # screen 1: largest size that fits the width, capped here
+HERO_MAX = 290          # screen 1: largest size that fits the width, capped here
 
 # Panorama behind screens 1-3: (photo, crop box as fractions, x0, x1 in panorama px).
 # Seams at 660 / 1980 / 3300 = frame centres, behind the phones.
@@ -234,6 +238,7 @@ def build(cfg, pano=None):
         sizes = [HERO_MAX]
         for l in cfg["lines"][1:]:
             sz = HERO_MAX
+            sz = min(sz, 188)
             while tracked_len(d, l, font(sz, 700), -0.045 * sz) > maxw:
                 sz -= 2
             sizes.append(sz)
@@ -246,7 +251,7 @@ def build(cfg, pano=None):
         weight = 660
     nf = font(54, 520)
     pf = font(52, 640)
-    extra = 96 * len(cfg["note"].split("\n")) if cfg.get("note") else 0
+    extra = (96 * len(cfg["note"].split("\n")) + (20 if cfg.get("lines") else 0)) if cfg.get("note") else 0
     extra += 140 if cfg.get("pill") else 0
     block = sum(round(sz * 0.98) for _, sz in rows) + extra
     y = 250 + (py - 250 - block) // 2 - 10
@@ -265,11 +270,13 @@ def build(cfg, pano=None):
     print(cfg["n"], "caption sizes", [sz for _, sz in rows])
     if cfg.get("note"):
         for i, nl in enumerate(cfg["note"].split("\n")):
-            text_tracked(d, (MARGIN, y + 34 + i * 72), nl, nf, fg if cfg.get("lines") else sub, -0.5)
+            hero = bool(cfg.get("lines"))   # screen 1: the line that explains the app, set big
+            text_tracked(d, (MARGIN, y + 34 + i * (96 if hero else 72)), nl,
+                         font(84, 700) if hero else nf, fg if hero else sub, -0.03 * 84 if hero else -0.5)
     if cfg.get("pill"):
         # Small honest offer pill (magenta, landing-page accent).
         tw_ = tracked_len(d, cfg["pill"], pf, 0)
-        bx0, by0 = MARGIN + 6, y + 60 + (len(cfg["note"].split("\n")) * 72 - 14 if cfg.get("note") else 0)
+        bx0, by0 = MARGIN + 6, y + 60 + ((len(cfg["note"].split("\n")) * (96 if cfg.get("lines") else 72) + 20) if cfg.get("note") else 0)
         bx1, by1 = bx0 + tw_ + 2 * 40, by0 + 88
         d.rounded_rectangle((bx0, by0, bx1, by1), 44, fill=PINK)
         d.text((bx0 + 40, (by0 + by1) // 2), cfg["pill"], font=pf, fill=(255, 255, 255), anchor="lm")

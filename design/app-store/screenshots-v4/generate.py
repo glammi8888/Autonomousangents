@@ -41,7 +41,7 @@ GREY_L, GREY_D = (97, 96, 93), (170, 170, 166)
 SCREENS = [
     dict(n=1, label="01 / YOUR ISSUE", screen="2-issue.jpg", pano=0,
          caption="You. On the cover.", lines=["You.", "On the cover."], size=None,
-         pill="1 week free"),
+         note="Your own 40-page magazine.", pill="1 week free on Yearly"),
     dict(n=2, label="02 / SAVE", screen="5-explore.jpg", pano=1,
          caption="Your vision board, as a magazine."),
     dict(n=3, label="03 / WRITE", screen="4-journal.jpg", pano=2,
@@ -50,14 +50,14 @@ SCREENS = [
          bg_box=(0.42, 0.22, 1.0, 0.80), caption="One small action. Your pace."),
     dict(n=5, label="05 / AUDIO", screen="1-home.jpg", bg="bg-clippings-wall.jpg", dark=False,
          bg_box=(0.0, 0.0, 1.0, 0.62),  # leaves out the red magazine headlines
-         caption="Rehearse your next step."),
+         caption="Listen. Rehearse your next step."),
     dict(n=6, label="06 / YOUR PRINT", screen="6-print-magazine.jpg", bg="bg-polaroids-covered.jpg", dark=True,
          bg_box=(0.36, 0.0, 0.92, 0.62),  # polaroid wall; keeps edge faces out
          caption="40 pages. Print it. Hold it.",
          note="Make one for you, or as a gift.\n(Printed Issue sold separately)"),
 ]
 CAPTION_SIZE = 150      # screens 2-6
-HERO_MAX = 340          # screen 1: largest size that fits the width, capped here
+HERO_MAX = 320          # screen 1: largest size that fits the width, capped here
 
 # Panorama behind screens 1-3: (photo, crop box as fractions, x0, x1 in panorama px).
 # Seams at 660 / 1980 / 3300 = frame centres, behind the phones.
@@ -265,11 +265,11 @@ def build(cfg, pano=None):
     print(cfg["n"], "caption sizes", [sz for _, sz in rows])
     if cfg.get("note"):
         for i, nl in enumerate(cfg["note"].split("\n")):
-            text_tracked(d, (MARGIN, y + 34 + i * 72), nl, nf, sub, -0.5)
+            text_tracked(d, (MARGIN, y + 34 + i * 72), nl, nf, fg if cfg.get("lines") else sub, -0.5)
     if cfg.get("pill"):
         # Small honest offer pill (magenta, landing-page accent).
         tw_ = tracked_len(d, cfg["pill"], pf, 0)
-        bx0, by0 = MARGIN + 6, y + 60
+        bx0, by0 = MARGIN + 6, y + 60 + (len(cfg["note"].split("\n")) * 72 - 14 if cfg.get("note") else 0)
         bx1, by1 = bx0 + tw_ + 2 * 40, by0 + 88
         d.rounded_rectangle((bx0, by0, bx1, by1), 44, fill=PINK)
         d.text((bx0 + 40, (by0 + by1) // 2), cfg["pill"], font=pf, fill=(255, 255, 255), anchor="lm")

@@ -21,8 +21,12 @@ for y in range(H):
 # Status bar
 d.text((74, 40), "9:41", font=font(30, 600), fill=INK, anchor="mm")
 d.rounded_rectangle((478, 30, 516, 50), 6, outline=INK, width=2); d.rectangle((482, 34, 508, 46), fill=INK)
+# wifi (three arcs + dot), like screens 1-5
+for r in (14, 9):
+    d.arc((462 - r, 46 - r, 462 + r, 46 + r), 225, 315, fill=INK, width=3)
+d.ellipse((459, 43, 465, 49), fill=INK)
 for i, h in enumerate((8, 12, 16, 20)):
-    d.rectangle((420 + i * 8, 50 - h, 425 + i * 8, 50), fill=INK)
+    d.rectangle((406 + i * 8, 50 - h, 411 + i * 8, 50), fill=INK)
 # Wavy masthead in ink
 src = Image.open(HERE / "assets" / "logo.png").convert("L")
 lw = 340; lg = src.resize((lw, round(lw * src.height / src.width)), Image.LANCZOS)

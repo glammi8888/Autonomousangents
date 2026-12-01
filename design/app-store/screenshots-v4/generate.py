@@ -214,7 +214,7 @@ def panorama(height):
 def build(cfg, pano=None):
     dark = cfg.get("dark", False)
     bg, fg = (INK, (255, 255, 255)) if dark else (LIGHT, INK)
-    sub = GREY_D if dark else GREY_L
+    sub = (205, 205, 200) if dark else (52, 52, 50)   # darker sub-lines: readable at 230px (ASO review Dec 1)
     im = Image.new("RGB", (W, H), bg)
     d = ImageDraw.Draw(im)
 
@@ -249,7 +249,7 @@ def build(cfg, pano=None):
         rows = [(l, CAPTION_SIZE) for l in
                 wrap(d, cfg["caption"], cf, -0.045 * CAPTION_SIZE, maxw)]
         weight = 660
-    nf = font(54, 520)
+    nf = font(58, 560)
     pf = font(52, 640)
     extra = (96 * len(cfg["note"].split("\n")) + (20 if cfg.get("lines") else 0)) if cfg.get("note") else 0
     extra += 140 if cfg.get("pill") else 0

@@ -6,6 +6,25 @@ carousels (Apify `apify~instagram-hashtag-scraper`, type Sidecar). The Pinterest
 flag and its like counts are mostly 0, so it isn't used for this. Raw data sits next to this file
 (`<date>-viral-carousels.json`). We copy **formats and hooks**, never someone's content, photos or wording.
 
+## 2026-12-01 · 25 TikTok slideshows + 32 Instagram carousels (searches: winter arc plan, 2027 goals list, rich girl era tips, personal rebrand checklist · IG: #winterarc #2027goals #richgirlera #personalrebrand #glowupplan)
+
+**Top performers**
+| Views / likes | Saves / comments | Format | Link |
+|---|---|---|---|
+| 1.4M views | 105k saves (**7.5%**) | TikTok, winter arc "doesn't need to mean doing the most", a plan you can actually follow | tiktok.com/@workitapp/video/7680911399266176274 |
+| 409k views | 40k saves (**9.8%**) | TikTok, personal rebrand checklist slideshow | tiktok.com/@venusinsilkk/video/7588551908940451094 |
+| 273k views | 27k saves (9.9%) | TikTok, "your 2027 deserves more than resolutions. give yourself a plan worth following" | tiktok.com/@quotes.for.everyo0/video/7707622229219052813 |
+| 122k views | 13.7k saves (**11.2%**) | TikTok, "2027 goals that aren't 'lose weight'", numbered list + "which one are you picking?" | tiktok.com/@style.your.lifestyle/video/7712083277049302285 |
+| 51k views | 4.9k saves (9.6%) | TikTok, 2027 goals journal page (books, places, habits) | tiktok.com/@littlejournalingco/video/7705785430091812117 |
+| 1,537 likes | **940 comments** | IG, "softly easing into my 2027 era", gentle things to do now | instagram.com/p/DgP6ZqEG1AU/ |
+| 806 likes | 299 comments | IG, "copy this exact system before december starts", a 45-minute monthly reset | instagram.com/p/DgFc8QGD_Hk/ |
+
+**Patterns that win (formats to borrow)**
+1. **Personal rebrand checklists save at ~10%.** This backs Megan's "Project:" list pins (PN01–PN08, waiting for her go). → Schedule PN01 "Project: Personal Rebrand 2027" first.
+2. **Winter arc, the gentle version (7.5% on 1.4M).** "not doing the most, just consistent". → Matches PN08 "My winter arc Glow Up"; a carousel could be "a winter arc you can actually keep" with one small action a week.
+3. **Goals that aren't the usual ones (11.2%).** Specific, unusual goals + "which one are you picking?" → A "2027 goals that aren't 'lose weight'" list pin in our own words; the question invites comments.
+4. **Comment-for-the-freebie still pulls comments on IG** (940 and 299). On Pinterest the version stays "free kit, link on this pin".
+
 ## 2026-11-30 · 20 TikTok slideshows + 42 Instagram carousels (searches: december reset, vision board party, manifest 2027, money mindset, self love journal, that girl morning, new year new me)
 
 **Top performers**

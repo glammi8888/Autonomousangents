@@ -8,3 +8,5 @@ Why: App Store screenshots v4 (design/app-store/screenshots-v4/) scored 9/10; th
 After it lands: Megan takes 2 TestFlight screenshots (Focus, Print) → OPS drops them into screenshots-v4 and regenerates.
 
 3. **No audio at launch (Megan, Dec 1: "remove audio sessions from our first launch"):** hide everything audio for v1, don't delete the code: the Audio/Listen screens, the Home "now playing" player and session cards, the "Sessions" tab in Explore (keep "Images" and "Saved"), any session suggestion after an action, and the onboarding "How do you want to practice?" screen. Audio comes back in v1.1. After it lands, recapture Explore (screenshot 2 + video) without the "Sessions" tab.
+
+4. **Remove background audio for v1 (found Dec 1 in artifacts/issue11/app.json):** `ios.infoPlist.UIBackgroundModes: ["audio"]` and the expo-audio plugin's `enableBackgroundPlayback: true`. With audio hidden, Apple can reject an app that declares background audio it doesn't use (guideline 2.5.4). Turn both off for v1; add back with audio in v1.1.

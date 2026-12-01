@@ -53,7 +53,7 @@ SCREENS = [
          caption="Rehearse your next step."),
     dict(n=6, label="06 / YOUR PRINT", screen="6-print.jpg", bg="bg-black-pink-glow.jpg", dark=True,
          caption="40 pages. Print it. Hold it.",
-         note="(Printed Issue sold separately)"),
+         note="Make one for you, or as a gift.\n(Printed Issue sold separately)"),
 ]
 CAPTION_SIZE = 150      # screens 2-6
 HERO_MAX = 340          # screen 1: largest size that fits the width, capped here
@@ -245,16 +245,27 @@ def build(cfg, pano=None):
         weight = 660
     nf = font(54, 520)
     pf = font(52, 640)
-    extra = 96 if cfg.get("note") else 0
+    extra = 96 * len(cfg["note"].split("\n")) if cfg.get("note") else 0
     extra += 140 if cfg.get("pill") else 0
     block = sum(round(sz * 0.98) for _, sz in rows) + extra
     y = 250 + (py - 250 - block) // 2 - 10
     for ln, sz in rows:
-        text_tracked(d, (MARGIN - round(sz * 0.02), y), ln, font(sz, weight), fg, -0.045 * sz)
+        # Megan, Dec 1: the "o" and "u" in the huge "You." sat too close, so the
+        # hero word gets looser tracking than the other lines.
+        if cfg.get("lines") and ln == cfg["lines"][0]:
+            # Hero word: per-letter advances (no kerning) with a fixed gap.
+            f_ = font(sz, weight); x = MARGIN - round(sz * 0.02)
+            for ch in ln:
+                d.text((x, y), ch, font=f_, fill=fg)
+                # Optical pairs: tuck the "o" under the "Y", open the "o"/"u" gap.
+                x += d.textlength(ch, font=f_) + {"Y": -0.09, "o": 0.025}.get(ch, -0.035) * sz
+        else:
+            text_tracked(d, (MARGIN - round(sz * 0.02), y), ln, font(sz, weight), fg, -0.045 * sz)
         y += round(sz * 0.98)
     print(cfg["n"], "caption sizes", [sz for _, sz in rows])
     if cfg.get("note"):
-        text_tracked(d, (MARGIN, y + 34), cfg["note"], nf, sub, -0.5)
+        for i, nl in enumerate(cfg["note"].split("\n")):
+            text_tracked(d, (MARGIN, y + 34 + i * 72), nl, nf, sub, -0.5)
     if cfg.get("pill"):
         # Small honest offer pill (magenta, landing-page accent).
         tw_ = tracked_len(d, cfg["pill"], pf, 0)

@@ -89,6 +89,15 @@ Hand-off by files, not by calling each other: new article URLs come from the AEO
 - 🖋 **The Editor (not run this round):** Wallpaper pack v1 done. Vision Board Kit + Journal Prompts wait on your layout pick.
 
 ## 5c. Cycle stand-up (latest first)
+**Cycle 35 · Dec 1, 22:25 UTC (daily)**
+- 💜 PR: launch press release (Megan's own "The News" text) + 3 pitch angles + **100 verified outlets** (80 small / 20 big; 27 high-likelihood; only 7 publish an email, the rest use forms) in drafts/pr/. **/press page** built on Framer branch `press-page-draft` (on brand, short, not published), PDF in drafts/pr/press-kit/press-page.pdf. Outreach decisions logged (from megan@issue11.app, approve once, ~15–20/day, embargo Dec 11 9am ET). Waiting: inbox connection, print/ISSUE100/gift confirms, "publish".
+- 📌 Pinterest: kit pins KN01–KN06 (notes format) for the two new kits; **66 scheduled favourites re-pointed from blog posts to the free kits** (so pins now lead to a sign-up). The Dec 23–24 brand-logo pins are OK'd by Megan. Holding otherwise.
+- 🔎 SEO/AEO: **first day of 2/day**: best-vision-board-apps + shadow-work-journaling live. Gift-magazine cluster started (birthday-magazine draft, couple/anniversary research), matching Megan's news text. pinterest-mood-board drafted (4,000/mo).
+- 📱 App/ASO: no audio at launch (Apple 2.5.4); site cleaned to match. App icon = Wordmark on black (picker stays). Screenshots v4 final.
+- 🚀 **Mobile Growth** (new daily line, growth-apple + growth-marketer-bh): 10 days to launch. Launch-week levers ready: waitlist/kit-list email (Dec 11, founding rate to Jan 11), Product Hunt draft, creators + ISSUE100, press (embargoed Dec 3–7), Apple Search Ads plan ($150 cap, awaiting Megan's yes). First real funnel read Dec 18: installs → trial starts → paid, cost per install from Search Ads.
+- 💡 Idea: every kit sign-up so far came through Pinterest, and 66 pins now point at kits. From Dec 11, add one line to the kit delivery email ("ISSUE11 is now on the App Store, founding rate until Jan 11") so kit leads turn into app installs. Traffic: converts existing leads. Cost: $0. Flag risk: none (real date, real offer). Megan must: OK the line.
+- 3 subagent runs today (PR list, Editor PDF, Framer /press), at Megan's request.
+
 **Cycle 34 · Nov 30, 22:25 UTC (daily, Sunday)**
 - 🖋 Editor: ✅ **D3 done. Vision Board Kit + 2027 Journal Prompts are live** (issue11.app/vision-board-kit, /journal-prompts), plus a **/free-kits** page linked in the header. These are the biggest New Year searches (vision board ideas 43,400/mo, journal prompts 38,200/mo). The QUEUE rule ("no pins until live") is lifted for both.
 - 🔎 SEO/AEO: **Search Console connected** (Megan). 52 pages indexed, nothing rejected. **First page-1 position: "how to stop overthinking" avg #8.3.** Megan: "ok 2 a day", so ISSUE11 goes to 2 articles/day from Dec 1, with guardrails. how-to-make-a-magazine-cover live; best-vision-board-apps publishes Dec 1.

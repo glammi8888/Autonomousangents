@@ -4,7 +4,7 @@ screen" + "and the explore page too"), then Issue, Journal and Print.
 886 x 1920 portrait, 30 fps, ~25 s, full screen (no device frame)."""
 import subprocess, math
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
 R = Path(__file__).resolve().parents[3]
 S = R / "design/site-screens/v1"; V4 = R / "design/app-store/screenshots-v4/screens"
 OUT = Path(__file__).resolve().parent / "issue11-preview-886x1920.mp4"
@@ -34,24 +34,44 @@ def xfade(a_last, b_gen, frames=8):
 FONT = R / "design/app-store/screenshots-v4/assets/InterTight.ttf"
 def cfont(size):
     f = ImageFont.truetype(str(FONT), size); f.set_variation_by_axes([720]); return f
-def captioned(gen, text, y=250):
-    """Muted autoplay: every shot carries its screenshot headline (ASO review Dec 1)."""
+PAPER, INK = (246, 246, 246), (12, 14, 13)
+def captioned(gen, text, y=None):
+    """Megan Dec 1: no black pill, no text over the app. Same look as the
+    screenshots she approved: paper band, big ink Inter Tight headline with
+    tight tracking, the app screen below on the paper."""
+    fo = cfont(92); tr = -0.045 * 92; x0 = 64; maxw = W - 2 * x0
+    probe = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+    def tl(t): return probe.textlength(t, font=fo) + tr * (len(t) - 1)
+    words, lines, cur = text.split(), [], ""
+    for w_ in words:
+        t = (cur + " " + w_).strip()
+        if tl(t) <= maxw: cur = t
+        else: lines.append(cur); cur = w_
+    lines.append(cur)
+    base = Image.new("RGB", (W, H), PAPER); bd = ImageDraw.Draw(base)
+    ty = 150 if len(lines) == 2 else 190
+    for k, ln in enumerate(lines):
+        x = x0
+        for n in range(len(ln)):   # tracked, kerning kept via prefix widths
+            bd.text((x0 + probe.textlength(ln[:n], font=fo) + tr * n, ty + k * 92), ln[n], font=fo, fill=INK)
+    sh_, top = 1440, 420
+    sw_ = round(sh_ * SW / SH); sx = (W - sw_) // 2
+    m = Image.new("L", (sw_, sh_), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, sw_ - 1, sh_ - 1), 56, fill=255)
+    shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rounded_rectangle((sx + 10, top + 24, sx + sw_ - 10, top + sh_ + 14), 60, fill=(0, 0, 0, 70))
+    shadow = shadow.filter(ImageFilter.GaussianBlur(30))
+    base = base.convert("RGBA"); base.alpha_composite(shadow); base = base.convert("RGB")
     for f in gen:
-        f = f.resize((W, H), Image.LANCZOS)
-        d = ImageDraw.Draw(f); fo = cfont(54); pad = 40
-        tw = d.textlength(text, font=fo)
-        while tw > W - 2 * pad - 60:   # never wider than the screen
-            fo = cfont(fo.size - 2); tw = d.textlength(text, font=fo)
-        d.rounded_rectangle(((W - tw) / 2 - pad, y - 50, (W + tw) / 2 + pad, y + 50), 50, fill=(13, 13, 13))
-        d.text((W / 2, y), text, font=fo, fill="white", anchor="mm")
-        yield f
+        out = base.copy()
+        out.paste(f.resize((sw_, sh_), Image.LANCZOS), (sx, top), m)
+        yield out
 # Order from the ASO review: hook first (cover), Print last, 3-5 s per shot.
 clips = [
-    lambda: captioned(still_clip(V4 / "2-issue.jpg", 3.5, 1.0, 1.05), "You. On the cover.", 470),
-    lambda: captioned(still_clip(V4 / "4-journal.jpg", 3.2), "Prompts that become pages.", 1470),
-    lambda: captioned(scroll_clip(S / "EX1Images-content.jpg", S / "EX1Images-overlay.png", 5.0, 0.4), "Your vision board, as a magazine.", 1640),
-    lambda: captioned(scroll_clip(S / "MH2Home-content.jpg", S / "MH2Home-overlay.png", 4.0, 0.3, max_y=700), "Listen. Rehearse your next step.", 400),
-    lambda: captioned(still_clip(V4 / "6-print-magazine.jpg", 4.0, 1.0, 1.05), "40 pages. Print it. Hold it.", 1280),
+    lambda: captioned(still_clip(V4 / "2-issue.jpg", 3.5, 1.0, 1.05), "You. On the cover.", 300),
+    lambda: captioned(still_clip(V4 / "4-journal.jpg", 3.2), "Prompts that become pages.", 170),
+    lambda: captioned(scroll_clip(S / "EX1Images-content.jpg", S / "EX1Images-overlay.png", 5.0, 0.4), "Your vision board, as a magazine.", 1250),
+    lambda: captioned(scroll_clip(S / "MH2Home-content.jpg", S / "MH2Home-overlay.png", 4.0, 0.3, max_y=700), "Listen. Rehearse your next step.", 330),
+    lambda: captioned(still_clip(V4 / "6-print-magazine.jpg", 4.0, 1.0, 1.05), "40 pages. Print it. Hold it.", 1050),
 ]
 p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
     "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",

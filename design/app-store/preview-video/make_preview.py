@@ -42,25 +42,29 @@ FONT = R / "design/app-store/screenshots-v4/assets/InterTight.ttf"
 def cfont(size):
     f = ImageFont.truetype(str(FONT), size); f.set_variation_by_axes([720]); return f
 PAPER, INK = (246, 246, 246), (12, 14, 13)
-def captioned(gen, text, y=None):
+def captioned(gen, text, y=None, sub=None):
     """Megan Dec 1: no black pill, no text over the app. Same look as the
     screenshots she approved: paper band, big ink Inter Tight headline with
     tight tracking, the app screen below on the paper."""
     fo = cfont(92); tr = -0.045 * 92; x0 = 64; maxw = W - 2 * x0
     probe = ImageDraw.Draw(Image.new("RGB", (1, 1)))
     def tl(t): return probe.textlength(t, font=fo) + tr * (len(t) - 1)
-    words, lines, cur = text.split(), [], ""
-    for w_ in words:
-        t = (cur + " " + w_).strip()
-        if tl(t) <= maxw: cur = t
-        else: lines.append(cur); cur = w_
-    lines.append(cur)
+    lines = []
+    for part in text.split("\n"):   # "\n" forces a break (no orphan words)
+        cur = ""
+        for w_ in part.split():
+            t = (cur + " " + w_).strip()
+            if tl(t) <= maxw: cur = t
+            else: lines.append(cur); cur = w_
+        lines.append(cur)
     base = Image.new("RGB", (W, H), PAPER); bd = ImageDraw.Draw(base)
-    ty = 150 if len(lines) == 2 else 190
-    for k, ln in enumerate(lines):
-        x = x0
-        for n in range(len(ln)):   # tracked, kerning kept via prefix widths
-            bd.text((x0 + probe.textlength(ln[:n], font=fo) + tr * n, ty + k * 92), ln[n], font=fo, fill=INK)
+    ty = 150 if (len(lines) == 2 or sub) else 190
+    if sub: ty = 130
+    for k, ln in enumerate(lines):   # one call per line: the font's kerning stays intact
+        bd.text((x0, ty + k * 92), ln, font=fo, fill=INK)
+    if sub:
+        sf = ImageFont.truetype(str(FONT), 56); sf.set_variation_by_axes([620])
+        bd.text((x0 + 2, ty + len(lines) * 92 + 22), sub, font=sf, fill=(52, 52, 50))
     sh_, top = 1440, 420
     sw_ = round(sh_ * SW / SH); sx = (W - sw_) // 2
     m = Image.new("L", (sw_, sh_), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, sw_ - 1, sh_ - 1), 56, fill=255)
@@ -105,15 +109,15 @@ def end_card(secs, line):
 # without the old "gym" sample text.
 C5 = S / "c5-new-page-layout.jpg"; C2 = S / "c2-explore-saved.jpg"; X3 = S / "x3-listen.jpg"
 clips = [
-    lambda: captioned(still_clip(V4 / "2-issue.jpg", 1.8, 1.0, 1.0), "You. On the cover."),
+    lambda: captioned(still_clip(V4 / "2-issue.jpg", 1.8, 1.0, 1.0), "You. On the cover.", sub="Your own 40-page magazine."),
     lambda: captioned(still_clip(C5, 1.4, 1.0, 1.0), "Laid out like a magazine."),
-    lambda: captioned(scroll_clip(S / "EX1Images-content.jpg", S / "EX1Images-overlay.png", 2.4, 0.15), "Save what you love."),
+    lambda: captioned(scroll_clip(S / "EX1Images-content.jpg", S / "EX1Images-overlay.png", 2.4, 0.15), "Save what\nyou love."),
     lambda: captioned(still_clip(C2, 1.4, 1.0, 1.0), "Sorted into boards for you."),
     lambda: captioned(still_clip(V4 / "4-journal.jpg", 1.6, 1.0, 1.0), "Prompts that become pages."),
     lambda: captioned(still_clip(X3, 1.5, 1.0, 1.0), "Listen. Rehearse your next step."),
-    lambda: captioned(scroll_clip(S / "MH2Home-content.jpg", S / "MH2Home-overlay.png", 2.2, 0.15, max_y=700), "Open it every day."),
+    lambda: captioned(scroll_clip(S / "MH2Home-content.jpg", S / "MH2Home-overlay.png", 2.2, 0.15, max_y=700), "One small action.\nYour pace."),
     lambda: captioned(still_clip(V4 / "6-print-magazine.jpg", 2.4, 1.0, 1.0), "40 pages. Print it. Hold it."),
-    lambda: end_card(3.0, END_LINE),
+    lambda: end_card(2.2, END_LINE),
 ]
 p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
     "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",

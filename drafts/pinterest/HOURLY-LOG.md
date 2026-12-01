@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-01 12:2x UTC · Job 2 (kit pins): KN04 self discovery prompts → /journal-prompts, KN05 2027 goals that aren't "lose weight" → /rebrand-kit, KN06 Project: Vision Board Night → /vision-board-kit. Notes format, QA passed. Waiting for Megan's go.
 - 2026-12-01 08:2x UTC · Job 2 (kit pins, per the Nov 30 handoff): made KN01–KN03 in the notes format: journal prompts for 2027 + money journal prompts → /journal-prompts, Project: My 2027 Vision Board → /vision-board-kit. Lines from the kits' own copy. Visual QA passed. Waiting for Megan's go (kit-pins/PINS.md).
 - 2026-12-01 04:2x UTC · BLOCKED: viral watch done today; Project: notes pins PN01–08 and MOFU carousels still wait on Megan.
 - 2026-12-01 00:2x UTC · Viral watch: personal rebrand checklist slideshow saved 9.8% on 409k views and a gentle winter arc plan 7.5% on 1.4M, both backing the Project: notes pins (PN01, PN08) waiting for Megan's go. ~$0.65 Apify ($11.1 of $19 this cycle). Other jobs still wait on Megan.

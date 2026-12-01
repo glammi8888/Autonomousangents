@@ -21,6 +21,9 @@ PDF: `press-page.pdf` = US Letter, 3 pages, built from section screenshots (no s
 ## Dec 1 update (Megan's answers)
 City = Los Angeles · quote = the founder quote from the live home page ("We built ISSUE11 to give people a place to focus on the life they want, design it, and start creating their own reality. So much of what we do on our phones pulls us away from ourselves. We wanted to make something that brings us back.") · app icon = Crystal portrait, marked "default app icon" in drafts/replit/2026-11-20-final-match-design.md (latest-dated source), cropped square to `assets/app-icon-1024.png` · no founder photo · press kit link = https://issue11.app/press. Same changes in press-release-launch.md, press-release-designed.html/.pdf and press-kit-sheet.html/.pdf (PDFs re-rendered and re-uploaded to the page's downloads).
 
+## Dec 1, later: Megan's own "The News" text
+Used word for word on /press (kicker THE NEWS, date, 6 paragraphs), in press-release-launch.md (replaces the old dateline, "Every December" and coffee-table paragraphs) and in the designed release (now 3 pages: news starts on p1, continues on p2). Framer turns straight apostrophes into curly ones on the page; the .md and PDFs keep hers. The fact sheet had no news text, so it is unchanged. The page PDF is still 3 Letter pages; its cover photo is shorter than on the web page so the news fits on page 1.
+
 ## What's left for Megan
 - Confirm the Crystal portrait is the icon in the real build (the same doc also lists a "B&W motion portrait (app icon)", likely an alternate).
 - Fill [APP STORE LINK] and the [CONFIRM]s (meditations audio, print checkout, ISSUE100 code).

@@ -2,7 +2,7 @@
 💜 PR Lead for Megan. Skills: growth-apple (press-media), public-relations, copywriting, launch. Map: graphs/marketing.
 Megan approves every word and sends it herself. Nothing here has been sent, posted or submitted.
 Sources: lessons.md (Dec 11 public launch, Pricing A Nov 27, founding date Jan 11, ISSUE100, public name Megan Scott Manolova, "an AI provider" rule), design/POSITIONING.md, drafts/landing/COPY-DIRECTION-2026-11-20.md, drafts/aso/2026-11-30-APP-STORE-CONNECT-PASTE.md (what the build does), drafts/launch-prep/apple-featuring-nomination.md (approved founder lines).
-[BRACKETS] = Megan fills or confirms. Dec 1 update (Megan): city = Los Angeles, quote = the founder quote on the landing page, app icon = Crystal portrait (default icon), no founder photo, press kit = https://issue11.app/press. Everything else is ready to paste.
+[BRACKETS] = Megan fills or confirms. Dec 1 update (Megan): city = Los Angeles, quote = the founder quote on the landing page, app icon = Crystal portrait (default icon), no founder photo, press kit = https://issue11.app/press. The News section is Megan's own text (Dec 1), word for word. Everything else is ready to paste.
 
 ---
 
@@ -13,11 +13,21 @@ Sources: lessons.md (Dec 11 public launch, Pricing A Nov 27, founding date Jan 1
 
 *Made for women who keep beautiful vision boards and want their life to move too. ISSUE11 turns her saves and her own words into a magazine about the life she wants, with one small action a week.*
 
-**Los Angeles, December 11, 2026** · ISSUE11, a new iPhone app from designer and founder Megan Scott Manolova, is available today on the App Store. ISSUE11 turns your vision board into a personal magazine, with one small step at your own pace.
+**THE NEWS**
 
-Every December, vision boards fill Pinterest and TikTok. Then January gets busy and the board turns into a lock screen. ISSUE11 calls its answer the new way of manifestation: picture the life you want, then give it a place in your actual week.
+Friday, December 11, 2026
 
-Before ISSUE11 was an app, it was a printed magazine Megan designed about the life she wanted and kept on her coffee table. The app lets anyone make her own.
+LOS ANGELES, December 11, 2026 - ISSUE11, a new iPhone app created by designer and founder Megan Scott Manolova, launches today on the App Store, introducing a new approach to manifestation, personal reinvention and personalized magazine creation.
+
+Combining the creative experience of making a vision board with intentional action, ISSUE11 allows users to turn their ambitions, desires and aspirations into their very own magazine while taking meaningful steps towards the life they want to live.
+
+Beyond manifestation, ISSUE11 offers a creative way to celebrate life's milestones and the people who make them special. Users can create personalized magazines for birthdays, graduations and anniversaries, commemorate friendships or design a one-of-a-kind gift for someone they love.
+
+The concept originated from a personal project. Before ISSUE11 became an app, Megan designed and printed a magazine dedicated to the life she envisioned for herself, keeping it on her coffee table as a daily reminder of everything she wanted to accomplish.
+
+At the heart of ISSUE11 is a greater ambition: to see more women fulfill their potential, pursue their ambitions and discover the full extent of what they're capable of. It was created for women who have dreams they haven't yet pursued, talents they haven't fully explored and aspirations they refuse to give up on.
+
+Ultimately, ISSUE11 wants more women to look back on their lives with pride in everything they've accomplished, rather than wondering what their lives could have looked like had they given themselves the opportunity to become everything they wanted to be.
 
 **How it works**
 - **My saves:** bring the Pinterest saves, screenshots and photos you've been collecting.

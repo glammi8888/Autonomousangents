@@ -107,12 +107,12 @@ def end_card(secs, line):
 # Megan Dec 1: "edited like a TikTok" + "a bit more fast paced": hard cuts,
 # 1.3-2.5 s beats, headline pops in on every cut. No zooms. Only screens
 # without the old "gym" sample text.
-C5 = S / "c5-new-page-layout.jpg"; C2 = S / "c2-explore-saved.jpg"; X3 = S / "x3-listen.jpg"
+C5 = S / "c5-new-page-layout.jpg"; C2 = S / "c2-explore-saved-nosessions.jpg"; X3 = S / "x3-listen.jpg"
 # Megan Dec 1: no audio at launch, so no Listen beat and no Home scroll (it shows the player).
 clips = [
     lambda: captioned(still_clip(V4 / "2-issue.jpg", 2.2, 1.0, 1.0), "You. On the cover.", sub="Your own 40-page magazine."),
     lambda: captioned(still_clip(C5, 1.7, 1.0, 1.0), "Laid out like a magazine."),
-    lambda: captioned(scroll_clip(S / "EX1Images-content.jpg", S / "EX1Images-overlay.png", 2.8, 0.15), "Save what\nyou love."),
+    lambda: captioned(scroll_clip(S / "EX1Images-content-nosessions.jpg", S / "EX1Images-overlay.png", 2.8, 0.15), "Save what\nyou love."),
     lambda: captioned(still_clip(C2, 1.6, 1.0, 1.0), "Sorted into boards for you."),
     lambda: captioned(still_clip(V4 / "4-journal.jpg", 1.8, 1.0, 1.0), "Prompts that become pages."),
     lambda: captioned(still_clip(V4 / "6-print-magazine.jpg", 3.0, 1.0, 1.0), "40 pages. Print it. Hold it."),

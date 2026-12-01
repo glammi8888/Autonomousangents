@@ -1,4 +1,4 @@
-# ISSUE11 launch press release · FINAL DRAFT v2 (Dec 1, 2026)
+# ISSUE11 launch press release · FINAL DRAFT v3 (Dec 1, 2026, OPS review: audio cut, pace, icon line)
 💜 PR Lead for Megan. Skills: growth-apple (press-media), public-relations, copywriting, launch. Map: graphs/marketing.
 Megan approves every word and sends it herself. Nothing here has been sent, posted or submitted.
 Sources: lessons.md (Dec 11 public launch, Pricing A Nov 27, founding date Jan 11, ISSUE100, public name Megan Scott Manolova, "an AI provider" rule), design/POSITIONING.md, drafts/landing/COPY-DIRECTION-2026-11-20.md, drafts/aso/2026-11-30-APP-STORE-CONNECT-PASTE.md (what the build does), drafts/launch-prep/apple-featuring-nomination.md (approved founder lines).
@@ -11,7 +11,7 @@ Sources: lessons.md (Dec 11 public launch, Pricing A Nov 27, founding date Jan 1
 
 # ISSUE11 launches on iPhone: the app that turns your vision board into a personal magazine
 
-*Made for women who keep beautiful vision boards and want their life to move too. ISSUE11 turns her saves and her own words into a magazine about the life she wants, with one small action a week.*
+*Made for women who keep beautiful vision boards and want their life to move too. ISSUE11 turns her saves and her own words into a magazine about the life she wants, with one small action at her own pace.*
 
 **Los Angeles, December 11, 2026** · ISSUE11, a new iPhone app from designer and founder Megan Scott Manolova, is available today on the App Store. ISSUE11 turns your vision board into a personal magazine, with one small step at your own pace.
 
@@ -22,9 +22,9 @@ Before ISSUE11 was an app, it was a printed magazine Megan designed about the li
 **How it works**
 - **My saves:** bring the Pinterest saves, screenshots and photos you've been collecting.
 - **Your Issue:** your images and your own words become a 40-page personal magazine, with you on the cover when you add your photo. The Editor, ISSUE11's optional AI, lays out the pages. It never rewrites what you write.
-- **One small action:** pick one small action a week, or set your own pace (daily, every few days or monthly). There are no streaks to break and you can skip any week.
+- **One small action:** pick one small action at your own pace (daily, every 3 days, weekly or monthly). There are no streaks to break and you can skip any week.
 - **Journal:** prompts that write straight onto your magazine pages.
-- **Meditations:** short musical meditations for when you want to picture it again. [CONFIRM: audio sessions recorded and in the Dec 11 build. If not, cut this line.]
+- **Your icon:** pick the app icon that lives on your home screen, from the ISSUE11 wordmark to magazine covers.
 - **Print:** order your finished Issue as a printed magazine on issue11.app for $29.99 with free standard shipping in the US. [CONFIRM: print checkout live on Dec 11. If not, change to "coming soon".]
 
 **Private by design.** ISSUE11 has no accounts. Journal entries and photos stay on the phone. The Editor asks before it runs, sends requests to an AI provider only with consent and can be turned off anytime.
@@ -77,7 +77,7 @@ Put these in one shared folder (Google Drive "anyone with the link can view") or
 
 ### Before it goes out
 - [ ] App approved and released (manual release, Thu Dec 10 recommended) and the App Store link works.
-- [ ] [CONFIRM] lines above resolved (meditations, print, ISSUE100).
+- [ ] [CONFIRM] lines above resolved (print, ISSUE100). Meditations cut Dec 1: no audio at launch (Megan).
 - [ ] Quote filled in your words, or the second sentence deleted.
 - [ ] Press kit link works in a private browser window.
 - [ ] Checked: no em dashes, no outcome promises, no numbers we don't have, no AI or tool names.

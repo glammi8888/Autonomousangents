@@ -7,7 +7,14 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 R = Path(__file__).resolve().parents[3]
 S = R / "design/site-screens/v1"; V4 = R / "design/app-store/screenshots-v4/screens"
-OUT = Path(__file__).resolve().parent / "issue11-preview-886x1920.mp4"
+import os
+# Megan Dec 1, word for word: "It's like Pinterest meets a habit tracker, except your
+# progress becomes a personalized magazine." Social cut uses it as is; the App Store
+# cut drops the other brand name (Apple rejects other companies' names in metadata).
+APPSTORE = os.environ.get("CUT", "appstore") == "appstore"
+END_LINE = ("A habit tracker where your progress becomes a personalized magazine." if APPSTORE
+            else "It\u2019s like Pinterest meets a habit tracker, except your progress becomes a personalized magazine.")
+OUT = Path(__file__).resolve().parent / ("issue11-preview-886x1920.mp4" if APPSTORE else "issue11-social-886x1920.mp4")
 W, H, FPS = 886, 1920, 30
 SW, SH = 585, 1266
 def ease(t): return 0.5 - 0.5 * math.cos(math.pi * min(max(t, 0), 1))
@@ -86,7 +93,9 @@ def end_card(secs, line):
         if d.textlength(t, font=fo) <= W - 150: cur = t
         else: lines.append(cur); cur = w_
     lines.append(cur)
-    y = 520 + lg.height + 110
+    y = 520 + lg.height + 100
+    # Megan Dec 1: write it as "Long story short:" then the line.
+    d.text((W // 2, y), "Long story short:", font=cfont(50), fill=(194, 32, 126), anchor="mt"); y += 96
     for ln in lines:
         d.text((W // 2, y), ln, font=fo, fill=INK, anchor="mt"); y += 80
     for _ in range(round(secs * FPS)):
@@ -104,7 +113,7 @@ clips = [
     lambda: captioned(still_clip(X3, 1.5, 1.0, 1.0), "Listen. Rehearse your next step."),
     lambda: captioned(scroll_clip(S / "MH2Home-content.jpg", S / "MH2Home-overlay.png", 2.2, 0.15, max_y=700), "Open it every day."),
     lambda: captioned(still_clip(V4 / "6-print-magazine.jpg", 2.4, 1.0, 1.0), "40 pages. Print it. Hold it."),
-    lambda: end_card(2.6, "Pinterest meets a habit tracker, with your own magazine as the reward."),
+    lambda: end_card(3.0, END_LINE),
 ]
 p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
     "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",

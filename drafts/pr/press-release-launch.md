@@ -2,7 +2,7 @@
 💜 PR Lead for Megan. Skills: growth-apple (press-media), public-relations, copywriting, launch. Map: graphs/marketing.
 Megan approves every word and sends it herself. Nothing here has been sent, posted or submitted.
 Sources: lessons.md (Dec 11 public launch, Pricing A Nov 27, founding date Jan 11, ISSUE100, public name Megan Scott Manolova, "an AI provider" rule), design/POSITIONING.md, drafts/landing/COPY-DIRECTION-2026-11-20.md, drafts/aso/2026-11-30-APP-STORE-CONNECT-PASTE.md (what the build does), drafts/launch-prep/apple-featuring-nomination.md (approved founder lines).
-[BRACKETS] = Megan fills or confirms. Everything else is ready to paste.
+[BRACKETS] = Megan fills or confirms. Dec 1 update (Megan): city = Los Angeles, quote = the founder quote on the landing page, app icon = Crystal portrait (default icon), no founder photo, press kit = https://issue11.app/press. Everything else is ready to paste.
 
 ---
 
@@ -13,7 +13,7 @@ Sources: lessons.md (Dec 11 public launch, Pricing A Nov 27, founding date Jan 1
 
 *Made for women who keep beautiful vision boards and want their life to move too. ISSUE11 turns her saves and her own words into a magazine about the life she wants, with one small action a week.*
 
-**[CITY], December 11, 2026** · ISSUE11, a new iPhone app from designer and founder Megan Scott Manolova, is available today on the App Store. ISSUE11 turns your vision board into a personal magazine, with one small step at your own pace.
+**Los Angeles, December 11, 2026** · ISSUE11, a new iPhone app from designer and founder Megan Scott Manolova, is available today on the App Store. ISSUE11 turns your vision board into a personal magazine, with one small step at your own pace.
 
 Every December, vision boards fill Pinterest and TikTok. Then January gets busy and the board turns into a lock screen. ISSUE11 calls its answer the new way of manifestation: picture the life you want, then give it a place in your actual week.
 
@@ -29,7 +29,7 @@ Before ISSUE11 was an app, it was a printed magazine Megan designed about the li
 
 **Private by design.** ISSUE11 has no accounts. Journal entries and photos stay on the phone. The Editor asks before it runs, sends requests to an AI provider only with consent and can be turned off anytime.
 
-"Long story short: it's like Pinterest meets a habit tracker, except your progress becomes a personalized magazine," said Megan Scott Manolova, founder of ISSUE11. "[QUOTE FROM MEGAN: one or two sentences in your own words on why you built it. Suggested source: your coffee-table magazine story.]"
+"Long story short: it's like Pinterest meets a habit tracker, except your progress becomes a personalized magazine," said Megan Scott Manolova, founder of ISSUE11. "We built ISSUE11 to give people a place to focus on the life they want, design it, and start creating their own reality. So much of what we do on our phones pulls us away from ourselves. We wanted to make something that brings us back."
 
 **Availability and pricing**
 ISSUE11 is available now on the App Store for iPhone: [APP STORE LINK].
@@ -43,7 +43,7 @@ ISSUE11 is an iPhone app that turns your vision board into a personal magazine, 
 
 **Media contact**
 Megan Scott Manolova · megan@issue11.app
-Press kit (icon, screenshots, founder photo): [PRESS KIT LINK]
+Press kit (icon, screenshots): https://issue11.app/press
 
 ###
 
@@ -63,7 +63,7 @@ Press kit (icon, screenshots, founder photo): [PRESS KIT LINK]
 Put these in one shared folder (Google Drive "anyone with the link can view") or a page at issue11.app/press. The link goes in the release and every pitch. No attachments in cold emails.
 1. **App icon**, 1024 × 1024 PNG, no rounded corners.
 2. **3 to 5 screenshots, real ones only**, taken on TestFlight: Home cover · Your Issue · Journal · My saves · one action. Before use: read every line for your name ("Good morning, Megan" must say the user's name or "you"). No October mockups.
-3. **Founder photo**, only if you want one public: one headshot 800 × 800 or bigger. Optional: a photo of your original coffee-table magazine (journalists love the real object).
+3. **No founder photo** (Megan, Dec 1: "No founder photo"). Optional: a photo of your original coffee-table magazine.
 4. **Fact sheet**, copy-paste from this release: name, launch date, price lines, iPhone only, website, contact.
 5. Optional: a 30 to 60 second screen recording of the magazine reveal.
 

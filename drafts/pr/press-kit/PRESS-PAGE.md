@@ -18,8 +18,11 @@ Its own short editorial press page, not landing sections. Brand only: Inter Tigh
 7. Media contact + footer
 PDF: `press-page.pdf` = US Letter, 3 pages, built from section screenshots (no section split across pages), page PNGs `previews/press-page-p1..p3.png`. The PDF leaves out the 4 screen downloads (they're on page 2 and on the web page).
 
+## Dec 1 update (Megan's answers)
+City = Los Angeles · quote = the founder quote from the live home page ("We built ISSUE11 to give people a place to focus on the life they want, design it, and start creating their own reality. So much of what we do on our phones pulls us away from ourselves. We wanted to make something that brings us back.") · app icon = Crystal portrait, marked "default app icon" in drafts/replit/2026-11-20-final-match-design.md (latest-dated source), cropped square to `assets/app-icon-1024.png` · no founder photo · press kit link = https://issue11.app/press. Same changes in press-release-launch.md, press-release-designed.html/.pdf and press-kit-sheet.html/.pdf (PDFs re-rendered and re-uploaded to the page's downloads).
+
 ## What's left for Megan
-- Fill the pink slots: [CITY], [QUOTE FROM MEGAN], [APP STORE LINK], [PRESS KIT LINK] (suggest: issue11.app/press), the 3 [CONFIRM]s (meditations audio, print checkout, ISSUE100 code), and app icon + founder photo for the kit (or cut them from the release line).
-- After the embargo lifts: swap the top line for FOR IMMEDIATE RELEASE and delete the pink "Note for Megan".
-- Decide indexing (page is noindex now), then merge the branch into main and publish. One word ("publish") is enough for OPS to do it.
-- The Home screen in the downloads is the v1 Home with the weekly Focus (no hero cover repeat).
+- Confirm the Crystal portrait is the icon in the real build (the same doc also lists a "B&W motion portrait (app icon)", likely an alternate).
+- Fill [APP STORE LINK] and the [CONFIRM]s (meditations audio, print checkout, ISSUE100 code).
+- After the embargo lifts: swap the embargo line for FOR IMMEDIATE RELEASE.
+- Decide indexing (page is noindex), then merge and publish ("publish").

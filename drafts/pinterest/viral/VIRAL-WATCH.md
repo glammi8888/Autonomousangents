@@ -6,6 +6,12 @@ carousels (Apify `apify~instagram-hashtag-scraper`, type Sidecar). The Pinterest
 flag and its like counts are mostly 0, so it isn't used for this. Raw data sits next to this file
 (`<date>-viral-carousels.json`). We copy **formats and hooks**, never someone's content, photos or wording.
 
+## 2026-12-01 · Megan's pick: "birthday magazine" template pin (app promo format)
+Megan: "This would be an excellent way to promote the app" (pinterest.com/pin/1140184830660199458, an Etsy-style printable "Vogue birthday magazine" listing).
+What it is: big serif "BIRTHDAY MAGAZINE" headline, one full cover (photo + cover lines + "21 birthday"), and 3 inside-page thumbnails beside it ("have you seen her?", "lila's bag", "who's that girl?").
+Why it works: it shows the finished product (a cover AND the inside pages), personal ("get to know first last name"), and an occasion people search (birthday, bestie gift).
+ISSUE11 version: "your 2027 magazine" headline + her real ISSUE11 cover + 3 real inside pages from the app (e.g. "my 2027 bag", "who's that girl", "this week i…"). Needs REAL app pages (rule: real magazines only, no mockups). Never copy their images or text.
+
 ## 2026-12-01 · 25 TikTok slideshows + 32 Instagram carousels (searches: winter arc plan, 2027 goals list, rich girl era tips, personal rebrand checklist · IG: #winterarc #2027goals #richgirlera #personalrebrand #glowupplan)
 
 **Top performers**

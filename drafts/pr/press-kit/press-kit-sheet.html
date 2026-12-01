@@ -4,28 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ISSUE11 Press Kit</title>
-<!-- DRAFT for Megan. One-page press kit / fact sheet. Every fact is copied from drafts/pr/press-release-launch.md (v2)
-     and CURRENT FACTS (Pricing A, Nov 27; public App Store launch Fri Dec 11, 2026). Yellow = Megan fills or confirms.
-     Look mirrors the live issue11.app landing (see press.css). Nothing published or sent. -->
+<!-- DRAFT v2 for Megan (Pinterest agent, Dec 1). Fact sheet = the v1 kit sheet text, word for word, laid out as a magazine "contents" page (01-11).
+     Triptych = 3 photos from the landing gallery "Pages from issues like yours". Phones = Megan's v1 screens. Nothing published or sent. -->
 <link rel="stylesheet" href="press.css">
 <style>
-  .k { position: absolute; left: 40px; top: 88px; }
-  h1 { position: absolute; left: 40px; width: 700px; top: 116px; font-size: 33px; line-height: 1.02; }
-  .facts { position: absolute; left: 40px; width: 438px; top: 252px; border-top: 1px solid var(--line); }
-  .facts .row { display: grid; grid-template-columns: 96px 1fr; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--line); }
-  .facts dt { font-size: 9px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; padding-top: 2px; }
-  .facts dd { font-size: 10.9px; line-height: 1.42; }
-  .panel { position: absolute; left: 502px; right: 40px; top: 252px; height: 472px; border-radius: 4px; background: linear-gradient(160deg, var(--blush) 0%, #FBE3EC 45%, var(--off) 100%); }
-  .ph-a { position: absolute; left: 520px; top: 276px; width: 124px; }
-  .ph-b { position: absolute; left: 638px; top: 362px; width: 124px; }
-  .black { position: absolute; left: 0; right: 0; bottom: 0; height: 270px; background: var(--ink); color: #fff; }
-  .black .biglogo { position: absolute; left: 40px; bottom: 58px; height: 122px; }
-  .black .line { position: absolute; left: 260px; right: 40px; top: 52px; font-size: 16px; line-height: 1.3; font-weight: 500; letter-spacing: -.02em; }
-  .black .line span { color: rgba(255,255,255,.65); }
-  .black .contact { position: absolute; left: 260px; right: 40px; top: 138px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
+  .k { position: absolute; left: 40px; top: 90px; }
+  h1 { position: absolute; left: 38px; width: 736px; top: 114px; font-size: 35px; line-height: .98; }
+  .tri { position: absolute; left: 40px; right: 40px; top: 238px; height: 130px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+  .tri div { border-radius: 4px; background-size: cover; background-position: center; }
+  .tri .a { background-image: url("assets/page-red-profiles.jpg"); }
+  .tri .b { background-image: url("assets/page-pink-hair.jpg"); }
+  .tri .c { background-image: url("assets/page-red-lips.jpg"); }
+  .facts { position: absolute; left: 40px; width: 466px; top: 394px; border-top: 1px solid var(--ink); }
+  .facts .row { display: grid; grid-template-columns: 24px 84px 1fr; gap: 10px; padding: 6.5px 0; border-bottom: 1px solid var(--line); }
+  .facts .n { font-size: 8.5px; font-weight: 600; letter-spacing: .08em; color: var(--pink); padding-top: 2.5px; }
+  .facts dt { font-size: 8.5px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; padding-top: 2.5px; }
+  .facts dd { font-size: 10.6px; line-height: 1.42; }
+  .panel { position: absolute; left: 530px; right: 40px; top: 394px; height: 432px; border-radius: 4px; background: linear-gradient(160deg, var(--blush) 0%, #FBE3EC 45%, var(--off) 100%); }
+  .ph-a { left: 546px; top: 420px; width: 114px; }
+  .ph-b { left: 652px; top: 508px; width: 114px; }
+  .black { position: absolute; left: 0; right: 0; bottom: 0; height: 190px; background: var(--ink); color: #fff; }
+  .black .biglogo { position: absolute; left: 40px; top: 30px; height: 108px; }
+  .black .line { position: absolute; left: 250px; right: 40px; top: 30px; font-size: 15.5px; line-height: 1.28; font-weight: 500; letter-spacing: -.025em; }
+  .black .line span { color: rgba(255,255,255,.6); }
+  .black .contact { position: absolute; left: 250px; right: 40px; top: 96px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
   .black .contact .kicker { color: #FAFAF6; margin-bottom: 6px; }
-  .black .contact p { font-size: 10.8px; color: rgba(255,255,255,.85); }
-  .foot { color: rgba(255,255,255,.6); }
+  .black .contact p { font-size: 10.6px; line-height: 1.45; color: rgba(255,255,255,.85); }
+  .black .foot { color: rgba(255,255,255,.55); bottom: 16px; }
 </style>
 </head>
 <body>
@@ -38,18 +43,20 @@
   <div class="k kicker">Press kit · Fact sheet</div>
   <h1>ISSUE11 is an iPhone app that turns your vision board into a personal magazine, with one small step at your own pace.</h1>
 
+  <div class="tri" aria-hidden="true"><div class="a"></div><div class="b"></div><div class="c"></div></div>
+
   <dl class="facts">
-    <div class="row"><dt>Launch</dt><dd><b>Friday, December 11, 2026.</b> Available on the App Store for iPhone.</dd></div>
-    <div class="row"><dt>Founder</dt><dd>Founded and designed by Megan Scott Manolova.</dd></div>
-    <div class="row"><dt>Yearly</dt><dd>$39.99 with a 1-week free trial. Founding members who subscribe before January 11, 2027 keep $39.99 a year. After that date, the yearly price for new members is $69.99.</dd></div>
-    <div class="row"><dt>Monthly</dt><dd>$9.99, no trial.</dd></div>
-    <div class="row"><dt>Launch offer</dt><dd>From December 11, the code ISSUE100 gives 3 months free to the first 100 people who redeem it. <mark class="ph">[CONFIRM: the code is created in App Store Connect and works.]</mark></dd></div>
-    <div class="row"><dt>Printed Issue</dt><dd>$29.99 on issue11.app, free standard shipping in the US. <mark class="ph">[CONFIRM: print checkout live on Dec 11.]</mark></dd></div>
-    <div class="row"><dt>Inside</dt><dd>My saves · Your Issue (a 40-page personal magazine) · One small action · Journal · Meditations <mark class="ph">[CONFIRM]</mark> · Print</dd></div>
-    <div class="row"><dt>Privacy</dt><dd>No accounts. Journal entries and photos stay on the phone. The Editor, ISSUE11's optional AI, asks before it runs and can be turned off anytime.</dd></div>
-    <div class="row"><dt>Website</dt><dd>https://issue11.app</dd></div>
-    <div class="row"><dt>App Store</dt><dd><mark class="ph">[APP STORE LINK]</mark></dd></div>
-    <div class="row"><dt>Press kit</dt><dd>Icon, screenshots, founder photo: <mark class="ph">[PRESS KIT LINK]</mark></dd></div>
+    <div class="row"><span class="n">01</span><dt>Launch</dt><dd><b>Friday, December 11, 2026.</b> Available on the App Store for iPhone.</dd></div>
+    <div class="row"><span class="n">02</span><dt>Founder</dt><dd>Founded and designed by Megan Scott Manolova.</dd></div>
+    <div class="row"><span class="n">03</span><dt>Yearly</dt><dd>$39.99 with a 1-week free trial. Founding members who subscribe before January 11, 2027 keep $39.99 a year. After that date, the yearly price for new members is $69.99.</dd></div>
+    <div class="row"><span class="n">04</span><dt>Monthly</dt><dd>$9.99, no trial.</dd></div>
+    <div class="row"><span class="n">05</span><dt>Launch offer</dt><dd>From December 11, the code ISSUE100 gives 3 months free to the first 100 people who redeem it. <mark class="ph">[CONFIRM: the code is created in App Store Connect and works.]</mark></dd></div>
+    <div class="row"><span class="n">06</span><dt>Printed Issue</dt><dd>$29.99 on issue11.app, free standard shipping in the US. <mark class="ph">[CONFIRM: print checkout live on Dec 11.]</mark></dd></div>
+    <div class="row"><span class="n">07</span><dt>Inside</dt><dd>My saves · Your Issue (a 40-page personal magazine) · One small action · Journal · Meditations <mark class="ph">[CONFIRM]</mark> · Print</dd></div>
+    <div class="row"><span class="n">08</span><dt>Privacy</dt><dd>No accounts. Journal entries and photos stay on the phone. The Editor, ISSUE11's optional AI, asks before it runs and can be turned off anytime.</dd></div>
+    <div class="row"><span class="n">09</span><dt>Website</dt><dd>https://issue11.app</dd></div>
+    <div class="row"><span class="n">10</span><dt>App Store</dt><dd><mark class="ph">[APP STORE LINK]</mark></dd></div>
+    <div class="row"><span class="n">11</span><dt>Press kit</dt><dd>Icon, screenshots: https://issue11.app/press</dd></div>
   </dl>
 
   <div class="panel"></div>

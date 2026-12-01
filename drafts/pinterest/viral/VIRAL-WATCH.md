@@ -6,6 +6,34 @@ carousels (Apify `apify~instagram-hashtag-scraper`, type Sidecar). The Pinterest
 flag and its like counts are mostly 0, so it isn't used for this. Raw data sits next to this file
 (`<date>-viral-carousels.json`). We copy **formats and hooks**, never someone's content, photos or wording.
 
+## 2026-12-01 · Megan's pick #4: "pov: the anniversary gift i made for my bf" (app promo format)
+Megan: "This too" (pin 967499932467286702). A real printed couple magazine ("AMOUR · the story of us · featuring [two names] · love edition") held on a bed, with a POV caption on top. Title stacks gift keywords: anniversary gift, presents for boyfriend, couples magazine template free printables.
+ISSUE11 version: "pov: the gift i made for my bf / bestie / myself" + a real printed ISSUE11 magazine in hand. Valentine's edition by early January. Keywords in keywords/CUSTOM-MAGAZINE-KEYWORDS.md.
+
+## 2026-12-01 · Megan's pick #3: open magazine spread on a table (app promo format)
+Megan: "This too" (her screenshot of a pin by chia18, 60 likes).
+What it is: a real printed personal magazine lying open on a wooden table. Left page: "WHO'S THAT GIRL?" in big serif + a short story written about her (her style, her laugh, why her friends love her) + a candid photo. Right page: "MEET THE BIRTHDAY GIRL", a goofy candid photo and her name as a handwritten signature. Related pin underneath: an open spread "GIRL, YOU GOT THIS".
+Why it works: it looks like a real magazine, but every word is about one girl. Funny candid photo + editorial type = personal and premium at once.
+ISSUE11 version: an open ISSUE11 spread, e.g. "who's that girl? (the 2027 edition)" written about who she's becoming + "meet the girl who did it" with her photo and signature. This is the app's whole promise in one image. Needs a REAL photo of a printed or on-screen ISSUE11 spread (no rendered mockups). Never copy their photos or text.
+
+## App promo pin series (from Megan's 3 picks, Dec 1)
+1. Cover + 3 inside pages (birthday magazine listing) → shows what you get.
+2. "How i made my own magazine" tutorial with a comment bubble → shows you can do it.
+3. Open spread on a table ("who's that girl?") → shows how it feels.
+All three need real ISSUE11 magazine photos from Megan. Destination: the free kit until launch, then the App Store (to confirm with Megan).
+
+## 2026-12-01 · Megan's pick #2: "Vogue magazine tutorial" pin (app promo format)
+Megan: "this too omg" (pinterest.com/pin/862650503655367107, a TikTok screenshot).
+What it is: a real printed personal magazine on a desk next to a laptop, a "reply to comment" bubble ("this idea is very nice, i want to do the same for my friend!! how you did pleassse?") and a big red label "magazine tutorial". Title: "how to make magazine, diy best friend gifts, cute birthday ideas".
+Why it works: real proof (a printed magazine in real life), social proof (someone asking how), and a how-to promise. Searches: make a magazine, custom magazine, diy best friend gift.
+ISSUE11 version: a photo of a REAL printed ISSUE11 magazine on a desk (Megan's print proof), a comment bubble in our own words, and "how i made my own magazine" → steps (make your cover, add your pages, print it) → ISSUE11. Never use Vogue or any real magazine brand; never copy their photo.
+
+## 2026-12-01 · Megan's pick: "birthday magazine" template pin (app promo format)
+Megan: "This would be an excellent way to promote the app" (pinterest.com/pin/1140184830660199458, an Etsy-style printable "Vogue birthday magazine" listing).
+What it is: big serif "BIRTHDAY MAGAZINE" headline, one full cover (photo + cover lines + "21 birthday"), and 3 inside-page thumbnails beside it ("have you seen her?", "lila's bag", "who's that girl?").
+Why it works: it shows the finished product (a cover AND the inside pages), personal ("get to know first last name"), and an occasion people search (birthday, bestie gift).
+ISSUE11 version: "your 2027 magazine" headline + her real ISSUE11 cover + 3 real inside pages from the app (e.g. "my 2027 bag", "who's that girl", "this week i…"). Needs REAL app pages (rule: real magazines only, no mockups). Never copy their images or text.
+
 ## 2026-12-01 · 25 TikTok slideshows + 32 Instagram carousels (searches: winter arc plan, 2027 goals list, rich girl era tips, personal rebrand checklist · IG: #winterarc #2027goals #richgirlera #personalrebrand #glowupplan)
 
 **Top performers**

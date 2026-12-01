@@ -27,9 +27,9 @@ Then pick one small action a day, week or month, at your own pace. There are no 
 ```
 ⚠️ Before pasting, check your description for: any audio / sessions / meditations mention (no audio at launch, Dec 1), "move" (→ "action"), sign-in or accounts (the app has none now), "one move a week" (→ your pace), the old $69.99 price, and Lucky Star (→ the Editor). Must end with the subscription terms + Terms of Use (Apple standard EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) + Privacy: https://issue11.app/privacy
 
-**Keywords** (100/100) ⭐ v15.1 (`maker` + `personal`, your Nov 21 question) plus `free` (your Nov 26 yes); final check at the Dec 1 recheck:
+**Keywords** (98/100) ✅ FINAL from the Dec 1 recheck (your rule: "As long as it is ASO friendly and will make us rank then yes if not no"). `free` is out (Apple 2.3.7 price-term risk), `personal` and `zine` are out (~0 searches), and `collage`, `digital`, `daily` are in. Why: drafts/aso/2026-12-01-dec1-recheck.md. Applyra check: valid, no warnings.
 ```
-magazine,moodboard,mood,scrapbook,prompts,journaling,dream,manifesting,zine,maker,personal,free
+magazine,moodboard,mood,scrapbook,prompts,journaling,dream,manifesting,maker,collage,daily,digital
 ```
 Fallback (v15, approved): `magazine,moodboard,mood,scrapbook,prompts,journaling,dream,manifesting,zine,scripting,daily`
 

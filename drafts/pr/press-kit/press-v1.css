@@ -1,0 +1,52 @@
+/* ISSUE11 press release + press kit · The Editor · Dec 1, 2026 (DRAFT)
+   Mirrors the LIVE issue11.app landing (screenshotted Dec 1 at 1440 + 390):
+   Inter Tight only · #F6F6F6 page / #0C0E0D ink / magenta #C2207E for dashes + ticks only ·
+   "— 01 / LABEL" kickers · tight 500 headlines (-0.045em) · grey body · hairline tick lists ·
+   black sections with polaroids · pale pink → off-white gradient panel · black buttons · wavy logo top-left in the nav, giant white logo in the black footer.
+   US Letter 8.5 x 11 in = 816 x 1056 px. */
+@font-face { font-family: "Inter Tight"; src: url("assets/InterTight.ttf") format("truetype"); font-weight: 100 900; font-style: normal; }
+@font-face { font-family: "Inter Tight"; src: url("assets/InterTightItalic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; }
+:root {
+  --bg: #F6F6F6; --ink: #0C0E0D; --grey: rgba(12,14,13,.62); --line: rgba(12,14,13,.14);
+  --pink: #C2207E; --blush: #F7C6D9; --off: #F6F6F4; --hl: #FFE45C;
+}
+@page { size: 8.5in 11in; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #d6d6d6; }
+body { font-family: "Inter Tight", sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 816px; height: 1056px; position: relative; overflow: hidden; background: var(--bg); margin: 0 auto; break-after: page; }
+.page:last-child { break-after: auto; }
+@media screen { .page { margin: 24px auto; box-shadow: 0 6px 30px rgba(0,0,0,.18); } }
+
+/* nav (landing header) */
+.nav { position: absolute; left: 40px; right: 40px; top: 22px; height: 40px; display: flex; align-items: center; justify-content: space-between; }
+.nav img { height: 34px; width: auto; display: block; }
+.nav .links { display: flex; gap: 18px; align-items: center; font-size: 10.5px; font-weight: 500; letter-spacing: -.01em; }
+.btn { display: inline-flex; align-items: center; gap: 7px; background: var(--ink); color: #fff; font-size: 10.5px; font-weight: 500; padding: 8px 12px; border-radius: 4px; letter-spacing: -.01em; }
+.btn .ar { width: 12px; height: 12px; border: 1.2px solid #fff; border-radius: 50%; display: inline-grid; place-items: center; font-size: 8px; line-height: 1; }
+
+/* kicker "— 01 / LABEL" */
+.kicker { display: flex; align-items: center; gap: 8px; font-size: 9.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.kicker::before { content: ""; width: 14px; height: 1.5px; background: var(--pink); flex: none; }
+.kicker.light { color: #FAFAF6; }
+
+h1, h2.big { font-weight: 500; letter-spacing: -.048em; line-height: .98; }
+p { font-size: 11.6px; line-height: 1.5; }
+.grey { color: var(--grey); }
+b, strong { font-weight: 600; }
+
+/* tick list (landing "You had plans. Good ones, too.") */
+.ticks { list-style: none; border-top: 1px solid var(--line); }
+.ticks li { position: relative; padding: 8px 0 8px 24px; border-bottom: 1px solid var(--line); font-size: 11.2px; line-height: 1.42; }
+.ticks li::before { content: ""; position: absolute; left: 4px; top: 11px; width: 7px; height: 4px; border-left: 1.4px solid var(--pink); border-bottom: 1.4px solid var(--pink); transform: rotate(-45deg); }
+
+/* placeholders Megan must fill */
+mark.ph { background: var(--hl); color: var(--ink); padding: 0 3px; border-radius: 2px; box-shadow: 0 0 0 1px #d9b800 inset; font-weight: 600; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+mark.note { background: var(--hl); color: var(--ink); padding: 1px 4px; font-weight: 500; }
+
+/* phone (landing: dark iPhone with a thin metal edge) */
+.phone { position: relative; background: #111; padding: 4px; border-radius: 26px; box-shadow: 0 0 0 1.5px #a9a9ab, 0 18px 34px rgba(12,14,13,.28), 0 3px 6px rgba(12,14,13,.2); }
+.phone img { display: block; width: 100%; height: auto; border-radius: 22px; }
+
+.photo { position: absolute; background-size: cover; background-position: center; border-radius: 4px; }
+.foot { position: absolute; left: 40px; right: 40px; bottom: 22px; display: flex; justify-content: space-between; font-size: 9px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--grey); }

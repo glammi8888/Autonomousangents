@@ -1,5 +1,5 @@
 # Add to the ONE Replit update (after Megan's onboarding designs) · Dec 1, 2026
-Status: DRAFT, waiting on Megan's yes. Do not send on its own (Megan: one consolidated update, logic first).
+Status: APPROVED by Megan Dec 1 ("1. Yes"). Goes into the ONE consolidated Replit update after her onboarding + paywall designs; never on its own.
 Why: App Store screenshots v4 (design/app-store/screenshots-v4/) scored 9/10; the last point needs the app to match them (Apple guideline 2.3.3).
 
 1. **Focus tab, Editor's 3 suggestions:** the first suggestions a new member sees must feel like a magazine, not a habit tracker. Replace "Go to the gym twice this week" and "Limit social media scrolling to 1 hour per day" in the starter suggestions with ideas like "Book yourself a facial." (keep), "Wear the red lipstick to dinner.", "Take yourself on a solo coffee date." Keep the "Write my own action" row.

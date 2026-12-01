@@ -88,6 +88,7 @@ Use the 4 ready emails in `drafts/press/listicle-pitches-vision-board-apps-2026-
 ---
 
 ## Target list (18 verified Dec 1, 2026)
+**Expanded to 100 (80 small + 20 big, with public contacts): `drafts/pr/2026-12-01-outlets-100.md`. Use that file first; this short list stays as the original best-fit set.**
 Verified = the URL came back in a web search or fetch today, and it shows the outlet covers this beat. Rows 17 and 18 come from the Nov 18 roundup file. Contact: find the writer on the page byline or the newsletter footer. No emails guessed.
 
 | # | Outlet | Type | Angle | Proof URL | Why them | Contact |

@@ -1,0 +1,8 @@
+# Add to the ONE Replit update (after Megan's onboarding designs) · Dec 1, 2026
+Status: DRAFT, waiting on Megan's yes. Do not send on its own (Megan: one consolidated update, logic first).
+Why: App Store screenshots v4 (design/app-store/screenshots-v4/) scored 9/10; the last point needs the app to match them (Apple guideline 2.3.3).
+
+1. **Focus tab, Editor's 3 suggestions:** the first suggestions a new member sees must feel like a magazine, not a habit tracker. Replace "Go to the gym twice this week" and "Limit social media scrolling to 1 hour per day" in the starter suggestions with ideas like "Book yourself a facial." (keep), "Wear the red lipstick to dinner.", "Take yourself on a solo coffee date." Keep the "Write my own action" row.
+2. **Print screen (Issue complete, "40 of 40"):** match design/app-store/screenshots-v4/screens/6-print-magazine.jpg: pale pink paper background, ink wavy ISSUE11 masthead, "ISSUE 01 · COMPLETE / YOUR PERSONAL MAGAZINE" row with a thin rule, the printed-magazine photo (design/app-store/screenshots-v4/assets/print-spread-megan.webp) as the hero, "40 of 40." + "Your issue is ready to print.", ink pill "Order my print · $29.99", grey line "Printed and shipped to you. Issue 02 starts after your order."
+
+After it lands: Megan takes 2 TestFlight screenshots (Focus, Print) → OPS drops them into screenshots-v4 and regenerates.

@@ -1,22 +1,24 @@
 # ISSUE11
 
-> ISSUE11 is a manifestation app for iPhone that turns your vision board into a personal magazine, with one small move a week.
+> ISSUE11 is a manifestation app for iPhone that turns your vision board into a personal magazine, with one small action at your own pace.
 
-ISSUE11 is for people who already collect inspiration (Pinterest saves, screenshots, cut-outs) and want to act on it. You bring your images or pick curated editorial ones, write a few honest lines, and an optional AI Editor lays them out as real magazine pages. Each week you choose one small, doable step toward what you want and add proof to your Issue when something shifts. When an Issue reaches 40 pages, you can order it printed.
+ISSUE11 is for people who already collect inspiration (Pinterest saves, screenshots, cut-outs) and want to act on it. You bring your images or pick curated editorial ones, write a few honest lines, and an optional AI Editor lays them out as real magazine pages. You choose one small action toward what you want, at your own pace (daily, every 3 days, weekly or monthly), and add proof to your Issue when something shifts. When an Issue reaches 40 pages, you can order it printed.
 
 ISSUE11 is process-focused: it doesn't promise outcomes. It's not a productivity, task or goal-tracking app.
 
 ## Key facts
 - Platform: iPhone (iOS). Not on Android.
 - Status: launches on the App Store on December 11, 2026. Joining the waitlist (guest list) is free.
-- Price: founding members pay $39.99 for the first year, then $69.99 a year, digital magazine included. A printed Issue is optional: $29.99 with free standard shipping in the US.
+- Price: Yearly with a 1-week free trial: founding members who subscribe before January 11, 2027 keep $39.99 a year; after that, the yearly price for new members is $69.99. Monthly: $9.99. Digital magazine included. A printed Issue is optional: $29.99 with free standard shipping in the US.
 - AI: optional. The Editor lays out pages and never rewrites the user's words. It can be switched off.
-- Features: vision board to magazine pages, journaling straight into the magazine, immersive audio and visual meditations that rehearse the steps, one small move a week, printed Issues.
+- Features: vision board to magazine pages, journaling straight into the magazine, one small action at your own pace, a choice of app icons, printed Issues (sold separately).
 - Founder: Megan Scott Manolova, Los Angeles, California.
 - Website: https://issue11.app
 
 ## Pages
 - [Home](https://issue11.app/): what ISSUE11 is, how it works, FAQ and waitlist
 - [Blog](https://issue11.app/blog): vision boards, manifestation journaling and process-focused manifestation
+- [Free kits](https://issue11.app/free-kits): free 2027 Personal Rebrand Kit, Vision Board Kit and journal prompts
+- [Support](https://issue11.app/support)
 - [Privacy](https://issue11.app/privacy)
 - [Terms](https://issue11.app/terms)

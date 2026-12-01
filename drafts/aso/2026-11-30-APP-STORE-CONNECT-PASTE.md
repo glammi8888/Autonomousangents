@@ -25,11 +25,11 @@ Make your own personal magazine from the life you want.
 Save images to your vision board, write a few lines in your journal, and they become your 40-page Issue, with you on the cover.
 Then pick one small action a day, week or month, at your own pace. There are no streaks to break.
 ```
-⚠️ Before pasting, check your description for: "move" (→ "action"), sign-in or accounts (the app has none now), "one move a week" (→ your pace), the old $69.99 price, and Lucky Star (→ the Editor). Must end with the subscription terms + Terms of Use (Apple standard EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) + Privacy: https://issue11.app/privacy
+⚠️ Before pasting, check your description for: any audio / sessions / meditations mention (no audio at launch, Dec 1), "move" (→ "action"), sign-in or accounts (the app has none now), "one move a week" (→ your pace), the old $69.99 price, and Lucky Star (→ the Editor). Must end with the subscription terms + Terms of Use (Apple standard EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) + Privacy: https://issue11.app/privacy
 
-**Keywords** (100/100) ⭐ v15.1 (`maker` + `personal`, your Nov 21 question) plus `free` (your Nov 26 yes); final check at the Dec 1 recheck:
+**Keywords** (98/100) ✅ FINAL from the Dec 1 recheck (your rule: "As long as it is ASO friendly and will make us rank then yes if not no"). `free` is out (Apple 2.3.7 price-term risk), `personal` and `zine` are out (~0 searches), and `collage`, `digital`, `daily` are in. Why: drafts/aso/2026-12-01-dec1-recheck.md. Applyra check: valid, no warnings.
 ```
-magazine,moodboard,mood,scrapbook,prompts,journaling,dream,manifesting,zine,maker,personal,free
+magazine,moodboard,mood,scrapbook,prompts,journaling,dream,manifesting,maker,collage,daily,digital
 ```
 Fallback (v15, approved): `magazine,moodboard,mood,scrapbook,prompts,journaling,dream,manifesting,zine,scripting,daily`
 
@@ -65,7 +65,7 @@ Subscriptions: on first open the app shows the subscription screen (Yearly with 
 
 The Editor (AI): tap the round 11 button. Before any AI use the app asks for consent and explains that the request goes to an AI provider. You can decline and the app uses fixed suggestions instead. AI can be turned off in You > The Editor & AI. Text with crisis words stops AI processing and shows the 988 Suicide & Crisis Lifeline.
 
-Content: journal questions, action ideas, audio sessions and images load read-only from our server and are cached for offline use.
+Content: journal questions, action ideas and images load read-only from our server and are cached for offline use.
 
 Printed magazines are sold on our website (physical goods), not in the app.
 

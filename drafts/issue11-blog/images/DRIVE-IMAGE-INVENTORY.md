@@ -44,3 +44,4 @@ All used as of Nov 19 except: thanksgiving turkey woman (saved for a Thanksgivin
 | 1BT_74dhL36fKWgv0vy_U9LXNe_Qgofw7 | Hands writing in journal, pink fur coat cc0406e9_2 | USED: Journal Prompts cover (Megan's pick, Nov 29) |
 | 15e14fmhNePNsdXwwXkMSdsjdPxRmmwGz | Open magazine, graduate spread 9b16049b_3 | USED: cover how-to-make-a-magazine-cover (Nov 29) |
 | 1dWAXjeChxyCLjhKbRSpzPStfoJKVHmmm | Pink-haired editorial portrait e3b764ce_0 | USED: Journal Prompts p8 "dear me," (Megan's pick, Nov 29) |
+| 1pr7kOiDw4SrICAv37oXH8mB9e-nI5bjv | Art magazine spread, '27th Birthday' 4831af6c_0 | USED Dec 1: cover birthday-magazine |

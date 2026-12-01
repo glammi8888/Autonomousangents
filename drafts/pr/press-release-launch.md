@@ -7,7 +7,6 @@ Sources: lessons.md (Dec 11 public launch, Pricing A Nov 27, founding date Jan 1
 ---
 
 **EMBARGOED UNTIL FRIDAY, DECEMBER 11, 2026, 9:00 AM ET**
-(After the embargo lifts, swap this line for: FOR IMMEDIATE RELEASE)
 
 # ISSUE11 launches on iPhone: the app that turns your vision board into a personal magazine
 
@@ -42,10 +41,10 @@ Ultimately, ISSUE11 wants more women to look back on their lives with pride in e
 "Long story short: it's like Pinterest meets a habit tracker, except your progress becomes a personalized magazine," said Megan Scott Manolova, founder of ISSUE11. "We built ISSUE11 to give people a place to focus on the life they want, design it, and start creating their own reality. So much of what we do on our phones pulls us away from ourselves. We wanted to make something that brings us back."
 
 **Availability and pricing**
-ISSUE11 is available now on the App Store for iPhone: [APP STORE LINK].
+ISSUE11 is available now on the App Store for iPhone. Search “ISSUE11” or download it from issue11.app.
 - Yearly: $39.99 with a 1-week free trial. Founding members who subscribe before January 11, 2027 keep $39.99 a year. After that date, the yearly price for new members is $69.99.
 - Monthly: $9.99, no trial.
-- Launch offer: from December 11, the code ISSUE100 gives 3 months free to the first 100 people who redeem it. [CONFIRM: the code is created in App Store Connect and works.]
+- Launch offer: from December 11, the code ISSUE100 gives 3 months free to the first 100 people who redeem it.
 - Printed Issue: $29.99 on issue11.app, free standard shipping in the US.
 
 **About ISSUE11**
@@ -87,7 +86,7 @@ Put these in one shared folder (Google Drive "anyone with the link can view") or
 
 ### Before it goes out
 - [ ] App approved and released (manual release, Thu Dec 10 recommended) and the App Store link works.
-- [ ] [CONFIRM] lines above resolved (ISSUE100). ✅ Print confirmed by Megan Dec 1. Meditations cut Dec 1: no audio at launch (Megan).
+- [ ] ISSUE100 created in App Store Connect on Dec 11 (steps in drafts/launch-prep/2026-11-26-launch-spike/CREATORS.md §6). Optional: swap in the direct App Store link once the Apple ID is known. ✅ Print confirmed by Megan Dec 1. Meditations cut Dec 1: no audio at launch (Megan).
 - [ ] Quote filled in your words, or the second sentence deleted.
 - [ ] Press kit link works in a private browser window.
 - [ ] Checked: no em dashes, no outcome promises, no numbers we don't have, no AI or tool names.

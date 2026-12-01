@@ -2,7 +2,7 @@
 💜 PR Lead for Megan. Skills: growth-apple (press-media), public-relations, copywriting, launch. Map: graphs/marketing.
 Megan approves every word and sends it herself. Nothing here has been sent, posted or submitted.
 Sources: lessons.md (Dec 11 public launch, Pricing A Nov 27, founding date Jan 11, ISSUE100, public name Megan Scott Manolova, "an AI provider" rule), design/POSITIONING.md, drafts/landing/COPY-DIRECTION-2026-11-20.md, drafts/aso/2026-11-30-APP-STORE-CONNECT-PASTE.md (what the build does), drafts/launch-prep/apple-featuring-nomination.md (approved founder lines).
-[BRACKETS] = Megan fills or confirms. Dec 1 update (Megan): city = Los Angeles, quote = the founder quote on the landing page, app icon = Crystal portrait (default icon), no founder photo, press kit = https://issue11.app/press. Everything else is ready to paste.
+[BRACKETS] = Megan fills or confirms. Dec 1 update (Megan): city = Los Angeles, quote = the founder quote on the landing page, app icon = Wordmark on black (Megan Dec 1, replaces the Crystal portrait; file design/app-icon/icon-wordmark-black-1024.png), no founder photo, press kit = https://issue11.app/press. Everything else is ready to paste.
 
 ---
 

@@ -388,3 +388,8 @@ Megan, Nov 30, word for word: "I think we should install all 3 skills and send t
 Both have an "ISSUE11 overrides" block. Scan log: .claude/vendor/INSTALLED-SKILLS.md (commit a594af3).
 **Add to the daily cycle, "Mobile Growth":** launch, activation, retention and subscriptions for the Dec 11 launch, using growth-apple + growth-marketer-bh plus onboarding, paywalls, churn-prevention, referrals, marketing-loops, launch, aso and ab-testing.
 - 2026-12-01 · Growth Lead: the new skills are in (installed + scanned by OPS: growth-apple, growth-marketer-bh; app-growth-playbook deleted upstream). Map: Growth Lead → growth-apple (analytics-interpretation, store-signals) + growth-marketer-bh · ASO Scout → growth-apple (store-growth-audit) · PR → growth-apple (press-media) · Reddit/community → growth-apple (community-building) · Media Buyer → growth-marketer-bh (CAC/LTV, experiments). A "Mobile Growth" line joins each daily stand-up from today.
+
+## From OPS, Dec 1, 2026 (press page)
+- Megan, Dec 1: "I like the wordmark on black background" → the app icon is the **Wordmark on black**, not the Crystal portrait. Use design/app-icon/icon-wordmark-black-1024.png on the press page and in the press kit.
+- Megan, Dec 1: **no audio at launch** ("remove audio sessions from our first launch" → "Do it"). Remove meditations/sessions/audio from the press page and press release. Print $29.99 is confirmed.
+- Then publish only after Megan says "publish".

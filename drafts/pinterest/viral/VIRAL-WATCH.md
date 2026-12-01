@@ -6,6 +6,10 @@ carousels (Apify `apify~instagram-hashtag-scraper`, type Sidecar). The Pinterest
 flag and its like counts are mostly 0, so it isn't used for this. Raw data sits next to this file
 (`<date>-viral-carousels.json`). We copy **formats and hooks**, never someone's content, photos or wording.
 
+## 2026-12-01 · Megan's pick #4: "pov: the anniversary gift i made for my bf" (app promo format)
+Megan: "This too" (pin 967499932467286702). A real printed couple magazine ("AMOUR · the story of us · featuring [two names] · love edition") held on a bed, with a POV caption on top. Title stacks gift keywords: anniversary gift, presents for boyfriend, couples magazine template free printables.
+ISSUE11 version: "pov: the gift i made for my bf / bestie / myself" + a real printed ISSUE11 magazine in hand. Valentine's edition by early January. Keywords in keywords/CUSTOM-MAGAZINE-KEYWORDS.md.
+
 ## 2026-12-01 · Megan's pick #3: open magazine spread on a table (app promo format)
 Megan: "This too" (her screenshot of a pin by chia18, 60 likes).
 What it is: a real printed personal magazine lying open on a wooden table. Left page: "WHO'S THAT GIRL?" in big serif + a short story written about her (her style, her laugh, why her friends love her) + a candid photo. Right page: "MEET THE BIRTHDAY GIRL", a goofy candid photo and her name as a handwritten signature. Related pin underneath: an open spread "GIRL, YOU GOT THIS".

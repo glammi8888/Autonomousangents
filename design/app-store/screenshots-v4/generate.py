@@ -51,7 +51,8 @@ SCREENS = [
     dict(n=5, label="05 / AUDIO", screen="1-home.jpg", bg="bg-clippings-wall.jpg", dark=False,
          bg_box=(0.0, 0.0, 1.0, 0.62),  # leaves out the red magazine headlines
          caption="Rehearse your next step."),
-    dict(n=6, label="06 / YOUR PRINT", screen="6-print-magazine.jpg", bg="bg-black-pink-glow.jpg", dark=True,
+    dict(n=6, label="06 / YOUR PRINT", screen="6-print-magazine.jpg", bg="bg-polaroids-covered.jpg", dark=True,
+         bg_box=(0.36, 0.0, 0.92, 0.62),  # polaroid wall; keeps edge faces out
          caption="40 pages. Print it. Hold it.",
          note="Make one for you, or as a gift.\n(Printed Issue sold separately)"),
 ]

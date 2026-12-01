@@ -60,7 +60,7 @@ PART 4 · BUILD HER ISSUE
 29 ~~Practice~~ REMOVED for launch (no audio in v1; Megan, Dec 1). Skip from 28 to 30.
 30 **First action + YOUR PACE:** "ONE SMALL ACTION THIS WEEK?" / "Something small the future you would do." 3 suggestions + Write my own → "This becomes your first action." Then "YOUR PACE" · Daily · Every 3 days · Weekly (preselected) · Monthly
 31 **Day 1:** big "1", a row of days with today ticked: "YOUR ISSUE STARTS TODAY."
-32 **Your icon:** "PICK YOUR ICON." (app icon picker)
+32 **Your icon:** "PICK YOUR ICON." (app icon picker, same 16 icons as her 07 · App icon screen; Wordmark on black preselected as the default)
 33 **Reminders:** live preview of her reminder ("Your Issue: the woman who shares her work"), timed to her pace, from/to hours → ALLOW → iOS prompt
 34 **MEET THE EDITOR** + AI consent: the one place we say "AI", plainly; Allow / Not now
 35 **Bridge (her words back):** "YOU SAID YOU START STRONG, THEN STOP." / "This time you'll have one small action at your pace and proof that you're changing." → START MY ISSUE (line changes with the pain card she picked)

@@ -18,7 +18,7 @@ Best for: lifestyle and women's culture writers, founder newsletters, the NY Pos
 >
 > I read "[their headline]" and thought of you.
 >
-> Before ISSUE11 was an app, it was a printed magazine I designed about the life I wanted and kept on my coffee table. Now any woman can make hers: her Pinterest saves and her own words become a 40-page personal magazine, and each week she picks one small action toward what she wants. No streaks.
+> Before ISSUE11 was an app, it was a printed magazine I designed about the life I wanted and kept on my coffee table. Now any woman can make hers: her Pinterest saves and her own words become a 40-page personal magazine, and she picks one small action toward what she wants, at her own pace. No streaks.
 >
 > ISSUE11 launches on the App Store on Friday, December 11. It's under embargo until 9am ET that day. I can share the press kit now and access once Apple approves it.
 >
@@ -40,7 +40,7 @@ Best for: youth culture and internet trend newsletters, Gen Z and college women'
 >
 > Every December, vision boards take over Pinterest and TikTok. Then January gets busy and the board becomes a lock screen.
 >
-> ISSUE11 is an iPhone app built for that gap. Long story short: it's like Pinterest meets a habit tracker, except your progress becomes a personalized magazine. You bring your saves and a few honest lines, and you pick one small action a week. Skip a week and nothing breaks.
+> ISSUE11 is an iPhone app built for that gap. Long story short: it's like Pinterest meets a habit tracker, except your progress becomes a personalized magazine. You bring your saves and a few honest lines, and you pick one small action at your own pace. Skip one and nothing breaks.
 >
 > It launches December 11 on the App Store, embargoed until 9am ET. Happy to share the press kit or talk vision board culture from the founder's side.
 >
@@ -58,9 +58,9 @@ Best for: wellness editors, manifestation podcasts, app and tech newsletters.
 >
 > I liked your take in "[their headline]", especially [one specific point].
 >
-> ISSUE11 is built on a simple idea. Imagine the outcome, sure. Then imagine the person you'd need to become and what she'd do this week. No promise that the universe handles the rest.
+> ISSUE11 is built on a simple idea. Picture the life you want, sure. Then take one small action toward it. No promise that the universe handles the rest.
 >
-> It's an iPhone app that turns your vision board and journal lines into a 40-page personal magazine, with one small action a week at your own pace. No streaks, no guilt.
+> It's an iPhone app that turns your vision board and journal lines into a 40-page personal magazine, with one small action at your own pace. No streaks, no guilt.
 >
 > It launches December 11 on the App Store, embargoed until 9am ET. Can I send the press kit, or set up a short interview?
 >
@@ -78,7 +78,7 @@ Best for: wellness editors, manifestation podcasts, app and tech newsletters.
 ### Launch day, Fri Dec 11 (only to people pitched Dec 3 to 7 who didn't reply; send after 9am ET)
 **Subject:** ISSUE11 is live on the App Store today
 
-> Hi [first name], quick note: ISSUE11 is live now: [APP STORE LINK]. The embargo has lifted and the press kit is here: [PRESS KIT LINK]. From today, the code ISSUE100 gives 3 months free to the first 100 people in the US and Canada who redeem it. Happy to answer anything for a story this week or in January.
+> Hi [first name], quick note: ISSUE11 is live now: search “ISSUE11” on the App Store or go to issue11.app. The embargo has lifted and the press kit is here: https://issue11.app/press. From today, the code ISSUE100 gives 3 months free to the first 100 people in the US and Canada who redeem it. Happy to answer anything for a story this week or in January.
 >
 > Megan
 

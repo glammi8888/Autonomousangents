@@ -46,5 +46,6 @@ All used as of Nov 19 except: thanksgiving turkey woman (saved for a Thanksgivin
 | 1dWAXjeChxyCLjhKbRSpzPStfoJKVHmmm | Pink-haired editorial portrait e3b764ce_0 | USED: Journal Prompts p8 "dear me," (Megan's pick, Nov 29) |
 | 1pr7kOiDw4SrICAv37oXH8mB9e-nI5bjv | Art magazine spread, '27th Birthday' 4831af6c_0 | USED Dec 1: cover birthday-magazine |
 | 1KK-_3z8x81kkGjz6YtDqzE5KDZFepdRD | Art magazine spread, red/yellow 692e388c_0 | USED Dec 1: cover pinterest-mood-board |
+| 1srvkPwg1lh-Vxw40F4WWLTwZoV1638rl | glammi_new_way_of_manifestation_woman (gold flecks, eyes closed, water ripple) | USED Dec 2: cover manifestation-methods |
 | 1v6Z6rqVp7OnDsxJY0TpSbOBVOPd02vcJ | Art magazine spread, yellow/silver faces 7bad6742_0 | unused (right face cut by page edge, not for covers) |
 | 17OJc_RNKDd6_VlghiNDEUFHF7KQUvILq | Magazine layout, hands over face 3 | unused (left face cut, square) |

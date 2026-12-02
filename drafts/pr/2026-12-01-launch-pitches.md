@@ -78,7 +78,7 @@ Best for: wellness editors, manifestation podcasts, app and tech newsletters.
 ### Launch day, Fri Dec 11 (only to people pitched Dec 3 to 7 who didn't reply; send after 9am ET)
 **Subject:** ISSUE11 is live on the App Store today
 
-> Hi [first name], quick note: ISSUE11 is live now: [APP STORE LINK]. The embargo has lifted and the press kit is here: [PRESS KIT LINK]. From today, the code ISSUE100 gives 3 months free to the first 100 people in the US who redeem it. Happy to answer anything for a story this week or in January.
+> Hi [first name], quick note: ISSUE11 is live now: [APP STORE LINK]. The embargo has lifted and the press kit is here: [PRESS KIT LINK]. From today, the code ISSUE100 gives 3 months free to the first 100 people in the US and Canada who redeem it. Happy to answer anything for a story this week or in January.
 >
 > Megan
 

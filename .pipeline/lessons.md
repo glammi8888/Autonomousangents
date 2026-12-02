@@ -921,3 +921,5 @@ Format: `- YYYY-MM-DD · <agent> · <what> · why · cost`
 - 2026-12-01 DECISION (Megan, word for word: "Ok magazine print is confirmed"): printed Issue $29.99 with free US standard shipping is live for Dec 11. Removed the print [CONFIRM] from the press release, fact sheet and press page draft. Never re-ask.
 
 - 2026-12-02 · OPS (press page live, Megan: "let's add it to the press section of the website") · LESSON: on Framer button link controls, pass the plain https://framerusercontent.com/... URL, never tree.assetReference(): the asset reference published as a dead "data:framer/asset-reference" href. Caught only by checking live hrefs after publishing, so always check download links on the live page.
+
+- 2026-12-02 DECISION (Megan): ISSUE100 offer = US + Canada, new subscribers, free 3 months, no stacking with the trial, auto-renews. No redemption cap on the code; Megan, word for word: "if it goes above it's fine". Press copy stays "first 100 people in the US and Canada". Don't add a count check or deactivate it at 100 without her asking.

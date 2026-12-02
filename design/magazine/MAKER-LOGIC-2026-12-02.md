@@ -53,7 +53,7 @@ Most of this runs on the phone with no AI, so it's fast, free and private. AI on
 2. Use your Dec 2 spreads + the inspo boards as the first 12 layouts? (recommended yes)
 3. OK with "AI fills, never designs" + art direction choices as how we get "beautiful and unique"? (recommended yes: it's what keeps every page on brand)
 
-## 8. Page ideas from her journal (Megan, Dec 2, word for word: "I want to add content ideas too somwhere, or generate content ideas based off the content that is already written in the journal" + "and i want AI to do that")
+## 8. ✅ APPROVED Dec 2 ("ok sounds good") · Page ideas from her journal (Megan, Dec 2, word for word: "I want to add content ideas too somwhere, or generate content ideas based off the content that is already written in the journal" + "and i want AI to do that")
 LOGIC DRAFT. AI writes the ideas (behind the existing AI consent; AI off = no ideas, nothing breaks).
 - **What she sees:** "Page ideas from the Editor": 3 cards. Each card = a page idea taken from what she already wrote, with the words it comes from. Examples: "You've written about Paris 3 times: make a Paris opener with your saves" · "Your line 'I'm not waiting anymore' could be this issue's pull quote" · "You wrote about your new routine last week: show it as a before/after page".
 - **Where:** (1) Issue tab, under "New page" · (2) in Journal, under an entry: "Make this a page" · (3) tapping the 11 when the issue is short of pages.

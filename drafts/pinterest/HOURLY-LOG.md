@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-02 00:2x UTC · Viral watch: custom/bestie magazine niche is huge (5.7M views + 225k saves on one birthday-magazine template video; several Canva template sellers at millions of views). Backs Megan's keyword call and the free magazine template idea. ~$0.35 Apify ($11.4 → ~11.8 of $19). KN01–06 still wait for her go.
 - 2026-12-01 20:2x UTC · HOLD: same as 16:2x (KN01–06 wait for Megan's go; app pins wait on real magazine photos).
 - 2026-12-01 16:2x UTC · HOLD: 6 kit pins (KN01–06) already wait for Megan's go; not adding more until she reviews them. Magazine app pins wait on real ISSUE11 magazine photos.
 - 2026-12-01 12:2x UTC · Job 2 (kit pins): KN04 self discovery prompts → /journal-prompts, KN05 2027 goals that aren't "lose weight" → /rebrand-kit, KN06 Project: Vision Board Night → /vision-board-kit. Notes format, QA passed. Waiting for Megan's go.

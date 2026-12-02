@@ -3,7 +3,9 @@
 Megan, Dec 1: "we have a PR agent already let's work with it to write the Press pitches for launch, and a press release as well."
 Release: `drafts/pr/press-release-launch.md`. Roundup emails: `drafts/press/listicle-pitches-vision-board-apps-2026-11-18.md`.
 
-**Rules for every send:** Megan sends from megan@issue11.app, one person at a time, first name + one real line about their actual piece. No attachments (link the press kit). No invented contacts: find the writer on the site or in their newsletter footer. "Re:" only with their real headline. One follow-up max, then stop. Never offer payment or a review swap.
+**Rules for every send (checked against press guides, Dec 2):** subject says "embargoed to Dec 11" (Dec 3–7 sends) · no open/click tracking · link the press page, never attach · ONE follow-up only, 1–2 days later, with something new (e.g. "it's live today").
+
+**Original rules:** Megan sends from megan@issue11.app, one person at a time, first name + one real line about their actual piece. No attachments (link the press kit). No invented contacts: find the writer on the site or in their newsletter footer. "Re:" only with their real headline. One follow-up max, then stop. Never offer payment or a review swap.
 
 ---
 
@@ -12,7 +14,7 @@ Release: `drafts/pr/press-release-launch.md`. Roundup emails: `drafts/press/list
 ### Angle A · Founder story ("the magazine on her coffee table")
 Best for: lifestyle and women's culture writers, founder newsletters, the NY Post shopping desk.
 
-**Subject:** She made a magazine about the life she wanted. Now it's an app.
+**Subject:** She made a magazine about the life she wanted. Now it's an app. (embargoed to Dec 11)
 
 > Hi [first name],
 >
@@ -32,7 +34,7 @@ Best for: lifestyle and women's culture writers, founder newsletters, the NY Pos
 ### Angle B · Gen Z vision board culture ("what happens in February")
 Best for: youth culture and internet trend newsletters, Gen Z and college women's sites.
 
-**Subject:** Vision boards are a December ritual. What happens in February?
+**Subject:** Vision boards are a December ritual. What happens in February? (embargoed to Dec 11)
 
 > Hi [first name],
 >
@@ -52,7 +54,7 @@ Best for: youth culture and internet trend newsletters, Gen Z and college women'
 ### Angle C · "The new way of manifestation" (the counter-trend)
 Best for: wellness editors, manifestation podcasts, app and tech newsletters.
 
-**Subject:** The new way of manifestation: picture it, then do one small thing
+**Subject:** The new way of manifestation: picture it, then do one small thing (embargoed to Dec 11)
 
 > Hi [first name],
 >

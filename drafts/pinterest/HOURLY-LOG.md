@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-02 08:2x UTC · HOLD: same as 04:2x (KN01–06 wait for Megan's go; magazine pins wait on real photos).
 - 2026-12-02 04:2x UTC · HOLD: viral watch done today; KN01–06 wait for Megan's go; magazine pins wait on real ISSUE11 magazine photos.
 - 2026-12-02 00:2x UTC · Viral watch: custom/bestie magazine niche is huge (5.7M views + 225k saves on one birthday-magazine template video; several Canva template sellers at millions of views). Backs Megan's keyword call and the free magazine template idea. ~$0.35 Apify ($11.4 → ~11.8 of $19). KN01–06 still wait for her go.
 - 2026-12-01 20:2x UTC · HOLD: same as 16:2x (KN01–06 wait for Megan's go; app pins wait on real magazine photos).

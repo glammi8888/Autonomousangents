@@ -5,7 +5,7 @@ Built Dec 1, 2026 for Megan ("yes do the /press page"). Home page untouched: the
 - Framer branch: `press-page-draft` (id rzxy4c4ta). Open in Framer: https://framer.com/projects/ISSUE11--37tiwNB9SSyPzkNCFNlD-4qX6B?branch=rzxy4c4ta&node=zWDwboKxI
 - Preview (branch only, set to noindex): https://flowing-melon-563707--press-page-draft-rzxy4c4ta.framer.app/press
 - issue11.app/press stays 404 until Megan merges and publishes.
-- Exports: `press-page.pdf` (Letter, 3 pages) · `previews/press-page-1440.png` · `previews/press-page-390.png`
+- Exports: `press-page.pdf` (Letter, 5 pages, re-shot from the live page Dec 2) · `previews/press-page-1440.png` · `previews/press-page-390.png`
 
 ## What's on the page (v3, Dec 1: Megan "Just keep it on brand don't replicate the landing page")
 Its own short editorial press page, not landing sections. Brand only: Inter Tight presets, off-white / pale pink / black, logo header + black footer, Megan's pink torn-paper photo, v1 screens.

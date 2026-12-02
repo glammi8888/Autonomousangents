@@ -46,7 +46,9 @@ Most of this runs on the phone with no AI, so it's fast, free and private. AI on
 - **v1.1 (January):** more layouts, AI picking among the shortlist, stickers/patterns, "Remake my whole issue".
 - Time: adds about 5–8 hours (your grading ~1–2 h, the rest agents + Replit). Submit by Sun Dec 6 at the latest still makes Dec 11.
 
-## 7. Questions for Megan (max 3)
+## 7. Answers (Megan, Dec 2): 1 = yes, in the launch build · 2 = she has more layout options, send all, pick 12 · 3 = explained, pending
+
+## Original questions
 1. Put the new magazine maker in the launch build (recommended, it's the main feature) or keep it for v1.1?
 2. Use your Dec 2 spreads + the inspo boards as the first 12 layouts? (recommended yes)
 3. OK with "AI fills, never designs" + art direction choices as how we get "beautiful and unique"? (recommended yes: it's what keeps every page on brand)

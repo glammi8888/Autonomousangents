@@ -44,7 +44,7 @@ Ultimately, ISSUE11 wants more women to look back on their lives with pride in e
 ISSUE11 is available now on the App Store for iPhone. Search “ISSUE11” or download it from issue11.app.
 - Yearly: $39.99 with a 1-week free trial. Founding members who subscribe before January 11, 2027 keep $39.99 a year. After that date, the yearly price for new members is $69.99.
 - Monthly: $9.99, no trial.
-- Launch offer: from December 11, the code ISSUE100 gives 3 months free to the first 100 people who redeem it.
+- Launch offer: from December 11, the code ISSUE100 gives 3 months free to the first 100 people in the US who redeem it.
 - Printed Issue: $29.99 on issue11.app, free standard shipping in the US.
 
 **About ISSUE11**

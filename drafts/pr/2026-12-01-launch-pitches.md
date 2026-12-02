@@ -1,5 +1,6 @@
 # ISSUE11 launch pitches · DRAFTS (Dec 1, 2026)
 💜 PR Lead for Megan. Skills: growth-apple (press-media), public-relations, copywriting, launch. Map: graphs/marketing.
+Before writing or sending: read drafts/pr/PITCHING-PLAYBOOK.md (trained Dec 2).
 Megan, Dec 1: "we have a PR agent already let's work with it to write the Press pitches for launch, and a press release as well."
 Release: `drafts/pr/press-release-launch.md`. Roundup emails: `drafts/press/listicle-pitches-vision-board-apps-2026-11-18.md`.
 

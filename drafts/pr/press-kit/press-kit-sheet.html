@@ -5,16 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ISSUE11 Press Kit</title>
 <!-- DRAFT v2 for Megan (Pinterest agent, Dec 1). Fact sheet = the v1 kit sheet text, word for word, laid out as a magazine "contents" page (01-11).
-     Triptych = 3 open-magazine spreads Megan sent Dec 2 (graduation, pink editorial, birthday). Phones = Megan's v1 screens. Nothing published or sent. -->
+     Top row = 4 open-magazine spreads Megan sent Dec 2 (graduation, colour portraits, red lips, birthday). Phones = Megan's v1 screens. Nothing published or sent. -->
 <link rel="stylesheet" href="press.css">
 <style>
   .k { position: absolute; left: 40px; top: 90px; }
   h1 { position: absolute; left: 38px; width: 736px; top: 114px; font-size: 35px; line-height: .98; }
-  .tri { position: absolute; left: 40px; right: 40px; top: 238px; height: 130px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+  .tri { position: absolute; left: 40px; right: 40px; top: 238px; height: 130px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
   .tri div { border-radius: 4px; background-size: cover; background-position: center; }
   .tri .a { background-image: url("assets/spread-graduation.jpg"); }
-  .tri .b { background-image: url("assets/spread-pink.jpg"); }
-  .tri .c { background-image: url("assets/spread-birthday.jpg"); }
+  .tri .b { background-image: url("assets/spread-colour.jpg"); }
+  .tri .c { background-image: url("assets/spread-red-lips.jpg"); }
+  .tri .d { background-image: url("assets/spread-birthday.jpg"); }
   .facts { position: absolute; left: 40px; width: 466px; top: 394px; border-top: 1px solid var(--ink); }
   .facts .row { display: grid; grid-template-columns: 24px 84px 1fr; gap: 10px; padding: 6.5px 0; border-bottom: 1px solid var(--line); }
   .facts .n { font-size: 8.5px; font-weight: 600; letter-spacing: .08em; color: var(--pink); padding-top: 2.5px; }
@@ -43,7 +44,7 @@
   <div class="k kicker">Press kit · Fact sheet</div>
   <h1>ISSUE11 is an iPhone app that turns your vision board into a personal magazine, with one small step at your own pace.</h1>
 
-  <div class="tri" aria-hidden="true"><div class="a"></div><div class="b"></div><div class="c"></div></div>
+  <div class="tri" aria-hidden="true"><div class="a"></div><div class="b"></div><div class="c"></div><div class="d"></div></div>
 
   <dl class="facts">
     <div class="row"><span class="n">01</span><dt>Launch</dt><dd><b>Friday, December 11, 2026.</b> Available on the App Store for iPhone.</dd></div>

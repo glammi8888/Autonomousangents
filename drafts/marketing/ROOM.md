@@ -89,6 +89,15 @@ Hand-off by files, not by calling each other: new article URLs come from the AEO
 - 🖋 **The Editor (not run this round):** Wallpaper pack v1 done. Vision Board Kit + Journal Prompts wait on your layout pick.
 
 ## 5c. Cycle stand-up (latest first)
+**Cycle 36 · Dec 2, 22:25 UTC (daily)**
+- 🩵 Product (feeds the press text): Megan confirmed **print ordering** works and that the **magazine maker (gift Issues: For me / For someone + occasion) is in the launch build** ("1. yes"). So the press "News" paragraph on birthdays, graduations and gifts is accurate. Covers: users choose or upload a photo.
+- 💜 PR: pitches updated (own pace, not weekly; no "become" line; real links). Still open for the press page: the ISSUE100 confirm, the App Store link at launch, the inbox connection for the 7 email pitches, and "publish". Embargoed wave 1 is due Dec 3–7.
+- 🔎 SEO/AEO: 2/day holding (list-of-affirmations, magazine-layout-ideas live; manifestation-methods drafted). Winter-arc workout row skipped: no fitting cover photo (Megan asked for photos).
+- 📌 Pinterest: ⚠️ **5 "hold" runs today**: all its pins are waiting for Megan's go, so each run only logs. That's wasted usage.
+- 🚀 Mobile Growth: 9 days. Launch-week assets are all drafted; the gating items are Megan's: press go, Search Ads yes, Reddit yes, the ISSUE100 code.
+- 💡 Idea (usage): pause the Pinterest agent's 4-hourly runs until Megan approves the waiting pins (KN01–06, PP/PN lists), then resume. Saves ~6 runs/day. Megan must: say "pause" (or approve the pins).
+- 0 subagents.
+
 **Cycle 35 · Dec 1, 22:25 UTC (daily)**
 - 💜 PR: launch press release (Megan's own "The News" text) + 3 pitch angles + **100 verified outlets** (80 small / 20 big; 27 high-likelihood; only 7 publish an email, the rest use forms) in drafts/pr/. **/press page** built on Framer branch `press-page-draft` (on brand, short, not published), PDF in drafts/pr/press-kit/press-page.pdf. Outreach decisions logged (from megan@issue11.app, approve once, ~15–20/day, embargo Dec 11 9am ET). Waiting: inbox connection, print/ISSUE100/gift confirms, "publish".
 - 📌 Pinterest: kit pins KN01–KN06 (notes format) for the two new kits; **66 scheduled favourites re-pointed from blog posts to the free kits** (so pins now lead to a sign-up). The Dec 23–24 brand-logo pins are OK'd by Megan. Holding otherwise.

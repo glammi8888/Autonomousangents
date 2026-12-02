@@ -1,0 +1,1136 @@
+{
+ "nodes": [
+  {
+   "id": "design_product_architecture_product_architecture",
+   "label": "ISSUE11 Product Architecture (locked Oct 3, 2026)",
+   "file_type": "document",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L1",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_product_architecture_your_world",
+   "label": "Your World (in-app: My saves)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L28",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Renamed My saves in app by Megan Oct 16"
+  },
+  {
+   "id": "design_product_architecture_audio",
+   "label": "Audio",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L30",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Removed from v1 launch (Megan Dec 1); returns v1.1"
+  },
+  {
+   "id": "design_product_architecture_scribe",
+   "label": "Scribe (Journal tab)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L32",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_product_architecture_publish",
+   "label": "Publish (Issue tab)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L34",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "AI turns World + Scribe content into personal magazine; user modifies by prompting"
+  },
+  {
+   "id": "design_product_architecture_lucky_star",
+   "label": "Lucky Star / the Editor (AI layer)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L36",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Not a fifth section; AI layered across app; renamed the Editor Oct 21; back in V1 per Oct 3 later decision"
+  },
+  {
+   "id": "design_product_architecture_eleven_sticker",
+   "label": "11 sticker (access to the Editor)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L42",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_product_architecture_desire_imagine_embody_become",
+   "label": "DESIRE → IMAGINE → EMBODY → BECOME",
+   "file_type": "rationale",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L57",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Behavioral-change philosophy underneath, never navigation"
+  },
+  {
+   "id": "design_product_architecture_proof",
+   "label": "Proof (Add Proof)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L142",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_product_architecture_next_move",
+   "label": "Next Move (one per week)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L125",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Lightweight; not a task manager; replaces cancelled actions/to-do area"
+  },
+  {
+   "id": "design_product_architecture_behavioral_loop",
+   "label": "The behavioral loop",
+   "file_type": "rationale",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L152",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_product_architecture_magazine_as_hero",
+   "label": "Keep the magazine as the hero; AI invisible until useful",
+   "file_type": "rationale",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L18",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_product_architecture_not_productivity_app",
+   "label": "Not a productivity/task/goal/chatbot app",
+   "file_type": "rationale",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L53",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_product_architecture_assist_mode",
+   "label": "ASSIST mode (inside a feature)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L212",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Context determines what the Editor can do; no generic menu"
+  },
+  {
+   "id": "design_product_architecture_guide_mode",
+   "label": "GUIDE mode (on Home)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L223",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Assesses user stage and routes to one next thing"
+  },
+  {
+   "id": "design_product_architecture_chat_vs_audio",
+   "label": "Chat is the interface; Audio is a prescribable tool",
+   "file_type": "rationale",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L243",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_product_architecture_your_world_images",
+   "label": "Your World images: presets + own images (Oct 9)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L261",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "AI generation later as premium; photo storage is user data needing approval; copyright risk on publish"
+  },
+  {
+   "id": "design_product_architecture_app_navigation",
+   "label": "App navigation: Home · Explore · Issue · Journal · You",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L269",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Keeps Replit split for clarity"
+  },
+  {
+   "id": "design_product_architecture_v1_launch_without_audio",
+   "label": "v1 launches without Audio (Dec 1)",
+   "file_type": "rationale",
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L3",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_maker_logic_2026_12_02_magazine_maker_logic",
+   "label": "Magazine maker logic draft (Dec 2, 2026)",
+   "file_type": "document",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L1",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Logic only per CLAUDE.md rule 12; awaiting Megan's OK before layouts and ONE Replit update"
+  },
+  {
+   "id": "design_magazine_maker_logic_2026_12_02_ai_fills_never_designs",
+   "label": "AI fills, it never designs",
+   "file_type": "rationale",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L4",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Keeps every page on brand; uniqueness comes from choices within approved layouts"
+  },
+  {
+   "id": "design_magazine_maker_logic_2026_12_02_approved_layouts",
+   "label": "12 approved layouts",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L14",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_maker_logic_2026_12_02_art_direction_choices",
+   "label": "Art direction choices (photo, mirror, colour, type, extras)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L10",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_maker_logic_2026_12_02_page_flow",
+   "label": "Add to my issue → Editor lays out page flow",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L22",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_maker_logic_2026_12_02_try_another_layout",
+   "label": "Try another layout",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L25",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_maker_logic_2026_12_02_spreads",
+   "label": "Spreads (every 2 pages)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L26",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_maker_logic_2026_12_02_cover",
+   "label": "Cover that updates as issue grows",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L27",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_maker_logic_2026_12_02_full_issue_40_pages",
+   "label": "Full issue at 40 pages (PDF + print)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L28",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_maker_logic_2026_12_02_editor_decision_pipeline",
+   "label": "How the Editor decides (6-step on-device pipeline)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L30",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Mostly on-phone, no AI: fast, free, private; AI only writes or picks"
+  },
+  {
+   "id": "design_magazine_maker_logic_2026_12_02_issue_rhythm_rules",
+   "label": "Issue rhythm rules",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L33",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_maker_logic_2026_12_02_face_detection",
+   "label": "On-device face detection (never text/crop over face)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L31",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_maker_logic_2026_12_02_pre_show_checks",
+   "label": "Checks before showing a page",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L36",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_maker_logic_2026_12_02_editor_training",
+   "label": "Training the Editor (spreads + graded sample issues)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L39",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_maker_logic_2026_12_02_launch_vs_later",
+   "label": "Launch vs v1.1 scope (OPS recommendation)",
+   "file_type": "rationale",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L44",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_maker_logic_2026_12_02_megan_questions",
+   "label": "Questions for Megan (3)",
+   "file_type": "document",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L49",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_ai_spec",
+   "label": "design/magazine-ai-spec.md",
+   "file_type": "document",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L4",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_template_logic",
+   "label": "design/magazine/TEMPLATE-LOGIC.md",
+   "file_type": "document",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L4",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_editor_training_kit",
+   "label": "design/magazine/EDITOR-TRAINING-KIT.md",
+   "file_type": "document",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L4",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_mise_en_page",
+   "label": "design/magazine/MISE-EN-PAGE.md",
+   "file_type": "document",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L4",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_v1_logic_spec",
+   "label": "design/V1-LOGIC-SPEC.md",
+   "file_type": "document",
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L4",
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "design_product_architecture_product_architecture",
+   "target": "design_product_architecture_your_world",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_product_architecture",
+   "target": "design_product_architecture_audio",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_product_architecture",
+   "target": "design_product_architecture_scribe",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_product_architecture",
+   "target": "design_product_architecture_publish",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_product_architecture",
+   "target": "design_product_architecture_lucky_star",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_product_architecture",
+   "target": "design_product_architecture_desire_imagine_embody_become",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_product_architecture",
+   "target": "design_product_architecture_app_navigation",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_eleven_sticker",
+   "target": "design_product_architecture_lucky_star",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L42",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_lucky_star",
+   "target": "design_product_architecture_your_world",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L44",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_your_world",
+   "target": "design_product_architecture_desire_imagine_embody_become",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L164",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_lucky_star",
+   "target": "design_product_architecture_audio",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L44",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_audio",
+   "target": "design_product_architecture_desire_imagine_embody_become",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L164",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_lucky_star",
+   "target": "design_product_architecture_scribe",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L44",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_scribe",
+   "target": "design_product_architecture_desire_imagine_embody_become",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L164",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_lucky_star",
+   "target": "design_product_architecture_publish",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L44",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_publish",
+   "target": "design_product_architecture_desire_imagine_embody_become",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L164",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_lucky_star",
+   "target": "design_product_architecture_next_move",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L125",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_lucky_star",
+   "target": "design_product_architecture_proof",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L146",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_proof",
+   "target": "design_product_architecture_desire_imagine_embody_become",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L138",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_behavioral_loop",
+   "target": "design_product_architecture_desire_imagine_embody_become",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L152",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_lucky_star",
+   "target": "design_product_architecture_assist_mode",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L212",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_lucky_star",
+   "target": "design_product_architecture_guide_mode",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L223",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_guide_mode",
+   "target": "design_product_architecture_desire_imagine_embody_become",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L229",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_chat_vs_audio",
+   "target": "design_product_architecture_guide_mode",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L247",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_chat_vs_audio",
+   "target": "design_product_architecture_audio",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L253",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_your_world_images",
+   "target": "design_product_architecture_your_world",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L263",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_magazine_as_hero",
+   "target": "design_product_architecture_publish",
+   "relation": "rationale_for",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_not_productivity_app",
+   "target": "design_product_architecture_next_move",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L134",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_v1_launch_without_audio",
+   "target": "design_product_architecture_audio",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L3",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_app_navigation",
+   "target": "design_product_architecture_scribe",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L271",
+   "weight": 1.0
+  },
+  {
+   "source": "design_product_architecture_app_navigation",
+   "target": "design_product_architecture_publish",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md",
+   "source_location": "L271",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_magazine_maker_logic",
+   "target": "design_magazine_ai_spec",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L4",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_magazine_maker_logic",
+   "target": "design_magazine_template_logic",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L4",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_magazine_maker_logic",
+   "target": "design_magazine_editor_training_kit",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L4",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_magazine_maker_logic",
+   "target": "design_magazine_mise_en_page",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L4",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_magazine_maker_logic",
+   "target": "design_v1_logic_spec",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L4",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_magazine_maker_logic",
+   "target": "design_magazine_maker_logic_2026_12_02_ai_fills_never_designs",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_magazine_maker_logic",
+   "target": "design_magazine_maker_logic_2026_12_02_approved_layouts",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_magazine_maker_logic",
+   "target": "design_magazine_maker_logic_2026_12_02_art_direction_choices",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_magazine_maker_logic",
+   "target": "design_magazine_maker_logic_2026_12_02_page_flow",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_magazine_maker_logic",
+   "target": "design_magazine_maker_logic_2026_12_02_editor_decision_pipeline",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_magazine_maker_logic",
+   "target": "design_magazine_maker_logic_2026_12_02_editor_training",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_magazine_maker_logic",
+   "target": "design_magazine_maker_logic_2026_12_02_launch_vs_later",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_magazine_maker_logic",
+   "target": "design_magazine_maker_logic_2026_12_02_megan_questions",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_ai_fills_never_designs",
+   "target": "design_magazine_ai_spec",
+   "relation": "cites",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L4",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_ai_fills_never_designs",
+   "target": "design_magazine_maker_logic_2026_12_02_approved_layouts",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L11",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_art_direction_choices",
+   "target": "design_magazine_maker_logic_2026_12_02_approved_layouts",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L20",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_page_flow",
+   "target": "design_magazine_maker_logic_2026_12_02_try_another_layout",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L25",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_page_flow",
+   "target": "design_magazine_maker_logic_2026_12_02_spreads",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L26",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_page_flow",
+   "target": "design_magazine_maker_logic_2026_12_02_cover",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L27",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_page_flow",
+   "target": "design_magazine_maker_logic_2026_12_02_full_issue_40_pages",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L28",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_editor_decision_pipeline",
+   "target": "design_magazine_maker_logic_2026_12_02_face_detection",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L31",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_editor_decision_pipeline",
+   "target": "design_magazine_maker_logic_2026_12_02_issue_rhythm_rules",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L33",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_editor_decision_pipeline",
+   "target": "design_magazine_maker_logic_2026_12_02_art_direction_choices",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L34",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_editor_decision_pipeline",
+   "target": "design_magazine_maker_logic_2026_12_02_pre_show_checks",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L36",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_editor_decision_pipeline",
+   "target": "design_magazine_maker_logic_2026_12_02_approved_layouts",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L32",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_pre_show_checks",
+   "target": "design_magazine_maker_logic_2026_12_02_try_another_layout",
+   "relation": "semantically_similar_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_editor_training",
+   "target": "design_magazine_maker_logic_2026_12_02_approved_layouts",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L40",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_editor_training",
+   "target": "design_magazine_editor_training_kit",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_page_flow",
+   "target": "design_v1_logic_spec",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_magazine_maker_logic",
+   "target": "design_product_architecture_publish",
+   "relation": "implements",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_editor_decision_pipeline",
+   "target": "design_product_architecture_lucky_star",
+   "relation": "implements",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_magazine_maker_logic",
+   "target": "design_product_architecture_magazine_as_hero",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": "L8",
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_maker_logic_2026_12_02_ai_fills_never_designs",
+   "target": "design_product_architecture_magazine_as_hero",
+   "relation": "semantically_similar_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md",
+   "source_location": null,
+   "weight": 1.0
+  }
+ ],
+ "hyperedges": [
+  {
+   "id": "four_core_functions",
+   "label": "Four core functions",
+   "nodes": [
+    "design_product_architecture_your_world",
+    "design_product_architecture_audio",
+    "design_product_architecture_scribe",
+    "design_product_architecture_publish"
+   ],
+   "relation": "form",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md"
+  },
+  {
+   "id": "editor_page_making_pipeline",
+   "label": "Editor page-making pipeline",
+   "nodes": [
+    "design_magazine_maker_logic_2026_12_02_editor_decision_pipeline",
+    "design_magazine_maker_logic_2026_12_02_approved_layouts",
+    "design_magazine_maker_logic_2026_12_02_art_direction_choices",
+    "design_magazine_maker_logic_2026_12_02_issue_rhythm_rules",
+    "design_magazine_maker_logic_2026_12_02_pre_show_checks"
+   ],
+   "relation": "participate_in",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md"
+  }
+ ],
+ "input_tokens": 0,
+ "output_tokens": 0,
+ "coverage": {
+  "/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md": 271,
+  "/home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md": 52
+ }
+}

@@ -16,7 +16,7 @@
 "design/ONBOARDING-V3.md": "e52564ab084ead9958521328eb32398284baff5c",
 "design/POSITIONING.md": "978e91e6cacf9561ba679b67daa8546459463156",
 "design/PRINT-PURCHASE.md": "b78212e7c5eb8e65382108884b2bd93d5c22df2d",
-"design/PRODUCT-ARCHITECTURE.md": "afb1cbca490cd6831098163c496131e010d960a3",
+"design/PRODUCT-ARCHITECTURE.md": "7ab72abdaf57d23487758cbdb8bdbc3c72285afb",
 "design/UX-LAWS-AUDIT.md": "9faa92e7583c8f85b6b00d9baff529b0908147d3",
 "design/V1-LOGIC-SPEC.md": "72eaeb4b331f3cba48261846485f7caba13e68a2",
 "design/V1-SIMPLIFIED.md": "c16f06dcff1708ddb727c68c6a8820f299d79d00",
@@ -43,6 +43,7 @@
 "design/lucky-star-spec.md": "bedec5b11a009d5411ceac96d31ff55c2c03df4c",
 "design/magazine-ai-spec.md": "35b3e82749af1186544d539e71e439e9e92d3bea",
 "design/magazine/EDITOR-TRAINING-KIT.md": "fc934356127df467edf9c008eafe344d22254a9e",
+"design/magazine/MAKER-LOGIC-2026-12-02.md": "b7f2091feffe0b32e3d07eadd16f906e58b7525d",
 "design/magazine/MISE-EN-PAGE.md": "b3bbf83a85cb1620a8a74fd00950cc7ac4ce8801",
 "design/magazine/TEMPLATE-LOGIC.md": "f345708804922d800d62020e56cca3b7e507b168"
 }

@@ -925,3 +925,5 @@ Format: `- YYYY-MM-DD · <agent> · <what> · why · cost`
 - 2026-12-02 DECISION (Megan): ISSUE100 offer = US + Canada, new subscribers, free 3 months, no stacking with the trial, auto-renews. No redemption cap on the code; Megan, word for word: "if it goes above it's fine". Press copy stays "first 100 people in the US and Canada". Don't add a count check or deactivate it at 100 without her asking.
 
 - 2026-12-02 FACT (App Store Connect, seen by Megan): you can create the offer before review, but custom codes need "your subscription must be approved by App Review, and your app must be in the Ready for Distribution state". So ISSUE100 is created right after approval. Lesson: "Codes created: 0" means no code exists yet, so never call it done from the offer screen alone.
+
+- 2026-12-02 FACT (Megan, word for word: "They can order their print issue"): print ordering works for users, so the "Print" lines in the press release, fact sheet and press page stay. Do not re-ask. Still open: "with you on the cover when you add your photo" depends on the cover reveal being in the build (it was not on Nov 30).

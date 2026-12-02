@@ -52,3 +52,11 @@ Most of this runs on the phone with no AI, so it's fast, free and private. AI on
 1. Put the new magazine maker in the launch build (recommended, it's the main feature) or keep it for v1.1?
 2. Use your Dec 2 spreads + the inspo boards as the first 12 layouts? (recommended yes)
 3. OK with "AI fills, never designs" + art direction choices as how we get "beautiful and unique"? (recommended yes: it's what keeps every page on brand)
+
+## 8. Page ideas from her journal (Megan, Dec 2, word for word: "I want to add content ideas too somwhere, or generate content ideas based off the content that is already written in the journal" + "and i want AI to do that")
+LOGIC DRAFT. AI writes the ideas (behind the existing AI consent; AI off = no ideas, nothing breaks).
+- **What she sees:** "Page ideas from the Editor": 3 cards. Each card = a page idea taken from what she already wrote, with the words it comes from. Examples: "You've written about Paris 3 times: make a Paris opener with your saves" · "Your line 'I'm not waiting anymore' could be this issue's pull quote" · "You wrote about your new routine last week: show it as a before/after page".
+- **Where:** (1) Issue tab, under "New page" · (2) in Journal, under an entry: "Make this a page" · (3) tapping the 11 when the issue is short of pages.
+- **What she can do:** tap an idea → the page maker opens with her words and a fitting photo already in → keep, try another layout, or edit. "More ideas" (3 new ones) · dismiss an idea.
+- **Underneath:** the AI only reads entries she allowed ("Read my journal" switch, already in the app). It returns ideas that quote HER words (never invents facts, people, numbers or feelings), no outcome promises, no "becoming her", no health claims, a question instead of a guess when unsure ("Which photo goes with the trip?"). New ideas when she has written something new (not on a timer, so it stays cheap). Crisis words → no ideas, the existing safety panel.
+- **Launch scope (OPS recommendation):** ideas in the Issue tab + "Make this a page" in Journal. The 11-tap trigger can wait for v1.1.

@@ -46,7 +46,7 @@ Most of this runs on the phone with no AI, so it's fast, free and private. AI on
 - **v1.1 (January):** more layouts, AI picking among the shortlist, stickers/patterns, "Remake my whole issue".
 - Time: adds about 5–8 hours (your grading ~1–2 h, the rest agents + Replit). Submit by Sun Dec 6 at the latest still makes Dec 11.
 
-## 7. Answers (Megan, Dec 2): 1 = yes, in the launch build · 2 = she has more layout options, send all, pick 12 · 3 = explained, pending
+## 7. Answers (Megan, Dec 2): 1 = yes, in the launch build · 2 = she has more layout options, send all, pick 12 · 3 = "fills for sure" (AI fills her layouts, never designs)
 
 ## Original questions
 1. Put the new magazine maker in the launch build (recommended, it's the main feature) or keep it for v1.1?

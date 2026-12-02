@@ -6,6 +6,28 @@ carousels (Apify `apify~instagram-hashtag-scraper`, type Sidecar). The Pinterest
 flag and its like counts are mostly 0, so it isn't used for this. Raw data sits next to this file
 (`<date>-viral-carousels.json`). We copy **formats and hooks**, never someone's content, photos or wording.
 
+## 2026-12-02 · custom magazine deep-dive: 60 TikToks (9 slideshows) + 47 Instagram carousels (searches: custom magazine gift, bestie magazine, vision board night, new year reset checklist · IG: #custommagazine #bestiemagazine #personalizedmagazine #visionboard2027 #newyearreset)
+Why these terms: Megan, Dec 1: "We need to rank for all those keywords ... because that's the main feature of our app".
+
+**Top performers**
+| Views / likes | Saves / comments | Format | Link |
+|---|---|---|---|
+| 5.7M views | **225k saves** (4.0%) | TikTok video, birthday magazine before/after, "template link in bio" (a 42-page Canva template) | tiktok.com/@mimosa.gift.studio/video/7691019963368279328 |
+| 3.7M views | 100k saves (2.7%) | TikTok video, a bestie birthday magazine made in Canva | tiktok.com/@ana.ckcc/video/7562196217573199126 |
+| 2.1M views | 49k saves | TikTok video, "making a personalized birthday magazine! everything inside is made about HER" | tiktok.com/@gallia.studio/video/7689831900369669409 |
+| 885k views | 40k saves (4.5%) | TikTok slideshow, "the cutest gift for your best friend", fully editable template | tiktok.com/@cereza.studio/video/7669514483018042657 |
+| 333k views | 18k saves (**5.5%**) | TikTok slideshow, "the kind of DIY gift that looks like you spent weeks making it" | tiktok.com/@gallia.studio/video/7685107658805873953 |
+| 325k views | 18k saves (5.4%) | TikTok slideshow, "i made it and printed it thru canva!" | tiktok.com/@digikuma404/video/7543788384666324237 |
+| 34.5k likes | **1,351 comments** | IG carousel, couple magazine, "comment MAGAZINE for details" | instagram.com/p/DdGnopjD5tV/ |
+| 3.2k likes | 1,940 comments | IG carousel, "i manifested 95% of my vision board this year" | instagram.com/p/Df4trDlGhry/ |
+
+**What this means for ISSUE11**
+1. **The custom magazine niche is huge and it's selling templates.** At least 5 small studios sell Canva magazine templates with millions of views (mimosa.gift.studio, gallia.studio, cereza.studio, digi_kita, editsbyahi). Demand is proven; ISSUE11 does the same thing without Canva.
+2. **Winning hooks:** "before / after", "everything inside is made about HER", "the kind of DIY gift that looks like you spent weeks making it", "i made it and printed it". → Our versions in our words, with real ISSUE11 pages.
+3. **Gift first, self second.** Bestie, birthday and couple magazines lead; "a magazine about your own 2027" is our twist.
+4. **Comment-for-details pulls comments on IG** (1,351). On Pinterest: free template, link on the pin.
+5. **Lead magnet confirmed:** a free bestie/birthday magazine template (keywords/CUSTOM-MAGAZINE-KEYWORDS.md). Needs Megan's go + real magazine photos for the pins.
+
 ## 2026-12-01 · Megan's pick #4: "pov: the anniversary gift i made for my bf" (app promo format)
 Megan: "This too" (pin 967499932467286702). A real printed couple magazine ("AMOUR · the story of us · featuring [two names] · love edition") held on a bed, with a POV caption on top. Title stacks gift keywords: anniversary gift, presents for boyfriend, couples magazine template free printables.
 ISSUE11 version: "pov: the gift i made for my bf / bestie / myself" + a real printed ISSUE11 magazine in hand. Valentine's edition by early January. Keywords in keywords/CUSTOM-MAGAZINE-KEYWORDS.md.

@@ -8,19 +8,19 @@ Sources: lessons.md (Dec 11 public launch, Pricing A Nov 27, founding date Jan 1
 
 **EMBARGOED UNTIL FRIDAY, DECEMBER 11, 2026, 9:00 AM ET**
 
-# ISSUE11 launches on iPhone: the app that turns your vision board into a personal magazine
+# ISSUE11 launches on iPhone: the vision board app that turns your vision board into a personal magazine
 
-*Made for women who keep beautiful vision boards and want their life to move too. ISSUE11 turns her saves and her own words into a magazine about the life she wants, with one small action at her own pace.*
+*ISSUE11 turns your saves and your own words into a personalized magazine about the life you want, with one small action at your own pace.*
 
 **THE NEWS**
 
 Friday, December 11, 2026
 
-LOS ANGELES, December 11, 2026 - ISSUE11, a new iPhone app created by designer and founder Megan Scott Manolova, launches today on the App Store, introducing a new approach to manifestation, personal reinvention and personalized magazine creation.
+LOS ANGELES, December 11, 2026 - ISSUE11, a new vision board app for iPhone created by designer and founder Megan Scott Manolova, launches today on the App Store, introducing a new approach to manifestation, personal reinvention and personalized magazine creation.
 
-Combining the creative experience of making a vision board with intentional action, ISSUE11 allows users to turn their ambitions, desires and aspirations into their very own magazine while taking meaningful steps towards the life they want to live.
+Combining the creative experience of making a vision board with intentional action, ISSUE11 allows users to turn their ambitions, desires and aspirations into their very own vision board magazine while taking meaningful steps towards the life they want to live.
 
-Beyond manifestation, ISSUE11 offers a creative way to celebrate life's milestones and the people who make them special. Users can create personalized magazines for birthdays, graduations and anniversaries, commemorate friendships or design a one-of-a-kind gift for someone they love.
+Beyond manifestation, ISSUE11 offers a creative way to celebrate life's milestones and the people who make them special. Users can create a personalized birthday magazine, celebrate graduations and anniversaries, commemorate friendships or design a one-of-a-kind gift for someone they love.
 
 The concept originated from a personal project. Before ISSUE11 became an app, Megan designed and printed a magazine dedicated to the life she envisioned for herself, keeping it on her coffee table as a daily reminder of everything she wanted to accomplish.
 
@@ -28,9 +28,9 @@ At the heart of ISSUE11 is a greater ambition: to see more women fulfill their p
 
 Ultimately, ISSUE11 wants more women to look back on their lives with pride in everything they've accomplished, rather than wondering what their lives could have looked like had they given themselves the opportunity to become everything they wanted to be.
 
-**How it works**
+**How the ISSUE11 vision board app works**
 - **My saves:** bring the Pinterest saves, screenshots and photos you've been collecting.
-- **Your Issue:** your images and your own words become a 40-page personal magazine, with you on the cover when you add your photo. The Editor, ISSUE11's optional AI, lays out the pages. It never rewrites what you write.
+- **Your Issue:** your images and your own words become a 40-page personal magazine, with a personalized magazine cover starring you when you add your photo. The Editor, ISSUE11's optional AI, lays out the pages. It never rewrites what you write.
 - **One small action:** pick one small action at your own pace (daily, every 3 days, weekly or monthly). There are no streaks to break and you can skip any week.
 - **Journal:** prompts that write straight onto your magazine pages.
 - **Your icon:** pick the app icon that lives on your home screen, from the ISSUE11 wordmark to magazine covers.
@@ -48,11 +48,22 @@ ISSUE11 is available now on the App Store for iPhone. Search “ISSUE11” or do
 - Printed Issue: $29.99 on issue11.app, free standard shipping in the US.
 
 **About ISSUE11**
-ISSUE11 is an iPhone app that turns your vision board into a personal magazine, with one small step at your own pace. It was founded and designed by Megan Scott Manolova. Learn more at https://issue11.app.
+ISSUE11 is a vision board app for iPhone that turns your vision board into a personal magazine, with one small step at your own pace. It was founded and designed by Megan Scott Manolova. Learn more at https://issue11.app.
 
 **Media contact**
 Megan Scott Manolova · megan@issue11.app
 Press kit (icon, screenshots): https://issue11.app/press
+
+**FAQ**
+
+**What is a vision board magazine?**
+A vision board magazine is your vision board laid out as magazine pages: your images, your words and the actions you take, in one issue you can read and print. ISSUE11 makes one on your iPhone.
+
+**Is there a vision board app for iPhone that makes a magazine?**
+Yes. ISSUE11 is a digital vision board app for iPhone that turns your saves and journal into a 40-page personal magazine. It launches on the App Store on December 11, 2026.
+
+**Can I make a personalized magazine as a gift?**
+Yes. You can make a birthday magazine or a gift issue for a friend or partner in ISSUE11 and order it printed for $29.99 on issue11.app.
 
 ###
 

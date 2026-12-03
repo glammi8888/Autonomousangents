@@ -74,6 +74,25 @@ Best for: wellness editors, manifestation podcasts, app and tech newsletters.
 
 **Podcast version:** dropped (Megan, Dec 3: no podcasts).
 
+
+### Angle G · Gift guides (Megan, Dec 3: "the gift guide is where it's at!!!")
+Best for: gift-guide and shopping editors. Timing: holiday guides are mostly locked by early December, so pitch their **Valentine's Day 2027** guides (written in January) and evergreen "personalized gifts" / "gifts for her" / "gifts for best friend" / birthday lists. Don't promise a printed copy by Christmas (print + shipping time not confirmed).
+
+**Subject:** A gift idea for your Valentine's guide: a personal magazine about her
+
+> Hi [first name],
+>
+> I saw your "[their gift guide headline]" and thought ISSUE11 could fit your next one.
+>
+> ISSUE11 is an iPhone app that turns photos and your own words into a 40-page personal magazine. You can make one about yourself, or about someone you love: a best friend, a partner, a birthday, a trip you took together. When it's finished, you can order it printed for $29.99 with free standard shipping in the US.
+>
+> It launches on the App Store on Friday, December 11. Press kit with images: https://issue11.app/press
+>
+> Happy to send a first look or any details you need for the guide.
+>
+> Megan Scott Manolova
+> Founder, ISSUE11 · issue11.app
+
 ---
 
 ## Follow-ups

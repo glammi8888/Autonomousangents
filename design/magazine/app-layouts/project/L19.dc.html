@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>L19 · Contact sheet, 6 photos</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.lab{margin:0; font-size:9.5px; font-weight:500; letter-spacing:0.18em; text-transform:uppercase; line-height:1.2}
+.ph{filter:contrast(1.04) saturate(0.9)}
+.bd{margin:0 0 9px; font-size:12px; line-height:1.48; text-align:justify; hyphens:auto}
+.hd{margin:0; font-weight:500; letter-spacing:-0.06em}
+</style>
+</helmet>
+<div style="width:816px; height:1056px; position:relative; overflow:hidden; background:#FFFFFF; font-family:'Inter Tight', sans-serif; color:#0D0D0D">
+
+<p class="hd" style="position:absolute; left:88px; top:80px; width:656px; font-size:64px; line-height:0.9">Contact sheet: December.</p>
+<div style="position:absolute; left:88px; top:190px; width:656px; display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:26px 28px"><div style="display:flex; flex-direction:column; gap:8px"><img class="ph" src="/_blob/945d3c161f492df0c477983fb5afeac6" alt="Her photo: a diamond ring" style="display:block; object-fit:cover; object-position:center; width:200px; height:258px"><p class="lab" style="">01 · The ring</p></div><div style="display:flex; flex-direction:column; gap:8px"><img class="ph" src="/_blob/31892f03c2087ef9618686d4d05f5b69" alt="Her photo: cash floating over clouds" style="display:block; object-fit:cover; object-position:center; width:200px; height:258px"><p class="lab" style="">02 · Savings goal</p></div><div style="display:flex; flex-direction:column; gap:8px"><img class="ph" src="/_blob/f81c5b9ba4514c6dccbb29476822febe" alt="Her photo: crown and pearls" style="display:block; object-fit:cover; object-position:center 40%; width:200px; height:258px"><p class="lab" style="">03 · Dressing up</p></div><div style="display:flex; flex-direction:column; gap:8px"><img class="ph" src="/_blob/6feb4b374f04e3b671374df7bb15bbfc" alt="Her photo: bills falling, white hair" style="display:block; object-fit:cover; object-position:center 40%; width:200px; height:258px"><p class="lab" style="">04 · Payday</p></div><div style="display:flex; flex-direction:column; gap:8px"><img class="ph" src="/_blob/ad82454dff792cc1265e3a7d1018f022" alt="Her photo: a pink suit in a vault" style="display:block; object-fit:cover; object-position:center top; width:200px; height:258px"><p class="lab" style="">05 · Office, pink</p></div><div style="display:flex; flex-direction:column; gap:8px"><img class="ph" src="/_blob/893d854fc5315190963a294411275feb" alt="Her photo: cash in pink clouds" style="display:block; object-fit:cover; object-position:center; width:200px; height:258px"><p class="lab" style="">06 · Dream big</p></div></div>
+<p class="bd" style="position:absolute; left:88px; top:860px; width:420px">Everything I saved this month, in one place. The ring is a someday. The rest is already in motion.</p>
+
+<div style="position:absolute; left:88px; right:72px; top:28px; display:flex; justify-content:space-between; color:#0D0D0D"><p class="lab" style="">My saves</p><p class="lab" style="">No. 04 · The 2027 issue</p></div><div style="position:absolute; left:88px; right:72px; bottom:24px; display:flex; justify-content:space-between; align-items:baseline; color:#0D0D0D"><p class="lab" style="">issue11.app</p><p style="margin:0; font-size:11px; font-weight:500">12</p></div>
+<div style="position:absolute; left:0; top:0; width:56px; height:1056px; pointer-events:none; background:linear-gradient(90deg, rgba(0,0,0,0.16), rgba(0,0,0,0.05) 45%, rgba(0,0,0,0))"></div>
+<svg style="position:absolute; inset:0; width:100%; height:100%; pointer-events:none; mix-blend-mode:multiply; opacity:{{grain}}" aria-hidden="true"><filter id="gL19"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter><rect width="100%" height="100%" filter="url(#gL19)"></rect></svg>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"grain": {"editor": "range", "default": 0.16, "min": 0, "max": 0.4, "step": 0.02}, "$preview": {"width": 816, "height": 1056}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { grain: this.props.grain ?? 0.16 };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,464 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-03T18:35:00Z"
+ },
+ "title": "ISSUE11 Magazine Layouts",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "L01 · Paper masthead cover",
+   "paper": "letter"
+  },
+  "L02.dc.html": {
+   "x": 896,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "L02 · Full-bleed photo cover",
+   "paper": "letter"
+  },
+  "L03.dc.html": {
+   "x": 1792,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "L03 · Framed photo cover on colour",
+   "paper": "letter"
+  },
+  "L04.dc.html": {
+   "x": 2688,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "title": "L04 · Overprint number cover",
+   "paper": "letter"
+  },
+  "L05.dc.html": {
+   "x": 0,
+   "y": 1440,
+   "w": 816,
+   "h": 1056,
+   "title": "L05 · Framed photo opener",
+   "paper": "letter"
+  },
+  "L06.dc.html": {
+   "x": 896,
+   "y": 1440,
+   "w": 816,
+   "h": 1056,
+   "title": "L06 · Scattered letters opener",
+   "paper": "letter"
+  },
+  "L07.dc.html": {
+   "x": 1792,
+   "y": 1440,
+   "w": 816,
+   "h": 1056,
+   "title": "L07 · Big word at the bottom",
+   "paper": "letter"
+  },
+  "L08.dc.html": {
+   "x": 2688,
+   "y": 1440,
+   "w": 816,
+   "h": 1056,
+   "title": "L08 · Photo + colour band with giant number",
+   "paper": "letter"
+  },
+  "L09.dc.html": {
+   "x": 0,
+   "y": 2880,
+   "w": 816,
+   "h": 1056,
+   "title": "L09 · Full-bleed photo + caption box",
+   "paper": "letter"
+  },
+  "L10.dc.html": {
+   "x": 896,
+   "y": 2880,
+   "w": 816,
+   "h": 1056,
+   "title": "L10 · Framed photo breather",
+   "paper": "letter"
+  },
+  "L11.dc.html": {
+   "x": 1792,
+   "y": 2880,
+   "w": 816,
+   "h": 1056,
+   "title": "L11 · Full-bleed photo + vertical credits",
+   "paper": "letter"
+  },
+  "L12.dc.html": {
+   "x": 0,
+   "y": 4320,
+   "w": 816,
+   "h": 1056,
+   "title": "L12 · Photo, headline, 2 columns + colour bar",
+   "paper": "letter"
+  },
+  "L13.dc.html": {
+   "x": 896,
+   "y": 4320,
+   "w": 816,
+   "h": 1056,
+   "title": "L13 · Stacked title + half photo",
+   "paper": "letter"
+  },
+  "L14.dc.html": {
+   "x": 1792,
+   "y": 4320,
+   "w": 816,
+   "h": 1056,
+   "title": "L14 · Tall photo + one column",
+   "paper": "letter"
+  },
+  "L15.dc.html": {
+   "x": 2688,
+   "y": 4320,
+   "w": 816,
+   "h": 1056,
+   "title": "L15 · Three columns + round photo",
+   "paper": "letter"
+  },
+  "L16.dc.html": {
+   "x": 0,
+   "y": 5760,
+   "w": 816,
+   "h": 1056,
+   "title": "L16 · Two photos side by side",
+   "paper": "letter"
+  },
+  "L17.dc.html": {
+   "x": 896,
+   "y": 5760,
+   "w": 816,
+   "h": 1056,
+   "title": "L17 · Three staggered photos on colour",
+   "paper": "letter"
+  },
+  "L18.dc.html": {
+   "x": 1792,
+   "y": 5760,
+   "w": 816,
+   "h": 1056,
+   "title": "L18 · Four-photo grid",
+   "paper": "letter"
+  },
+  "L19.dc.html": {
+   "x": 2688,
+   "y": 5760,
+   "w": 816,
+   "h": 1056,
+   "title": "L19 · Contact sheet, 6 photos",
+   "paper": "letter"
+  },
+  "L20.dc.html": {
+   "x": 3584,
+   "y": 5760,
+   "w": 816,
+   "h": 1056,
+   "title": "L20 · Vision board grid, 12 photos",
+   "paper": "letter"
+  },
+  "L21.dc.html": {
+   "x": 0,
+   "y": 7200,
+   "w": 816,
+   "h": 1056,
+   "title": "L21 · One giant word",
+   "paper": "letter"
+  },
+  "L22.dc.html": {
+   "x": 896,
+   "y": 7200,
+   "w": 816,
+   "h": 1056,
+   "title": "L22 · Stacked giant letters + portrait",
+   "paper": "letter"
+  },
+  "L23.dc.html": {
+   "x": 1792,
+   "y": 7200,
+   "w": 816,
+   "h": 1056,
+   "title": "L23 · Repeated word + ID card",
+   "paper": "letter"
+  },
+  "L24.dc.html": {
+   "x": 0,
+   "y": 8640,
+   "w": 816,
+   "h": 1056,
+   "title": "L24 · Quote on paper + column",
+   "paper": "letter"
+  },
+  "L25.dc.html": {
+   "x": 896,
+   "y": 8640,
+   "w": 816,
+   "h": 1056,
+   "title": "L25 · Quote over full-bleed photo",
+   "paper": "letter"
+  },
+  "L26.dc.html": {
+   "x": 1792,
+   "y": 8640,
+   "w": 816,
+   "h": 1056,
+   "title": "L26 · Scattered quote on colour",
+   "paper": "letter"
+  },
+  "L27.dc.html": {
+   "x": 0,
+   "y": 10080,
+   "w": 816,
+   "h": 1056,
+   "title": "L27 · What's in my bag",
+   "paper": "letter"
+  },
+  "L28.dc.html": {
+   "x": 896,
+   "y": 10080,
+   "w": 816,
+   "h": 1056,
+   "title": "L28 · My 2027 list",
+   "paper": "letter"
+  },
+  "L29.dc.html": {
+   "x": 1792,
+   "y": 10080,
+   "w": 816,
+   "h": 1056,
+   "title": "L29 · Top five with photos",
+   "paper": "letter"
+  },
+  "L30.dc.html": {
+   "x": 0,
+   "y": 11520,
+   "w": 816,
+   "h": 1056,
+   "title": "L30 · Journal entry as the hero",
+   "paper": "letter"
+  },
+  "L31.dc.html": {
+   "x": 896,
+   "y": 11520,
+   "w": 816,
+   "h": 1056,
+   "title": "L31 · Journal entry + pulled line",
+   "paper": "letter"
+  },
+  "L32.dc.html": {
+   "x": 1792,
+   "y": 11520,
+   "w": 816,
+   "h": 1056,
+   "title": "L32 · Prompt + ruled answer",
+   "paper": "letter"
+  },
+  "L33.dc.html": {
+   "x": 0,
+   "y": 12960,
+   "w": 816,
+   "h": 1056,
+   "title": "L33 · Funny text exchanges",
+   "paper": "letter"
+  },
+  "L34.dc.html": {
+   "x": 896,
+   "y": 12960,
+   "w": 816,
+   "h": 1056,
+   "title": "L34 · Her best outfits",
+   "paper": "letter"
+  },
+  "L35.dc.html": {
+   "x": 1792,
+   "y": 12960,
+   "w": 816,
+   "h": 1056,
+   "title": "L35 · Fun night in Bangkok",
+   "paper": "letter"
+  },
+  "L36.dc.html": {
+   "x": 2688,
+   "y": 12960,
+   "w": 816,
+   "h": 1056,
+   "title": "L36 · A letter to her",
+   "paper": "letter"
+  },
+  "L37.dc.html": {
+   "x": 3584,
+   "y": 12960,
+   "w": 816,
+   "h": 1056,
+   "title": "L37 · Birthday opener",
+   "paper": "letter"
+  },
+  "L38.dc.html": {
+   "x": 0,
+   "y": 14400,
+   "w": 816,
+   "h": 1056,
+   "title": "L38 · Ruled word stack",
+   "paper": "letter"
+  },
+  "L39.dc.html": {
+   "x": 896,
+   "y": 14400,
+   "w": 816,
+   "h": 1056,
+   "title": "L39 · Recap notes",
+   "paper": "letter"
+  },
+  "L40.dc.html": {
+   "x": 1792,
+   "y": 14400,
+   "w": 816,
+   "h": 1056,
+   "title": "L40 · Back cover",
+   "paper": "letter"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "L02.dc.html",
+  "L03.dc.html",
+  "L04.dc.html",
+  "L05.dc.html",
+  "L06.dc.html",
+  "L07.dc.html",
+  "L08.dc.html",
+  "L09.dc.html",
+  "L10.dc.html",
+  "L11.dc.html",
+  "L12.dc.html",
+  "L13.dc.html",
+  "L14.dc.html",
+  "L15.dc.html",
+  "L16.dc.html",
+  "L17.dc.html",
+  "L18.dc.html",
+  "L19.dc.html",
+  "L20.dc.html",
+  "L21.dc.html",
+  "L22.dc.html",
+  "L23.dc.html",
+  "L24.dc.html",
+  "L25.dc.html",
+  "L26.dc.html",
+  "L27.dc.html",
+  "L28.dc.html",
+  "L29.dc.html",
+  "L30.dc.html",
+  "L31.dc.html",
+  "L32.dc.html",
+  "L33.dc.html",
+  "L34.dc.html",
+  "L35.dc.html",
+  "L36.dc.html",
+  "L37.dc.html",
+  "L38.dc.html",
+  "L39.dc.html",
+  "L40.dc.html"
+ ],
+ "notes": {
+  "row01": {
+   "x": 0,
+   "y": -250,
+   "text": "01 · Covers",
+   "kind": "title1",
+   "maxW": 3504
+  },
+  "row02": {
+   "x": 0,
+   "y": 1190,
+   "text": "02 · Openers and chapter starts",
+   "kind": "title1",
+   "maxW": 3504
+  },
+  "row03": {
+   "x": 0,
+   "y": 2630,
+   "text": "03 · Full photo and breathers",
+   "kind": "title1",
+   "maxW": 2608
+  },
+  "row04": {
+   "x": 0,
+   "y": 4070,
+   "text": "04 · Photo + text",
+   "kind": "title1",
+   "maxW": 3504
+  },
+  "row05": {
+   "x": 0,
+   "y": 5510,
+   "text": "05 · Photo grids",
+   "kind": "title1",
+   "maxW": 4400
+  },
+  "row06": {
+   "x": 0,
+   "y": 6950,
+   "text": "06 · Big type",
+   "kind": "title1",
+   "maxW": 2608
+  },
+  "row07": {
+   "x": 0,
+   "y": 8390,
+   "text": "07 · Pull quotes",
+   "kind": "title1",
+   "maxW": 2608
+  },
+  "row08": {
+   "x": 0,
+   "y": 9830,
+   "text": "08 · Lists",
+   "kind": "title1",
+   "maxW": 2608
+  },
+  "row09": {
+   "x": 0,
+   "y": 11270,
+   "text": "09 · Journal pages",
+   "kind": "title1",
+   "maxW": 2608
+  },
+  "row10": {
+   "x": 0,
+   "y": 12710,
+   "text": "10 · Gift issue pages",
+   "kind": "title1",
+   "maxW": 4400
+  },
+  "row11": {
+   "x": 0,
+   "y": 14150,
+   "text": "11 · Closing and back page",
+   "kind": "title1",
+   "maxW": 2608
+  },
+  "pick": {
+   "x": -620,
+   "y": 0,
+   "w": 480,
+   "size": "l",
+   "fill": "orange",
+   "text": "Pick your favourites: comment ✅ on a layout, ✏️ + one line to fix, ❌ to drop."
+  }
+ },
+ "designSystems": []
+}

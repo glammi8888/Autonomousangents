@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>L01 · Paper masthead cover</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.lab{margin:0; font-size:9.5px; font-weight:500; letter-spacing:0.18em; text-transform:uppercase; line-height:1.2}
+.ph{filter:contrast(1.04) saturate(0.9)}
+.bd{margin:0 0 9px; font-size:12px; line-height:1.48; text-align:justify; hyphens:auto}
+.hd{margin:0; font-weight:500; letter-spacing:-0.06em}
+</style>
+</helmet>
+<div style="width:816px; height:1056px; position:relative; overflow:hidden; background:#F6F3EE; font-family:'Inter Tight', sans-serif; color:#0D0D0D">
+
+<img src="/_blob/e1841aaf72f788a853f33668574c6ed0" alt="ISSUE11" style="display:block; position:absolute; left:56px; top:44px; height:196px; width:auto">
+<div style="position:absolute; right:56px; top:52px; width:300px; text-align:right; display:flex; flex-direction:column; gap:10px">
+  <p class="hd" style="font-size:24px; line-height:1.1; letter-spacing:-0.03em">No. 04</p>
+  <p class="lab" style="">December 2026 · issue11.app</p>
+</div>
+<div style="position:absolute; left:56px; right:56px; top:258px; border-top:1px solid #0D0D0D"></div>
+<img class="ph" src="/_blob/89143c510cb787e6e760961f061f011d" alt="Her cover photo: a woman with a black bob and a pink fluffy coat" style="display:block; object-fit:cover; object-position:center top; position:absolute; left:56px; top:274px; width:704px; height:600px">
+<p class="hd" style="position:absolute; left:56px; top:896px; width:440px; font-size:56px; line-height:0.9">I'm in my building era.</p>
+<div style="position:absolute; right:56px; top:900px; width:230px; text-align:right; display:flex; flex-direction:column; gap:10px">
+  <p class="hd" style="font-size:22px; line-height:1.1; letter-spacing:-0.03em">Paris, finally booked</p>
+  <p class="hd" style="font-size:22px; line-height:1.1; letter-spacing:-0.03em">My 2027 list: 11 things</p>
+</div>
+
+
+<div style="position:absolute; left:0; top:0; width:56px; height:1056px; pointer-events:none; background:linear-gradient(90deg, rgba(0,0,0,0.16), rgba(0,0,0,0.05) 45%, rgba(0,0,0,0))"></div>
+<svg style="position:absolute; inset:0; width:100%; height:100%; pointer-events:none; mix-blend-mode:multiply; opacity:{{grain}}" aria-hidden="true"><filter id="gMain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter><rect width="100%" height="100%" filter="url(#gMain)"></rect></svg>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"grain": {"editor": "range", "default": 0.16, "min": 0, "max": 0.4, "step": 0.02}, "$preview": {"width": 816, "height": 1056}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { grain: this.props.grain ?? 0.16 };
+  }
+}
+</script>
+</body>
+</html>

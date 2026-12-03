@@ -1,6 +1,19 @@
 # Pinterest analytics (newest first)
 Numbers come only from Megan's screenshots or Pinterest/Metricool exports. Never estimate.
 
+## 2026-12-03 · Megan's screenshot: overall performance, last 30 days (Nov 3 to Dec 3)
+Megan, Dec 3: "We need to make our pins more emotional and create more curiosity because we got hardly any clicks outbound".
+| Metric | Value |
+|---|---|
+| Impressions | 13.9K |
+| Engagements | 876 |
+| Outbound clicks | **13** |
+| Saves | 131 |
+| Total audience | 6.4K |
+| Engaged audience | 317 |
+Top pins by impressions: Project: Personal Rebrand (notes) 8.4K (was 2,648 on Nov 30) · ISSUE11: Manifestation Journal & Vision Board (photo) 1.9K · How to glow up in 2027: my glow up notes 562.
+Reading: outbound click rate 0.09% (13 / 13.9K) vs save rate 0.94% (131 / 13.9K). People save the pins but don't click: the whole value is on the pin. Fix: show part, hold the rest for the kit, emotional hook + curiosity line (Megan's call). The Personal Rebrand pin tripled impressions in 3 days.
+
 ## 2026-11-30 · Megan's screenshot: Top Pins by saves, last 30 days
 Megan: "Those are the saves".
 | Pin | Saves |

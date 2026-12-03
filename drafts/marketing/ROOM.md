@@ -15,7 +15,7 @@ Megan, word for word: "Remember goal is 100,000 per Month" · "Millions of pin v
 |---|---|---|
 | issue11.app visitors (weekly, real hostname only) | **19** (Nov 23–29) vs 56 the week before · 46 pageviews · 3 form submits from 2 people · sources: Pinterest 4, Instagram 2, Facebook 0 | Weekly results report, Nov 30 (PAGE-ONE-PLAN.md) |
 | Pinterest (30 days to Nov 22) | **1,140 impressions** (+70% vs Nov 20) · 177 engagements · 29 saves · 6 outbound clicks · audience 31 | Megan's screenshot, Nov 22 (ANALYTICS.md) |
-| Google (Search Console, Nov 1–30) | 52 pages indexed, 0 'crawled – not indexed' · 0 clicks yet · **'how to stop overthinking' (15,700/mo) avg position 8.3 = page 1** · magazine collage #14 · vision board magazines #19 | Search Console via Mangools, Nov 30 |
+| Google (Search Console, Nov 1–30) | 52 pages indexed, 0 'crawled – not indexed' · 0 clicks yet · 'how to stop overthinking' showed avg #8.3 over a few impressions in Search Console (NOT a confirmed page-1 position: per Megan's Dec 3 rule, only the SERPWatcher tracker counts) · magazine collage #14 · vision board magazines #19 | Search Console via Mangools, Nov 30 |
 | Google rankings (ISSUE11) | **10 keywords in the top 100** (5 on Nov 22, 0 on Nov 16): vision board magazine #27 · best manifestation app #47 · career vision board #58 · how to rebrand yourself #61 · how to manifest a job #62 · … | SERPWatcher, Nov 24 |
 | Pinterest outbound clicks | not available: Pinterest doesn't show outbound clicks (Megan, Nov 18) | use Framer Sources + utm_source=pinterest instead |
 | Email/waitlist sign-ups this month (leading indicator) | **1 lead-magnet sign-up, from Pinterest** 🎉 (Megan, Nov 29: "first lead guys !!!"); waitlist total still missing | Megan; never store the person's email in the repo |
@@ -89,6 +89,15 @@ Hand-off by files, not by calling each other: new article URLs come from the AEO
 - 🖋 **The Editor (not run this round):** Wallpaper pack v1 done. Vision Board Kit + Journal Prompts wait on your layout pick.
 
 ## 5c. Cycle stand-up (latest first)
+**Cycle 37 · Dec 3, 22:25 UTC (daily)**
+- ⚠️ Correction (Megan's Dec 3 rule): only call a keyword "page 1" when the SERPWatcher tracker shows it. On Nov 30 I reported "how to stop overthinking" as our first page-1 result from a Search Console average over a handful of impressions. That wasn't confirmed. Numbers row fixed.
+- 💜 PR / OPS: **master media list** `drafts/pr/MEDIA-LIST.md` (merged from parts 1–4 + our 100-outlet list, ranked, published contacts only; email check: 109 valid, 54 catch-all, 45 risky, 31 unknown, 3 invalid). Sending rule: valid first; catch-all/risky max 3/day; never invalid. Megan: no podcasts. Press release SEO version applied (vision board magazine / vision board app keywords, Megan "yes apply it"). Our earlier outlets-100 file is now a source for that master list.
+- 📌 Pinterest: 30-day analytics **13.9K impressions, 13 outbound clicks** (0.09%). Megan's new rule: "We need to make our pins more emotional and create more curiosity because we got hardly any clicks outbound". Curiosity kit pins CV01–CV06 made. Still 4 "hold" runs today.
+- 🩵 Product: final onboarding (55 screens) + paywall ($39.99 founding, $3.33/mo shown) exported for the ONE Replit update; 8 alternate app icons; a 40-layout magazine library for Megan to pick from.
+- 🔎 SEO/AEO: 2/day (catch-up after a Framer outage); bucket-list-ideas + new-year-planning drafts. Megan: "We should try to rank for issue11 too". The "issue11" search is dominated by Ohio's Issue 11 ballot measure; brand plan logged.
+- 🚀 Mobile Growth: 8 days. Submission is due tomorrow (Dec 4, manual release). Press wave 1 (embargoed) can start once Megan says go on the master list.
+- 0 subagents.
+
 **Cycle 36 · Dec 2, 22:25 UTC (daily)**
 - 🩵 Product (feeds the press text): Megan confirmed **print ordering** works and that the **magazine maker (gift Issues: For me / For someone + occasion) is in the launch build** ("1. yes"). So the press "News" paragraph on birthdays, graduations and gifts is accurate. Covers: users choose or upload a photo.
 - 💜 PR: pitches updated (own pace, not weekly; no "become" line; real links). Still open for the press page: the ISSUE100 confirm, the App Store link at launch, the inbox connection for the 7 email pitches, and "publish". Embargoed wave 1 is due Dec 3–7.

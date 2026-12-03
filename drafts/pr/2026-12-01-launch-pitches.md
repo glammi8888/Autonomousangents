@@ -72,7 +72,7 @@ Best for: wellness editors, manifestation podcasts, app and tech newsletters.
 
 (109 words with greeting and signature)
 
-**Podcast version (Angle C):** swap the last paragraph for: "I'd love to come on and talk about the gap between the board and the week. I'm the founder and designer, and I can bring my original coffee-table magazine to talk through."
+**Podcast version:** dropped (Megan, Dec 3: no podcasts).
 
 ---
 

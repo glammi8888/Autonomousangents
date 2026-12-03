@@ -21,7 +21,7 @@ Replace "Go to the gym twice this week" and "Limit social media scrolling to 1 h
 Pale pink paper background, ink wavy ISSUE11 masthead, "ISSUE 01 · COMPLETE / YOUR PERSONAL MAGAZINE" with a thin rule, the attached print-spread-megan.webp as the hero image, "40 of 40." and "Your issue is ready to print.", ink pill button "Order my print · $29.99" (opens the issue11.app order page), grey line "Printed and shipped to you. Issue 02 starts after your order."
 
 6. APP ICON
-Use the attached icon-wordmark-black-1024.png as the app icon (1024×1024, square corners). Keep the icon picker: unhide You → App icon and the onboarding "Your icon" screen (A34 / B13) with Wordmark preselected. Use the 16 icon designs already in the app as iOS alternate icons. If any of them aren't available at 1024×1024, tell me which and ship with the ones that are.
+Use the attached icon-wordmark-black-1024.png as the app icon (1024×1024, square corners). Keep the icon picker: unhide You → App icon and the onboarding "Your icon" screen (A34 / B13) with Wordmark preselected. Use the 8 attached icons (ISSUE11-app-icons-1024.zip: Glitter, Glow, Blur, Tinsel, Plastic wrap, Shimmer, Wordmark, Wordmark white) as iOS alternate icons, matching the "Your icon" screen.
 
 Copy rules everywhere: "you" (never "she/her"), "action" (never "move"), no em dashes, no AI brand names.
 

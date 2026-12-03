@@ -6,6 +6,26 @@ carousels (Apify `apify~instagram-hashtag-scraper`, type Sidecar). The Pinterest
 flag and its like counts are mostly 0, so it isn't used for this. Raw data sits next to this file
 (`<date>-viral-carousels.json`). We copy **formats and hooks**, never someone's content, photos or wording.
 
+## 2026-12-03 · 60 TikToks (8 slideshows) + 41 Instagram carousels (searches: couple magazine gift, diy valentines gift for boyfriend, 2027 vision board ideas, glow up plan 2027 · IG: #couplemagazine #visionboardideas #2027visionboard #glowup2027 #journalprompts)
+
+**Top performers**
+| Views / likes | Saves / comments | Format | Link |
+|---|---|---|---|
+| 20.9M views | **472k saves** | TikTok video, "make this love card for him" (DIY valentine) | tiktok.com/@byrakna/video/7577013996121902369 |
+| 8.2M views | 192k saves | TikTok video, DIY explosion box with photos | tiktok.com/@viva_la_vika_art/video/7599112610776141086 |
+| 2.6M views | 90k saves (3.5%) | TikTok slideshow, DIY valentine for boyfriend | tiktok.com/@anyonelsebutu/video/7596937132703354142 |
+| 286k views | 28.5k saves (**10.0%**) | TikTok slideshow, "do these 8 things before 2027. save this and start on december 1st" | tiktok.com/@style.your.lifestyle/video/7713630383853554974 |
+| 541k views | 49k saves (**9.1%**) | TikTok video, 2027 vision board ideas | tiktok.com/@gojos1.wife/video/7714434945376193822 |
+| 34.5k likes | 1,368 comments | IG, couple magazine, "comment MAGAZINE" (2nd day in the watch) | instagram.com/p/DdGnopjD5tV/ |
+| 9.8k likes | 1,158 comments | IG, "100 hobby ideas to improve your life by 2027" | instagram.com/p/Df1-NdkklgE/ |
+| 17.9k likes | 1,013 comments | IG, "you don't need a perfect journal to change your year" (3rd time) | instagram.com/p/DgH8AjuiKad/ |
+
+**Patterns that win**
+1. **DIY valentine gifts for him are enormous already** (20.9M views, 472k saves, 10 weeks out). The couple magazine fits right in. → Couple / valentine magazine pins + a free couple magazine template by early January.
+2. **"Do these N things before 2027" saves at 10%.** Same format as KN05 (2027 goals that aren't "lose weight"). → Schedule KN05 once Megan says go.
+3. **Big idea lists pull comments** (100 hobby ideas, 30 bucket list ideas). → A "100 things to do in 2027" style list for the life glow up kit.
+4. **The couple magazine post is still climbing** (1,351 → 1,368 comments in a day).
+
 ## 2026-12-02 · custom magazine deep-dive: 60 TikToks (9 slideshows) + 47 Instagram carousels (searches: custom magazine gift, bestie magazine, vision board night, new year reset checklist · IG: #custommagazine #bestiemagazine #personalizedmagazine #visionboard2027 #newyearreset)
 Why these terms: Megan, Dec 1: "We need to rank for all those keywords ... because that's the main feature of our app".
 

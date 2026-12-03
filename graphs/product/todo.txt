@@ -1,2 +1,1 @@
-/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md
 /home/user/Autonomousangents/design/magazine/MAKER-LOGIC-2026-12-02.md

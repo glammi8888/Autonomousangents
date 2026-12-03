@@ -1,6 +1,6 @@
-# ISSUE11 onboarding: build brief for Replit
+# ISSUE11 onboarding + paywall: build brief for Replit
 
-ISSUE11 is a personal-magazine manifestation app for iOS. This folder holds the final onboarding design: 55 screens, each one a static HTML mockup at iPhone size (390 × 844), plus every image it uses.
+ISSUE11 is a personal-magazine manifestation app for iOS. This folder holds the final onboarding design (55 screens) and the paywall (1 screen). Each screen is a static HTML mockup at iPhone size (390 × 844), plus every image it uses.
 
 Open `index.html` to see the whole flow in order.
 
@@ -15,6 +15,8 @@ There are two paths. They split on screen 1.
 - **Part A, the full onboarding (screens 1 to 36):** for anyone who taps a manifesting answer on screen 1 ("Just curious", "Tried it, nothing changed yet", "Sometimes", "It's part of my life").
 - **Part B, the magazine maker (M1 to M14):** for anyone who taps "I just want to make my magazine 💗" on screen 1. They skip the manifesting questions and go straight to building the magazine.
 
+- **Paywall (`C01_Paywall.html`):** both paths end here. It appears after the Started screen (36 in Part A, M14 in Part B), when they tap "See my sneak peek".
+
 Screen numbers jump from 28 to 30 on purpose. Screen 29 was removed.
 
 ### Branching and state notes
@@ -26,11 +28,24 @@ Screen numbers jump from 28 to 30 on purpose. Screen 29 was removed.
 - Screen 26 / M9 (cover; files A28/A29, B10): people add up to 10 of their own photos and tap one to use as the cover. `26b` shows the iOS photo picker sheet. Photos stay on the phone.
 - M11 (first page): pick 3 photos from Recents or upload new ones. Page 1 lays itself out.
 - The loading screens (36, M14) step through the lines shown, then move to the Started screen.
-- Screen 33 and M13 ask for notification permission. Screen 34 asks for AI consent; it names "an AI provider" on purpose (never a brand name).
+- Screen 33 and M13 ask for notification permission. Screen 34 asks for AI consent; the AI provider name is a placeholder.
+
+## Paywall
+
+The paywall follows Apple's App Store rules.
+
+- **Plans** (auto-renewing subscriptions, set up in App Store Connect):
+  - Yearly: $39.99/year with a 7-day free trial. Show "$3.33/month after the free trial · Founding member price".
+  - Monthly: $9.99/month with no free trial.
+- **Default:** Yearly is selected. The button reads "Start 7 days free", and changes to match the plan when Monthly is selected.
+- **Close:** always visible at the top right. Closing it never blocks the app.
+- **Fine print:** must stay word for word. It covers the trial, auto-renewal, how to cancel, and that printed copies are $29.99 each, sold separately (a separate purchase, not part of the subscription).
+- **Footer links:** Restore purchases (restores through StoreKit), Terms (EULA), Privacy. All three must work.
+- **Cover:** shows the person's own cover from onboarding, with their name and photo.
 
 ## Rules
 
-- **Audio:** none in v1. Done Dec 3 (OPS): screen 23 step 2 is now "Your journal", screen 34 says "page ideas" (not sessions) and "an AI provider", the screen 36 loader says "Laying out page 1…". Never add audio, sessions, a player or a Sessions tab in v1.
+- **Audio:** none in v1. Done: screen 23 step 2 is "Your journal", screen 34 says "page ideas" and "an AI provider", the screen 36 loader says "Laying out page 1…". Never add audio, sessions, a player or a Sessions tab in v1.
 - **Copy:**
   - Use "action", never "move".
   - Use "future you"; never "she/her".
@@ -52,7 +67,7 @@ Screen numbers jump from 28 to 30 on purpose. Screen 29 was removed.
 ## Files
 
 - `index.html`: the flow viewer, with every screen in order.
-- `screens/`: one HTML file per screen. `A01…A39` are Part A and `B01…B16` are Part B.
+- `screens/`: one HTML file per screen. `A01…A39` are Part A and `B01…B16` are Part B. `C01` is the paywall.
 - `assets/`: all images. The screens reference them as `../assets/<id>.jpg|png`.
 
 ## Screen list and copy
@@ -84,7 +99,7 @@ Screen numbers jump from 28 to 30 on purpose. Screen 29 was removed.
 | 20 · Desired outcome | `screens/A21_Desired-outcome.html` | A year from now / What would make you say “I actually did it”? / I stuck with it / I finally feel clear / I took real steps / I can see how far I’ve come / I’m proud of who I am |
 | 21 · Goals feel | `screens/A22_Goals-feel.html` | Your goals / How do you want your goals to feel? / Exciting, not stressful / Simple, not overwhelming / Achievable, not out of reach / Motivating, not pressuring / Calm, not anxious |
 | 22 · Before / after | `screens/A23_Before-after.html` | Money & freedom / Travel / Part 3 · The way out / p.23 / Here’s what / changes. / Your Issue + your actions in the app solve this: / Going back to old habits / A practice you actually stick to / Feeling delulu / Real steps, no fake affirmations / Waiting for life to start / One action at your pace |
-| 23 · How it works | `screens/A24_How-it-works.html` | Money & freedom / Travel / Part 3 · The way out / p.24 / You can’t control the outcome. You are in control of the / process. / Your Issue / See exactly what you’re working toward. / Audio / Rehearse the steps, not just the dream. / One small action at your pace / Act on it in real life. / Proof / See that it’s working. / Your Issue + your actions = your way there / Build my Issue |
+| 23 · How it works | `screens/A24_How-it-works.html` | Money & freedom / Travel / Part 3 · The way out / p.24 / You can’t control the outcome. You are in control of the / process. / Your Issue / See exactly what you’re working toward. / Your journal / Write a few lines, they become pages. / One small action at your pace / Act on it in real life. / Proof / See that it’s working. / Your Issue + your actions = your way there / Build my Issue |
 | 24 · First step | `screens/A25_First-step.html` | Part 4 · Build your Issue / Your magazine is your first step. / You can’t get to a life you can’t see. Let’s make it clear, then make it happen. / Build my Issue |
 | 25 · Future you | `screens/A26_Future-you.html` | Beauty / ♡ saved / Financial freedom / Love / ♡ saved / Travel / Fit body / Luxury / ♡ saved / Dream home / Self-love / Recognition / Glowing skin / Entrepreneurship / Romance / Inner peace / Style / Success / Friendships / Freedom / Wealth / Discipline / Soulmate / Confidence / Experiences / Reinvention / Dream career / Creativity / Femininity / Abundance / Pick what feels like future you. / Tap 3 or more to pin them to your wall. / All / Physical / Career & money / Relationships / Lifestyle / Growth / Next · 3 pinned |
 | 25 · Future you (full scroll: 27 images + 50 words) | `screens/A27_Future-you-full-scroll-27-images-50-words.html` | Beauty / ♡ saved / Financial freedom / Love / ♡ saved / Travel / Fit body / Luxury / ♡ saved / Dream home / Self-love / Recognition / Glowing skin / Entrepreneurship / Romance / Inner peace / Style / Success / Friendships / Freedom / Wealth / Discipline / Soulmate / Confidence / Experiences / Reinvention / Dream career / Creativity / Femininity / Abundance / Or pick the words / What else should future you have? / Physical / Beauty / Fit body / Health / Style / Femininity / Confidence / Glowing skin / Elegance / Glamour / Career & money / Wealth / Success / ♡ Financial freedom / Dream career / Entrepreneurship / Luxury / Independence / Recognition / Abundance / Legacy / Relationships / Love / Romance / Marriage / Soulmate / Friendships / Family / Belonging / Motherhood / Sisterhood / Lifestyle / Travel / Dream home / Adventure / Freedom / Experiences / Creativity / Happiness / Balance / ♡ Soft life / Ease / Growth / Discipline / ♡ Self-love / Inner peace / Purpose / Intelligence / Charisma / Self-respect / Healing / Reinvention / Fulfillment / Self-trust / Spirituality / Pick what feels like future you. / Tap 3 or more to pin them to your wall. / All / Physical / Career & money / Relationships / Lifestyle / Growth / Next · 3 pinned |
@@ -100,6 +115,12 @@ Screen numbers jump from 28 to 30 on purpose. Screen 29 was removed.
 | 35 · Bridge | `screens/A37_Bridge.html` | You told us / You said you start strong, then stop. / This time you’ll have one small action at your pace and proof that you’re changing. / Start my Issue |
 | 36 · Started (loading) | `screens/A38_Started-loading.html` | Money & freedom / Travel / Printing your first Issue / Putting your name on the cover… / Setting your first action… / Choosing tonight’s session for you… |
 | 36 · Started | `screens/A39_Started.html` | Mia’s first Issue / We’ve started your / first Issue. / Money & freedom / Travel / Today / Your cover / This week / Your first action / In 30 days / Your first proof / A year from now / Your 4th Issue / See my sneak peek |
+
+### Paywall
+
+| Screen | File | Copy |
+|---|---|---|
+| Paywall | `screens/C01_Paywall.html` | Close / Gorgeous, gifted & well paid. / Your issue is waiting. Keep making it. / Yearly · 7 days free / $3.33/month after the free trial · Founding member price / $39.99/year / Monthly / No free trial / $9.99/month / Start 7 days free / 7 days free, then $39.99/year. Renews automatically each year unless canceled at least 24 hours before the end of the period. Cancel anytime in Settings › Apple ID › Subscriptions. Printed copies $29.99 each, sold separately. / Restore purchases / Terms (EULA) / Privacy |
 
 ### Part B: magazine maker
 

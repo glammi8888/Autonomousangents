@@ -15,7 +15,7 @@ Download one with Google Drive `download_file_content <id>`, save it here as src
 | 1zUV1USKw9HKWvC36--fcsj2hyz5vB55f | Ethereal experimental portrait 73ef8af1_0 | unused |
 | 1m4dKT7UR2kHBskeTHC5SQGL_hNOfwB_w | Fashion campaign, multiple exposures 2881c378_1 | USED end-of-year-reflection (src-multiple-exposures-walk-megan.png) |
 | 1elljfM1PKWxn-7AF_ZgSWQZRjgKjz6CF | Fashion campaign, multiple exposures 11858d50_1 | reserved: issue11.app landing (Nov 20) |
-| 1-OvoeJM4Ww4KE8ojLP5AHck6pk68cuub | Fashion campaign, multiple exposures 3cdab0db_0 | unused |
+| 1-OvoeJM4Ww4KE8ojLP5AHck6pk68cuub | Fashion campaign, multiple exposures 3cdab0db_0 | USED Dec 3: cover new-year-planning |
 | 1BpiQdJWa1utzXk2_ab9twCplJAFKXHwT | Fashion campaign, multiple exposures 10a60116_1 | unused |
 | 1e6e7SWxdsfDlwt8X5idgX4rogBLLi8Rq | Dreamlike, woman on a sculpture 9a5dc81a_3 | USED personal-magazine |
 | 1aItHpIJTLAxP-njsuLHpX97bpYpD1WeW | Dreamlike, woman on a sculpture 763cc8d4_3 | unused (DON'T use: too close to the personal-magazine cover, Nov 28) |
@@ -34,7 +34,7 @@ Download one with Google Drive `download_file_content <id>`, save it here as src
 | 1mqASaBS9zraxHV5yZ3K6al8A4eaVNGna | Mixed-media 5188de69_3 | USED Dec 1: cover magazine-layout-ideas |
 | 1bVXY1dLmnzNhrHmIRZJ2jmETnuJmncje | Mixed-media e1ae4cb5_0 | unused (downloaded as src-collage-scissors-pink-megan.png; same scissors concept as magazine-collage, keep for a far-apart topic) |
 | 1vLGwXmuoY9OSoQJDCjSOXBDZha1_v2vr | Architectural, woman in a... 759a5c37_3 | unused (tried on Journal Prompts p8, swapped Nov 29) |
-| 1otWixZcQkJjxCkZrmYc0Yihy3GjE5oF3 | Architectural 759a5c37_1 | unused |
+| 1otWixZcQkJjxCkZrmYc0Yihy3GjE5oF3 | Architectural 759a5c37_1 (red staircase) | USED Dec 3: cover bucket-list-ideas |
 | 1Uh1iGp9hBIhVcop0-HfslkL3lyDYMLPq | Architectural 8a165633_2 | reserved: issue11.app landing (Nov 20) |
 
 Note: several are variations of one shoot (same prompt id, _0/_1/_2/_3). Treat variations of the same shoot as "too close" for articles that sit next to each other; spread them across different topics.

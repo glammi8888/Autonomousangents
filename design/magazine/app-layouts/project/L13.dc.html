@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>L13 · Stacked title + half photo</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.lab{margin:0; font-size:9.5px; font-weight:500; letter-spacing:0.18em; text-transform:uppercase; line-height:1.2}
+.ph{filter:contrast(1.04) saturate(0.9)}
+.bd{margin:0 0 9px; font-size:12px; line-height:1.48; text-align:justify; hyphens:auto}
+.hd{margin:0; font-weight:500; letter-spacing:-0.06em}
+</style>
+</helmet>
+<div style="width:816px; height:1056px; position:relative; overflow:hidden; background:#FFFFFF; font-family:'Inter Tight', sans-serif; color:#0D0D0D">
+
+<img class="ph" src="/_blob/6feb4b374f04e3b671374df7bb15bbfc" alt="Her photo: white hair and freckles, bills falling around her" style="display:block; object-fit:cover; object-position:center; position:absolute; left:440px; top:56px; width:376px; height:560px">
+<p class="hd" style="position:absolute; left:88px; top:80px; width:330px; font-size:72px; line-height:0.88">Ten days into my routine.</p>
+<p class="hd" style="position:absolute; left:88px; top:310px; width:320px; font-size:22px; line-height:1.15; letter-spacing:-0.03em">What I changed, what stuck and what I'm keeping for January.</p>
+<div style="position:absolute; left:88px; top:652px; width:656px; height:330px; columns:2; column-gap:24px"><p class="bd">Day one I set an alarm I actually respected. Day three I skipped it and didn't spiral, I just started again the next morning. By day ten the routine was boring, and boring turned out to be the point.</p><p class="bd">What changed: water before coffee, phone in the kitchen, ten minutes of writing before anything else. What didn't stick: the 5am run. I tried it twice and hated it both times, so it's gone.</p><p class="bd">What I'm keeping for January: the writing, the early night on Sundays, and a walk after lunch. Nothing heroic. Just things I can repeat on a bad week too.</p><p class="bd">If you're starting your own, pick one thing you'd still do on your worst day. Start there.</p></div>
+
+<div style="position:absolute; left:88px; right:72px; top:28px; display:flex; justify-content:space-between; color:#0D0D0D"><p class="lab" style="">Routine</p><p class="lab" style="">No. 04 · The 2027 issue</p></div><div style="position:absolute; left:88px; right:72px; bottom:24px; display:flex; justify-content:space-between; align-items:baseline; color:#0D0D0D"><p class="lab" style="">issue11.app</p><p style="margin:0; font-size:11px; font-weight:500">60</p></div>
+<div style="position:absolute; left:0; top:0; width:56px; height:1056px; pointer-events:none; background:linear-gradient(90deg, rgba(0,0,0,0.16), rgba(0,0,0,0.05) 45%, rgba(0,0,0,0))"></div>
+<svg style="position:absolute; inset:0; width:100%; height:100%; pointer-events:none; mix-blend-mode:multiply; opacity:{{grain}}" aria-hidden="true"><filter id="gL13"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter><rect width="100%" height="100%" filter="url(#gL13)"></rect></svg>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"grain": {"editor": "range", "default": 0.16, "min": 0, "max": 0.4, "step": 0.02}, "$preview": {"width": 816, "height": 1056}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { grain: this.props.grain ?? 0.16 };
+  }
+}
+</script>
+</body>
+</html>

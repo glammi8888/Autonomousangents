@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>L15 · Three columns + round photo</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.lab{margin:0; font-size:9.5px; font-weight:500; letter-spacing:0.18em; text-transform:uppercase; line-height:1.2}
+.ph{filter:contrast(1.04) saturate(0.9)}
+.bd{margin:0 0 9px; font-size:12px; line-height:1.48; text-align:justify; hyphens:auto}
+.hd{margin:0; font-weight:500; letter-spacing:-0.06em}
+</style>
+</helmet>
+<div style="width:816px; height:1056px; position:relative; overflow:hidden; background:#FFFFFF; font-family:'Inter Tight', sans-serif; color:#0D0D0D">
+
+<p class="hd" style="position:absolute; left:88px; top:80px; width:640px; font-size:64px; line-height:0.9">The money talk I kept putting off.</p>
+<img class="ph" src="/_blob/945d3c161f492df0c477983fb5afeac6" alt="Her photo: a hand wearing a diamond ring" style="display:block; object-fit:cover; object-position:center; position:absolute; left:88px; top:290px; width:300px; height:300px; border-radius:50%">
+<p class="hd" style="position:absolute; left:420px; top:300px; width:320px; font-size:22px; line-height:1.15; letter-spacing:-0.03em">One meeting, twelve minutes, a plan on paper.</p>
+<div style="position:absolute; left:88px; top:640px; width:656px; display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:24px"><div style="min-width:0"><p class="bd">I'd been avoiding one conversation for a year: asking what the next level pays, and what it takes to get there.</p><p class="bd">So I wrote it down first. Three things I've done this year, with numbers. One thing I want to learn next. One question for my manager.</p></div><div style="min-width:0"><p class="bd">I practised it out loud in the car. Twice. It still felt awkward, and that's fine.</p><p class="bd">The meeting took twelve minutes. No answer yet, but there's a plan on paper and a date to check in. That already feels like a different job.</p></div><div style="min-width:0"><p class="bd">What helped: writing the facts before the feelings, and asking a question instead of making a speech.</p><p class="bd">Next action: send the follow-up email on Friday, with the three things attached.</p></div></div>
+
+<div style="position:absolute; left:88px; right:72px; top:28px; display:flex; justify-content:space-between; color:#0D0D0D"><p class="lab" style="">Money</p><p class="lab" style="">No. 04 · The 2027 issue</p></div><div style="position:absolute; left:88px; right:72px; bottom:24px; display:flex; justify-content:space-between; align-items:baseline; color:#0D0D0D"><p class="lab" style="">issue11.app</p><p style="margin:0; font-size:11px; font-weight:500">72</p></div>
+<div style="position:absolute; left:0; top:0; width:56px; height:1056px; pointer-events:none; background:linear-gradient(90deg, rgba(0,0,0,0.16), rgba(0,0,0,0.05) 45%, rgba(0,0,0,0))"></div>
+<svg style="position:absolute; inset:0; width:100%; height:100%; pointer-events:none; mix-blend-mode:multiply; opacity:{{grain}}" aria-hidden="true"><filter id="gL15"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter><rect width="100%" height="100%" filter="url(#gL15)"></rect></svg>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"grain": {"editor": "range", "default": 0.16, "min": 0, "max": 0.4, "step": 0.02}, "$preview": {"width": 816, "height": 1056}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { grain: this.props.grain ?? 0.16 };
+  }
+}
+</script>
+</body>
+</html>

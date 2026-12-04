@@ -15,3 +15,7 @@ Layout: off-white band on top with logo + pink mono label + big headline (92px);
 | EP03 | POV: you stopped waiting for january and started tonight | getting ready at a mirror with notes (blog mirror-work photo, reused: flag) | /rebrand-kit |
 | EP04 | what do you secretly think you don't deserve to earn? | woman in a money vault (vision board kit pack photo) | /journal-prompts |
 Status: waiting for Megan's go.
+
+## Mix MX01–MX04 (mix.js, contact-sheet-mix.png) · Megan, Dec 4: "Ok let's do a mix of both styles!"
+EP hook up top + matching photo, then FL flat page row, mono label "PDF · N PAGES · FREE", square black "get the free kit →", ISSUE11.APP.
+Megan, Dec 4: "let's start posting them starting tomorrow (can be 5 pins tomorrow so the 3 scheduled + 2 of these)".

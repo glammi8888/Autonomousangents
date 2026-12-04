@@ -176,3 +176,6 @@ Megan, Nov 26: "keep looking on what is going viral in our niche content wise vi
 - Borrow **formats and hooks**, never content, photos or wording. Winning formats so far (Nov 26): the free
   system/roadmap carousel, vision-board-came-true proof, numbered series (13/15), "all you'll ever need" list +
   "save this", aesthetic-only slides, "lock in and actually stick to it".
+
+## Titles (Megan, Dec 4: "Make sure titles create a curiosity gap" / "It's crucial" / "And connects to the pain of users" / "Make it emotional")
+Every title: search keyword + the reader's pain in her words + an open loop only the kit answers. Example: "Journal prompts for the girl who held it together all year (the first one hurts)". Never a flat keyword-only title.

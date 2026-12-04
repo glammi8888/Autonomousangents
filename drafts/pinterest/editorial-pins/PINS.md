@@ -22,3 +22,13 @@ Megan, Dec 4: "let's start posting them starting tomorrow (can be 5 pins tomorro
 Scheduled Dec 5 (Megan's go): MX01 15:37 PT → /journal-prompts (utm mx01), board 943, Metricool 453736815 · MX03 18:41 PT → /rebrand-kit (utm mx03), board 941, Metricool 453736857. Dec 5 = 5 pins (Megan's exception to 3/day).
 MX02 + MX04 ready, waiting for slots.
 MX05 "for the girl who feels behind this year" (e25 at a desk → /rebrand-kit) · MX06 "if you only answer one question before 2027, make it this one" (writing in a journal → /journal-prompts, the question sits on page 5 of the kit). mix2.js. Waiting for Megan's go on slots.
+
+## Pin titles (Megan, Dec 4: "Make sure titles create a curiosity gap" / "It's crucial" / "And connects to the pain of users" / "Make it emotional")
+| Pin | Title | Status |
+|---|---|---|
+| MX01 | Journal prompts for the girl who held it together all year (the first one hurts) | live in Metricool, Dec 5 15:37 (id 453741348) |
+| MX03 | Tired of starting over every January? The 2027 glow up that starts tonight | live in Metricool, Dec 5 18:41 (id 453741412) |
+| MX02 | Vision board ideas 2027 for the girl whose board was forgotten by March | draft |
+| MX04 | Money journal prompts for the girl who feels guilty wanting more | draft |
+| MX05 | Feeling behind in life? The quiet 30-day glow up for when you're tired | draft |
+| MX06 | Journal prompts for 2027: the one question most of us are scared to answer | draft |

@@ -45,7 +45,7 @@ You are the **Dev Lead** of ISSUE11 (created Dec 4, 2026; Megan, word for word: 
    - UIBackgroundModes
    - subscriptions: RevenueCat offering, Restore purchases, Terms/EULA + Privacy links, prices from the store
    - account deletion
-   - AI consent wording ("an AI provider")
+   - AI consent wording ("an AI provider"), and Megan's rule that the AI never reveals what is under the hood: system instruction + reply brand filter + no provider field in API responses
    - no placeholder or test copy
    - copy rules
    - app icon set

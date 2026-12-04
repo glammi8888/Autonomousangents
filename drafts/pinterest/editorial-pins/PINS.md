@@ -19,3 +19,5 @@ Status: waiting for Megan's go.
 ## Mix MX01–MX04 (mix.js, contact-sheet-mix.png) · Megan, Dec 4: "Ok let's do a mix of both styles!"
 EP hook up top + matching photo, then FL flat page row, mono label "PDF · N PAGES · FREE", square black "get the free kit →", ISSUE11.APP.
 Megan, Dec 4: "let's start posting them starting tomorrow (can be 5 pins tomorrow so the 3 scheduled + 2 of these)".
+Scheduled Dec 5 (Megan's go): MX01 15:37 PT → /journal-prompts (utm mx01), board 943, Metricool 453736815 · MX03 18:41 PT → /rebrand-kit (utm mx03), board 941, Metricool 453736857. Dec 5 = 5 pins (Megan's exception to 3/day).
+MX02 + MX04 ready, waiting for slots.

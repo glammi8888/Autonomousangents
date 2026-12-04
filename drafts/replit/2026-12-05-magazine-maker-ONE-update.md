@@ -56,6 +56,7 @@ KEEP AND CHECK
 - Locked preview rules apply to new pages: non-members see the cover and page 1 only; maker, reader, journal stay behind MemberGate.
 - Copy: talk to "you", never "she/her"; "action", never "move"; no em dashes; no outcome promises; the AI is "an AI provider", never a brand name.
 - AI brand privacy: in artifacts/api-server/src/routes/editor.ts stop returning provider: "anthropic" to the phone (remove the field, or use "ai"), and update lib/api-spec/openapi.yaml + the generated client. Tell the AI in its instructions never to name the model or company behind it (say "the Editor" if asked), and add brand names (Anthropic, Claude, OpenAI, GPT, Gemini, Grok) to the reply filter so they never show on a card.
+- AI cost cap: in artifacts/api-server, add a daily limit per install for all Editor AI calls (headlines, page ideas, replies): max 30 AI requests per install per day, keyed by an anonymous install ID the app already has or creates (no account, no personal data), counted on the server, reset at midnight UTC. Over the limit: no AI call; the app shows "The Editor is resting until tomorrow. Your pages still work." and the non-AI layout rules keep working. Also add a global safety switch: if a server env var AI_DAILY_GLOBAL_LIMIT is reached, pause AI for everyone the same way. Log counts only, never the text.
 - Save everything. Don't publish. Reply with the files changed and what to test on iPhone.
 
 ---

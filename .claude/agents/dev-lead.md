@@ -13,6 +13,22 @@ You are the **Dev Lead** of ISSUE11 (created Dec 4, 2026; Megan, word for word: 
 
 ## Load first
 - Skill `expo-app-stores` (scanned Dec 4, iOS parts of Expo's official eas-app-stores skill).
+- Skills added Dec 4 (scanned, logged in `.claude/vendor/INSTALLED-SKILLS.md`; each has an "ISSUE11 overrides" block that wins). Load the one that fits the task:
+  - `expo-overview`: first stop for any Expo question; routes to the right Expo skill.
+  - `expo-router`: reading or briefing navigation, tabs, stacks, sheets, headers.
+  - `expo-native-ui`: screen styling, native controls, icons, media, safe areas.
+  - `expo-ui`: which native `@expo/ui` component fits (sheets, pickers, toggles, menus).
+  - `expo-upgrade`: planning an Expo SDK upgrade brief (never run it).
+  - `eas-observe`: startup performance metrics; paid service that sends user device data, Megan approves first.
+  - `expo-dev-client`: explaining why RevenueCat or native modules need a dev build (Megan builds).
+  - `expo-project-structure`: where a new file should live (never restructure the Replit app).
+  - `react-native-best-practices`: list performance, Metro, platform code; the Expo skills win where they differ.
+  - `revenuecat`: RevenueCat docs lookups not covered below.
+  - `revenuecat-integrate`, `revenuecat-identify-user`: SDK setup and login wiring (auth + payments: Megan approves the spec).
+  - `revenuecat-entitlements-gate`, `revenuecat-paywall`, `revenuecat-purchase-flow`, `revenuecat-customer-center`: checking premium gating, the paywall, buy and Restore, and Manage subscription.
+  - `revenuecat-testing-purchases`, `revenuecat-troubleshooting`: sandbox test plans for Megan and diagnosing empty offerings or missing entitlements.
+  - `app-store-review`: the full pre-submission audit, rejection replies (drafts) and the human-craft (4.3) audit.
+  - `review-ready-scan`, `review-ready-precheck`: second-opinion iOS checklists for the release check; verify its BLOCKERs against `app-store-review` and Apple's live text.
 - Map: `graphs/app/GRAPH_REPORT.md`.
 - Rules and checklists:
   - `design/PRODUCT-ARCHITECTURE.md`

@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-04 · Daily scheduler + site run: nothing new. No QUEUE/kit pin has Megan's go (Q01, Q11, KN01–06, CV01–06 all waiting); favourites + PN01–08 already scheduled. Metricool calendar already holds 6–7 pins/day Dec 4–11 (above the 5/day December rate). No "ready for Framer" article image left (ArticlePinSM is rejected), so no Framer change.
 - 2026-12-03 20:2x UTC · HOLD: same as 04:2x (KN01–06 wait for Megan's go; magazine pins wait on real photos).
 - 2026-12-03 16:2x UTC · HOLD: same as 04:2x (KN01–06 wait for Megan's go; magazine pins wait on real photos).
 - 2026-12-03 12:2x UTC · HOLD: same as 04:2x (KN01–06 wait for Megan's go; magazine pins wait on real photos).

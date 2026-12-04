@@ -6,6 +6,27 @@ carousels (Apify `apify~instagram-hashtag-scraper`, type Sidecar). The Pinterest
 flag and its like counts are mostly 0, so it isn't used for this. Raw data sits next to this file
 (`<date>-viral-carousels.json`). We copy **formats and hooks**, never someone's content, photos or wording.
 
+## 2026-12-04 · 60 TikToks (7 slideshows) + 22 Instagram carousels (searches: free 2027 planner printable, journal prompts for healing, feeling behind in life, manifestation tips for beginners · IG: #freeprintable #journalingprompts #newyearnewme #selfgrowth #2027goals)
+Focus today: emotional hooks and curiosity (Megan, Dec 3: our pins get saves but almost no outbound clicks).
+
+**Top performers**
+| Views / likes | Saves / comments | Format | Link |
+|---|---|---|---|
+| 8.0M views | 161k saves | TikTok slideshow, "i always think i have nothing to say or feel until i give myself an unfiltered space to write" (healing prompts) | tiktok.com/@werenotreallystrangers/video/7558271620972809485 |
+| 2.2M views | 100k saves · **2,928 comments** | TikTok, "the most important things i learned about manifestation" | tiktok.com/@happymindmentor/video/7597468317523217686 |
+| 660k views | 59k saves (**9.0%**) | TikTok, "let this be your sign to start a manifestation journal" | tiktok.com/@sparklesome/video/7657636499499830541 |
+| 2.3M views | 52k saves · 1,256 comments | TikTok, feeling behind in life (no caption, pure feeling) | tiktok.com/@the.msgr/video/7636929560654761238 |
+| 1.9M views | 46k saves | TikTok, "i feel so behind in life" | tiktok.com/@__torturedpoet/video/7601849515607444758 |
+| 721k views | 36k saves · 1,962 comments | TikTok, "i want to make a series trying manifestation methods, should i?" (asks the viewer) | tiktok.com/@lorvynaa/video/7692058558396910881 |
+| 1,343 likes | 109 comments | IG, "i made this into a PDF because people kept asking, message me and i'll send it" | instagram.com/p/DfzbgUsCp_s/ |
+
+**Patterns that win (for clicks)**
+1. **"I feel behind" is a huge emotional search** (several videos at 2M+ views, 1,000–2,200 comments each). → Backs CV05 "for the girl who feels behind this year". Use it as a series hook.
+2. **Confession before the prompts** ("i always think i have nothing to say until…") beats a plain prompt list. → Add one honest first-person line above the prompts on journal pins.
+3. **A question to the viewer pulls comments** ("should i?", "which one are you picking?").
+4. **"people kept asking, so i made it a PDF"** frames the freebie as wanted, not pushed. → Only use if true for our kits.
+5. **"Let this be your sign to…" saves at 9%.** → "let this be your sign to start your 2027 journal tonight" for the journal kit.
+
 ## 2026-12-03 · 60 TikToks (8 slideshows) + 41 Instagram carousels (searches: couple magazine gift, diy valentines gift for boyfriend, 2027 vision board ideas, glow up plan 2027 · IG: #couplemagazine #visionboardideas #2027visionboard #glowup2027 #journalprompts)
 
 **Top performers**

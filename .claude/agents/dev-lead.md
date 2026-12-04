@@ -28,6 +28,7 @@ You are the **Dev Lead** of ISSUE11 (created Dec 4, 2026; Megan, word for word: 
   - `revenuecat-entitlements-gate`, `revenuecat-paywall`, `revenuecat-purchase-flow`, `revenuecat-customer-center`: checking premium gating, the paywall, buy and Restore, and Manage subscription.
   - `revenuecat-testing-purchases`, `revenuecat-troubleshooting`: sandbox test plans for Megan and diagnosing empty offerings or missing entitlements.
   - `app-store-review`: the full pre-submission audit, rejection replies (drafts) and the human-craft (4.3) audit.
+  - `asc-submission-health`: App Store Connect readiness checklist (first subscription attached to the version, export compliance, privacy, review notes); turn it into Megan's manual steps, never run `asc`.
   - `review-ready-scan`, `review-ready-precheck`: second-opinion iOS checklists for the release check; verify its BLOCKERs against `app-store-review` and Apple's live text.
 - Map: `graphs/app/GRAPH_REPORT.md`.
 - Rules and checklists:

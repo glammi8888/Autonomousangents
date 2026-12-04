@@ -32,3 +32,4 @@ MX05 "for the girl who feels behind this year" (e25 at a desk → /rebrand-kit) 
 | MX04 | Money journal prompts for the girl who feels guilty wanting more | draft |
 | MX05 | Feeling behind in life? The quiet 30-day glow up for when you're tired | draft |
 | MX06 | Journal prompts for 2027: the one question most of us are scared to answer | draft |
+Scheduled (Megan, Dec 4: "Yes add 1 a day starting Dec 6"), 15:37 PT: MX02 Dec 6 (453743566, board 942) · MX04 Dec 7 (453743621, 943) · MX05 Dec 8 (453743703, 941) · MX06 Dec 9 (453743752, 943). Click test window Dec 5–18; read at day 7 (Dec 12) and day 14 (Dec 19) vs 0.086%.

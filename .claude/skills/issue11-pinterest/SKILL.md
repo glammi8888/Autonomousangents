@@ -179,3 +179,5 @@ Megan, Nov 26: "keep looking on what is going viral in our niche content wise vi
 
 ## Titles (Megan, Dec 4: "Make sure titles create a curiosity gap" / "It's crucial" / "And connects to the pain of users" / "Make it emotional")
 Every title: search keyword + the reader's pain in her words + an open loop only the kit answers. Example: "Journal prompts for the girl who held it together all year (the first one hurts)". Never a flat keyword-only title.
+
+UPDATE Dec 4 (Megan: "Please look at the copy of viral pins because this is whack"): the TITLE stays short like viral pins ("30 journal prompts for 2027 (free printable) 🤍"). The emotional hook and the curiosity gap live on the pin image and in the first line of the description.

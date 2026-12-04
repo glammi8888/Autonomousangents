@@ -33,3 +33,13 @@ MX05 "for the girl who feels behind this year" (e25 at a desk → /rebrand-kit) 
 | MX05 | Feeling behind in life? The quiet 30-day glow up for when you're tired | draft |
 | MX06 | Journal prompts for 2027: the one question most of us are scared to answer | draft |
 Scheduled (Megan, Dec 4: "Yes add 1 a day starting Dec 6"), 15:37 PT: MX02 Dec 6 (453743566, board 942) · MX04 Dec 7 (453743621, 943) · MX05 Dec 8 (453743703, 941) · MX06 Dec 9 (453743752, 943). Click test window Dec 5–18; read at day 7 (Dec 12) and day 14 (Dec 19) vs 0.086%.
+
+## Final titles (Megan, Dec 4: "Ok make it extra emotional" / "Remove term "quiet" please make it sound human and not ai") · live in Metricool
+| Pin | Date | Title | Metricool id |
+|---|---|---|---|
+| MX01 | Dec 5 15:37 | Journal prompts for when you held everyone together this year and nobody held you | 453744101 |
+| MX03 | Dec 5 18:41 | 2027 glow up for the girl tired of promising herself this year will be different | 453744477 |
+| MX02 | Dec 6 15:37 | Vision board ideas 2027 for the girl who stopped believing her board would come true | 453744524 |
+| MX04 | Dec 7 15:37 | Money journal prompts for the girl who was taught wanting more is selfish | 453744577 |
+| MX05 | Dec 8 15:37 | Feeling behind in life while everyone else seems ahead? A 30-day glow up that starts small | 453744628 |
+| MX06 | Dec 9 15:37 | Journal prompts for 2027: the one question you'll want to skip (don't) | 453744674 |

@@ -59,7 +59,7 @@ All used as of Nov 19 except: thanksgiving turkey woman (saved for a Thanksgivin
 | 1dyYS3yK_MGUiNhzINGSTR6ni_omsbJ81 | Wedding or engagement, indie magazine 2 | unused |
 | 1dHdGWugTUTuZAFWJAfuvAuQzb07vcTXR | Wedding or engagement, indie magazine 1 | unused |
 | 1oBPVE1FjfSt6BfHNWIU00TbVBE5bWZ_Q | Wedding or engagement, indie magazine 0 | unused |
-| 1G2bGx1DABfgjr0GnCf3IIp9iP5TxaDTp | Group of friends, 70s film style | unused |
+| 1G2bGx1DABfgjr0GnCf3IIp9iP5TxaDTp | Group of friends in winter knits, 70s film style | USED Dec 4: cover winter-bucket-list |
 | 1KNkTFZbaQzAy3kHq4KdJjmwavyY3T9ev | "A gift", pink, zoomed out | unused (check for readable text before use) |
 | 1JjvRL90Yo5WAbI9dJD_HEO36jpZh8K2Q | Model prompted to resemble a real K-pop celebrity | DON'T USE (looks like a real person: trust/likeness risk) |
 | 1qlDnnB2VTJogLTEqgkThEW8eGd8MfJ4K | Same, variant 2 | DON'T USE (same reason) |

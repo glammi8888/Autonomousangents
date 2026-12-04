@@ -49,3 +49,17 @@ All used as of Nov 19 except: thanksgiving turkey woman (saved for a Thanksgivin
 | 1srvkPwg1lh-Vxw40F4WWLTwZoV1638rl | glammi_new_way_of_manifestation_woman (gold flecks, eyes closed, water ripple) | USED Dec 2: cover manifestation-methods |
 | 1v6Z6rqVp7OnDsxJY0TpSbOBVOPd02vcJ | Art magazine spread, yellow/silver faces 7bad6742_0 | unused (right face cut by page edge, not for covers) |
 | 17OJc_RNKDd6_VlghiNDEUFHF7KQUvILq | Magazine layout, hands over face 3 | unused (left face cut, square) |
+
+## Batch Dec 3 (10 photos added by Megan ~18:37Z, folder "ISSUE11 Images")
+| id | title (short) | status |
+|---|---|---|
+| 1bOudrmbh1T9Bo_KHueDvmRR28kYkzuOQ | Travel to London, Oxford Street at dusk (pink-lit building) | USED Dec 4: cover travel-journal-ideas (cropped above the shop signs) |
+| 1lFo7SPRRVlzHdxe_rBFssqn6E_wYFwUr | Graduation, influencer style | unused (graduation magazine is a spring row, P4) |
+| 1VEQD9e2sMExb7VxlcEGyzUJ5l9OacvV8 | Graduation, editorial style | unused (P4, spring) |
+| 1dyYS3yK_MGUiNhzINGSTR6ni_omsbJ81 | Wedding or engagement, indie magazine 2 | unused |
+| 1dHdGWugTUTuZAFWJAfuvAuQzb07vcTXR | Wedding or engagement, indie magazine 1 | unused |
+| 1oBPVE1FjfSt6BfHNWIU00TbVBE5bWZ_Q | Wedding or engagement, indie magazine 0 | unused |
+| 1G2bGx1DABfgjr0GnCf3IIp9iP5TxaDTp | Group of friends, 70s film style | unused |
+| 1KNkTFZbaQzAy3kHq4KdJjmwavyY3T9ev | "A gift", pink, zoomed out | unused (check for readable text before use) |
+| 1JjvRL90Yo5WAbI9dJD_HEO36jpZh8K2Q | Model prompted to resemble a real K-pop celebrity | DON'T USE (looks like a real person: trust/likeness risk) |
+| 1qlDnnB2VTJogLTEqgkThEW8eGd8MfJ4K | Same, variant 2 | DON'T USE (same reason) |

@@ -1,7 +1,7 @@
 # 🍎 App Store readiness checklist (ISSUE11)
 
 Megan's rule: ISSUE11 must qualify for the Apple App Store. The Planner checks new features against this list, and the Reviewer treats a likely rejection as a blocker.
-**Last checked:** Nov 6, 2026 (sources: developer.apple.com/news items Oct 2 – Nov 4, 2026; previous check Oct 2). Apple changes these rules often, so re-verify against the official App Review Guidelines at build start (Nov) and before submission (Jan).
+**Last checked:** Dec 4, 2026 by 🩶 OPS Friday retro (sources: developer.apple.com/news items Nov 4 – Dec 3, 2026; Upcoming Requirements page; App Review Guidelines live text for 5.1.2(i), 3.1.3(e), 5.1.1(v), 3.1.2, 2.3.14). Previous check Nov 6. Re-verify before every submission.
 
 ## Build & tooling
 - [ ] Built with **Xcode 26 / iOS 26 SDK or later** (required for uploads since Apr 28, 2026). Check that the Despia or Capacitor output meets this. Current release is iOS 27: build and test with the latest Xcode 27.x.
@@ -23,7 +23,7 @@ Megan's rule: ISSUE11 must qualify for the Apple App Store. The Planner checks n
 - [ ] Every permission prompt (notifications, photos, etc.) has a clear purpose text and is asked only when needed.
 - [ ] **AI:** explicit user permission before sending personal data (journal entries, photos) to any third-party AI service (2026 rule).
 - [ ] Privacy manifests present for third-party SDKs.
-- [ ] If there are accounts: **account deletion inside the app** (5.1.1(v)).
+- [ ] If there are accounts: **account deletion inside the app** (5.1.1(v)). v1 has NO accounts (Megan Nov 27 + Dec 4), so this does not apply; ship "Delete all my data" instead. Re-check if sign-in ever returns.
 - [ ] App Tracking Transparency prompt only if we track users across apps or websites.
 
 ## Login (4.8)
@@ -43,6 +43,8 @@ Megan's rule: ISSUE11 must qualify for the Apple App Store. The Planner checks n
 - [ ] Age rating questionnaire answered honestly.
 
 ## Sources
+- https://developer.apple.com/news/ (checked Dec 4, 2026)
+- https://developer.apple.com/news/?id=4o5ie73a (Nov 17 tax and price updates)
 - https://developer.apple.com/news/upcoming-requirements/
 - https://developer.apple.com/app-store/review/guidelines/
 - https://9to5mac.com/2026/06/09/apple-tightens-app-review-guidelines-against-apps-that-do-not-add-value-to-the-app-store/
@@ -67,3 +69,12 @@ Megan's rule: ISSUE11 must qualify for the Apple App Store. The Planner checks n
 - [ ] **SDK minimum (from Sep 9 notice):** from April 2027, uploads must use the iOS 27 SDK. Plan the build for that if submission slips past March.
 - Opportunity: **Retention messages (Nov 4)** in the subscription cancellation flow (text, image or offer) are configurable in App Store Connect. Worth adding at launch (Revenue Lead).
 - Opportunity: **new product page headers / search result assets (Oct 5)** help App Store featuring; add to the ASO plan.
+
+## New since Nov 6, 2026 (checked Dec 4 by 🩶 OPS, for the Dec 6 submission)
+- **No App Review Guidelines change since Oct 16** and **no new Upcoming Requirement** (newest is Sep 9, iOS 13 minimum). Nothing new blocks Sunday's submission.
+- Live text re-read Dec 4: **5.1.2(i)** "clearly disclose where personal data will be shared with third parties, including with third-party AI, and obtain explicit permission before doing so" → our consent screen before journal text goes to an AI provider stays mandatory. **3.1.3(e)** physical goods "must use purchase methods other than in-app purchase" → print $29.99 via Stripe/Apple Pay is correct; never IAP. **5.1.1(v)** only applies "if your app supports account creation" → not us in v1. **3.1.2(c)** describe what the user gets for the price before subscribing. **2.3.14** creative assets must not show "specific or discounted pricing information" → keep prices and "free trial" out of screenshots/previews.
+- **Age rating descriptors (Nov 2 notice):** answer the new questions in App Store Connect before submitting (ISSUE11: No to Shared Location and Dating). Rating 16+.
+- **Tax and price updates (Nov 17):** price changes Dec 3 in Botswana, Colombia, Egypt, Rwanda, Türkiye (auto-renewable subscriptions excluded); California sales tax on some app categories from Jan 1, 2027 (added at checkout by Apple). No action for us.
+- **Retention messages for subscriptions (Nov 4):** live in App Store Connect; add one at launch week (Revenue, optional, not a blocker).
+- **SDK/Xcode:** unchanged. Xcode 26+ required now; iOS 27 SDK required from April 2027. Build with the latest Xcode 27.x.
+- Opportunity for featuring: **Siri AI open to all developers (Nov 3)** + App Intents ("Add a page to my Issue", "Open today's journal") would fit v1.1. App Store Awards announced Dec 3 (featuring calendar is in holiday mode; the Nov 24 nomination stands).

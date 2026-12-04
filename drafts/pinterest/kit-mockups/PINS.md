@@ -10,3 +10,7 @@ From the outbound-clicks brief Megan sent (drafts/pinterest/briefs/2026-12-03-OU
 | MK06 | 30 days to your 2027 rebrand, free | …rebrand-kit…utm_content=mk06 | 941 |
 Flag: the glow up kit PDF cover still says "2027 Personal Rebrand Kit" while the page/pins say "life glow up kit". The brief asks pin, page and product to match.
 Status: waiting for Megan's go. Under the 3-a-day rule they replace favourites slots (favourites move later).
+
+## Dec 4 · variety + flat versions
+- MV01–MV06 (mk2.js, contact-sheet-variety.png): fan, grid with "+26 more", dark hook, checklist, question + cover, free badge. Megan: "The kits look cartoony" → tilted pages with drop shadows read fake and break the brand rule (flat, sharp, no shadows).
+- FL01–FL03 (fl.js, contact-sheet-flat.png): flat editorial in the app brand: hairline rule, mono label "PDF · 10 PAGES · PRINTABLE", the kit's own photo, bold headline, flat page thumbnails with thin borders, square black CTA. No tilt, no shadow. Recommended direction for click pins.

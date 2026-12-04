@@ -4,3 +4,14 @@ Built: full-bleed kit photo, small mono label in pink, one cover line (62px, wei
 Photos: each kit's own cover photo (ED01–ED04); ED05 = e10 (claimed in PHOTO-CLAIMS.md).
 Not done yet: the kit shown as a real printed magazine in the frame. That needs real photos of printed kits (rule: real magazines only, no rendered mockups).
 Links: ED01/ED04 → /journal-prompts, ED02 → /vision-board-kit, ED03/ED05 → /rebrand-kit (utm_content=ed01..ed05). Status: waiting for Megan's go.
+
+## v2 EV01–EV04 (ed2.js) · Megan: "less compelling" + "image doesn't match the text" → photos matched to the line, bigger line.
+## v3 EP01–EP04 (ed3.js, contact-sheet-v3.png) · Megan, Dec 4: "The sweet spot is between this round and the last one": photo acts out the line, small kit cover in a corner, bigger headline high on the pin, short "free kit, issue11.app" line, keep the hooks.
+Layout: off-white band on top with logo + pink mono label + big headline (92px); editorial photo below; flat kit cover (white border, "FREE KIT" tag) bottom-left + a small payoff/link card.
+| Pin | Hook | Photo (acts out) | Kit |
+|---|---|---|---|
+| EP01 | what did 2026 cost you that nobody saw? | hands writing in a journal (journal kit cover photo) | /journal-prompts |
+| EP02 | your 2027 vision board, ready to print tonight | polaroids pinned on a wall (landing S3e photo, reused: flag) | /vision-board-kit |
+| EP03 | POV: you stopped waiting for january and started tonight | getting ready at a mirror with notes (blog mirror-work photo, reused: flag) | /rebrand-kit |
+| EP04 | what do you secretly think you don't deserve to earn? | woman in a money vault (vision board kit pack photo) | /journal-prompts |
+Status: waiting for Megan's go.

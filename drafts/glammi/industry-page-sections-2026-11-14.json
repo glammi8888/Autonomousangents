@@ -271,5 +271,44 @@
     "/blog/how-to-rank-in-chatgpt"
    ]
   ]
+ },
+ "/aeo-for-plastic-surgeons": {
+  "label": "< For plastic surgeons >",
+  "who": "patients",
+  "asks": [
+   "Who is the best board-certified surgeon for a natural-looking rhinoplasty in Los Angeles?",
+   "What does recovery from a tummy tuck look like, and which surgeon near me explains it well?",
+   "Which plastic surgeon in Beverly Hills is known for subtle facelift results?"
+  ],
+  "looks": "Patients research for weeks before they book a consultation, and more of that research now happens in AI answers. AI tools lean on what they can verify: the surgeon's name and board certification stated plainly, a page for each procedure that covers candidacy, recovery and cost ranges, before-and-after galleries shared with patient consent, a complete Google Business Profile and reviews that name the procedure. Mentions in medical directories, local press and procedure roundups help AI connect the surgeon with the results patients ask about.",
+  "mistakes": "The most common gaps we see: the practice name and the surgeon's name used inconsistently across the website, directories and social profiles, one long 'procedures' page instead of a page per procedure, galleries with no written context and review replies that confirm someone is a patient. We fix the facts first, then build the procedure pages AI quotes.",
+  "faq": [
+   [
+    "How long does AEO take for a plastic surgery practice?",
+    "Most practices see first changes in AI answers within one to three months, once procedure pages, the surgeon's profile and listings are consistent. We re-check the same patient questions every month so you can see what moved."
+   ],
+   [
+    "Should the practice or the surgeon be the name AI recommends?",
+    "Both. Patients often ask for a surgeon by name, so the surgeon's credentials and profile need to match everywhere, and the practice page should clearly connect the two."
+   ],
+   [
+    "Is it safe to answer reviews and patient questions publicly?",
+    "Yes, with care. Reply to reviews without confirming that the reviewer is a patient, and keep procedure pages general. Personal medical advice belongs in a consultation."
+   ]
+  ],
+  "reads": [
+   [
+    "Plastic surgery SEO",
+    "/blog/plastic-surgery-seo"
+   ],
+   [
+    "Marketing for plastic surgeons",
+    "/blog/marketing-for-plastic-surgeons"
+   ],
+   [
+    "Google Business Profile optimization checklist",
+    "/blog/google-business-profile-optimization"
+   ]
+  ]
  }
 }

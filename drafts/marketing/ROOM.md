@@ -89,6 +89,15 @@ Hand-off by files, not by calling each other: new article URLs come from the AEO
 - 🖋 **The Editor (not run this round):** Wallpaper pack v1 done. Vision Board Kit + Journal Prompts wait on your layout pick.
 
 ## 5c. Cycle stand-up (latest first)
+**Cycle 38 · Dec 4, 22:25 UTC (daily, Friday)**
+- 📅 Dates (CURRENT FACTS, Dec 4): App Store submission by **Sun Dec 6** (Megan submits); launch Fri Dec 11. Magazine maker in the launch build. ISSUE100 = US + Canada, 3 months free.
+- 💜 PR: press pitches = **Gmail drafts Megan sends herself** (settled, so the inbox-connection question is closed). Wave 1 ready, embargoed to Dec 11. Launch prep: print fulfilment guide + Apple rejection kit drafted.
+- 📌 Pinterest: rule now max 3 pins/day, every pin links to a free kit, no cartoony 3D mockups. 3/day through Dec 30; the MX click test runs Dec 5–9 (Megan's go), clicks read Dec 12.
+- 🔎 SEO/AEO: 2/day. Megan's 28-day Search Console export shows **self-love-affirmations** is the biggest gap; that page was expanded (95 affirmations). Site-wide "move" → "action" wording fix (51 articles).
+- 🩶 OPS retro: the CURRENT FACTS box had drifted (still said $69.99); it's fixed. A new rule says every room updates its own card on Megan Today when it finishes or gets blocked. Done for this room just now.
+- 🚀 Mobile Growth: 7 days. Gating on Megan: Search Ads yes/no, Reddit yes/no (asked Dec 1, once).
+- 0 subagents.
+
 **Cycle 37 · Dec 3, 22:25 UTC (daily)**
 - ⚠️ Correction (Megan's Dec 3 rule): only call a keyword "page 1" when the SERPWatcher tracker shows it. On Nov 30 I reported "how to stop overthinking" as our first page-1 result from a Search Console average over a handful of impressions. That wasn't confirmed. Numbers row fixed.
 - 💜 PR / OPS: **master media list** `drafts/pr/MEDIA-LIST.md` (merged from parts 1–4 + our 100-outlet list, ranked, published contacts only; email check: 109 valid, 54 catch-all, 45 risky, 31 unknown, 3 invalid). Sending rule: valid first; catch-all/risky max 3/day; never invalid. Megan: no podcasts. Press release SEO version applied (vision board magazine / vision board app keywords, Megan "yes apply it"). Our earlier outlets-100 file is now a source for that master list.

@@ -21,3 +21,4 @@ EP hook up top + matching photo, then FL flat page row, mono label "PDF · N PAG
 Megan, Dec 4: "let's start posting them starting tomorrow (can be 5 pins tomorrow so the 3 scheduled + 2 of these)".
 Scheduled Dec 5 (Megan's go): MX01 15:37 PT → /journal-prompts (utm mx01), board 943, Metricool 453736815 · MX03 18:41 PT → /rebrand-kit (utm mx03), board 941, Metricool 453736857. Dec 5 = 5 pins (Megan's exception to 3/day).
 MX02 + MX04 ready, waiting for slots.
+MX05 "for the girl who feels behind this year" (e25 at a desk → /rebrand-kit) · MX06 "if you only answer one question before 2027, make it this one" (writing in a journal → /journal-prompts, the question sits on page 5 of the kit). mix2.js. Waiting for Megan's go on slots.

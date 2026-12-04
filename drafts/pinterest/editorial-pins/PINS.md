@@ -43,3 +43,7 @@ Scheduled (Megan, Dec 4: "Yes add 1 a day starting Dec 6"), 15:37 PT: MX02 Dec 6
 | MX04 | Dec 7 15:37 | Money journal prompts for the girl who was taught wanting more is selfish | 453744577 |
 | MX05 | Dec 8 15:37 | Feeling behind in life while everyone else seems ahead? A 30-day glow up that starts small | 453744628 |
 | MX06 | Dec 9 15:37 | Journal prompts for 2027: the one question you'll want to skip (don't) | 453744674 |
+
+## Titles v3 (Megan, Dec 4: "Make it sound more human") · live in Metricool
+MX01 Dec 5 "journal prompts for when you've been the strong friend all year and you're tired" (453852898) · MX03 Dec 5 "2027 glow up plan for when you're sick of saying "this year will be different"" (453852966) · MX02 Dec 6 "2027 vision board ideas (for when last year's board never came true)" (453853042) · MX04 Dec 7 "money journal prompts for when asking for more makes you feel guilty" (453853125) · MX05 Dec 8 "feeling behind in life? a 30 day glow up for when you're too tired to start over" (453853214) · MX06 Dec 9 "2027 journal prompts, including the one question you'll really want to skip" (453853317).
+Change: dropped the repeated "for the girl who…" frame and poetic lines ("nobody held you"); lowercase, said the way a friend would.

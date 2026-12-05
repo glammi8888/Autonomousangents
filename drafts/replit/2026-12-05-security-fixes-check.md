@@ -1,59 +1,57 @@
-Mode A: Pre-submission audit (scoped to the security fixes)
-
-# ISSUE11 Final · Security fixes check
+# ISSUE11 Final · Security fixes check (updated after the merge)
 Dev Lead · Dec 5, 2026 · read-only
 
-- **App:** Replit "ISSUE11 Final", replId 5ab9cbce-8aa9-40b5-ad7e-4bf21b96cafc. `timeUpdated` 2026-12-05T00:45:19Z (search_apps). Everything below is the state at that time.
-- **How I read it:** `search_apps`, `list_app_files`, `read_app_file`, plus ONE `ask_question`. No update sent, nothing published.
-- **Skills loaded:** app-store-review, revenuecat-purchase-flow (entitlements-gate and react-native-best-practices not needed: no app code changed, see below).
-- **Not run:** the deterministic scanner (not installed). `pnpm-lock.yaml` is over the 100 KB read limit, so lockfile-only changes are **MANUAL CHECK**.
-- **Compared to:** `drafts/replit/2026-12-04-round1-check.md` and `drafts/replit/2026-12-05-magazine-maker-ONE-update.md`. There is no separate round-2 file in the repo.
+- **App:** Replit "ISSUE11 Final", replId 5ab9cbce-8aa9-40b5-ad7e-4bf21b96cafc. Task "Fix 22 dependency vulnerabilities" is COMPLETED and merged. `timeUpdated` 2026-12-05T00:45Z.
+- **How I read it:** `read_app_file` and `list_app_files`, plus ONE read-only `ask_question`. No update sent, nothing published.
+- **Skills loaded:** react-native-best-practices, expo-upgrade.
+- **Not read:** `pnpm-lock.yaml` (over the 100 KB limit). The new security test reads it instead (see below).
+- **Replaces:** the earlier version of this file (verdict FIX FIRST: the task was still in progress and zod 4 wasn't in the files).
 
-## Verdict: FIX FIRST (finish the task, then re-check)
+## Verdict: SAFE TO PUBLISH (for the dependency fixes)
 
-Nothing is broken. But the security fixes are **not confirmed saved**, and the zod major upgrade is **not in the files**.
+The fixes landed, zod 4 is compatible, Expo and RevenueCat are untouched, and the Replit Agent reports that every test passed. The brand leak below was there before this task. It still needs fixing before the App Store, and it doesn't come from these fixes.
 
-## What the Replit Agent said (one read-only question)
-- "Fix 22 dependency vulnerabilities" task: **"Still marked In progress."** It couldn't find the findings report or a list of what it changed for each issue.
-- The other run was only a deployment-readiness check (typecheck, production build, health endpoint). It changed no files.
-- I spent my one question before the coordinator asked about typecheck and the 38 tests, so **test and typecheck results after the upgrades are unknown**.
+## Did the brief land?
+| Check | Evidence | Status |
+|---|---|---|
+| Task merged | Coordinator: COMPLETED, timeUpdated 00:45Z | done |
+| New script | root `package.json`: `"test:security-dependencies": "node --test scripts/security-dependencies.test.cjs"` | done |
+| zod v3 → v4 | `pnpm-workspace.yaml` catalog: `zod: ^4.6.7` (was `^3.25.76`) | done |
+| New test file | `scripts/security-dependencies.test.cjs`: 3 tests (lockfile version floors, zod Editor contracts, Expo fingerprint minimatch) | done |
 
-## Per issue (from Megan's screenshot)
+## Overrides (`pnpm-workspace.yaml`)
+| Override | Major change? | OK? |
+|---|---|---|
+| `@expo/fingerprint>minimatch: ^11.0.10` | yes, 10 → 11, scoped to Expo fingerprint only. The test checks the APIs Expo uses (`Minimatch`, `minimatch`, `escape`) | OK (tested) |
+| `brace-expansion@^5: ^5.0.12`, `fast-uri@^3: ^3.1.9`, `proxy-addr@^2: ^2.0.8`, `source-map-js@^1: ^1.2.2` | no, same major | OK |
+| `esbuild: 0.28.2`, `js-yaml: 4.3.2`, `@esbuild-kit/esm-loader: npm:tsx@^4.21.0` | no change in intent (esm-loader → tsx is for drizzle-kit, dev only) | OK |
+| Platform `'-'` exclusions | unchanged | OK |
+| `minimumReleaseAge: 1440` (one-day delay) | kept | OK |
 
-| Issue | What the files show | OK? | Broke anything? |
-|---|---|---|---|
-| zod major upgrade (v3 → v4) | **Not there.** `pnpm-workspace.yaml` catalog still says `zod: ^3.25.76`. `lib/api-zod`, `lib/db` and `artifacts/issue11` all use `catalog:`. No zod 4 anywhere in a package.json | missing | No |
-| Expo glob-matching override | The only fitting override is `"brace-expansion@^5": "^5.0.12"` in `pnpm-workspace.yaml`. It stays in the same major, so it's safe for Expo SDK 58. I can't tell if it's new | OK | No |
-| cross-spawn 7.0.6, body-parser 2.3.0, undici 7.29.1 | There's no override and no direct dependency for them. They may only be in the lockfile | MANUAL CHECK | Not visible |
-| Expo SDK alignment | `artifacts/issue11/package.json`: `expo ~58.0.16`, and every `expo-*` is `~58.x`. Same as round 1 | OK | No |
-| RevenueCat | `react-native-purchases ^12.0.0`, same as round 1. No change | OK | No |
-| api-server deps | `artifacts/api-server/package.json`: express ^5.3.0, cors ^2.8.6, esbuild pinned 0.28.2 (overrides `esbuild: "0.28.2"`, `js-yaml: '4.3.2'`) | OK | No |
+Lockfile floors in the test: body-parser ≥2.4.0, cross-spawn ≥7.1.0, fast-uri ≥3.1.9, minimatch ≥11.0.8, node-forge ≥1.4.4, qs ≥6.16.1, terser ≥5.51.3, undici ≥7.30.1 / ≥8.12.2, zod ≥4.6.6. The test fails if any locked copy is below its floor or on an unchecked major.
 
-## If zod 4 does land: compatibility (read ahead)
-- **Server schemas** (`lib/api-zod/src/generated/api.ts`): `GetEditorCardBody`, `GetEditorCardResponse` and `HealthCheckResponse` only use `object`, `enum`, `string().max`, `optional`, `boolean` and `array`. These are the same in v4. Evidence: INFERENCE.
-- **Server code** uses `.safeParse` with `.success`/`.data` (`routes/editor.ts`) and `.parse` (`routes/health.ts`). Neither reads the error shape. Requests and replies will still validate.
-- **The app** doesn't import zod for the Editor. `components/Editor.tsx` uses `useGetEditorCard` from `@workspace/api-client-react`, which depends only on react-query.
-- **To watch:** `drizzle-zod ^0.8.3` (`lib/db`) and `zod-validation-error ^3.4.0` (issue11 devDeps) must resolve to versions that support zod 4. If they don't, run typecheck and fix.
+## zod v4 compatibility
+- **Schemas** (`lib/api-zod/src/generated/api.ts`): `GetEditorCardBody`, `GetEditorCardResponse` and `HealthCheckResponse` only use `object`, `enum`, `string().max`, `optional`, `boolean` and `array`. These behave the same in v4. The new test parses them under zod 4 and checks that bad input fails. done
+- **Server** (`artifacts/api-server/src/routes/editor.ts`): only `.safeParse` with `.success` and `.data`. It doesn't read `.errors` (renamed in v4). OK
+- **`lib/api-spec`**: only `orval ^8.51.0`, which generates `import * as zod from 'zod'`. That works with v4. OK
+- **Generated client** (`lib/api-client-react`): depends only on react-query, no zod. OK
+- **`lib/db`**: `drizzle-zod ^0.8.3` supports zod 4. The schema is empty (only a comment), so nothing to break. OK
+- **App** (`artifacts/issue11/package.json`): `zod: catalog:` (v4). `zod-validation-error` went from `^3.4.0` to `^5.0.0`, the line that supports zod 4. OK
 
-## Release areas (re-read, nothing changed)
-- **Editor API:** `app.ts` keeps CORS, the 12 kb body limit and `/api`. `routes/health.ts` serves `/healthz`. `routes/editor.ts` keeps the limits: 6 per minute per IP, 3 at a time and 150 a day. It also keeps the crisis gate, the consent check (403) and `Cache-Control: no-store`. The app has no auth header, as designed (v1 has no accounts). OK.
-- **Release domain:** `lib/editorEndpoint.ts` is unchanged and still refuses dev domains in release. OK.
-- **Paywall, purchases, onboarding, Delete all my data, app.json, icons:** no dependency or code change touches them. Round-1 results still stand.
-- **Secrets:** env vars are only named (`AI_INTEGRATIONS_ANTHROPIC_API_KEY`, `AI_INTEGRATIONS_ANTHROPIC_BASE_URL`). No values are in the files I read. OK.
+## Expo and RevenueCat
+- `expo ~58.0.16` and every `expo-*` package is `~58.x`. `react-native 0.88.0`, the same as in round 1. No SDK change. OK
+- `react-native-purchases ^12.0.0` unchanged. OK
 
-## SHOULD FIX (known before, not caused by the fixes)
-1. **Brand leak:** `routes/editor.ts` returns `provider: "anthropic"`, and `api.ts` has the enum `['anthropic','safety']`. The system prompt has no "never name the model" line, and the reply filter doesn't block brand names. No screen shows the field (`Editor.tsx` labels everything "Your Editor"). It still breaks Megan's rule. This is already in `2026-12-05-magazine-maker-ONE-update.md`, so keep it there.
-2. **Timing:** Megan's queued message ("Fix only the issues from the security review…") may still run. If it runs after 00:45Z, re-check `pnpm-workspace.yaml` and the package.json files.
+## Replit Agent (one read-only question)
+"Typecheck: passed across the workspace. Regression tests: 56 passed, not 38; zero failures. test:security-dependencies: all 3 passed. No source files were changed." These are the Agent's own words. I didn't run the tests myself.
 
-## Replit fix message (not sent; about 900 characters)
+## SHOULD FIX (before the App Store, not caused by this task)
+1. **Brand leak, now locked in by a test.** `routes/editor.ts` still returns `provider: "anthropic"`, and `api.ts` still has `zod.enum(['anthropic','safety'])`. The new `security-dependencies.test.cjs` parses `provider: 'anthropic'` as a valid reply. So when the brand fix in `2026-12-05-magazine-maker-ONE-update.md` lands, this test has to change too, or it will fail. Add that line to the ONE update (below).
+
+## Line to add to the ONE update (not sent; it uses Replit credits)
 ```
-Please finish the "Fix 22 dependency vulnerabilities" task in ISSUE11 Final, save, and don't publish.
-1. Apply the upgrades (cross-spawn, body-parser, undici, zod and the rest). If zod goes to v4, update the catalog in pnpm-workspace.yaml and make sure drizzle-zod and zod-validation-error resolve to versions that support zod 4.
-2. Don't change expo, any expo-* package or react-native-purchases outside SDK 58. Any override must stay in the same major version.
-3. Then run pnpm run typecheck, the 38 tests and the api-server build, and call GET /api/healthz plus one POST /api/editor/card.
-4. Reply with a table: each vulnerability, old version → new version, and the file and line changed (package.json, pnpm-workspace.yaml or the lockfile). Then list the typecheck and test results, and anything you couldn't fix.
-Don't change anything else.
+When you remove the provider field from the Editor reply and the OpenAPI spec, also update scripts/security-dependencies.test.cjs so its response sample has no provider field. Then run test:security-dependencies, the regression tests and typecheck.
 ```
 
 ## Needs Megan
-- OK to send the message above (it uses Replit credits), or let her queued message run and I re-check after.
+- Nothing for this task. You publish when you're ready.

@@ -1,9 +1,10 @@
 """Render .dc.html artboards to PNG with Playwright (no Design runtime needed).
 
-Usage: python3 render_png.py <blob_dir> <out_dir> <file.dc.html>[:name] ...
+Usage: RENDER_PAGE_W=828 python3 render_png.py <blob_dir> <out_dir> <file.dc.html>[:name] ...
 - /_blob/<id> sources are mapped to <blob_dir>/<id>.(jpg|png)
 - {{hole}} values come from the data-props defaults
-- Pages render at their own size with deviceScaleFactor 2.
+- Each output page is scaled so its width is RENDER_PAGE_W px (default 828, phone 1x), then
+  quantized to 256 colours (dithered) to keep the package small.
 - Artboards wider than tall (spreads) are split into two portrait pages: <name>-L.png, <name>-R.png
 """
 import json, os, re, sys, html as H
@@ -34,6 +35,13 @@ def build(path, blob_dir):
     doc = f'<!doctype html><html><head><meta charset="utf-8">{helmet}</head><body style="margin:0">{body}</body></html>'
     return doc, w, h
 
+PAGE_W = int(os.environ.get('RENDER_PAGE_W', '828'))
+
+def squash(path):
+    from PIL import Image
+    im = Image.open(path).convert('RGB')
+    im.quantize(256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.FLOYDSTEINBERG).save(path, optimize=True)
+
 def main():
     blob_dir, out_dir = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2])
     os.makedirs(out_dir, exist_ok=True)
@@ -45,7 +53,8 @@ def main():
             name = name or os.path.basename(path).split('.')[0]
             doc, w, h = build(path, blob_dir)
             open(tmp, 'w', encoding='utf-8').write(doc)
-            pg = br.new_page(viewport={'width': w, 'height': h}, device_scale_factor=2)
+            page_w = w // 2 if w > h else w
+            pg = br.new_page(viewport={'width': w, 'height': h}, device_scale_factor=PAGE_W / page_w)
             pg.goto('file://' + tmp, wait_until='networkidle')
             pg.evaluate('document.fonts.ready')
             pg.wait_for_timeout(300)
@@ -53,11 +62,14 @@ def main():
             if w > h:
                 half = w // 2
                 for side, x in (('L', 0), ('R', half)):
-                    pg.screenshot(path=os.path.join(out_dir, f'{name}-{side}.png'),
-                                  clip={'x': x, 'y': 0, 'width': w - half if side == 'R' else half, 'height': h})
+                    out = os.path.join(out_dir, f'{name}-{side}.png')
+                    pg.screenshot(path=out, clip={'x': x, 'y': 0, 'width': w - half if side == 'R' else half, 'height': h})
+                    squash(out)
                 print(name, w, h, 'spread', 'broken_imgs', bad)
             else:
-                pg.screenshot(path=os.path.join(out_dir, f'{name}.png'), clip={'x': 0, 'y': 0, 'width': w, 'height': h})
+                out = os.path.join(out_dir, f'{name}.png')
+                pg.screenshot(path=out, clip={'x': 0, 'y': 0, 'width': w, 'height': h})
+                squash(out)
                 print(name, w, h, 'page', 'broken_imgs', bad)
             pg.close()
         br.close()

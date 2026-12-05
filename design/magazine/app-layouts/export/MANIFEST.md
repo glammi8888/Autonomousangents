@@ -2,10 +2,10 @@
 
 Package: `issue11-layouts-v1.zip` (folders `ours/` and `megan/`). Prepared Dec 5, 2026. First pass of Megan's canvas: OPS re-pulls it before the send.
 
-- Every PNG is one portrait phone page at 2x. `ours/`: 1632 x 2112 (US Letter ratio). `megan/`: 1200 x 1552 (same ratio).
+- Every PNG is one portrait phone page, 750 px wide (375 pt at 2x), about 970 px tall, compressed to 256 colours. Both folders use the same page ratio.
 - Megan's two-page spreads are split into two separate app pages: `-L` = left page, `-R` = right page. Single pages have no suffix.
 - Photos and words on every page are sample content. Each photo box and text block is a slot the user fills.
-- Rendered with `design/magazine/app-layouts/tools/render_png.py` (Playwright).
+- Rendered with `design/magazine/app-layouts/tools/render_png.py` (Playwright, `RENDER_PAGE_W=750`).
 
 ## Ours (20 picked layouts, L01 to L40)
 
@@ -89,4 +89,5 @@ Included: all 51 Y ids (Y01 to Y51). Skipped page: Y43-L only, because the left 
 ## Notes for OPS before the send
 
 - Megan's own designs, not changed by us, that look cropped on purpose or by accident: Y04-R (vertical quote runs off the top edge), Y09-R and Y18-L (face cropped above the eyes), Y27 (giant word cropped at the edges by design). Worth a glance from Megan; they render the same on her canvas.
-- Re-pull her canvas at the cutoff: render again with `tools/render_png.py` (blob images are read from the canvas asset store).
+- Re-pull her canvas at the cutoff: render again with `RENDER_PAGE_W=750 python3 tools/render_png.py <blob_dir> export/megan <files>`. Blob images come from the canvas asset store (Artifact read with the asset id as `path`), saved as `<id>.jpg` or `<id>.png` in one folder.
+- The zip stays out of git (`.gitignore`); upload it from disk.

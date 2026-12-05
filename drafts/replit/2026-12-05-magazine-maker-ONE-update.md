@@ -1,6 +1,6 @@
 # ONE Replit update · New magazine maker (launch build)
 
-**READY (Dec 5).** OPS sends this after fidelity round 6 lands (`drafts/replit/2026-12-05-fidelity-round6-sent.md`) and the Replit task is idle. Not sent yet. No Replit tool was called to prepare it.
+**SENT Dec 5 ~18:21 UTC by Dev Lead** (see `drafts/replit/2026-12-05-magazine-maker-SENT.md`).
 Megan's Dec 5 decisions applied (`.pipeline/lessons.md`): the Dec 2 logic only (AI picks + fills the approved layouts; keep, try another layout, swap photo, edit words, change colour, flip). Stickers/patterns, fonts and free move/resize are v1.1 and are named as out of scope in the message. Print stays in v1 ($29.99 Stripe Payment Link on issue11.app/order). YES to Apple's rating prompt after a finished Issue.
 Removed Dec 5 (already sent in the fidelity rounds): the onboarding screens 2-3 fix block, and in KEEP AND CHECK the AI brand privacy, AI cost cap, Global AI limit and Release API domain bullets, plus the installId part of API CONTRACT. If the Dev Lead's round 6 check finds any of them missing in the code, send them in a fix round, not here.
 **Megan, Dec 5: "71 at launch"** (all 20 L + Y01-Y51). **Wording OK'd by Megan Dec 5 ("Yes print wording is fine"); send section 6 as written.** Was: Megan to OK wording of the two new Order screen lines (message section 6: print consent line and privacy line) before OPS sends. Payments/user data area (CLAUDE.md rule 4): copy only, no change to the payment flow.

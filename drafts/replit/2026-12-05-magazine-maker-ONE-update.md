@@ -1,5 +1,11 @@
 # ONE Replit update · New magazine maker (launch build)
 
+**ON HOLD (Megan, Dec 5, word for word: "So let's have dev agent work on that on loop until it's done, then we will add the magazine layout maker").** Fidelity rounds go first: `drafts/replit/2026-12-05-fidelity-round1.md` (sent Dec 5) and `2026-12-05-round2-fidelity.md`.
+Before sending this later, DELETE from the message: the "ONBOARDING SCREENS 2-3 FIX" block, and in KEEP AND CHECK the "AI brand privacy", "AI cost cap", "Global AI limit" and "Release API domain" bullets plus the installId part of API CONTRACT (all moved into fidelity round 1). Re-check them in the code first.
+
+## Polish and readability (Megan, Dec 4)
+Moved into `drafts/replit/2026-12-05-fidelity-round1.md` sections A, E and F (OPS, Dec 5: fidelity update goes first as its own message). Audit: `drafts/replit/2026-12-05-polish-readability-check.md`.
+
 Megan, Dec 4, word for word: "No I want the page maker we are doing now to be part of it" and "ok sounds good" (to the plan).
 Approved logic: design/magazine/MAKER-LOGIC-2026-12-02.md §2, §3, §4, §6 "Launch", §8. Type/colour rules: design/magazine/MISE-EN-PAGE.md.
 Read in Replit (Dec 4, read-only) before writing: app/maker.tsx, app/reader.tsx, app/write.tsx, app/(tabs)/issue.tsx, app/(tabs)/journal.tsx, lib/store.tsx, lib/pdfDocument.ts, components/PageView.tsx, MakerSpread.tsx, LimitedPreview.tsx, api-server/src/routes/editor.ts, package.json (Expo SDK 58, no face or colour library installed).

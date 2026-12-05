@@ -93,6 +93,46 @@ Passing for reference: grey #5E5E5E on paper 5.84, on white 6.48; white 60% on #
 4. **A23 struck-through "before" lines** #9A9A9A (2.53:1). Recommended: #6B6B6B (4.80:1).
 5. **LimitedPreview grid.** Recommended: show 8 locked tiles (2 rows), then the existing "Become a member" button; no copy change.
 
+## Design fidelity audit (OPS, Dec 5: "The app isn't the app I created lol", answer "2": it doesn't match her designs)
+Megan's decision, word for word: "We need to replicate my designs 1:1 HOWEVER we are removing audio sessions from home screen as well as explore screen". Logged here; it is the first rule of round 1.
+Sources: onboarding HTML (`design/onboarding/final-2026-12-03/screens/`, Replit copy at `generated-artifacts/issue11-launch-references/design/issue11-onboarding/screens/`); app screens `design/app-v1-screens/` (49 JPGs; Replit has `attached_assets/issue11-references/01-16.jpg` + cp1-cp5). Grades from code read against those files; no running screenshots of the tabs.
+
+| Screen | Code | Design | Grade | What differs |
+|---|---|---|---|---|
+| A01/B01 Welcome | Intro.tsx Welcome | A01, B01 | drifted | scrim not visible on phone; white text on photo |
+| A02/B02 Name | Intro.tsx NameScreen | A02 | drifted | photo crop 55% 22% vs 55% 40% + scale/shift; keyboard re-crop |
+| A03/B03 Reward | Intro.tsx Reward | A03 | drifted | hard-edged stage; Hi pill over logo; back button over cover; dead gap |
+| A04/B04, A10, A11, A12, A19-A22, A25 | Intro.tsx Ask/Age/Dreamer/Reply/Statement | same ids | drifted | scrim not visible; white-glass pills unreadable on light photos |
+| A05, A06, A09, A23, A30, A31, A34, A35, B12-B14 (paper) | Intro/Build PaperScreen | same ids | match | tokens and type follow the HTML (A09/A23 greys are her values: see Needs OK) |
+| A07/B07 Payoff | Intro.tsx Payoff | A07 | drifted | stage blob; cover top under back button |
+| A13-A18 Pain | Intro.tsx Pain | A13-A18 | match (1 fix) | "That's me" quote #9A9A9A is Replit's, not in the HTML |
+| A24 How it works | Intro.tsx HowItWorks | A24 | match | |
+| A26/A27/B09 Vision | Build.tsx Vision | A26/A27 | match | |
+| A28/B10 Cover | Build.tsx CoverScreen | A28 | drifted | stage blob |
+| A32, A33, A37 | Build.tsx | same ids | match (check on phone) | text shadow only, per README |
+| A36 Meet the Editor | Build.tsx Editor | A36 | drifted | stage blob; flat 11 glow; dead gap; consent line 3.6:1 |
+| A38/B15 Loading | Build.tsx Loading | A38 | drifted | stage blob |
+| A39/B16 Started | Build.tsx Started | A39 | drifted | stage blob; flat stack; unreadable cover lines; dead gap |
+| B11 Cover line | Build.tsx CoverLine | B11 | drifted | stage blob |
+| C01 Paywall | Paywall.tsx | C01, CP2 | match (minor) | visual check only; no wording or price change |
+| Non-member Home/Issue | LimitedPreview.tsx | none | missing | 39 empty lock boxes; no design exists; most "not my app" surface (Megan in Expo Go is always a non-member) |
+| Home | (tabs)/index.tsx | MH2Home | drifted | hero shows the onboarding barcode cover; "04 / Vision" after audio removal; 03 Listen + mini player already absent (matches the decision) |
+| Issue | (tabs)/issue.tsx | IS1Issue | drifted | hero shows the barcode MagazineCover instead of the photo hero; bare pencil icon |
+| Reader | app/reader.tsx | IS2Reader | unverified | not read this pass |
+| Explore | (tabs)/explore.tsx | EX1, EX5, EX6, EX7 | match (structure) | Sessions segment already removed; tiny labels |
+| Journal | (tabs)/journal.tsx | JR1Wall | drifted (readability) | header text 2.5:1; 9pt labels |
+| You | (tabs)/you.tsx | YO1You | drifted (readability) | header text 2.5:1 |
+| Tab bar | AppTabBar.tsx | all | drifted | inactive grey 3.1:1 |
+| Focus, Write, Close-up, Editor sheets | app/focus.tsx, write.tsx, closeup.tsx, components/Editor.tsx | FC, JR2-6, EX2, ED | unverified | round 2 |
+
+Count: 24 onboarding screen instances drifted (A01, A02, A03, A04, A07, A10, A11, A12, A19, A20, A21, A22, A25, A28, A36, A38, A39, B01, B02, B03, B04, B07, B11, B16; B10/B15 share the fixed components), plus 6 app surfaces (non-member preview, Home, Issue, Journal, You, tab bar). 7 unverified (Reader, Focus, Write, Close-up, Editor sheets, AIConsentSheet, PaceSheet).
+Top 5 worst: (1) non-member LimitedPreview grid, (2) photo question screens with no scrim (A12, A01), (3) dark stage blob on 8 screens (A03, A36, A39 most seen), (4) Started cover lines and flat stack, (5) Issue/Home hero showing the barcode cover instead of the designed photo hero.
+Round 1 (sent tonight): `drafts/replit/2026-12-05-fidelity-round1.md` = onboarding, audio removal, first screens after onboarding, paywall visuals, readability, image preload, server fixes. Round 2 (ready): `drafts/replit/2026-12-05-round2-fidelity.md` = Explore, Journal, Focus, You panels, Editor sheets, consistency pass.
+
+## Needs Megan's OK (added Dec 5)
+6. **Audio tab.** OPS relayed "keep the Audio tab/function reachable from navigation as designed". The app has no Audio tab, and the locked onboarding README says "Never add audio, sessions, a player or a Sessions tab in v1." Rule wins: not added. Recommended: keep v1 audio-free; revisit in 1.1.
+7. **Home/Issue hero.** Her designs show an editorial photo hero; the code shows her onboarding barcode cover. Round 1 follows the design (photo hero with her cover photo). If she prefers her barcode cover on Home, say so.
+
 ## Severity summary
 - BLOCKER (readability): photo-screen scrim + pills (A01, A12 and the rest), stage background, Started cover lines.
 - SHOULD FIX: rhythm gaps, 11 mark glow, consent line, page stack shadow, tab bar, Journal/You headers, 9-10pt labels, Issue pencil, pain quote grey.

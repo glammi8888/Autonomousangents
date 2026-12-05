@@ -318,3 +318,11 @@ Megan, Dec 5: "https://shyft.ai/skills/ui-ux-pro-max-skill Ohh this one !" (foun
 - design-system, brand, slides, banner-design: no network beyond building Pexels search links; not needed.
 - No hidden instructions found in any .md (only HTML template comments).
 - Plan if Megan says yes: copy ONLY .claude/skills/ui-ux-pro-max into .claude/skills/, pinned at 81926e8. Do NOT use `claude install` (pulls all 7).
+
+## Dec 5, 2026: SEODP (github.com/jroakes/SEODP @ 0ed7b81, last updated Oct 2024, MIT): SCANNED, NOT RECOMMENDED. Not installed.
+Megan, Dec 5: "I think we could try this too: https://shyft.ai/skills/seodp" + "and yes always scan".
+- Not a Claude skill: a standalone Python app (no SKILL.md). Run with Python or Docker.
+- No malware, no hidden instructions, no persistence found. (The .env.example file was not opened: deny rule.)
+- Needs 4 outside accounts and keys stored in .env: a Google service account (GA4 + Search Console), a Gemini API key, ScrapingBee (paid scraping) and Mailtrap (email).
+- Sends online: your GA4 and Search Console data plus page text to Google Gemini; page URLs to ScrapingBee; the report by email through Mailtrap.
+- Why not: setup takes 4 keys and a service account (not the easiest path), it hasn't been updated since Oct 2024, and it duplicates what we have (Mangools gsc_search_analytics + the seo-* skills).

@@ -24,7 +24,7 @@ Download one with Google Drive `download_file_content <id>`, save it here as src
 | 18GBxGa8we5ngqUr-Fnqe8n_CrahZXPIs | Surreal couture, woman emerging 8abc4fe1_1 | unused |
 | 1dbRjMRdcxNF6T7NdPiLX8wDPQlmkBHYb | Surreal couture, woman emerging 8abc4fe1_3 | unused |
 | 1Z_nyuEdETBc7E7tNnKBPrT8kLlSx-FTF | Determined woman, conceptual 0a6300bd_2 | reserved: issue11.app landing (Nov 20) |
-| 1v16F9Nnjr7MXWshkE-r7vhLrgD28mFkF | Determined woman, conceptual b807525f_1 | unused |
+| 1v16F9Nnjr7MXWshkE-r7vhLrgD28mFkF | Determined woman, denim + mirrored sphere b807525f_1 | USED Dec 5: cover morning-journal-prompts |
 | 12P1l-mUqvWQwNOKV1stTg-WHoNG90gt_ | Experimental editorial portrait 4c1d16f2_2 | reserved: issue11.app landing (Nov 20) |
 | 1jLPy1sSX8ABFPqBfER3xRPwCvEyfDntb | Cinematic, solitary woman cd432d69_3 | USED new-year-intentions (src-red-door-woman-megan.png) |
 | 1FHk1eptYZYGDBh4e6K67WMOR8gWwxGYy | Cinematic, solitary woman 0ef4636f_2 | reserved: issue11.app landing (Nov 20) |
@@ -32,7 +32,7 @@ Download one with Google Drive `download_file_content <id>`, save it here as src
 | 11muk_mOZu1OS1CesnMBEytRfqVkQfHYp | Mixed-media 73d63faf_2 | USED: cover best-vision-board-apps (Nov 30) |
 | 1s0T7e22O_Bu4uD8tPsESax-evtMOmpkS | Mixed-media 5188de69_1 | unused |
 | 1mqASaBS9zraxHV5yZ3K6al8A4eaVNGna | Mixed-media 5188de69_3 | USED Dec 1: cover magazine-layout-ideas |
-| 1bVXY1dLmnzNhrHmIRZJ2jmETnuJmncje | Mixed-media e1ae4cb5_0 | unused (downloaded as src-collage-scissors-pink-megan.png; same scissors concept as magazine-collage, keep for a far-apart topic) |
+| 1bVXY1dLmnzNhrHmIRZJ2jmETnuJmncje | Mixed-media e1ae4cb5_0 (scissors collage, pink) | USED Dec 5: cover bullet-journal-ideas (dupe check vs magazine-collage clean) |
 | 1vLGwXmuoY9OSoQJDCjSOXBDZha1_v2vr | Architectural, woman in a... 759a5c37_3 | unused (tried on Journal Prompts p8, swapped Nov 29) |
 | 1otWixZcQkJjxCkZrmYc0Yihy3GjE5oF3 | Architectural 759a5c37_1 (red staircase) | USED Dec 3: cover bucket-list-ideas |
 | 1Uh1iGp9hBIhVcop0-HfslkL3lyDYMLPq | Architectural 8a165633_2 | reserved: issue11.app landing (Nov 20) |

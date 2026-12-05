@@ -329,3 +329,11 @@ Megan, Dec 5: "I think we could try this too: https://shyft.ai/skills/seodp" + "
 - Dec 5 UPDATE, INSTALLED (Megan: "i think we can keep the UI UX for websites and slides"): copied 5 of the 7 skills from @ 81926e8 into .claude/skills/: ui-ux-pro-max, slides, design-system, banner-design, brand. All local only: Python standard library plus local Node scripts, no network, no keys, no .env. design-system's HTML example loads chart.js from jsdelivr only in pages it generates. Tested: search.py works offline.
 - NOT installed: design (reads .env files and sends to Gemini, muapi, AtlasCloud and UberLLM) and ui-styling (runs npx shadcn downloads). design-system lists ui-styling as an optional dependency: without it, Tailwind export is skipped and nothing else changes.
 - Who uses them: the UI/UX agents and the Dev Lead (app screen checks), plus anyone building websites or slides. Name them in briefs.
+
+## Dec 5, 2026: backlink-outreach-js (github.com/danpoletaev/backlink-outreach-js @ d25311c, Aug 2025): SCANNED, NOT RECOMMENDED. Not installed.
+Megan, Dec 5: "https://shyft.ai/skills/backlink-outreach-js what about this"
+- Not a Claude skill: an Apify actor (Node/TypeScript, 631 lines, read in full via greps and the key files). No malware or hidden instructions.
+- Flow: Google search scrape (apify/google-search-scraper) → scrape contact emails from sites (vdrmota/contact-info-scraper) → crawl pages (apify/website-content-crawler) → Claude 3.5 Haiku writes 3 emails + 3 X DMs + 3 Facebook DMs per site. It does NOT send anything; it charges Apify pay-per-event for each prepared outreach.
+- Needs APIFY_TOKEN + an Anthropic API key (env var misspelled ANTROPHIC_API_KEY). It's hardcoded to claude-3-5-haiku-20241022, an old model, so it likely breaks.
+- Sends online: your keywords and site to Apify and Google; scraped site text to Anthropic.
+- Why not: it's broken or outdated, the scraped emails are unverified (cold-email rule: verify before sending), and it duplicates what we can do with the Apify connector plus the link-building, prospecting and cold-email skills.

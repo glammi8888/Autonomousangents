@@ -6,6 +6,25 @@ carousels (Apify `apify~instagram-hashtag-scraper`, type Sidecar). The Pinterest
 flag and its like counts are mostly 0, so it isn't used for this. Raw data sits next to this file
 (`<date>-viral-carousels.json`). We copy **formats and hooks**, never someone's content, photos or wording.
 
+## 2026-12-05 · 60 TikToks (11 slideshows) + 32 Instagram carousels (searches: how to make a vision board 2027, self discovery journal prompts, money mindset tips for women, winter reset routine · IG: #visionboard2027 #selfdiscovery #moneymindset #winterarc #journalingideas)
+
+**Top performers**
+| Views / likes | Saves / comments | Format | Link |
+|---|---|---|---|
+| 2.7M views | 47k saves · **2,037 comments** | TikTok, "one day, i will tell my daughter this: make your own money" | tiktok.com/@loudthoughtsforyou/video/7646182775694839062 |
+| 907k views | 47k saves (**5.2%**) | TikTok, "3 personal finance tips every girl should know" | tiktok.com/@itssophiamichele/video/7565774249961590029 |
+| 695k views | 33k saves (4.8%) | TikTok slideshow, how to make a vision board, step by step | tiktok.com/@raniagebagi/video/7316211071797234976 |
+| 379k views | 24k saves (**6.4%**) | TikTok, "2027 is our year. the year we become the woman we've always envisioned" | tiktok.com/@serenaboulter/video/7713411288356900117 |
+| 113.8k likes | 191 comments | IG carousel, "journal idea for beginners" | instagram.com/p/DcWIySRlAlO/ |
+| 22.2k likes | 116 comments | IG, "30 things to add to your 2027 bucket list" (4th time in the watch) | instagram.com/p/DeovqayDPRg/ |
+| 18.9k likes | 114 comments | IG, "read until the last page 👀" (curiosity cover, nothing else) | instagram.com/p/DgehXuqEbu_/ |
+
+**Patterns that win**
+1. **Money talk for women pulls comments** (2,000 on "make your own money"). Backs the money prompt pin (MX04, live Dec 7).
+2. **Short, plain captions win again** ("journal idea for beginners", "read until the last page 👀"). Matches Megan's call on titles yesterday.
+3. **"read until the last page"** is a pure curiosity cover. On Pinterest: "the last page is the one" for kit pins.
+4. **The 2027 bucket list is a 4-day repeat.** Backs the bucket list kit idea.
+
 ## 2026-12-04 · 60 TikToks (7 slideshows) + 22 Instagram carousels (searches: free 2027 planner printable, journal prompts for healing, feeling behind in life, manifestation tips for beginners · IG: #freeprintable #journalingprompts #newyearnewme #selfgrowth #2027goals)
 Focus today: emotional hooks and curiosity (Megan, Dec 3: our pins get saves but almost no outbound clicks).
 

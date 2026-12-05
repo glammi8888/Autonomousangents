@@ -1,6 +1,9 @@
 # ISSUE11 magazine layouts v1: manifest for Replit
 
-Package: `issue11-layouts-v1.zip` (folders `ours/` and `megan/`). Prepared Dec 5, 2026. First pass of Megan's canvas: OPS re-pulls it before the send.
+Package: two zips, because the upload host caps one file at 20 MB: `issue11-layouts-v1-ours.zip` (`ours/` + `ours-html/`) and `issue11-layouts-v1-megan.zip` (`megan/` + `megan-html/`). Each holds this MANIFEST. Prepared Dec 5, 2026; re-pulled from Megan's canvas Dec 5 afternoon (canvas version 1796457300-8096).
+
+- Re-pull result: the picks did not change (same 20 L, same 51 Y, no crosses, no comment threads). Re-rendered from the live canvas: all 20 L pages (small nudges on the canvas since the first pass: running heads and page numbers, L01 headline and cover lines, L02 logo, L12 and L25 side labels) and Y09, Y10, Y42 (the face photo is now zoomed 1.32x). New on the canvas but NOT in this package: U01-U08 (deco set: hearts, waves, fruit) and B01-B16 (back covers), plus the Lulu print cover files. They are not picked yet; stickers and patterns are v1.1 (Megan, Dec 5).
+- `ours-html/` and `megan-html/` hold each layout's source HTML (816x1056 for L pages, 1200x776 for Y spreads) for exact positions, fonts and sizes. Their `/_blob/...` images are sample photos and are not included: the PNGs show them. Never ship them.
 
 - Every PNG is one portrait phone page, 750 px wide (375 pt at 2x), about 970 px tall, compressed to 256 colours. Both folders use the same page ratio.
 - Megan's two-page spreads are split into two separate app pages: `-L` = left page, `-R` = right page. Single pages have no suffix.
@@ -30,7 +33,7 @@ Package: `issue11-layouts-v1.zip` (folders `ours/` and `megan/`). Prepared Dec 5
 - L38 · ours/L38.png · closing page: stacked boxed words (one word per line) + small photo + sign-off line
 - L40 · ours/L40.png · back cover: full-width photo top + ISSUE11 logo + tagline + issue line
 
-## Megan's canvas (Y01 to Y51, first pass)
+## Megan's canvas (Y01 to Y51)
 
 Included: all 51 Y ids (Y01 to Y51). Skipped page: Y43-L only, because the left page of that spread is an empty pink page (nothing to template). No Y layout is marked with a cross on the canvas, and there are no comment threads.
 

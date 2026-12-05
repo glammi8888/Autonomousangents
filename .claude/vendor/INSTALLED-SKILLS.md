@@ -311,10 +311,10 @@ Megan, Dec 4, word for word: "https://github.com/PaperclipAI/paperclip I want to
 
 ## Dec 5, 2026: UI/UX Pro Max (github.com/nextlevelbuilder/ui-ux-pro-max-skill @ 81926e8, MIT): SCANNED. Core skill SAFE; extras NOT SAFE for us. Awaiting Megan's OK to install the core only.
 Megan, Dec 5: "https://shyft.ai/skills/ui-ux-pro-max-skill Ohh this one !" (found via shyft.ai/skills directory)
-- Repo ships 7 skills (ui-ux-pro-max, design, design-system, brand, banana-design... see .claude/skills/): 282 files. Scanned with greps for network, exec, env/secret access, persistence and hidden instructions; read the SKILL.md heads and every hit.
+- Repo ships 7 skills (ui-ux-pro-max, design, design-system, brand, banner-design, slides, ui-styling): 282 files. Scanned with greps for network, exec, env/secret access, persistence and hidden instructions; read the SKILL.md heads and every hit.
 - ui-ux-pro-max (core, 88 files, 3.9MB): SAFE. Python standard library only, no network calls, no keys, no .env, no hooks or persistence. Local CSV/JSON design data plus a search script. Writes only an output folder when asked (--persist/--output-dir). Sends nothing online.
 - design (logo/icon/cip generators): NOT SAFE for us. load_env() reads .env files from the skill folder, ~/.claude/skills/.env and ~/.claude/.env, then sends prompts with GEMINI/MUAPI/ATLASCLOUD/UBERLLM keys to those APIs. Breaks rule 5 (never read .env).
 - ui-styling: runs `npx shadcn@<version> add` (downloads packages). Not needed (we use Expo, not shadcn).
-- design-system, brand, slides, banana-design: no network beyond building Pexels search links; not needed.
+- design-system, brand, slides, banner-design: no network beyond building Pexels search links; not needed.
 - No hidden instructions found in any .md (only HTML template comments).
 - Plan if Megan says yes: copy ONLY .claude/skills/ui-ux-pro-max into .claude/skills/, pinned at 81926e8. Do NOT use `claude install` (pulls all 7).

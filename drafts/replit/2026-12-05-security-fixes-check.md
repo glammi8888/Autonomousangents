@@ -55,3 +55,23 @@ When you remove the provider field from the Editor reply and the OpenAPI spec, a
 
 ## Needs Megan
 - Nothing for this task. You publish when you're ready.
+
+## Publish fix (Dec 5)
+Megan pressed "Fix with Agent" after a failed publish. The API built fine; the mobile build stopped on a regex syntax error. Checked read-only (one ask_question, file reads, two harmless POSTs, no AI calls, no Replit messages).
+
+| What changed | Evidence | OK? |
+|---|---|---|
+| Malformed regex fixed in the mobile build script | `artifacts/issue11/scripts/build.js` `startMetro()`: `/(?:replit\.dev\|repl\.co)(?:\/\|$)/i` now parses. It drops a dev-preview `EXPO_PUBLIC_DOMAIN` so a release never points the Editor at a preview | OK |
+| Regression test: build script must pass `node --check` | `artifacts/issue11/tests/native-launch.test.cjs`, first test | OK |
+| Build/run commands (Agent: unchanged) | API: `pnpm --filter @workspace/api-server run build` / `node --enable-source-maps artifacts/api-server/dist/index.mjs`. Mobile: `pnpm --filter @workspace/issue11 run build` / `... run serve` | sane |
+
+Not touched: screens, copy, paywall, purchases, onboarding, AI cap or brand rules (the build script only bundles; the test file's other tests are unchanged checks of those rules).
+
+Live checks on https://issue-11-final.replit.app:
+- `GET /api/healthz` → 200 `{"status":"ok"}`
+- `POST /api/editor/card` with `consent:false` → 403 "Your permission is required before using the Editor." (consent gate works, no AI call)
+- `POST /api/editor/card` with a bad body → 400 (schema gate works)
+
+Still open (from above, not caused by this fix): the Editor reply still includes `provider: "anthropic"` (brand leak, SHOULD FIX in the ONE update). Note: the app build needs `EXPO_PUBLIC_DOMAIN` set to the published API host (issue-11-final.replit.app) or the Editor stays on local suggestions in release.
+
+**Verdict: OK.** Build-only fix, nothing product-facing changed, server live and gated.

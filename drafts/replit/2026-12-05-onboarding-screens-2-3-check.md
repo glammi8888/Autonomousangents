@@ -31,18 +31,29 @@ Checked and OK: cover size 280×364 (`Math.min(280, width - 110)`, ratio 1.3 = 3
 
 Not checked: a real device or simulator (no build here). Bugs 6, 8 and 9 need Megan's phone to confirm.
 
-## Paste-ready Replit fix message (1,479 characters, NOT sent)
+## Megan's iPhone screenshot (Dec 5, via the coordinator)
+
+Megan: "the name is cropped on the top of it if that makes sense". Her "screen 2" is our A03/B03 Reward (she counts from the Name screen); it confirms bug 1 on a real phone.
+- The pill hides most of the masthead logo: **CERTAIN**, bug 1. Rule: our logo is always fully visible. In the design the pill DOES exist on this screen and sits on the cover, but at 150pt, between the date row and "The cover star", clear of the logo (`design-A03.png`). Keep it, move it.
+- "Hi megan." lowercase while the cover shows "MEGAN": **CERTAIN**. `useLaunchController.setName` stores what she typed and `Reward` prints `c.name.trim()` as is; the cover only looks right because of `textTransform: 'uppercase'`. Design copy is "Hi Mia." Fix: capitalize the first letter in sentences (likely also "Mia's first Issue" on Started; Build.tsx not read).
+- Blank paper cover with no photo: **matches the design**. A03 has a cream `#F3EDE8` cover; its photo tag is `data-unused`. Her photo only arrives on screen 26 / M9. No change.
+- Pill repeats the headline: the design has both ("Hi Mia. Your cover's waiting." + "Your cover's waiting."). Changing that is a copy change to locked onboarding (Megan's call), so the fix message keeps it.
+- Her "screen 3" (Age, A04) has no cover. The next cover screen, Payoff (A07/B07), has no pill, so no masthead overlap there; its only cover bug is the back button overlap (bug 2).
+
+## Paste-ready Replit fix message (1,461 characters, NOT sent)
 
 ```
-Fix onboarding screens 2-3 (A02/B02 Name, A03/B03 Reward) and the same cover issue on A07/B07 Payoff. Match the HTML in design/onboarding/final-2026-12-03. Change nothing else.
-1. components/launch/Intro.tsx Reward: the "Hi {name}" pill uses top 34*(w/280), so it covers the ISSUE11 masthead. Use 150*(w/280) like A03. Add maxWidth width-48 and adjustsFontSizeToFit so long names stay on screen.
-2. Reward + Payoff: the back button overlaps the cover's top-left corner (cover starts at insets.top+44 and +28). Start the cover below it: insets.top+66 (A03), insets.top+50 (A07).
-3. Reward: put "Issue 01 · Your cover" and the headline right under the cover (A03: ~34pt gap), not pinned above Next. Next stays at the bottom.
-4. NameScreen: PhotoBg is "55% 22%" with no zoom, so the face sits low behind the headline. Use "55% 40%", scale 1.23, shiftY -190, scaled from the top, like A02.
-5. components/LaunchOnboarding.tsx: KeyboardAvoidingView wraps the photo, so A02's photo shrinks and re-crops when the keyboard opens. Keep backgrounds full screen; only lift the content.
-6. components/launch/types.ts progressFor: Part B is one step behind (B02 shows 1/14, design 2/14). Use Math.min(1, n/14).
-7. app/_layout.tsx sets StatusBar "dark" for everything, so the clock is invisible on dark photo screens. Set it per shell in components/launch/shells.tsx: light in BleedScreen and dark PaperScreen, dark on paper.
-Then screenshot A02, A03, B02, B03, A07 at 390x844 next to the HTML.
+Fix onboarding A03/B03 Reward (and A07/B07 Payoff), A02/B02 Name. Match design/onboarding/final-2026-12-03 HTML. Change nothing else.
+1. components/launch/Intro.tsx Reward: the "Hi {name}" pill (top 34*(w/280)) hides the ISSUE11 masthead. The logo must always be fully visible. Use top 150*(w/280) like A03, under the date row. Add maxWidth width-48 + adjustsFontSizeToFit.
+2. Capitalize the first letter of the name wherever it sits in a sentence (pill, "Mia's first Issue"). Typed "megan" shows "Hi Megan.". Keep the cover uppercase.
+3. Keep the A03 cover blank cream paper, no photo: that matches the design.
+4. Reward + Payoff: the back button overlaps the cover's top-left corner. Start the cover at insets.top+66 (A03) and insets.top+50 (A07).
+5. Reward: label + headline right under the cover (~34pt gap), not pinned above Next.
+6. NameScreen PhotoBg: use "55% 40%", scale 1.23, shiftY -190 from the top, like A02 (now "55% 22%": face sits behind the headline).
+7. components/LaunchOnboarding.tsx: KeyboardAvoidingView wraps the photo, so A02's photo re-crops when the keyboard opens. Keep backgrounds full screen; lift only the content.
+8. components/launch/types.ts progressFor: Part B is one step behind. Use Math.min(1, n/14).
+9. StatusBar is "dark" (app/_layout.tsx), invisible on dark screens. In components/launch/shells.tsx: light in BleedScreen and dark PaperScreen, dark on paper.
+Then screenshot A02, A03, B03, A07 at 390x844 next to the HTML.
 ```
 
 Send only with Megan's OK (it spends Replit credits). After it lands: check the app's timeUpdated and re-read `Intro.tsx` `Reward` for `150 *` before trusting Replit's summary.

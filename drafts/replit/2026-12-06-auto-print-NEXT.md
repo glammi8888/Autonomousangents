@@ -42,6 +42,8 @@ C. Evidence and tests
 - Run pnpm run typecheck and TZ=America/Los_Angeles node --test artifacts/issue11/tests/*.test.cjs scripts/security-dependencies.test.cjs, plus the new server tests. Report pass counts. SHA-256 check that Paywall.tsx, lib/membership.tsx and lib/membershipAccess.ts are unchanged.
 - If any secret is missing, build everything, skip only the live calls, and say exactly which secret is missing (by name).
 
+APPLE PAY (Megan, Dec 6, word for word: "i def want apple pay for payments too (and stripe) for magazine"): the $29.99 print checkout must offer Apple Pay AND card. Use Stripe Checkout with Apple Pay enabled (payment_method_types or automatic payment methods incl. card + apple_pay/wallets). Apple Pay only shows in a Safari-based view: confirm on a real iPhone that Apple Pay appears on the Stripe page. If it does not appear inside WebBrowser.openAuthSessionAsync, open with WebBrowser.openBrowserAsync (SFSafariViewController) and return via the issue11://print deep link from Stripe's success_url. Do NOT use Apple in-app purchase for print (App Store guideline 3.1.3(e), physical goods). Add a line to the evidence: screenshot of the Stripe page showing Apple Pay.
+
 Reply with files changed, the Lulu sandbox job id and status, and test counts. Save everything. Don't publish.
 
 ---

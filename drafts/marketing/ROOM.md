@@ -89,6 +89,14 @@ Hand-off by files, not by calling each other: new article URLs come from the AEO
 - 🖋 **The Editor (not run this round):** Wallpaper pack v1 done. Vision Board Kit + Journal Prompts wait on your layout pick.
 
 ## 5c. Cycle stand-up (latest first)
+**Cycle 40 · Dec 6, 22:25 UTC (daily, Sunday)**
+- 🎉 SEO/AEO: **first top-3 Google keyword (tracker-confirmed): "birthday magazine" #2** (380/mo). That's the gift-magazine cluster Megan's news text promised. 2 more live (travel + bullet journal ideas) and 2 gift-magazine drafts. "manifesting app" is at #25 (tracker); its title was retargeted.
+- 📅 ⚠️ Launch date: Megan, word for word: "Worst case we launch on the 14th". Automatic Lulu print + Stripe/Apple Pay checkout is being built first (no manual work per order; "i def want apple pay for payments too"). **Press impact:** the embargoed pitches say Dec 11. If launch moves, any pitch already sent needs a short date update, and unsent ones should wait until the date is final.
+- 🔗 IndexNow key live; Yandex accepted 70 URLs, Bing still returns 403 (retries scheduled).
+- 📌 Pinterest: 4 holds (scheduled pins running).
+- 🚀 Mobile Growth: launch Dec 11 or Dec 14. Every launch-week asset is date-dependent (emails, press, Product Hunt, Search Ads): one find-and-replace pass is needed once Megan confirms.
+- 0 subagents.
+
 **Cycle 39 · Dec 5, 22:25 UTC (daily)**
 - 🩵 App (launch-critical, OPS + Dev Lead): magazine maker sent to Replit with **71 layouts** (Megan: "12 is way too little come on" / "71 at launch"; safety net: cut from Y51 if not solid by Sun noon). Print order flow decided (PDF → email to support + Stripe link). **In-app rating prompt added**, which matters for App Store ranking after launch. Submission still Sun Dec 6.
 - 🔎 SEO/AEO: 2/day; **first Google click** (Search Console, on the privacy page); positive-affirmations-for-women expanded to 75.

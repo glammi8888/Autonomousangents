@@ -7,7 +7,7 @@ Download one with Google Drive `download_file_content <id>`, save it here as src
 | id | title (short) | status |
 |---|---|---|
 | 1pWO-Dr_GauDK_Oi27BZ6AQJQI-Am7IWm | Ethereal experimental portrait 6cdb3945_3 | USED sunday-reset (src-glow-eyes-closed-megan.png) |
-| 1yqWtU1445QPW95aGBVM5aeX9oMwi8P4U | Ethereal experimental portrait f65993fa_1 | unused |
+| 1yqWtU1445QPW95aGBVM5aeX9oMwi8P4U | Ethereal experimental portrait f65993fa_1 (eyes closed, dark) | USED Dec 6: cover how-to-start-a-journal |
 | 1kHf3HQxSfCwfm2eaB1jqcENNCrpH0u2I | Ethereal experimental portrait f65993fa_0 | reserved: issue11.app landing (Nov 20) |
 | 1noov6So_s8Gzrnc0XghWIgm7jfksWw8p | Ethereal experimental portrait 26aea9e3_3 | unused |
 | 1GVdE-hy_axaykuyQDflmJGradiFi9uAN | Ethereal experimental portrait 26aea9e3_2 | unused (released from Journal Prompts cover Nov 29) |

@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-06 · Daily scheduler + site run: nothing scheduled. Metricool (checked Dec 5 PM–Dec 13 PT): 3 active pins/day through Dec 13 (Megan's Dec 4 cap of 3/day wins over the 5/day brief) + click-test 4th pin at 15:37 Dec 6–9 (MX02/04/05/06); blog article pins are drafts. No unscheduled pin has Megan's go (Q01, Q11, KN01–06, CV01–06, ED/EV/EP waiting), so the click-test 4th slot is empty Dec 10–19. No "ready for Framer" article image (ArticlePinSM rejected), so no Framer change.
 - 2026-12-05 20:2x UTC · HOLD: same as 04:2x (click test live Dec 5–9; next read Dec 12).
 - 2026-12-05 16:2x UTC · HOLD: same as 04:2x (click test live Dec 5–9; next read Dec 12).
 - 2026-12-05 12:2x UTC · HOLD: same as 04:2x (click test live Dec 5–9; next read Dec 12).

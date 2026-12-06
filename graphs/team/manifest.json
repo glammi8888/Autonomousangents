@@ -1,5 +1,6 @@
 {
 ".claude/agents/customer-panel.md": "6cbacedf6cfc5efa2260346e2c91f89678976263",
+".claude/agents/growth-backlink-outreach.md": "611299e2b00c63a9a80b7afa691f00b1d9740ece",
 ".claude/agents/growth-media-buyer.md": "770194ffc17dd5926e4ca8b4e093f1678c5379ca",
 ".claude/agents/growth-pinterest-seo.md": "0a14f355f327d9d7d52dc1a0eea115f1dc07780b",
 ".claude/agents/growth-reddit-specialist.md": "4daf17705a43bd2b1972d2080a6d4faff1a78df9",
@@ -10,12 +11,12 @@
 ".claude/agents/the-editor.md": "d362c94965a3905ab7650f056f325d6243078303",
 ".claude/commands/decision-brief.md": "28dfac169b07aa464536c0bd1de44c229fa1fcaf",
 ".claude/commands/pipeline.md": "be0d5c8091e81b1a401e32a2589fbc5b94d3baa4",
-".claude/vendor/INSTALLED-SKILLS.md": "ebff879a0826277a40894dd2e1b02a0ac6de8d97",
+".claude/vendor/INSTALLED-SKILLS.md": "653a7260b23c06c9fd1381552ccaead797cb5dee",
 ".pipeline/ANTI-SLOP.md": "c5081e91888cbd112285e89c5a38ad849988af26",
 ".pipeline/README.md": "81a64e0172f26deaddca38446c40cd11cf91ce17",
 ".pipeline/acceptance-criteria.md": "d8968e966e5d796c52c48e6f5d32102fa2bb8e0c",
-".pipeline/app-store-checklist.md": "76fa3b64a26f50922497c13710e4b8e4070b2cfa",
-".pipeline/lessons.md": "3fd5e997b82da955e82fc99db77364718c6b985f",
+".pipeline/app-store-checklist.md": "46a1a3b363458423584f4a79790c10b9fafe7d3c",
+".pipeline/lessons.md": "738e45f61b947949e9c9746b7c5b9d765ca51255",
 ".pipeline/request.md": "f42af7ca63439d061a657830b7f4788f7e30bd91",
 ".pipeline/spec.md": "578790698bbeea7fb0bf806f059c22eeeb483cfc",
 "CLAUDE.md": "def1766e76fdd10ca5244ee02aaac7da3ad0e132"

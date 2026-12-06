@@ -16,7 +16,7 @@ Download one with Google Drive `download_file_content <id>`, save it here as src
 | 1m4dKT7UR2kHBskeTHC5SQGL_hNOfwB_w | Fashion campaign, multiple exposures 2881c378_1 | USED end-of-year-reflection (src-multiple-exposures-walk-megan.png) |
 | 1elljfM1PKWxn-7AF_ZgSWQZRjgKjz6CF | Fashion campaign, multiple exposures 11858d50_1 | reserved: issue11.app landing (Nov 20) |
 | 1-OvoeJM4Ww4KE8ojLP5AHck6pk68cuub | Fashion campaign, multiple exposures 3cdab0db_0 | USED Dec 3: cover new-year-planning |
-| 1BpiQdJWa1utzXk2_ab9twCplJAFKXHwT | Fashion campaign, multiple exposures 10a60116_1 | unused |
+| 1BpiQdJWa1utzXk2_ab9twCplJAFKXHwT | Fashion campaign, multiple exposures 10a60116_1 | USED Dec 6: cover how-to-make-a-magazine (white shadow logo) |
 | 1e6e7SWxdsfDlwt8X5idgX4rogBLLi8Rq | Dreamlike, woman on a sculpture 9a5dc81a_3 | USED personal-magazine |
 | 1aItHpIJTLAxP-njsuLHpX97bpYpD1WeW | Dreamlike, woman on a sculpture 763cc8d4_3 | unused (DON'T use: too close to the personal-magazine cover, Nov 28) |
 | 1vJEJM0iHYM0H7PiUYA9_Lvs4Koo6i3Jg | Dreamlike, woman on a sculpture ff92c64e_1 | reserved: issue11.app landing (Nov 20) |
@@ -30,7 +30,7 @@ Download one with Google Drive `download_file_content <id>`, save it here as src
 | 1FHk1eptYZYGDBh4e6K67WMOR8gWwxGYy | Cinematic, solitary woman 0ef4636f_2 | reserved: issue11.app landing (Nov 20) |
 | 1IsNfdjeMyqABYWUDH264gPmmuHk-K9cw | Mixed-media, woman physically... 6b2981f4_1 | USED magazine-collage |
 | 11muk_mOZu1OS1CesnMBEytRfqVkQfHYp | Mixed-media 73d63faf_2 | USED: cover best-vision-board-apps (Nov 30) |
-| 1s0T7e22O_Bu4uD8tPsESax-evtMOmpkS | Mixed-media 5188de69_1 | unused |
+| 1s0T7e22O_Bu4uD8tPsESax-evtMOmpkS | Mixed-media 5188de69_1 | unused (head cut off at top edge: NOT for covers) |
 | 1mqASaBS9zraxHV5yZ3K6al8A4eaVNGna | Mixed-media 5188de69_3 | USED Dec 1: cover magazine-layout-ideas |
 | 1bVXY1dLmnzNhrHmIRZJ2jmETnuJmncje | Mixed-media e1ae4cb5_0 (scissors collage, pink) | USED Dec 5: cover bullet-journal-ideas (dupe check vs magazine-collage clean) |
 | 1vLGwXmuoY9OSoQJDCjSOXBDZha1_v2vr | Architectural, woman in a... 759a5c37_3 | unused (tried on Journal Prompts p8, swapped Nov 29) |
@@ -60,6 +60,6 @@ All used as of Nov 19 except: thanksgiving turkey woman (saved for a Thanksgivin
 | 1dHdGWugTUTuZAFWJAfuvAuQzb07vcTXR | Wedding or engagement, indie magazine 1 | unused |
 | 1oBPVE1FjfSt6BfHNWIU00TbVBE5bWZ_Q | Wedding or engagement, indie magazine 0 | unused |
 | 1G2bGx1DABfgjr0GnCf3IIp9iP5TxaDTp | Group of friends in winter knits, 70s film style | USED Dec 4: cover winter-bucket-list |
-| 1KNkTFZbaQzAy3kHq4KdJjmwavyY3T9ev | "A gift", pink, zoomed out | unused (check for readable text before use) |
+| 1KNkTFZbaQzAy3kHq4KdJjmwavyY3T9ev | "A gift", pink, zoomed out | USED Dec 6: cover christmas-magazine (no text in image) |
 | 1JjvRL90Yo5WAbI9dJD_HEO36jpZh8K2Q | Model prompted to resemble a real K-pop celebrity | DON'T USE (looks like a real person: trust/likeness risk) |
 | 1qlDnnB2VTJogLTEqgkThEW8eGd8MfJ4K | Same, variant 2 | DON'T USE (same reason) |

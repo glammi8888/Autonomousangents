@@ -1,0 +1,590 @@
+{
+ "nodes": [
+  {
+   "id": "design_magazine_app_layouts_export_manifest_manifest",
+   "label": "ISSUE11 Magazine Layouts v1 Manifest for Replit",
+   "file_type": "document",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_ours_zip",
+   "label": "issue11-layouts-v1-ours.zip",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_megan_zip",
+   "label": "issue11-layouts-v1-megan.zip",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_two_zip_split",
+   "label": "Two-zip package split",
+   "file_type": "rationale",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Upload host caps one file at 20 MB, so the package is split in two zips, each holding the manifest."
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_canvas_repull",
+   "label": "Re-pull from Megan's canvas (Dec 5)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Picks unchanged on re-pull (20 L, 51 Y, no crosses, no comment threads); changed pages re-rendered from the live canvas."
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_ours_layouts",
+   "label": "Ours: 20 picked layouts (L01-L40)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_megan_layouts",
+   "label": "Megan's canvas layouts (Y01-Y51)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_html_sources",
+   "label": "Layout source HTML (ours-html, megan-html)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Kept for exact positions, fonts and sizes; /_blob sample images are excluded and must never ship."
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_phone_page_spec",
+   "label": "Portrait phone page spec (750 px wide, 2x, 256 colours)",
+   "file_type": "rationale",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_spread_split",
+   "label": "Spread split into -L / -R app pages",
+   "file_type": "rationale",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Megan's two-page spreads become two separate app pages; single pages have no suffix."
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_fillable_slots",
+   "label": "Sample content as user-fillable slots",
+   "file_type": "rationale",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Every photo box and text block is a slot the user fills; photos and words are samples."
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_render_png",
+   "label": "render_png.py renderer (Playwright, RENDER_PAGE_W=750)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_deferred_items",
+   "label": "Not in package: U01-U08 deco, B01-B16 back covers, Lulu print cover",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Not picked yet; stickers and patterns are v1.1 (Megan, Dec 5)."
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_l01_cover",
+   "label": "L01 paper cover layout",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_l02_cover",
+   "label": "L02 full-bleed photo cover layout",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_l40_back_cover",
+   "label": "L40 back cover layout",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_gift_pages",
+   "label": "Gift pages L33/L34",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_y43_skip",
+   "label": "Y43-L skipped (empty pink page)",
+   "file_type": "rationale",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Left page of the Y43 spread is empty, nothing to template."
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_cropping_notes",
+   "label": "Cropping notes for Megan (Y04-R, Y09-R, Y18-L, Y27)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Megan's own designs that look cropped on purpose or by accident; render the same on her canvas, worth her glance."
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_repull_procedure",
+   "label": "Re-pull canvas at cutoff procedure",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Render again with render_png.py; blob images fetched from the canvas asset store via Artifact read with asset id as path."
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_zip_gitignore",
+   "label": "Zip kept out of git (.gitignore)",
+   "file_type": "rationale",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Upload from disk instead of committing."
+  },
+  {
+   "id": "design_magazine_app_layouts_export_manifest_replit",
+   "label": "Replit (layout recipient)",
+   "file_type": "concept",
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "design_magazine_app_layouts_export_manifest_manifest",
+   "target": "design_magazine_app_layouts_export_manifest_ours_zip",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_manifest",
+   "target": "design_magazine_app_layouts_export_manifest_megan_zip",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_two_zip_split",
+   "target": "design_magazine_app_layouts_export_manifest_ours_zip",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_two_zip_split",
+   "target": "design_magazine_app_layouts_export_manifest_megan_zip",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_ours_zip",
+   "target": "design_magazine_app_layouts_export_manifest_ours_layouts",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_megan_zip",
+   "target": "design_magazine_app_layouts_export_manifest_megan_layouts",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_ours_zip",
+   "target": "design_magazine_app_layouts_export_manifest_html_sources",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_megan_zip",
+   "target": "design_magazine_app_layouts_export_manifest_html_sources",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_canvas_repull",
+   "target": "design_magazine_app_layouts_export_manifest_megan_layouts",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_canvas_repull",
+   "target": "design_magazine_app_layouts_export_manifest_ours_layouts",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_manifest",
+   "target": "design_magazine_app_layouts_export_manifest_deferred_items",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_phone_page_spec",
+   "target": "design_magazine_app_layouts_export_manifest_ours_layouts",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_phone_page_spec",
+   "target": "design_magazine_app_layouts_export_manifest_megan_layouts",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_spread_split",
+   "target": "design_magazine_app_layouts_export_manifest_megan_layouts",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_fillable_slots",
+   "target": "design_magazine_app_layouts_export_manifest_ours_layouts",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_fillable_slots",
+   "target": "design_magazine_app_layouts_export_manifest_megan_layouts",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_render_png",
+   "target": "design_magazine_app_layouts_export_manifest_ours_layouts",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_render_png",
+   "target": "design_magazine_app_layouts_export_manifest_megan_layouts",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_ours_layouts",
+   "target": "design_magazine_app_layouts_export_manifest_l01_cover",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_ours_layouts",
+   "target": "design_magazine_app_layouts_export_manifest_l02_cover",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_ours_layouts",
+   "target": "design_magazine_app_layouts_export_manifest_l40_back_cover",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_ours_layouts",
+   "target": "design_magazine_app_layouts_export_manifest_gift_pages",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_y43_skip",
+   "target": "design_magazine_app_layouts_export_manifest_megan_layouts",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_cropping_notes",
+   "target": "design_magazine_app_layouts_export_manifest_megan_layouts",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_repull_procedure",
+   "target": "design_magazine_app_layouts_export_manifest_render_png",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_repull_procedure",
+   "target": "design_magazine_app_layouts_export_manifest_megan_layouts",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_zip_gitignore",
+   "target": "design_magazine_app_layouts_export_manifest_ours_zip",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_zip_gitignore",
+   "target": "design_magazine_app_layouts_export_manifest_megan_zip",
+   "relation": "rationale_for",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_manifest",
+   "target": "design_magazine_app_layouts_export_manifest_replit",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_l01_cover",
+   "target": "design_magazine_app_layouts_export_manifest_l02_cover",
+   "relation": "semantically_similar_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "design_magazine_app_layouts_export_manifest_deferred_items",
+   "target": "design_magazine_app_layouts_export_manifest_l40_back_cover",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.65,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md",
+   "source_location": null,
+   "weight": 1.0
+  }
+ ],
+ "hyperedges": [
+  {
+   "id": "design_magazine_app_layouts_export_manifest_layout_export_pipeline",
+   "label": "Layout export pipeline (canvas to rendered phone pages)",
+   "nodes": [
+    "design_magazine_app_layouts_export_manifest_canvas_repull",
+    "design_magazine_app_layouts_export_manifest_render_png",
+    "design_magazine_app_layouts_export_manifest_phone_page_spec",
+    "design_magazine_app_layouts_export_manifest_spread_split",
+    "design_magazine_app_layouts_export_manifest_html_sources"
+   ],
+   "relation": "form",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md"
+  }
+ ],
+ "input_tokens": 0,
+ "output_tokens": 0,
+ "coverage": {
+  "/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md": 96
+ }
+}

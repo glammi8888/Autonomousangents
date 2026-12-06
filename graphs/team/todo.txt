@@ -1,3 +1,4 @@
+/home/user/Autonomousangents/.claude/agents/growth-backlink-outreach.md
 /home/user/Autonomousangents/.claude/vendor/INSTALLED-SKILLS.md
 /home/user/Autonomousangents/.pipeline/app-store-checklist.md
 /home/user/Autonomousangents/.pipeline/lessons.md

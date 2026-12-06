@@ -53,3 +53,4 @@ Status values: `waiting for Megan's go` → `go` (only once Megan says so in cha
 - Nov 17: ALL favourites scheduled through Dec 24 (89 pins, FAVOURITES-SCHEDULE.md). The queue is empty until Megan adds new favourites.
 - Nov 17 evening: ARTICLE PINS (25, drafts/pinterest/article-pins/INDEX.md) = `waiting for Megan's go`. Megan: "1. Sure but make sure the pins are approved". Plan once approved: 2 extra a day from Dec 1, each to its own article (UTM), ≥72h per link. Contact sheet sent to Megan for approval.
 - Dec 5 evening: CV01–06 = **go**. Megan in chat, word for word: "2. Yes" to "Go on pins CV01–06 for the click-test 4th slot, Dec 10–19?". Pins + copy: drafts/pinterest/kit-pins/PINS.md. Status there and below.
+- Dec 6: CV01–06 scheduled at 15:37 PT: CV04 Dec 10 · 456022658 · CV05 Dec 11 · 456022671 · CV01 Dec 12 · 456022680 · CV06 Dec 14 · 456022691 · CV02 Dec 16 · 456022703 · CV03 Dec 19 · 456022716 (details in kit-pins/PINS.md).

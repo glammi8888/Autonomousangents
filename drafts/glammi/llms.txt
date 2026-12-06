@@ -31,6 +31,7 @@
 - [AEO for Fashion Brands](https://glammi.ai/aeo-for-fashion-brands)
 - [AEO for Cosmetic Dentists](https://glammi.ai/aeo-for-cosmetic-dentists)
 - [AEO for Photographers](https://glammi.ai/aeo-for-photographers)
+- [AEO for Plastic Surgeons](https://glammi.ai/aeo-for-plastic-surgeons)
 
 ## Guides: AI search basics
 

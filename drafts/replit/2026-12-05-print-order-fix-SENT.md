@@ -27,3 +27,7 @@ d) After the composer closes (sent or not), open the Stripe Payment Link with ?c
 Reply with files changed. Save everything. Don't publish.
 
 ---
+
+## FOLLOW-UP for the next round (Megan, Dec 5 evening: "1. Yes")
+Megan OK'd the NEW privacy line. Next Replit message must replace the Order screen privacy line with, word for word:
+"To print and mail your copy, your Issue file (your photos and words) is emailed to ISSUE11 and shared with our print partner, and your shipping details go to our payment provider. They're used only for this order."

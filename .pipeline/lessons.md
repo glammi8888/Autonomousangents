@@ -4,6 +4,7 @@ Every pipeline agent reads this before starting and adds max 2 dated lines at th
 Format: `- YYYY-MM-DD · <Planner|Builder|QA|Reviewer> · <lesson>`
 A lesson that appears twice gets promoted into that agent's file in `.claude/agents/`, and is removed here.
 
+- 2026-12-05 DECISION (Megan, word for word "1. Yes" / "2. Yes"): (1) new print privacy line approved (emailed to ISSUE11 + print partner; shipping to payment provider); goes in the next Replit round. (2) go on pins CV01–06 for the click-test 4th slot Dec 10–19.
 - 2026-12-05 DECISION (Megan, word for word: "1"): print order = app makes the PDF, opens an email to support@issue11.app with the PDF + order code, then the Stripe Payment Link with that code; button → /order. Message ready: drafts/replit/2026-12-05-print-order-fix-NEXT.md (send after the maker build is idle and checked).
 - 2026-12-05 LESSON (Megan, word for word: "6 to 10 hours? You can't be serious?" then "I told you"): Replit wrote all 71 layout files in under 1 hour, against our guessed 6-10 h. Never quote build times from guesses. Base them on measured past rounds (about 10 fixes landed within the hour), or say "we'll measure after the first hour".
 - 2026-12-05 DECISION (Megan, word for word: "Yes print wording is fine"): Order screen consent checkbox + privacy line approved as written in the maker message section 6. Also Megan: "12 is way too little come on" (71 layouts at launch).

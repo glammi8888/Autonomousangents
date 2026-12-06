@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-06 12:2x UTC · HOLD: same as 00:2x (Apify near cap, viral watch paused; click test live; next read Dec 12).
 - 2026-12-06 08:2x UTC · HOLD: same as 00:2x (Apify near cap, viral watch paused; click test live; next read Dec 12).
 - 2026-12-06 04:2x UTC · HOLD: same as 00:2x (Apify near cap, viral watch paused; click test live; next read Dec 12).
 - 2026-12-06 00:2x UTC · HOLD: viral watch skipped, Apify monthly usage is $18.62 of $19 (over the $15 line; was ~$13.2 on Dec 5, so something else spent ~$5). Click test live Dec 5–9; next read Dec 12.

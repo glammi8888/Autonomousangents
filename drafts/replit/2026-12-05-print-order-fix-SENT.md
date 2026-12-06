@@ -4,6 +4,8 @@ Sent by Dev Lead. Call issued Dec 5 ~21:56 UTC, Replit returned phase "updating"
 Why: maker landed (`drafts/replit/2026-12-05-maker-check.md`); Replit idle at 21:52 UTC ("No Agent work is running or queued"). Megan approved this flow Dec 5 ("1"). Privacy line: Megan has NOT OK'd the new wording, so item 3 keeps the approved line. Item 5 = fidelity check Replit itself flagged as not done (no design change).
 Next check must confirm: `expo-mail-composer` in artifacts/issue11/package.json, `printOrderCode` in lib/store.tsx, `orderPrint` in app/(tabs)/issue.tsx no longer opens https://issue11.app alone, `client_reference_id` in the URL, privacy line unchanged, EVIDENCE-NOTES "Print order" section, contact sheets in attached_assets/testing_screenshot/2026-12-05-maker/contact/, protected SHA-256 PASS (membershipAccess `e9c35cfa...`).
 
+FOLLOW-UP for the next round (Megan approved the new line after this was sent, "1. Yes"): replace the Order screen privacy line with "To print and mail your copy, your Issue file (your photos and words) is emailed to ISSUE11 and shared with our print partner, and your shipping details go to our payment provider. They're used only for this order."
+
 ---
 
 ## Message sent to Replit (everything between the lines)

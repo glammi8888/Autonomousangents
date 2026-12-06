@@ -31,3 +31,7 @@ Reply with files changed. Save everything. Don't publish.
 ## FOLLOW-UP for the next round (Megan, Dec 5 evening: "1. Yes")
 Megan OK'd the NEW privacy line. Next Replit message must replace the Order screen privacy line with, word for word:
 "To print and mail your copy, your Issue file (your photos and words) is emailed to ISSUE11 and shared with our print partner, and your shipping details go to our payment provider. They're used only for this order."
+
+## ALSO in the next round (Megan, Dec 5 evening, word for word: "Yes" + "Yes let's a add a fix page button")
+2. Rating prompt: ask only after she taps "I've ordered it" on the 40/40 screen, not 2 s after arrival. Keep once-only + all existing guards.
+3. "Fix p.N" button: when the PDF refuses a page that doesn't fit, the message gets a button "Fix page N" that opens the maker on that page. Nothing else changes.

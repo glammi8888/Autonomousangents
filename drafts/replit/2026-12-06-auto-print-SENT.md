@@ -1,4 +1,6 @@
-# Replit message · Auto print round 1 (READY, NOT SENT)
+# Replit message · Auto print round 1 (SENT)
+
+SENT: 2026-12-06 15:42 UTC via update_app_using_prompt, text below sent verbatim. turnId 5ab9cbce-8aa9-40b5-ad7e-4bf21b96cafc/01a1fb12-907a-700a-861e-cb7ae62fcb41/01a24aab-496e-76c8-984a-751c86bda6af, phase "updating". Sent after ask_question said idle and round 2 was verified DONE (`2026-12-06-round2-check.md`). Not yet confirmed landed: check timeUpdated, EVIDENCE-NOTES "## Auto print round 1" and `artifacts/api-server/src/routes/print.ts` before calling it done.
 
 Status: NOT SENT. At 08:20 UTC Dec 6 ask_question returned "busy" (round 2, sent 08:12 UTC, still running). Send when ask_question says idle; then rename to `2026-12-06-auto-print-SENT.md`, add the send time and turnId, and log one line in `.pipeline/lessons.md`.
 Spec: `drafts/replit/2026-12-06-auto-print-SPEC.md`. Approval: Megan Dec 6 ("why cant we set that up today", "ok"). Round 1 of max 3.

@@ -31,3 +31,8 @@ ArticlePinBH (becoming-her) was never sent to Framer or Metricool. It's marked r
 
 ## Still open for Megan: /blog/becoming-her
 Recommend option A: retitle the article "Becoming Me Again" (her lexicon) and 301 it to /blog/becoming-me-again, because no scheduled pin links there anymore so nothing breaks. Option B: unpublish it and redirect to /blog/personal-rebrand.
+
+## Live check, Dec 7 (OPS Manager, Metricool getScheduledPosts Dec 7–31)
+- All scheduled and draft pins checked: "becoming her" / "become her" appears 0 times in any title, description or alt text. The Dec 1 fixes held.
+- It appears only inside utm_content tracking tags (e.g. becoming-her-1214), which people never see. No action needed.
+- Still open for Megan: the /blog/becoming-her article URL and title. Recommendation: retitle it "Becoming Me Again" and 301 redirect to /blog/becoming-me-again (no pins link there now).

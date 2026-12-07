@@ -21,3 +21,13 @@ The title, H1 and URL all say "Becoming Her". Options:
 
 ## 3. Pins already rejected
 ArticlePinBH (becoming-her) was never sent to Framer or Metricool. It's marked rejected in `article-pins/INDEX.md`.
+
+## Dec 7 check (Pinterest worker)
+- **Blocked on Metricool:** this worker session has no Metricool connector tools (no getScheduledPosts / updateScheduledPost), so the live queue was NOT re-read or edited today. Nothing was changed in Metricool and nothing was set to draft.
+- **Repo records (KIT-REPOINT-2026-12-01.md) say the phrase is already gone** from every scheduled pin: 448874673 (Dec 1 08:19, description), 448876737 (Dec 14 14:43, title + description), 448877343 (Dec 18 08:19, title + description), 448912687 (Dec 23 14:43, "soft life affirmation"). All former /blog/becoming-her pins (incl. CT179 Dec 21 20:07, 448878034) now link to /rebrand-kit. Not verified live today.
+- **Rejected:** only ArticlePinBH (Megan Nov 18, "the pins are so bad"), never sent to Metricool, so nothing to draft.
+- **Repo grep:** the phrase now appears only in this fix log, the Dec 1 old-text column, FAVOURITES-SCHEDULE.md (pre-fix plan), the rejected ArticlePinBH row and scraped keyword/viral research JSON. None of it is scheduled copy.
+- **Next:** the OPS room (has the Metricool connector) runs getScheduledPosts (blogId 7995906, America/Los_Angeles, now to Dec 31) and greps title, text and alt text for "becom(e|ing) her"; expected 0.
+
+## Still open for Megan: /blog/becoming-her
+Recommend option A: retitle the article "Becoming Me Again" (her lexicon) and 301 it to /blog/becoming-me-again, because no scheduled pin links there anymore so nothing breaks. Option B: unpublish it and redirect to /blog/personal-rebrand.

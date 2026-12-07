@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-07 12:2x UTC · HOLD: same as 00:2x (Apify at cap until Dec 24; click test live; next read Dec 12).
 - 2026-12-07 08:2x UTC · HOLD: same as 00:2x (Apify at cap until Dec 24; click test live; next read Dec 12).
 - 2026-12-07 04:2x UTC · HOLD: same as 00:2x (Apify at cap until Dec 24; click test live; next read Dec 12).
 - 2026-12-07 00:2x UTC · HOLD: viral watch skipped, Apify at the $19 cap (cycle resets Dec 24). Click test live; next read Dec 12.

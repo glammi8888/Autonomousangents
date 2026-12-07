@@ -80,7 +80,7 @@ ISSUE11 offers auto-renewing yearly and monthly subscriptions. Prices and any fr
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy Policy: https://issue11.app/privacy
 ```
-⭐ OPS Manager, Dec 7: the print block was removed from this description. Print is not built in the submitted build yet (Replit paused on setup), and Apple rejects descriptions of features that aren't in the app (2.3.1). Add print back in the 1.0.1 update once it ships. Everything else (categories, URLs, privacy label, age rating, review notes) stays as in the Nov 30 sheet.
+⭐ Megan, Dec 7: print ships IN the build we submit ("we are going to add the print to the app we are submitting"). Submit only after the in-app print (Stripe Checkout + Lulu) is built and tested. Everything else (categories, URLs, privacy label, age rating, review notes) stays as in the Nov 30 sheet.
 
 ## 3. What changed from the Nov 30 paste, and why
 - **Name: "Manifestation Journal" → "Vision Board Magazine".** The magazine is the hero, and the Name now holds two big terms (vision board 498/day, magazine 336/day) instead of one 249/day phrase. "manifestation journal" stays reachable via Subtitle "Journal" + keyword "manifestation".

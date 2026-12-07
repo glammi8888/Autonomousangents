@@ -388,6 +388,6 @@ If you can read the product repo, generate the week's changelog, announcement dr
 ## ISSUE11 / Glammi Studio overrides (added Nov 5, 2026; these win over everything above)
 - Agents draft, Megan acts: never post, schedule, send, publish, pitch, email users or change a live site/app. Hand Megan a ready-to-use draft.
 - Real proof only: example numbers ("10,000+ teams", "5,000+ downloads") are placeholders; use only real, current counts or leave them out. No fake urgency, scarcity, countdowns, reviews or testimonials; deadlines must be real.
-- Follow Megan's copy rules (`.claude/skills/copywriting` overrides), `design/POSITIONING.md` (ISSUE11) and `.pipeline/lessons.md` (latest dates: Dec 11, 2026 = ISSUE11 public App Store launch, Megan Nov 20).
+- Follow Megan's copy rules (`.claude/skills/copywriting` overrides), `design/POSITIONING.md` (ISSUE11) and `.pipeline/lessons.md` (latest dates: Mon Dec 14, 2026 = ISSUE11 public App Store launch, moved from Dec 11 by Megan Dec 7: "yes dec 14").
 - Strip partner/affiliate mentions (e.g. Introw, Ploy) from anything we deliver.
 - No paid tools, trials or new accounts without Megan's OK; never install packages.

@@ -34,7 +34,7 @@ Last year these terms peaked Dec 31 to Jan 7, then crashed by February. So: live
 ## What she does after downloading
 1. Opt-in page issue11.app/vision-board-kit (Framer, cloned from /rebrand-kit; not built in this task). Email + optional newsletter tick.
 2. Downloads the PDF, prints it, makes the board.
-3. Page 9 gives her a reason to come back to it each week. Page 10: "ISSUE11 turns your vision board into a personal magazine, with one small step at your own pace." It launches on the App Store on December 11, 2026 → guest list now, App Store link once live.
+3. Page 9 gives her a reason to come back to it each week. Page 10: "ISSUE11 turns your vision board into a personal magazine, with one small step at your own pace." It launches on the App Store on December 14, 2026 → guest list now, App Store link once live.
 4. Pins (this agent, after Megan's OK): one pin per picture-pack theme + the 9-box board + the words sheet, each linking to /vision-board-kit with a UTM.
 
 ## Not in it

@@ -15,7 +15,7 @@ A wall calendar with one line, one question and one small step each month. At yo
 | 2 | How to use + the 12 lines | 3 short lines on how to use it · the 12 month lines as a contents list |
 | 3 | 2027 at a glance | all 12 months on one page, holidays marked · "what do you want 2027 to feel like?" + one write-in line |
 | 4–15 | January … December | month word + its line in a lilac or pink block · small framed photo · month grid with holidays · the question with 3 write-in lines · one small step with a tick circle |
-| 16 | Back page | what ISSUE11 is · "It launches on the App Store on December 11, 2026." · issue11.app |
+| 16 | Back page | what ISSUE11 is · "It launches on the App Store on December 14, 2026." · issue11.app |
 
 ## Why someone gives an email for it
 Plain 2027 calendars are free everywhere. This one is a magazine you hang up: big type, colour photos and one question a month that gets you thinking. The year-at-a-glance page alone matches the top viral format (see below). Etsy sells "personality on every page" calendars at $13–35 (`etsy/ETSY-BESTSELLERS-2026-11-29.md`); ours is free for an email.
@@ -29,5 +29,5 @@ Pinterest volumes are not public: missing, not guessed.
 ## What happens after download
 1. Pin (page 3 image or a month page) → issue11.app/2027-calendar landing page (to build after Megan's OK; copy in `COPY.md`).
 2. Email form → the PDF arrives by email right away (beehiiv welcome, tagged `lm-2027-calendar` + pin source).
-3. Back page and the welcome email point to ISSUE11: "It launches on the App Store on December 11, 2026."
+3. Back page and the welcome email point to ISSUE11: "It launches on the App Store on December 14, 2026."
 4. Monthly follow-up idea (needs Megan's OK): one short email on the 1st of each month with that month's question.

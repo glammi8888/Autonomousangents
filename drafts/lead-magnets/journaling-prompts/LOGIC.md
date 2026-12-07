@@ -39,7 +39,7 @@ We don't target "for kids", "christian", "junk journal", "for teens" (wrong audi
 Link: issue11.app/journal-prompts (or issue11.app/rebrand-kit until that page exists).
 
 ## What happens after download
-Same flow as the Rebrand Kit (PLAN.md "Delivery"): Pinterest pin → issue11.app/journal-prompts (Framer page cloned from /rebrand-kit: what's inside, page previews, FAQ) → email field + optional newsletter tick (consent line says we'll email her) → download page with the PDF → back page CTA: start your issue at issue11.app. Email follow-up ideas (not built): day 3 "did you write the letter yet?" with page 9, and the Dec 11 launch email. No Framer page, no live link and no email until Megan says go.
+Same flow as the Rebrand Kit (PLAN.md "Delivery"): Pinterest pin → issue11.app/journal-prompts (Framer page cloned from /rebrand-kit: what's inside, page previews, FAQ) → email field + optional newsletter tick (consent line says we'll email her) → download page with the PDF → back page CTA: start your issue at issue11.app. Email follow-up ideas (not built): day 3 "did you write the letter yet?" with page 9, and the Dec 14 launch email. No Framer page, no live link and no email until Megan says go.
 
 ## Rules applied
 Copy: fresh (not from the 4 live blog articles), "you" always, short, no filler, no em dashes, no Oxford comma, no "move", no promises. Never Megan's name. "Not therapy" on prompt pages; page 5 suggests a trusted person or a licensed therapist.

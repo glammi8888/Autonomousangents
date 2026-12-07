@@ -1,4 +1,4 @@
-# Product Hunt launch · Fri Dec 11, 2026 (DRAFT for Megan)
+# Product Hunt launch · Mon Dec 14, 2026 (DRAFT for Megan)
 Nov 26, 2026 · 💚 GROWTH · skills: launch, copywriting, graphify (read graphs/marketing/GRAPH_REPORT.md).
 Megan, Nov 26: "Ok let's definitely do 3 and 2 And 4 too" (2 = Product Hunt on Dec 11).
 Drafts only. Megan creates the account, schedules, posts and replies herself.
@@ -6,13 +6,13 @@ Drafts only. Megan creates the account, schedules, posts and replies herself.
 **Reused, not redone:** the full Product Hunt kit in `drafts/press/backlink-submissions-2026-11-24.md` §5 (fields, limits, launch-day post) and the older tagline in `drafts/marketing/authority-mentions-list.md` §E. This file updates them with 3 fixes:
 1. **Price.** The Nov 24 comment says "$69.99 a year". The current decision (lessons, Nov 24 + Nov 26) is "7 days free, then $39.99 for your first year", founding rate until Jan 11, 2027.
 2. **Banned word.** The §E comment says "one small move a week". Now "action" (Megan's rule).
-3. **Dec 11 is a Friday**, not a Thursday (checked with a calendar script; the waitlist sequence also says Friday).
+3. **Launch is Mon Dec 14** (moved from Fri Dec 11 by Megan, Dec 7: "yes dec 14").
 
 ## ✅ Rules checked today (Nov 26, 2026, Product Hunt help center)
 - Launches go live at **12:01 AM Pacific** and run until midnight Pacific. You can schedule from tomorrow up to **30 days ahead**, or save a draft. Source: [Set your goals and pick your launch date](http://help.producthunt.com/en/articles/17734355-3-set-your-goals-and-pick-your-launch-date)
 - **"Never ask for upvotes."** No paying for upvotes or comments, no giveaways tied to upvotes, no mass DMs, no fake or extra accounts. Sharing the link with your own audience and asking people to try it and comment is fine. Source: [How to promote your launch (and what to avoid)](http://help.producthunt.com/en/articles/17734384-5-how-to-promote-your-launch-and-what-to-avoid)
 - Featuring on the homepage is a curation call. They look for originality, a clear edge, plain language and a **working product** ("It's live, or it will be soon with a clear date"). Unfeatured launches still go live. Source: [What kind of products get featured](http://help.producthunt.com/en/articles/17734341-2-what-kind-of-products-get-featured)
-- Weekday vs weekend: "no magic weekday". Friday has less competition than Tue to Thu, which helps a solo founder. Same source as the first bullet.
+- Weekday vs weekend: "no magic weekday". Friday had less competition than Tue to Thu; Monday is busier, so the first-hour comment and replies matter more. Same source as the first bullet.
 - From the Nov 24 check: free to launch; the product link should be where people can get it (the App Store link).
 
 ## 1. Listing copy (paste-ready)
@@ -66,11 +66,11 @@ Optional: a 20 to 30 second screen recording (make pages → reveal). Only if Me
 ## 4. Maker checklist
 - [ ] **Now to Dec 10:** personal Product Hunt account with verified email. Comment honestly on 2 or 3 launches a day so the account has real activity (Nov 24 advice).
 - [ ] **By Dec 4:** create the launch as a **draft** with sections 1 to 3.
-- [ ] **When the App Store link works:** paste it, then **schedule for Fri Dec 11**. If the app isn't live, change the date. Never launch with only the waitlist link.
+- [ ] **When the App Store link works:** paste it, then **schedule for Mon Dec 14**. If the app isn't live, change the date. Never launch with only the waitlist link.
 - [ ] Have the first comment in your Notes app, ready to paste.
 - [ ] Tell your own people the date (email, Instagram, friends). Ask them to try it and comment. Never "upvote".
 
-## 5. Megan's day, Fri Dec 11 (Pacific time)
+## 5. Megan's day, Mon Dec 14 (Pacific time)
 | Time | What |
 |---|---|
 | 12:01 AM | Launch goes live by itself. Paste the first comment. Then sleep. |
@@ -81,5 +81,5 @@ Optional: a 20 to 30 second screen recording (make pages → reveal). Only if Me
 | 12:00 PM | One break. Story with the Product Hunt link ("tell me what you think"). |
 | 1:00 to 6:00 PM | Replies every 30 to 60 min. Pinterest pins already scheduled with the App Store link. |
 | 8:00 PM | Last reply round. Screenshot the final page for the coverage log. |
-| Sat Dec 12 | Thank everyone who commented. Add the link to the coverage log in `drafts/press/backlink-submissions-2026-11-24.md`. |
+| Tue Dec 15 | Thank everyone who commented. Add the link to the coverage log in `drafts/press/backlink-submissions-2026-11-24.md`. |
 About 3 hours of real work spread over the day.

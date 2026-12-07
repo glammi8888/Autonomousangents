@@ -1,10 +1,10 @@
-# Apple Search Ads · launch weeks Dec 11 to 25, 2026 (DRAFT for Megan)
+# Apple Search Ads · launch weeks Dec 14 to 28, 2026 (DRAFT for Megan)
 Nov 26, 2026 · 💚 GROWTH (Media Buyer) · skills: ads-apple, copywriting, graphify.
 Megan, Nov 26: "Ok let's definitely do 3 and 2 And 4 too" (3 = Apple Search Ads in launch week on our exact keywords).
 Nothing created or spent by an agent. Megan opens the account, adds the card and presses every button.
 
 ## 🟡 NEEDS MEGAN'S OK: budget
-**Proposed: $10/day for 15 days (Dec 11 to 25) = $150 total, hard cap.**
+**Proposed: $10/day for 15 days (Dec 14 to 28) = $150 total, hard cap.**
 - Why $10: it's half the size of the $300/mo Meta test (`drafts/ads/2026-11-17-launch-checklist.md`), enough for roughly 5 to 10 taps a day at the $1 to $2 tap prices third-party guides report, and small enough that a bad week costs little.
 - Why not more: our break-even cost per install is only about $1.00 to $1.70 until we know real trial-to-paid conversion (lessons, Nov 19, 660 plan). So these ads are a **measuring tool** first: which of our keywords bring installs that start trials.
 - Optional bump: if after Dec 18 the cost per install is under $2 and trials are starting, raise to $15/day for the last week (+$35, total $185). Megan decides on Dec 18.
@@ -16,7 +16,7 @@ Nothing created or spent by an agent. Megan opens the account, adds the card and
 
 ## The campaign (one, simple)
 - **Where:** ads.apple.com → Apple Ads **Advanced** → sign in with the Apple ID that owns the developer account.
-- **When:** Fri Dec 11, morning, once the app shows on the App Store (you can't promote an app that isn't live).
+- **When:** Mon Dec 14, morning, once the app shows on the App Store (you can't promote an app that isn't live).
 - **Campaign:** `ISSUE11 · Search results · US · Exact · Launch` · Placement: **Search results** · Country: **United States** · Daily budget **$10** · End date **Dec 25**.
 - **Ad group:** `Core keywords exact` · Devices: iPhone · **Search Match: OFF** (otherwise Apple picks words for us) · Audience: everyone (age 16+ comes from the App Store rating anyway).
 - **Ad:** the default ad (it uses the App Store screenshots). No custom page needed for a first test.
@@ -49,7 +49,7 @@ Send me a screenshot of the Keywords tab each morning, or every 2 days if you're
 6. **Total spend reaches $150** → campaign ends, whatever the date. More only with Megan's OK.
 Honest note: Apple doesn't publish whether paid installs lift organic rank. We count these as real installs that also tell us which keywords convert.
 
-## Megan's setup steps (about 20 minutes on Dec 11)
+## Megan's setup steps (about 20 minutes on Dec 14)
 1. ads.apple.com → **Sign in** → choose **Advanced**.
 2. Add the business details and card (ISSUE11, not personal).
 3. **Create campaign** → app ISSUE11 → Search results → United States → name + $10 daily budget + end Dec 25.

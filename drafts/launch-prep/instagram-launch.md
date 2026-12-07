@@ -14,7 +14,7 @@ Join the waitlist ↓
 ## 3 Story highlights
 1. **THE ISSUE** (what ISSUE11 is, screen previews)
 2. **THE EDITOR** (Megan, founder story, behind the scenes)
-3. **EARLY ACCESS** (waitlist, App Store launch Dec 11)
+3. **EARLY ACCESS** (waitlist, App Store launch Dec 14)
 Covers: cream #f5eee0 circle, black Archivo Black label, one pink #f65aad dot. Flat and printed, no 3D.
 
 ## Format notes
@@ -90,8 +90,8 @@ Suggested dates (Hey Helen wants a live profile with 3–6 posts in the second h
 - **Caption:**
   > The first issues are almost ready.
   > Request access at issue11.app (link in bio) to hear first when ISSUE11 opens.
-  > On the App Store December 11.
-- **Alt text:** "ISSUE11 announcement graphic: Early access is open, on the App Store December 11, issue11.app."
+  > On the App Store December 14.
+- **Alt text:** "ISSUE11 announcement graphic: Early access is open, on the App Store December 14, issue11.app."
 - **Hashtags:** #waitlist #appLaunch #manifestationapp #futureself #issue11
 - Date: Megan, Nov 20: "No I want it to be on App Store on dec 11" (public launch, no TestFlight beta for the waitlist).
 

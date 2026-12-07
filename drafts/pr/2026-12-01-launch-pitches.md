@@ -4,7 +4,7 @@ Before writing or sending: read drafts/pr/PITCHING-PLAYBOOK.md (trained Dec 2).
 Megan, Dec 1: "we have a PR agent already let's work with it to write the Press pitches for launch, and a press release as well."
 Release: `drafts/pr/press-release-launch.md`. Roundup emails: `drafts/press/listicle-pitches-vision-board-apps-2026-11-18.md`.
 
-**Rules for every send (checked against press guides, Dec 2):** subject says "embargoed to Dec 11" (Dec 3–7 sends) · no open/click tracking · link the press page, never attach · ONE follow-up only, 1–2 days later, with something new (e.g. "it's live today").
+**Rules for every send (checked against press guides, Dec 2):** subject says "embargoed to Dec 14" (Dec 7: launch moved from Dec 11; anyone already pitched with "Dec 11" needs a one-line embargo update from Megan) · no open/click tracking · link the press page, never attach · ONE follow-up only, 1–2 days later, with something new (e.g. "it's live today").
 
 **Original rules:** Megan sends from megan@issue11.app, one person at a time, first name + one real line about their actual piece. No attachments (link the press kit). No invented contacts: find the writer on the site or in their newsletter footer. "Re:" only with their real headline. One follow-up max, then stop. Never offer payment or a review swap.
 
@@ -15,7 +15,7 @@ Release: `drafts/pr/press-release-launch.md`. Roundup emails: `drafts/press/list
 ### Angle A · Founder story ("the magazine on her coffee table")
 Best for: lifestyle and women's culture writers, founder newsletters, the NY Post shopping desk.
 
-**Subject:** She made a magazine about the life she wanted. Now it's an app. (embargoed to Dec 11)
+**Subject:** She made a magazine about the life she wanted. Now it's an app. (embargoed to Dec 14)
 
 > Hi [first name],
 >
@@ -23,7 +23,7 @@ Best for: lifestyle and women's culture writers, founder newsletters, the NY Pos
 >
 > Before ISSUE11 was an app, it was a printed magazine I designed about the life I wanted and kept on my coffee table. Now any woman can make hers: her Pinterest saves and her own words become a 40-page personal magazine, and she picks one small action toward what she wants, at her own pace. No streaks.
 >
-> ISSUE11 launches on the App Store on Friday, December 11. It's under embargo until 9am ET that day. I can share the press kit now and access once Apple approves it.
+> ISSUE11 launches on the App Store on Monday, December 14. It's under embargo until 9am ET that day. I can share the press kit now and access once Apple approves it.
 >
 > Would a founder interview or a first look be useful?
 >
@@ -35,7 +35,7 @@ Best for: lifestyle and women's culture writers, founder newsletters, the NY Pos
 ### Angle B · Gen Z vision board culture ("what happens in February")
 Best for: youth culture and internet trend newsletters, Gen Z and college women's sites.
 
-**Subject:** Vision boards are a December ritual. What happens in February? (embargoed to Dec 11)
+**Subject:** Vision boards are a December ritual. What happens in February? (embargoed to Dec 14)
 
 > Hi [first name],
 >
@@ -45,7 +45,7 @@ Best for: youth culture and internet trend newsletters, Gen Z and college women'
 >
 > ISSUE11 is an iPhone app built for that gap. Long story short: it's like Pinterest meets a habit tracker, except your progress becomes a personalized magazine. You bring your saves and a few honest lines, and you pick one small action at your own pace. Skip one and nothing breaks.
 >
-> It launches December 11 on the App Store, embargoed until 9am ET. Happy to share the press kit or talk vision board culture from the founder's side.
+> It launches December 14 on the App Store, embargoed until 9am ET. Happy to share the press kit or talk vision board culture from the founder's side.
 >
 > Megan Scott Manolova
 > Founder, ISSUE11 · issue11.app
@@ -55,7 +55,7 @@ Best for: youth culture and internet trend newsletters, Gen Z and college women'
 ### Angle C · "The new way of manifestation" (the counter-trend)
 Best for: wellness editors, manifestation podcasts, app and tech newsletters.
 
-**Subject:** The new way of manifestation: picture it, then do one small thing (embargoed to Dec 11)
+**Subject:** The new way of manifestation: picture it, then do one small thing (embargoed to Dec 14)
 
 > Hi [first name],
 >
@@ -65,7 +65,7 @@ Best for: wellness editors, manifestation podcasts, app and tech newsletters.
 >
 > It's an iPhone app that turns your vision board and journal lines into a 40-page personal magazine, with one small action at your own pace. No streaks, no guilt.
 >
-> It launches December 11 on the App Store, embargoed until 9am ET. Can I send the press kit, or set up a short interview?
+> It launches December 14 on the App Store, embargoed until 9am ET. Can I send the press kit, or set up a short interview?
 >
 > Megan Scott Manolova
 > Founder, ISSUE11 · issue11.app
@@ -86,7 +86,7 @@ Best for: gift-guide and shopping editors. Timing: holiday guides are mostly loc
 >
 > ISSUE11 is an iPhone app that turns photos and your own words into a 40-page personal magazine. You can make one about yourself, or about someone you love: a best friend, a partner, a birthday, a trip you took together. When it's finished, you can order it printed for $29.99 with free standard shipping in the US.
 >
-> It launches on the App Store on Friday, December 11. Press kit with images: https://issue11.app/press
+> It launches on the App Store on Monday, December 14. Press kit with images: https://issue11.app/press
 >
 > Happy to send a first look or any details you need for the guide.
 >
@@ -97,15 +97,15 @@ Best for: gift-guide and shopping editors. Timing: holiday guides are mostly loc
 
 ## Follow-ups
 
-### Launch day, Fri Dec 11 (only to people pitched Dec 3 to 7 who didn't reply; send after 9am ET)
+### Launch day, Mon Dec 14 (only to people pitched Dec 3 to 7 who didn't reply; send after 9am ET)
 **Subject:** ISSUE11 is live on the App Store today
 
 > Hi [first name], quick note: ISSUE11 is live now: search “ISSUE11” on the App Store or go to issue11.app. The embargo has lifted and the press kit is here: https://issue11.app/press. From today, the code ISSUE100 gives 3 months free to the first 100 people in the US and Canada who redeem it. Happy to answer anything for a story this week or in January.
 >
 > Megan
 
-### Roundups, Dec 12 to 18 ("best vision board apps" and "best manifestation apps")
-Use the 4 ready emails in `drafts/press/listicle-pitches-vision-board-apps-2026-11-18.md` (unlimits, Creately, Mindful Suite, Online Tech Tips) with two edits: "launches on December 11" becomes "is now on the App Store: [link]", and offer a code for free access instead of "free access". Add Bustle's "best manifestation apps" list (row 1 below) with Angle C's middle paragraph.
+### Roundups, Dec 15 to 21 ("best vision board apps" and "best manifestation apps")
+Use the 4 ready emails in `drafts/press/listicle-pitches-vision-board-apps-2026-11-18.md` (unlimits, Creately, Mindful Suite, Online Tech Tips) with two edits: "launches on December 14" becomes "is now on the App Store: [link]", and offer a code for free access instead of "free access". Add Bustle's "best manifestation apps" list (row 1 below) with Angle C's middle paragraph.
 
 ---
 
@@ -145,9 +145,9 @@ Verified = the URL came back in a web search or fetch today, and it shows the ou
 | Fri Dec 4 | App submitted (manual release). No pitches. | Megan |
 | **Mon Dec 7** | Embargoed pitches, wave 2: rows 3, 4, 5, 8, 10, 11 · podcasts 14, 15 (no embargo needed) | Megan sends |
 | Dec 8 to 10 | Answer replies the same day. If Apple rejects and the date moves, email everyone pitched the new date the same day. | Megan · PR drafts |
-| Thu Dec 10 | App released, link checked, press kit link checked | Megan |
-| **Fri Dec 11, after 9am ET** | Launch-day follow-up to non-repliers (template above) · release on issue11.app/press | Megan |
-| **Dec 12 to 18** | Roundup pitches: rows 1, 16, 17, 18 + Online Tech Tips (Nov 18 file) | Megan sends |
+| Sun Dec 13 | App released, link checked, press kit link checked | Megan |
+| **Mon Dec 14, after 9am ET** | Launch-day follow-up to non-repliers (template above) · release on issue11.app/press | Megan |
+| **Dec 15 to 21** | Roundup pitches: rows 1, 16, 17, 18 + Online Tech Tips (Nov 18 file) | Megan sends |
 | Dec 18 | Log every reply and any coverage; thank anyone who covered us | Megan · PR |
 
 Order within each wave: one email at a time, personal first line, 9 to 11am in the writer's time zone.

@@ -213,7 +213,7 @@ def p_tips(a):
 def p_back(a):
     return page(f'''<img src="{a['back']}" alt="{ALT['back']}" style="position: absolute; left: 0; top: 0; width: 816px; height: 520px; object-fit: cover; object-position: 50% 30%; display: block; {PHOTO_FX}">
 <h1 style="position: absolute; left: 54px; top: 568px; width: 680px; margin: 0; font-size: 56px; font-weight: 500; letter-spacing: -0.05em; line-height: 0.95; ">Saving for it?<br>Put it on the cover.</h1>
-<div style="position: absolute; left: 56px; top: 698px; width: 560px; font-size: 16px; line-height: 1.4">ISSUE11 turns what you save on Pinterest into your own magazine, with one small action a week. It launches on the App Store on December 11, 2026.</div>
+<div style="position: absolute; left: 56px; top: 698px; width: 560px; font-size: 16px; line-height: 1.4">ISSUE11 turns what you save on Pinterest into your own magazine, with one small action a week. It launches on the App Store on December 14, 2026.</div>
 <a href="https://issue11.app" style="display: block; text-decoration: none; color: inherit; position: absolute; left: 56px; top: 794px; background: {INK}; color: {PAPER}; padding: 14px 20px; font-size: 17px; font-weight: 600; letter-spacing: -0.02em">Start your issue at issue11.app →</a>
 {footer("the 2027 savings challenge · not financial advice", "08", a)}''', "p08")
 

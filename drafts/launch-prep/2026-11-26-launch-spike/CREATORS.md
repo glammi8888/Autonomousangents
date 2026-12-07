@@ -32,7 +32,7 @@ Left out: @sundaysarchive (caption uses a phrase banned for us) and the multi-mi
 ## 2. First DM (Megan's voice, under 90 words)
 > Hi {name}! I loved your {specific video, e.g. "vision board for 2027"} video, especially {one real detail}.
 >
-> I'm Megan, I made ISSUE11. It turns your vision board into a personal magazine, and it comes out on the App Store on Dec 11.
+> I'm Megan, I made ISSUE11. It turns your vision board into a personal magazine, and it comes out on the App Store on Dec 14.
 >
 > Want a free year? If you like it, I'd love an honest video of you making your Issue, in your own style. No script. It'd need an #ad tag since the year is free.
 >
@@ -45,7 +45,7 @@ Left out: @sundaysarchive (caption uses a phrase banned for us) and the multi-mi
 (Giving the year even without a video keeps it a gift, not a trade. If Megan prefers video-only, cut "video or not".)
 
 ## 4. When they say yes (Megan sends)
-> Yay! Here's your code: {CODE}. Redeem it here: {redemption link}. It's live from Dec 11.
+> Yay! Here's your code: {CODE}. Redeem it here: {redemption link}. It's live from Dec 14.
 >
 > A few things, the rest is up to you:
 > • Say it was free: #ad in the caption, the "paid partnership" / content disclosure toggle, and out loud.
@@ -65,7 +65,7 @@ Left out: @sundaysarchive (caption uses a phrase banned for us) and the multi-mi
 | 7 to 20 | from the search above | | | | | | | | | |
 Rule: when a video is live, Megan checks the disclosure is visible. If not, ask once, kindly, to add it (the FTC holds brands responsible too).
 
-## 6. Offer Codes in App Store Connect (Megan, about 15 minutes, on or after Dec 11)
+## 6. Offer Codes in App Store Connect (Megan, about 15 minutes, on or after Dec 14)
 ✅ Checked today (Nov 26, 2026) on Apple's help page: [Set up offer codes](https://developer.apple.com/help/app-store-connect/manage-subscriptions/set-up-offer-codes).
 **Before you can:** Paid Apps Agreement active · the yearly subscription approved · the app **Ready for Sale** (codes only redeem once it's live) · your role is Account Holder, Admin, App Manager or Marketing.
 1. App Store Connect → **Apps** → ISSUE11 → **Subscriptions** (sidebar) → the subscription group → the **yearly** subscription.

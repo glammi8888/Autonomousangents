@@ -68,6 +68,9 @@ The Editor is the AI inside ISSUE11. It stays quiet until you tap the 11. It fil
 YOUR PACE
 There are no streaks to break. Miss a week and pick up where you left off.
 
+PRINT YOUR ISSUE
+When your 40 pages are ready, order a printed copy right in the app for $29.99, with free standard shipping in the US. Pay with Apple Pay or card.
+
 PRIVATE BY DESIGN
 No account and no sign-in. Your Issue, journal and photos are stored on your phone.
 

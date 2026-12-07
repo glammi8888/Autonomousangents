@@ -1,6 +1,6 @@
 # Replit message · Auto print round 1 (SENT, Dec 7)
 
-SENT: 2026-12-07 18:03 UTC via update_app_using_prompt, text below sent verbatim. turnId 5ab9cbce-8aa9-40b5-ad7e-4bf21b96cafc/01a1fb12-907a-700a-861e-cb7ae62fcb41/01a251ac-5d5a-7768-824d-e3472a77ee1d, phase "updating". Not yet confirmed landed: check timeUpdated, EVIDENCE-NOTES "## Auto print round 1" and artifacts/api-server/src/routes/print.ts before calling it done.
+SENT: PENDING (filled in after send).
 Round 1 of max 3. Replaces the paused Dec 6 send (`2026-12-06-auto-print-SENT.md`, no code written; see `2026-12-06-auto-print-check.md`).
 Approval: Megan Dec 6 ("why cant we set that up today", "ok"), Apple Pay Dec 6, print in the launch build Dec 7 ("we are going to add the print to the app we are submitting").
 Preflight (ask_question, Dec 7, read-only): "Idle; Stripe is connected in test mode; LULU_CLIENT_KEY, LULU_CLIENT_SECRET, and LULU_ENV are all present in Secrets."

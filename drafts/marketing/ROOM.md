@@ -90,7 +90,7 @@ Hand-off by files, not by calling each other: new article URLs come from the AEO
 
 ## 5c. Cycle stand-up (latest first)
 **Cycle 40 · Dec 6, 22:25 UTC (daily, Sunday)**
-- 🎉 SEO/AEO: **first top-3 Google keyword (tracker-confirmed): "birthday magazine" #2** (380/mo). That's the gift-magazine cluster Megan's news text promised. 2 more live (travel + bullet journal ideas) and 2 gift-magazine drafts. "manifesting app" is at #25 (tracker); its title was retargeted.
+- 🎉 SEO/AEO: "birthday magazine" showed #2 in ONE tracker check (Dec 6, US, phone). **Correction Dec 7: a fresh check shows it NOT in the top 9, and Megan does not see it (incognito too). Not a stable ranking yet.** (380/mo) That's the gift-magazine cluster Megan's news text promised. 2 more live (travel + bullet journal ideas) and 2 gift-magazine drafts. "manifesting app" is at #25 (tracker); its title was retargeted.
 - 📅 ⚠️ Launch date: Megan, word for word: "Worst case we launch on the 14th". Automatic Lulu print + Stripe/Apple Pay checkout is being built first (no manual work per order; "i def want apple pay for payments too"). **Press impact:** the embargoed pitches say Dec 11. If launch moves, any pitch already sent needs a short date update, and unsent ones should wait until the date is final.
 - 🔗 IndexNow key live; Yandex accepted 70 URLs, Bing still returns 403 (retries scheduled).
 - 📌 Pinterest: 4 holds (scheduled pins running).

@@ -13,7 +13,7 @@ Built by the Pinterest agent. Logic: `LOGIC.md`. Review draft only: nothing live
 - Same look as Rebrand Kit v3 (ART-DIRECTION.md): white paper, Inter Tight only, lowercase display words, one lilac or pink block per page, colour photos, wavy logo bottom left on every page, no eyebrows. The three printables (pages 3, 4, 9) are white with black lines, no tint, no photo.
 - Picture pack tiles have dashed cut lines and no text on photos.
 - Page 7 (your life) has 6 labelled PHOTO NEEDED boxes: our library has no unused travel, home, wellness, friends, work or rest photos (closets and offices are all on blog covers).
-- Back page: a real magazine photo (open magazine floating in the sky, Drive art-magazine-float), no fake mockup. CTA "Get on the guest list at issue11.app" (switch to the App Store once live, Dec 11).
+- Back page: a real magazine photo (open magazine floating in the sky, Drive art-magazine-float), no fake mockup. CTA "Get on the guest list at issue11.app" (switch to the App Store once live, Dec 14).
 - Words sheet: lexicon words + lines from `drafts/pinterest/affirmations/BANK.md` word for word (set lowercase). Megan's personal lines (married, wife, etc.) left out.
 
 ## Visual QA (design/VISUAL-QA.md), every page at 816 px and 390 px

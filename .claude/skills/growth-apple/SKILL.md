@@ -55,7 +55,7 @@ Business fundamentals for indie app developers. Covers business entity setup (LL
 ---
 
 ## ISSUE11 overrides (added by OPS, Dec 1 2026; everything above is the original, only `name:` changed from `growth` to `growth-apple`). These win.
-- **iPhone only.** Public App Store launch: **Fri Dec 11, 2026**.
+- **iPhone only.** Public App Store launch: **Mon Dec 14, 2026** (moved from Dec 11 by Megan, Dec 7).
 - **Prices:** Yearly **$39.99** founding price with a **1-week free trial** (rises to **$69.99** for new subscribers on **Jan 11, 2027**); Monthly **$9.99**. Never invent other prices, discounts or promo codes.
 - **No accounts or sign-in.** Skip any advice that assumes sign-up, login, email capture inside the app, account deletion flows or per-user referral links.
 - **Magazine-first.** ISSUE11 is never a productivity, task-management, goal-setting, habit-tracker or chatbot app. Ignore examples about streaks, checklists, tasks or "time saved"; keep the magazine as the hero (see design/PRODUCT-ARCHITECTURE.md, design/POSITIONING.md).

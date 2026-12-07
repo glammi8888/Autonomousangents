@@ -17,6 +17,6 @@ Pricing A (approved): Yearly $39.99 founding + 1 week free · Monthly $9.99 · J
 ## D · Test (Nov 30 TestFlight)
 11. App Store Connect → Users and Access → Sandbox → Testers → + a test Apple ID. Buy, cancel, Restore in the TestFlight build.
 ## E · Launch week (Dec 10–11)
-12. Subscriptions → Yearly → Offer Codes → Create → Custom code `ISSUE100`, 100 redemptions, Free, 3 months, eligibility: new subscribers. Announce Dec 11.
+12. Subscriptions → Yearly → Offer Codes → Create → Custom code `ISSUE100`, 100 redemptions, Free, 3 months, eligibility: new subscribers. Announce Dec 14.
 ## F · Jan 11, 2027
 13. Yearly → Subscription Prices → + Change price → $69.99 → "Keep current price for existing subscribers". Update the landing + paywall copy.

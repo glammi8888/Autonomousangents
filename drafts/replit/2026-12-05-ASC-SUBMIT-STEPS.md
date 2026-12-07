@@ -78,7 +78,7 @@ Button names are as I know them and may have moved. If one is missing, look for 
    Contact: support@issue11.app
    ```
    If test card check 16 failed (Editor not connected), add one line: "The Editor currently shows fixed suggestions only." Don't claim live AI if it isn't live.
-14. **Version Release.** Choose **Manually release this version**. Then approval doesn't put it live before Dec 11, and you press Release yourself.
+14. **Version Release.** Choose **Manually release this version**. Then approval doesn't put it live before Dec 14, and you press Release yourself.
 
 ## E. Submit (2 min)
 

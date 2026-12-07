@@ -1,12 +1,12 @@
 # ISSUE11 launch press release · FINAL DRAFT v3 (Dec 1, 2026, OPS review: audio cut, pace, icon line)
 💜 PR Lead for Megan. Skills: growth-apple (press-media), public-relations, copywriting, launch. Map: graphs/marketing.
 Megan approves every word and sends it herself. Nothing here has been sent, posted or submitted.
-Sources: lessons.md (Dec 11 public launch, Pricing A Nov 27, founding date Jan 11, ISSUE100, public name Megan Scott Manolova, "an AI provider" rule), design/POSITIONING.md, drafts/landing/COPY-DIRECTION-2026-11-20.md, drafts/aso/2026-11-30-APP-STORE-CONNECT-PASTE.md (what the build does), drafts/launch-prep/apple-featuring-nomination.md (approved founder lines).
+Sources: lessons.md (Dec 14 public launch, Pricing A Nov 27, founding date Jan 11, ISSUE100, public name Megan Scott Manolova, "an AI provider" rule), design/POSITIONING.md, drafts/landing/COPY-DIRECTION-2026-11-20.md, drafts/aso/2026-11-30-APP-STORE-CONNECT-PASTE.md (what the build does), drafts/launch-prep/apple-featuring-nomination.md (approved founder lines).
 [BRACKETS] = Megan fills or confirms. Dec 1 update (Megan): city = Los Angeles, quote = the founder quote on the landing page, app icon = Wordmark on black (Megan Dec 1, replaces the Crystal portrait; file design/app-icon/icon-wordmark-black-1024.png), no founder photo, press kit = https://issue11.app/press. The News section is Megan's own text (Dec 1), word for word. Everything else is ready to paste.
 
 ---
 
-**EMBARGOED UNTIL FRIDAY, DECEMBER 11, 2026, 9:00 AM ET**
+**EMBARGOED UNTIL MONDAY, DECEMBER 14, 2026, 9:00 AM ET**
 
 # ISSUE11 launches on iPhone: the vision board app that turns your vision board into a personal magazine
 
@@ -14,9 +14,9 @@ Sources: lessons.md (Dec 11 public launch, Pricing A Nov 27, founding date Jan 1
 
 **THE NEWS**
 
-Friday, December 11, 2026
+Monday, December 14, 2026
 
-LOS ANGELES, December 11, 2026 - ISSUE11, a new vision board app for iPhone created by designer and founder Megan Scott Manolova, launches today on the App Store, introducing a new approach to manifestation, personal reinvention and personalized magazine creation.
+LOS ANGELES, December 14, 2026 - ISSUE11, a new vision board app for iPhone created by designer and founder Megan Scott Manolova, launches today on the App Store, introducing a new approach to manifestation, personal reinvention and personalized magazine creation.
 
 Combining the creative experience of making a vision board with intentional action, ISSUE11 allows users to turn their ambitions, desires and aspirations into their very own vision board magazine while taking meaningful steps towards the life they want to live.
 
@@ -44,7 +44,7 @@ Ultimately, ISSUE11 wants more women to look back on their lives with pride in e
 ISSUE11 is available now on the App Store for iPhone. Search “ISSUE11” or download it from issue11.app.
 - Yearly: $39.99 with a 1-week free trial. Founding members who subscribe before January 11, 2027 keep $39.99 a year. After that date, the yearly price for new members is $69.99.
 - Monthly: $9.99, no trial.
-- Launch offer: from December 11, the code ISSUE100 gives 3 months free to the first 100 people in the US and Canada who redeem it.
+- Launch offer: from December 14, the code ISSUE100 gives 3 months free to the first 100 people in the US and Canada who redeem it.
 - Printed Issue: $29.99 on issue11.app, free standard shipping in the US.
 
 **About ISSUE11**
@@ -60,7 +60,7 @@ Press kit (icon, screenshots): https://issue11.app/press
 A vision board magazine is your vision board laid out as magazine pages: your images, your words and the actions you take, in one issue you can read and print. ISSUE11 makes one on your iPhone.
 
 **Is there a vision board app for iPhone that makes a magazine?**
-Yes. ISSUE11 is a digital vision board app for iPhone that turns your saves and journal into a 40-page personal magazine. It launches on the App Store on December 11, 2026.
+Yes. ISSUE11 is a digital vision board app for iPhone that turns your saves and journal into a 40-page personal magazine. It launches on the App Store on December 14, 2026.
 
 **Can I make a personalized magazine as a gift?**
 Yes. You can make a birthday magazine or a gift issue for a friend or partner in ISSUE11 and order it printed for $29.99 on issue11.app.
@@ -72,7 +72,7 @@ Yes. You can make a birthday magazine or a gift issue for a friend or partner in
 ## Notes for Megan (not part of the release)
 
 ### What changed from v1 (Oct 25)
-- Date and status: public App Store launch Fri Dec 11 (not a beta), embargo 9:00 AM ET.
+- Date and status: public App Store launch Mon Dec 14 (not a beta), embargo 9:00 AM ET.
 - Pricing A (Nov 27): $39.99/yr with 1-week trial, founding members keep $39.99 before Jan 11, 2027, then $69.99 for new members · $9.99/mo, no trial · ISSUE100.
 - Your approved line (Nov 24) leads, plus "the new way of manifestation" (Nov 20).
 - Cut: "voiced by the founder" audio (not recorded yet as of Nov 29), "subliminal", "rehearsing the woman you're becoming" (you said "becoming her" is overused), and the quote we had built for you. The quote now uses only your own words plus a [QUOTE FROM MEGAN] slot.
@@ -91,13 +91,13 @@ Put these in one shared folder (Google Drive "anyone with the link can view") or
 1. **Direct pitches** to the 18 verified outlets in `drafts/pr/2026-12-01-launch-pitches.md` (free, and it's what gets coverage).
 2. **issue11.app/press** page with the release and kit (free; site publishing is already allowed).
 3. **Journalist request platforms**, free tiers: Qwoted, Featured, HARO / SourceBottle (already on the authority list). Answer requests about manifestation, vision boards, New Year goals and women founders through December.
-4. **Product Hunt** on Dec 11 (copy ready in `drafts/launch-prep/2026-11-26-launch-spike/PRODUCT-HUNT.md`).
+4. **Product Hunt** on Dec 14 (copy ready in `drafts/launch-prep/2026-11-26-launch-spike/PRODUCT-HUNT.md`).
 5. **PRLog** free tier (a hosted copy for search and backlinks; small journalist reach).
-6. **Paid wire (~$100 to $150), your call.** For example EIN Presswire (reviews list it from about $99 to $149 per release; check their own pricing page before paying). It gets syndicated copies, not real journalists reading it. My recommendation: skip it for Dec 11, put the money into the $150 Search Ads test, and revisit if we have real numbers to announce in January.
+6. **Paid wire (~$100 to $150), your call.** For example EIN Presswire (reviews list it from about $99 to $149 per release; check their own pricing page before paying). It gets syndicated copies, not real journalists reading it. My recommendation: skip it for Dec 14, put the money into the $150 Search Ads test, and revisit if we have real numbers to announce in January.
 
 ### Before it goes out
-- [ ] App approved and released (manual release, Thu Dec 10 recommended) and the App Store link works.
-- [ ] ISSUE100 created in App Store Connect on Dec 11 (steps in drafts/launch-prep/2026-11-26-launch-spike/CREATORS.md §6). Optional: swap in the direct App Store link once the Apple ID is known. ✅ Print confirmed by Megan Dec 1. Meditations cut Dec 1: no audio at launch (Megan).
+- [ ] App approved and released (manual release, Sun Dec 13 recommended) and the App Store link works.
+- [ ] ISSUE100 created in App Store Connect on Dec 14 (steps in drafts/launch-prep/2026-11-26-launch-spike/CREATORS.md §6). Optional: swap in the direct App Store link once the Apple ID is known. ✅ Print confirmed by Megan Dec 1. Meditations cut Dec 1: no audio at launch (Megan).
 - [ ] Quote filled in your words, or the second sentence deleted.
 - [ ] Press kit link works in a private browser window.
 - [ ] Checked: no em dashes, no outcome promises, no numbers we don't have, no AI or tool names.

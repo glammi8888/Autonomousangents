@@ -43,7 +43,7 @@ Why these: the viral watch shows honest questions save best (up to 10.3%) and "p
 ## Last page · CTA
 Ready to be your own dream girl?
 Check issue11 on the App Store.
-(Only true once the app is live, planned Dec 11. Before launch, use the pre-launch version Megan approves.)
+(Only true once the app is live, planned Dec 14. Before launch, use the pre-launch version Megan approves.)
 
 ## Landing page (issue11.app/2027-calendar)
 - **SEO title:** Free 2027 Calendar Printable (12 Fresh Starts) | ISSUE11

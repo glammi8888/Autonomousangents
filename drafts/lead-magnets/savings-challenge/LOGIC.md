@@ -22,7 +22,7 @@ Takeaway: colour-in box trackers, pink, a clear dollar total, a biweekly and a F
 5. **Tracker 3: $2,027 on payday.** For a biweekly paycheck (about 26 a year). 25 boxes × $78 + 1 box × $77 = **$2,027**.
 6. **What I'm saving for.** An empty frame to stick or draw a picture of your goal, fill-in lines (saving for / it costs / by when, if you want a date / why), and a 20-step bar to colour (each step = 5% of your number).
 7. **Small money tips.** 6 short, plain tips (own account named after the goal, transfer on payday, found money, round up, missed weeks are fine, 24-hour wait on unplanned big buys). No shame about spending. "not financial advice". Photo d37.
-8. **Back page.** ISSUE11: your goal as a magazine issue. "It launches on the App Store on December 11, 2026." Photo d36.
+8. **Back page.** ISSUE11: your goal as a magazine issue. "It launches on the App Store on December 14, 2026." Photo d36.
 
 Every number is checked in Python by the generator at build time (it stops if a total is off).
 
@@ -33,5 +33,5 @@ No promised results, no "you'll save $X by", no financial advice, no shame about
 1. Opt-in page (later, cloned from /rebrand-kit; not built here): email → PDF on the success screen. Hidden "source" field tagged per pin (DEMAND-CHECK #2).
 2. Email 1 (same day): the PDF link + "print page 3, 4 or 5, pick one".
 3. Email 2 (a week later): "what are you saving for?" with page 6, and how ISSUE11 turns the goal into a magazine issue.
-4. Email 3 (near Dec 11): the App Store launch.
+4. Email 3 (near Dec 14): the App Store launch.
 Pins point to the opt-in page; first pin ideas: the Friday fact ("2027 has 53 fridays"), the biweekly 26-box, the $500 mini.

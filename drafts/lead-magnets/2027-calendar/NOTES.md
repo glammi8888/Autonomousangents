@@ -25,7 +25,7 @@ Checked with Python's `calendar` module: 2027 is not a leap year, Jan 1 is a Fri
 - Dec step "write her a letter" → "write january you a letter" (always "you").
 - Year page line: "your word for 2027:" (January already asks how the year should feel).
 - How-to adds "Missed a month? Start again on the 1st." (your own pace, no guilt).
-- Back page reuses the approved Rebrand Kit back copy + "It launches on the App Store on December 11, 2026."
+- Back page reuses the approved Rebrand Kit back copy + "It launches on the App Store on December 14, 2026."
 - Checked by script: no em dashes, no "Megan", no banned words ("way" appears once as "get in the way", a literal use).
 
 ## Visual QA (design/VISUAL-QA.md), 816 px and 390 px

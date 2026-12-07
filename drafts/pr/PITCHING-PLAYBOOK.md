@@ -6,7 +6,7 @@ Read this before writing or sending any press pitch. Skills to load: public-rela
 1. **Find the right writer first.** Search Google News for "[category] app" (vision board app, manifestation app, journaling app) and pitch writers who already covered the space. Use only emails the outlet or writer publishes (byline, newsletter footer, tip inbox). Never guess or scrape.
 2. **Short and personal.** Under ~120 words. First line = one real thing about their piece. Subject line specific (never "App launch").
 3. **Link, never attach.** Link https://issue11.app/press (fast, works on a phone). Kit = logo/icon, screenshots, short demo video, short description, founder bio, launch date, price, download link.
-4. **Embargo.** Pre-launch pitches say "embargoed to Dec 11" in the subject and the date/time in bold in the body (Fri Dec 11, 9:00 AM ET). If a writer agrees, repeat the embargo in your reply.
+4. **Embargo.** Pre-launch pitches say "embargoed to Dec 14" in the subject and the date/time in bold in the body (Mon Dec 14, 9:00 AM ET). If a writer agrees, repeat the embargo in your reply.
 5. **One follow-up only**, 1–2 days later, with something NEW (e.g. "it's live today", a new number). 62% of reporters want exactly one follow-up; many block repeat chasers. Then stop. Stop at once on any reply.
 6. **No tracking.** No open/click tracking pixels, never "I saw you opened my email".
 7. **Timing.** Ideal: ~3 weeks before launch. Late? Lean on launch day and on the late-December "best vision board apps" / New Year roundups.

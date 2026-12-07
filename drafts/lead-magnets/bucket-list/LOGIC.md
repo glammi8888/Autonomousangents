@@ -28,7 +28,7 @@ Top pins (reactions): seasonal lists win ("summer bucket list with bff" 16,423 �
 8. **every season**: winter, spring, summer, fall, 4 each.
 9. **my 2027 bucket list** (printable): 14 lines: the dream · the first small step · a circle.
 10. **2027 bucket list bingo** (printable): 5×5, free space in the middle.
-11. **Back**: what ISSUE11 is, one CTA: issue11.app. Launch line: "It launches on the App Store on December 11, 2026".
+11. **Back**: what ISSUE11 is, one CTA: issue11.app. Launch line: "It launches on the App Store on December 14, 2026".
 Every idea is real and doable, most cost little or nothing. No prices, no invented facts.
 
 ## After download

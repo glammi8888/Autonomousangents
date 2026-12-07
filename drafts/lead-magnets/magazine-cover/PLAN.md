@@ -55,7 +55,7 @@ Pins: the cover maker's own covers become pins ("magazine cover template, free" 
 4. The two blog posts, using covers made in the tool.
 
 ## ✅ Logic approved by Megan, Nov 29, 2026
-Megan: "yes change it that is fine". Example chip "she booked the trip" → "booked the trip". Builder: changed same day, see below. Order: cover maker first (rank before Dec 11 launch), cutouts PDF after launch. Next: screens for Megan's look, then the Framer code component build, publish, Visual QA.
+Megan: "yes change it that is fine". Example chip "she booked the trip" → "booked the trip". Builder: changed same day, see below. Order: cover maker first (rank before Dec 14 launch), cutouts PDF after launch. Next: screens for Megan's look, then the Framer code component build, publish, Visual QA.
 
 ## 🔁 Builder changed (Megan, Nov 29, word for word)
 "it needs to be in a separate conversation. I will have the pinterest agent do it". The Pinterest agent owns the cover maker (design + build) in its own conversation. Megan's feedback on the Manager's first draft: "what is this SLOP", "it needs to look like OUR BRAND", "the onboarding isn't designed yet" → do NOT use the onboarding V3 design or generic fonts; design from the live app screens / issue11.app / design/magazine/MISE-EN-PAGE.md, show her the cover looks before building, run design/VISUAL-QA.md. The Manager's draft (claude.ai/artifact/PYNrm3raWotzuwULNZzbSz, private) is rejected; don't reuse it.

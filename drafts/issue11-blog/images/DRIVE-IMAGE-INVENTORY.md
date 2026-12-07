@@ -9,7 +9,7 @@ Download one with Google Drive `download_file_content <id>`, save it here as src
 | 1pWO-Dr_GauDK_Oi27BZ6AQJQI-Am7IWm | Ethereal experimental portrait 6cdb3945_3 | USED sunday-reset (src-glow-eyes-closed-megan.png) |
 | 1yqWtU1445QPW95aGBVM5aeX9oMwi8P4U | Ethereal experimental portrait f65993fa_1 (eyes closed, dark) | USED Dec 6: cover how-to-start-a-journal |
 | 1kHf3HQxSfCwfm2eaB1jqcENNCrpH0u2I | Ethereal experimental portrait f65993fa_0 | reserved: issue11.app landing (Nov 20) |
-| 1noov6So_s8Gzrnc0XghWIgm7jfksWw8p | Ethereal experimental portrait 26aea9e3_3 | unused |
+| 1noov6So_s8Gzrnc0XghWIgm7jfksWw8p | Ethereal experimental portrait 26aea9e3_3 | USED Dec 7: cover new-years-eve-rituals |
 | 1GVdE-hy_axaykuyQDflmJGradiFi9uAN | Ethereal experimental portrait 26aea9e3_2 | unused (released from Journal Prompts cover Nov 29) |
 | 1zvHqTR_eQht-BfB_4xoV0UtM0x4spyby | Ethereal experimental portrait 26aea9e3_0 | unused |
 | 1zUV1USKw9HKWvC36--fcsj2hyz5vB55f | Ethereal experimental portrait 73ef8af1_0 | unused |
@@ -21,7 +21,7 @@ Download one with Google Drive `download_file_content <id>`, save it here as src
 | 1aItHpIJTLAxP-njsuLHpX97bpYpD1WeW | Dreamlike, woman on a sculpture 763cc8d4_3 | unused (DON'T use: too close to the personal-magazine cover, Nov 28) |
 | 1vJEJM0iHYM0H7PiUYA9_Lvs4Koo6i3Jg | Dreamlike, woman on a sculpture ff92c64e_1 | reserved: issue11.app landing (Nov 20) |
 | 1MF73cF8P2zjwq9okbY7UJrVjYRYz_PF9 | Surreal couture, woman emerging 3833494e_0 | reserved: issue11.app landing (Nov 20) |
-| 18GBxGa8we5ngqUr-Fnqe8n_CrahZXPIs | Surreal couture, woman emerging 8abc4fe1_1 | unused |
+| 18GBxGa8we5ngqUr-Fnqe8n_CrahZXPIs | Surreal couture, woman emerging 8abc4fe1_1 | USED Dec 7: cover new-year-new-me |
 | 1dbRjMRdcxNF6T7NdPiLX8wDPQlmkBHYb | Surreal couture, woman emerging 8abc4fe1_3 | unused |
 | 1Z_nyuEdETBc7E7tNnKBPrT8kLlSx-FTF | Determined woman, conceptual 0a6300bd_2 | reserved: issue11.app landing (Nov 20) |
 | 1v16F9Nnjr7MXWshkE-r7vhLrgD28mFkF | Determined woman, denim + mirrored sphere b807525f_1 | USED Dec 5: cover morning-journal-prompts |

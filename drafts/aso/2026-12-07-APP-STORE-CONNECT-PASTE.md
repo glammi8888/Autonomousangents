@@ -68,9 +68,6 @@ The Editor is the AI inside ISSUE11. It stays quiet until you tap the 11. It fil
 YOUR PACE
 There are no streaks to break. Miss a week and pick up where you left off.
 
-PRINT YOUR ISSUE
-When your 40 pages are ready, you can order a printed copy on our website for $29.99, with free standard shipping in the US.
-
 PRIVATE BY DESIGN
 No account and no sign-in. Your Issue, journal and photos are stored on your phone.
 
@@ -80,7 +77,7 @@ ISSUE11 offers auto-renewing yearly and monthly subscriptions. Prices and any fr
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy Policy: https://issue11.app/privacy
 ```
-⭐ Before pasting: the "PRINT YOUR ISSUE" lines only if the order page is live (issue11.app/order was a 404 on Dec 4). If it isn't, delete that block. Everything else (categories, URLs, privacy label, age rating, review notes) stays as in the Nov 30 sheet.
+⭐ OPS Manager, Dec 7: the print block was removed from this description. Print is not built in the submitted build yet (Replit paused on setup), and Apple rejects descriptions of features that aren't in the app (2.3.1). Add print back in the 1.0.1 update once it ships. Everything else (categories, URLs, privacy label, age rating, review notes) stays as in the Nov 30 sheet.
 
 ## 3. What changed from the Nov 30 paste, and why
 - **Name: "Manifestation Journal" → "Vision Board Magazine".** The magazine is the hero, and the Name now holds two big terms (vision board 498/day, magazine 336/day) instead of one 249/day phrase. "manifestation journal" stays reachable via Subtitle "Journal" + keyword "manifestation".

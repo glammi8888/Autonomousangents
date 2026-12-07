@@ -43,3 +43,33 @@ Bought traffic or bots, pin bursts, duplicate pins, fake accounts, undisclosed R
 
 ## 6. How we'll measure it
 Every Monday: Framer visitors (issue11.app only) + sources, Pinterest outbound clicks, promoted-pin cost per click, kit sign-ups. Targets: **25 a day by Dec 21, 50 a day by Jan 4, 100 a day by Jan 31 [A]**. If we miss a target 2 weeks in a row, we drop the weakest move.
+
+---
+## 7. After 100 a day: 500, then 1,000 (Megan, Dec 7: "then from 100 to 500 then 1000")
+**Rule:** we move to the next stage only after the previous one has held for 2 weeks in the Monday numbers. Each stage keeps everything from the stage before. All ranges are [A] until real data replaces them.
+
+| Stage | Visits a month | What has to be true | Likely timing [A] |
+|---|---|---|---|
+| 100 a day | ~3,000 | paid pin test + one organic channel working (section 3) | Jan 2027 (Feb–Mar without paid) |
+| **500 a day** | ~15,000 | Pinterest 1–3M impressions a month at 0.5% click rate · Google starting to send clicks (≈15–25 pages on page 1) · one video account posting steadily · first loop from app users | Mar–May 2027 |
+| **1,000 a day** | ~30,000 | Google as the biggest source (hub pages + links from press and gift guides) · free web tools · seasonal gift peaks · paid only where the numbers pay back | May–Sep 2027 |
+| 100k a month (Megan's floor) | ~3,300 a day | all of the above compounding | 6–12 months (100K-PLAN.md) |
+
+### 100 → 500 a day: build the engines that stack
+| # | Move | Owner + skills | Adds a day [A] | Cost | Flag risk |
+|---|---|---|---|---|---|
+| 1 | **Pinterest at scale:** keep only the pin styles that win the click-test, then 5/day (Megan's cap is 3–4 today, raising it is her call once clicks prove out). Video pins from the slideshows. Seasonal boards: Valentine's gift magazine (Jan–Feb), Mother's Day (Apr–May) | growth-pinterest-seo (`anthropic-skills:pinterest-posts`, `pinterest-seo`, `content-strategy`) | +100–300 | $0 | low if steady, no bursts |
+| 2 | **Google starts paying:** refresh the 10 articles ranking #11–30 (titles, answers first, internal links), keep 1 new article a day, gift-magazine cluster (birthday, Christmas, Valentine's, Mother's Day, best friend) | SEO/AEO (`seo-aeo`, `content-strategy`, `link-building`, `schema`) | +50–200 | $0 | none |
+| 3 | **Product loop:** every shared Issue / printed magazine carries "made with ISSUE11 · issue11.app"; a free share page for each cover (user opts in) | Product via `/pipeline` (touches user data → Megan approves the spec first) | +20–150, grows with users | dev time | none |
+| 4 | **Creators, disclosed:** 5–10 micro creators (journaling, vision boards, gifts) a month, paid with free access or a small fee | Viral Formats (`influencer-marketing`, `co-marketing`) | +30–200 per post week | $0–500/mo | low if #ad / gifted is shown |
+| 5 | **Paid scales only if it pays back:** grow the promoted pins in steps of +$5/day while cost per kit sign-up and per subscriber stay under break-even (~$1.00–1.70 per install, 660 plan) | growth-media-buyer (`ads-math`, `ads-optimize`) | +50–150 | scales with results | none |
+
+### 500 → 1,000 a day: authority and tools
+| # | Move | Owner + skills | Adds a day [A] | Cost | Flag risk |
+|---|---|---|---|---|---|
+| 1 | **Free web tools** that people search for and share: magazine cover maker, vision board maker, birthday magazine template. Each one ends with the app | The Editor + Dev (`free-tools`, `programmatic-seo`) via `/pipeline` | +100–400 | build time | none |
+| 2 | **Links from press + gift guides:** gift-guide pitches for Valentine's, Mother's Day and the holidays (Megan's top PR angle, Dec 3), plus a yearly "Vision Board Trends" piece from our own Pinterest data | PR (`press-media`, `link-building`) | +50–300 (direct visits + better Google rankings) | $0 | none (no bought links) |
+| 3 | **Quality page sets** (no thin copies): e.g. "birthday magazine for mom / best friend / boyfriend", each with real examples and a template | SEO/AEO (`programmatic-seo`, `site-architecture`) | +100–300 | $0 | medium if thin, so max 1–2 a day, each one checked by hand |
+| 4 | **Email list:** weekly free prompt or kit email to everyone who downloaded a kit, linking to new articles | Growth (`emails`, `lead-magnets`) | +30–100 | Resend plan | none |
+
+**Being honest:** 1,000 a day is a 6–9 month build, not a switch. The fastest real lever is a channel that takes off (a video, a pin style, a gift-guide mention), and the plan is to spot it early in the Monday numbers and double down on it.

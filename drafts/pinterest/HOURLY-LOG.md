@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-08 04:2x UTC · HOLD: Megan is reviewing BP01–04 v3 (belief pins) in chat; Apify at cap until Dec 24; next read Dec 12.
 - 2026-12-08 00:2x UTC · HOLD: Apify still at cap (resets Dec 24), viral watch skipped; VP01–06 waiting for Megan's go; next read Dec 12.
 - 2026-12-08 00:1x UTC (Dec 7 4:15pm PT) · Daily scheduler + site run: nothing new. Metricool (Dec 7 PM–Dec 14 PT): 3 pins/day plus the approved click-test 4th slot (CV through Dec 14; Dec 13 has 3); blog article pins stay drafts. No unscheduled pin has Megan's go (VP01–06, Q01, Q11, KN01–06, ED/EV/EP waiting). No "ready for Framer" article image (ArticlePinSM rejected), so no Framer change or publish.
 - 2026-12-07 20:2x UTC · HOLD: VP01–06 (viral-aesthetic pins) made in the chat with Megan, waiting for her go; Apify at cap until Dec 24; next read Dec 12.

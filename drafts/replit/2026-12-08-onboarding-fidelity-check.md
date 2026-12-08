@@ -48,31 +48,69 @@ Evidence points to her viewing an OLD bundle or the non-member view, not to miss
 
 Verify with Megan (one question): where is she looking (Expo Go via the Replit QR, or TestFlight, and which build number/date)? Telltale for a current bundle: on screen 3 the black "Hi Megan." pill sits under the date row, below the ISSUE11 logo.
 
+## Why it matched "1:1" on Dec 5 and not on her phone (Megan: "why not this time???")
+- **Not a regression.** Every round 1-6 telltale is in today's code (table above). Later rounds stayed out of onboarding: the maker update added `lib/layouts/`, `app/maker.tsx`, `lib/editor/`, an Issue-type row in `app/(tabs)/issue.tsx` and small Home/Issue/Journal heading tweaks (`2026-12-05-maker-check.md` item 8); the print rounds (Dec 5-7) changed print files and the Order button only, protected hashes PASS each time. Images are still bundled (`lib/launchAssets.ts` require map), fonts are still Inter Tight (`constants/colors.ts` F). One read-only ask_question for the git log timed out (60 s), so this rests on code reads + the check docs, not git.
+- **"1:1" was never proven on an iPhone.** Rounds 1-6 were graded from Replit's web screenshots at 390x844 (react-native-web) plus code. On web, `MagazineCover.tsx` measures the name with a canvas and shrinks it, so the name looks right; on iOS it relies on `adjustsFontSizeToFit` with a line height below the font size, so the top of the name is cut. Same for image timing: web loads from the browser cache, her phone loads every bundled image over the Replit tunnel in Expo Go.
+- **Her phone also showed an older bundle on Dec 5** (lesson, Dec 5). If she still sees the "Hi" pill over the logo, she is on a bundle from before Dec 5 ~02:50 UTC.
+- Plain answer: (1) cover name = never fixed (we misread her Dec 5 words as the pill bug); (2) image/text lag = partly fixed, worst in Expo Go; (3) the other 8 bugs = fixed in code, so if she still sees them, it is an old build on her phone.
+
+## Readability pass (Megan Dec 8: "lack of text visibility in some places", "readability")
+Dec 5 findings still open vs fixed (`2026-12-05-polish-readability-check.md`):
+
+| Dec 5 finding | Now | Evidence |
+|---|---|---|
+| 1-3 photo screens: no scrim, white-glass pills | FIXED | `kit.tsx` SVG `SCRIMS`; Glass black45 + blur 22 |
+| 4 A39 cover lines | FIXED | `MagazineCover.tsx` `ts` text shadow on photo covers |
+| 5 A36 consent line | FIXED | `Build.tsx` Editor `L.white70` on the stage PNG |
+| 6 tab bar inactive grey | FIXED | `AppTabBar.tsx` `C.grey`, 11pt |
+| 7 Journal header | FIXED | `journal.tsx` gradient `[shadeSoft, clear, shade, shade]` + `shadowText` |
+| 8 You header | not re-read today (round 2 graded it) | |
+| 9 A09 names #B0B0B0 (1.95:1) | OPEN, her design value (A09 HTML `color: #b0b0b0`) | suggestion |
+| 10 A23 strike #9A9A9A (2.53:1) | OPEN, her design value (A23 HTML `#9a9a9a`) | suggestion |
+| Pain "That's me" quote #9A9A9A | FIXED | `Intro.tsx` Pain `L.subtle` |
+| Started page stack | FIXED | `Build.tsx` rgba layers, opacity 1, boxShadow |
+
+New, from today's read:
+- **Photo screens with no scrim by design** (fade "none": A02/B02 Name, A08 Feel, A32 Action, A37 Bridge): white text relies on `shadowText` (black 35%, radius 10) only. Her design has no scrim here, so this is a suggestion, not in the message.
+- **Text under 13pt** (all match her HTML: labels 11px, A33 day names 11px, A38 cover 6.5-8.9px): `Lbl` 11pt, CoverScreen "Add up to 10" 12pt, privacy line 12pt, Day1 day names 11pt white45 (~4.3:1, under AA), Loading pending lines white45 17pt (~4.4:1). Raising them changes her design: suggestion.
+- **Dynamic Type:** no `maxFontSizeMultiplier` anywhere in onboarding; at the largest text sizes the cover labels (fixed-size cover) and the masthead row can overlap and headlines get very large. Layout-only fix, in the message (item 4).
+- Not audited: the floating 11 button over tab text (needs screenshots), Reader, Focus.
+
 ## Paste-ready Replit fix message (NOT sent, HOLD)
 
 ```
-ISSUE11 onboarding fixes. ONE update. Layout, loading and dev-only fixes only. Do NOT change any copy, screen order or onboarding logic. Do NOT touch Paywall.tsx, lib/membership.tsx, lib/membershipAccess.ts, RevenueCat, entitlements, purchase/Restore, or any print, Stripe or Lulu code (api-server print routes, lib/printOrder.ts, app/print.tsx).
+ISSUE11 onboarding fixes. ONE update. Layout, loading and dev-only fixes only. Do NOT change any copy, screen order or onboarding logic. Do NOT touch Paywall.tsx, lib/membership.tsx, lib/membershipAccess.ts, RevenueCat, entitlements, purchase/Restore, or any print, Stripe or Lulu code (api-server print routes, lib/printOrder.ts, app/print.tsx). Megan tests on an iPhone: check every item on iOS, not only on web.
 
-1. Cover name cut at the top (components/launch/MagazineCover.tsx, "The cover star" name). lineHeight is 63.6k*0.86, below the font size, so iOS clips the top of the capitals. Render name.toUpperCase() instead of textTransform (auto-shrink measures better), set lineHeight to at least the font size, and keep the name's bottom where it is now (negative marginBottom if needed). Test "Mia", "Megan", "Alexandria" on the A03 cover (280 wide), the 40x52 mini cover and the A39 cover: no clipping.
+1. TOP PRIORITY. The name on the magazine cover is cut off at the top on iPhone (Megan: "Name on the magazine is cropped"). components/launch/MagazineCover.tsx, "The cover star" name Text (used on A03/B03, A07/B07, A28/B10, B11, A38/B15, A39/B16, the 40x52 mini cover in PaperTop, and every Home/Issue cover). Today lineHeight is 63.6k*0.86, below the font size, plus textTransform uppercase and adjustsFontSizeToFit.
+- Render name.toUpperCase() in JS; remove textTransform.
+- lineHeight at least 1.0x the font size (never lower). Keep the name's baseline where it is now (adjust bottom/marginBottom), add paddingTop if Inter Tight's ascent needs it.
+- numberOfLines={1}, adjustsFontSizeToFit, minimumFontScale 0.4, box width = cover width - 11.5k left - 60k barcode column.
+- No overflow:hidden on a parent that cuts the glyphs (the cover's own frame may clip only the photo).
+Acceptance: "MIA", "MEGAN", "ALEXANDRIA" and a 24-character name show in full, no top, bottom or side clipping, at 375, 390 and 430pt widths, on the iOS simulator. The ISSUE11 masthead stays fully visible.
 
-2. Text and image must appear together on every slide (Megan: "There is a lag between text and image").
-a. kit.tsx RevealProvider: one reveal per screen for everything: photo, text, buttons, TopChrome, Welcome logo and progress bar. Wrap the Pain screens' (Intro.tsx A13-A18) text and buttons in RevealView too.
-b. Stage screens (A03, A07, A28, A36, A38, A39, B11): DarkStage registers with the reveal and calls loaded() on its onLoad.
-c. Cap 300 ms instead of 600. When the image is already preloaded (item 3) it shows in the first frame.
+2. Text and image appear together on every slide (Megan: "There is a lag between text and image").
+a. kit.tsx RevealProvider: one reveal per screen for everything: photo, text, buttons, TopChrome, the A01 logo and progress bar. Wrap the Pain screens' (Intro.tsx A13-A18) text and buttons in RevealView too (today only their photo waits).
+b. Stage screens (A03, A07, A28, A36, A38, A39, B11, B16): DarkStage registers with the reveal and calls loaded() on its onLoad.
+c. Cap 300 ms instead of 600.
 d. PhotoBg and DarkStage: transition 0. The reveal fade (180 ms) is the only fade, so text and image move together.
 
-3. Slides load instantly (Megan: "The images are loading slowly between every slide").
-a. Resize every photo in assets/launch to a longest side of max 1800 px, JPEG quality 80, keeping the same file names. Write before/after KB per file in attached_assets/testing_screenshot/2026-12-08/EVIDENCE-NOTES.md.
-b. During the splash (app/_layout.tsx preloadFirstPaint), load the A01-A04 and B01-B04 photos, stage-bg.webp and the logos, then keep loading every other onboarding photo in flow order in the background. Use Asset.loadAsync, then expo-image Image.prefetch(localUri, 'memory-disk'), and give expo-image the local file uri, so it never fetches the same image again from the dev server.
+3. Every slide's image is instant (Megan: "The images are loading slowly between every slide").
+a. Resize every photo in assets/launch to a longest side of max 1800 px, JPEG quality 80, same file names. Write before/after KB per file in attached_assets/testing_screenshot/2026-12-08/EVIDENCE-NOTES.md.
+b. During the splash (app/_layout.tsx preloadFirstPaint, keep the 3 s cap): load the A01-A04 and B01-B04 photos, stage-bg.webp and the logos; then keep loading every other onboarding photo in flow order in the background. Use Asset.loadAsync, then expo-image Image.prefetch(localUri, 'memory-disk'), and pass expo-image the local file uri, so it never fetches the same image again from the dev server.
 c. LaunchOnboarding.tsx: prefetch the next 3 screens with the same helper, including stage screens and the A26/A27 vision images.
 
-4. Dev-only member preview reachable on a phone (Megan approved Dec 5: dev builds only, __DEV__, stripped from release; paywall/RevenueCat untouched). In lib/devMemberPreview.ts keep today's checks and add an in-memory toggle with a subscribe hook so useMemberAccess() re-renders. Inside if (__DEV__) only, show a small "Dev: member preview on/off" text button at the bottom of components/LimitedPreview.tsx. Never write it to storage, never change membership state. Re-run the production-strip test: no sentinel in a release bundle.
+4. Readability, layout only (Megan: "readability"). Keep her font sizes, colours, line heights and tracking.
+a. Dynamic Type: MagazineCover text allowFontScaling={false} (the cover is a fixed-size object). Onboarding Hd maxFontSizeMultiplier 1.2, Lbl/Sub/Opt/Chip/Btn 1.4. At the largest iOS text size no text may overlap, clip or leave the screen (BleedScreen and PaperScreen already scroll).
+b. No text truncated: check every onboarding headline and answer at 375pt wide breaks like the HTML (fix with maxWidth, never by shrinking type).
 
-Checks: typecheck, artifacts/issue11/tests, scripts/security-dependencies.test.cjs, protected SHA-256 unchanged. Screenshot A01, A02, A03, A07, A13, A36, A39 at 390x844 next to design/onboarding/final-2026-12-03 HTML. Write one line per item into EVIDENCE-NOTES.md. Save everything. Don't publish.
+5. Dev-only member preview reachable on a phone (Megan approved Dec 5: dev builds only, __DEV__, stripped from release; paywall/RevenueCat untouched). In lib/devMemberPreview.ts keep today's checks and add an in-memory toggle with a subscribe hook so useMemberAccess() re-renders. Inside if (__DEV__) only, show a small "Dev: member preview on/off" text button at the bottom of components/LimitedPreview.tsx. Never write it to storage, never change membership state. Re-run the production-strip test: no sentinel in a release bundle.
+
+Checks: typecheck, artifacts/issue11/tests, scripts/security-dependencies.test.cjs, protected SHA-256 unchanged. iOS simulator screenshots of A01, A02, A03 (names "Mia" and "Alexandria"), A07, A13, A36, A39 at 390x844, next to design/onboarding/final-2026-12-03 HTML. One line per item in EVIDENCE-NOTES.md. Save everything. Don't publish.
 ```
 
-After it lands, verify: `MagazineCover.tsx` name uses `toUpperCase()` and lineHeight >= font size; `kit.tsx` cap `300`, PhotoBg `transition={0}`; Pain inside RevealView; `lib/preload.ts` uses `Image.prefetch`; `devMemberPreview.ts` toggle inside `__DEV__`; protected hashes.
+After it lands, verify: `MagazineCover.tsx` name uses `toUpperCase()`, no `textTransform` on the name, lineHeight >= font size, `minimumFontScale={0.4}`; `kit.tsx` cap `300`, PhotoBg/DarkStage `transition={0}`; Pain inside RevealView; `lib/preload.ts` uses `Image.prefetch`; `maxFontSizeMultiplier` in kit.tsx; `devMemberPreview.ts` toggle inside `__DEV__`; protected hashes.
 
 ## Suggestions
+- **Readability where her own design is low contrast (Megan's OK):** A09 unselected names #B0B0B0 → #8A8A8A (3.1:1, 30pt); A23 struck lines #9A9A9A → #6B6B6B (4.8:1); A33 day names and A38 pending lines white45 → white65; on A02/A08/A32/A37 the same soft bottom scrim as A04 (or a stronger text shadow, black 55%); labels 11pt → 12pt. Small, one Replit item each once she says yes.
 - **Megan tests on a TestFlight build, not Expo Go** · release builds bundle images locally and are the real App Store experience; Expo Go over the Replit tunnel exaggerates slow images and can keep stale bundles · Megan builds (no credits). **Recommended**: it is also the build Apple will review.
 - Before every Megan test, tell her the telltale to look for (screen 3 pill under the date row) so a stale bundle is caught in 5 seconds · free.

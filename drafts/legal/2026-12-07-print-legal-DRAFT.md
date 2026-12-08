@@ -1,5 +1,7 @@
 # Printed copies: legal and App Store paperwork (DRAFT, not published)
 
+**Megan, Dec 7:** (1) name Stripe and Lulu: YES. (2) Apple reviews print in test mode, live keys after approval: YES. (3) Sales tax: checking with her accountant.
+
 Status: DRAFT for Megan's approval. Nothing here is live. The live site, App Store Connect and the app are unchanged.
 Written: Dec 7, 2026 (OPS legal draft). Launch: Mon Dec 14, 2026.
 Sources read first: live https://issue11.app/terms (last updated Nov 7, 2026), live https://issue11.app/privacy (last updated Nov 30, 2026), `drafts/replit/2026-12-06-auto-print-SPEC.md`, `drafts/replit/2026-12-07-auto-print-r1-SENT.md`, `drafts/replit/2026-12-05-ASC-SUBMIT-STEPS.md` (section C and step 13), `.pipeline/lessons.md` (CURRENT FACTS, Dec 5 to 7 decisions).

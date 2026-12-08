@@ -48,6 +48,7 @@ Loop words in content: DESIRE → IMAGINE → ACT → EVOLVE.
 
 ### The 4 content pillars (what we talk about; Megan: "Ok smart", Nov 26)
 The 7 beliefs are what we SAY; these pillars are what we TALK ABOUT. Every pin = 1 pillar + 1 belief + her words.
+**Check before any copy (Dec 7, after Megan: "Why didn't you use them?"):** open POINT-OF-VIEW.md + drafts/social/HOOKS-REFRAMED.md first. Every pin line in PINS.md gets a "source:" tag (belief # + hook id or doc). No source tag = not shown to Megan.
 1. **The new way of manifestation**: manifestation, law of assumption, scripting, "it didn't manifest" (beliefs 1, 2, 4, 6)
 2. **Personal rebrand + glow up**: personal rebrand, glow up, that girl, winter arc (belief 5). Best-ever pin topic.
 3. **Vision board + your future, in print**: vision board 2027, word of the year, the free kit, the magazine (beliefs 3, 7). Closest to the app.

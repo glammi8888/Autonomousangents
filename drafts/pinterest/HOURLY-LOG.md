@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-08 16:2x UTC · HOLD: same as 04:2x (BP01–04 v3 with Megan; Apify at cap; next read Dec 12).
 - 2026-12-08 12:2x UTC · HOLD: same as 04:2x (BP01–04 v3 with Megan; Apify at cap; next read Dec 12).
 - 2026-12-08 08:2x UTC · HOLD: same as 04:2x (BP01–04 v3 with Megan; Apify at cap; next read Dec 12).
 - 2026-12-08 04:2x UTC · HOLD: Megan is reviewing BP01–04 v3 (belief pins) in chat; Apify at cap until Dec 24; next read Dec 12.

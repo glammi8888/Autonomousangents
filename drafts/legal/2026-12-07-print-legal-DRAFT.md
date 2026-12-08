@@ -1,6 +1,6 @@
 # Printed copies: legal and App Store paperwork (DRAFT, not published)
 
-**Megan, Dec 7:** (1) name Stripe and Lulu: YES. (2) Apple reviews print in test mode, live keys after approval: YES. (3) Sales tax: checking with her accountant.
+**Megan, Dec 7:** (1) name Stripe and Lulu: YES. (2) Apple reviews print in test mode, live keys after approval: YES. (3) Sales tax: YES, charge it ("And I think we should charge tax"): Stripe Tax at checkout, $29.99 + tax; states per her accountant.
 
 Status: DRAFT for Megan's approval. Nothing here is live. The live site, App Store Connect and the app are unchanged.
 Written: Dec 7, 2026 (OPS legal draft). Launch: Mon Dec 14, 2026.

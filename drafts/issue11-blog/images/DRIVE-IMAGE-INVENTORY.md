@@ -12,7 +12,7 @@ Download one with Google Drive `download_file_content <id>`, save it here as src
 | 1noov6So_s8Gzrnc0XghWIgm7jfksWw8p | Ethereal experimental portrait 26aea9e3_3 | USED Dec 7: cover new-years-eve-rituals |
 | 1GVdE-hy_axaykuyQDflmJGradiFi9uAN | Ethereal experimental portrait 26aea9e3_2 | unused (released from Journal Prompts cover Nov 29) |
 | 1zvHqTR_eQht-BfB_4xoV0UtM0x4spyby | Ethereal experimental portrait 26aea9e3_0 | unused |
-| 1zUV1USKw9HKWvC36--fcsj2hyz5vB55f | Ethereal experimental portrait 73ef8af1_0 | unused |
+| 1zUV1USKw9HKWvC36--fcsj2hyz5vB55f | Ethereal experimental portrait 73ef8af1_0 | USED: journal-ideas cover (Dec 8) |
 | 1m4dKT7UR2kHBskeTHC5SQGL_hNOfwB_w | Fashion campaign, multiple exposures 2881c378_1 | USED end-of-year-reflection (src-multiple-exposures-walk-megan.png) |
 | 1elljfM1PKWxn-7AF_ZgSWQZRjgKjz6CF | Fashion campaign, multiple exposures 11858d50_1 | reserved: issue11.app landing (Nov 20) |
 | 1-OvoeJM4Ww4KE8ojLP5AHck6pk68cuub | Fashion campaign, multiple exposures 3cdab0db_0 | USED Dec 3: cover new-year-planning |
@@ -33,7 +33,7 @@ Download one with Google Drive `download_file_content <id>`, save it here as src
 | 1s0T7e22O_Bu4uD8tPsESax-evtMOmpkS | Mixed-media 5188de69_1 | unused (head cut off at top edge: NOT for covers) |
 | 1mqASaBS9zraxHV5yZ3K6al8A4eaVNGna | Mixed-media 5188de69_3 | USED Dec 1: cover magazine-layout-ideas |
 | 1bVXY1dLmnzNhrHmIRZJ2jmETnuJmncje | Mixed-media e1ae4cb5_0 (scissors collage, pink) | USED Dec 5: cover bullet-journal-ideas (dupe check vs magazine-collage clean) |
-| 1vLGwXmuoY9OSoQJDCjSOXBDZha1_v2vr | Architectural, woman in a... 759a5c37_3 | unused (tried on Journal Prompts p8, swapped Nov 29) |
+| 1vLGwXmuoY9OSoQJDCjSOXBDZha1_v2vr | Architectural, woman in a... 759a5c37_3 | USED: how-to-start-over cover (Dec 8) |
 | 1otWixZcQkJjxCkZrmYc0Yihy3GjE5oF3 | Architectural 759a5c37_1 (red staircase) | USED Dec 3: cover bucket-list-ideas |
 | 1Uh1iGp9hBIhVcop0-HfslkL3lyDYMLPq | Architectural 8a165633_2 | reserved: issue11.app landing (Nov 20) |
 

@@ -420,6 +420,7 @@ Hand-off by files, not by calling each other: new article URLs come from the AEO
 - Next cycle: pin batch destinations for the hourly routine (handed over by file only), plus the first numbers once Megan connects tracking (decision 1).
 
 ## 6. Log
+- 2026-12-08 · 🎬 Viral Formats · Shipped 3 ready-to-post photo carousels (1080×1350, TikTok photo mode + IG): journal prompts Dec–Jan (8), how to stop overthinking (7), birthday magazine (8), copy only from the live articles, editorial look. Captions, times (Dec 9/11/13 PT) and utm bio links in drafts/social/slideshows-2026-12-08/POSTING.md. Nothing posted.
 - 2026-12-07 · Growth Lead · Megan: "I need you guys to brainstorm and figure out how we are going to go from 10 visitors on our website per day to 100". Plan: drafts/marketing/10-TO-100-A-DAY.md (real: 28 visitors Nov 30–Dec 6, Google 2 clicks/30d, Pinterest 0.09% click rate). 6 ranked moves, 3 decisions for Megan ($5/day promoted pin test 14 days, 3 slideshows/week, Reddit go).
 - 2026-11-15 · Growth Lead · Room set up. Read CLAUDE.md, lessons, STRATEGY.md, the 4 agent files, recent ads/blog/pinterest drafts. Numbers filled from repo + sitemap only; traffic rows missing. No agents run, nothing posted or spent.
 - 2026-11-15 22:45 · Growth Lead · Megan: "100k minimum of course" → goal is at least 100k/mo. Roll call + brainstorm (5 subagent runs: Pinterest, Reddit, Media Buyer, SEO/AEO, Viral; all text only). Merged into `100K-PLAN.md`. Decisions replaced with the 3 most blocking.

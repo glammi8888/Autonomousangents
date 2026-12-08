@@ -48,6 +48,17 @@ Evidence points to her viewing an OLD bundle or the non-member view, not to miss
 
 Verify with Megan (one question): where is she looking (Expo Go via the Replit QR, or TestFlight, and which build number/date)? Telltale for a current bundle: on screen 3 the black "Hi Megan." pill sits under the date row, below the ISSUE11 logo.
 
+## Megan's screenshot, Dec 8 10:29 (A03): "Name is cropped on the top part of the font"
+| What it shows | Verdict | Evidence |
+|---|---|---|
+| "MEGAN" capitals sliced flat at the top | Bug 9 CONFIRMED on a real phone, still in today's code | `MagazineCover.tsx` name `lineHeight: 63.6 * k * 0.86` < fontSize (her HTML uses line-height 0.82, which doesn't clip in a browser but does on iOS) |
+| Pill on the ISSUE11 masthead | Her build is NOT today's code | Today the pill is absolute at `top: 150 * (w / 280)` = 150pt from the cover top (the only onboarding path: `app/_layout.tsx` Gate → `LaunchOnboarding` → `Intro.tsx` Reward; no `.ios.tsx` variants in `components/launch/`). The logo ends at 82.7pt and the date row at ~97pt, so in this code the pill cannot touch the logo. Before Dec 5 it was at `top: 34*(w/280)`, which is exactly the masthead. |
+| "Hi Megan" capitalized | Not evidence either way | the name field has `autoCapitalize="words"`, so iOS capitalizes as she types |
+| "MEGAN" very close to the barcode | Real in today's code too | name column ends 60k from the right; barcode is 50.6k wide + 10.2k inset = 60.8k, so the gap is under 1pt |
+| Back button clear, cover starts high; label right under the cover | Can't tell builds apart from this; both are plausible in the old code on her phone size | |
+
+**Decision:** the pill position is the hard number, and it says her phone runs a bundle from before Dec 5 ~02:50 UTC. Bug 9 (and the barcode gap) are real in every build. So: (1) she reloads to today's bundle (close Expo Go fully, re-open from the Replit QR; or install the newest TestFlight build), (2) we fix bug 9 + the barcode gap. Bug 1 needs no code change; the message asks Replit to prove it on the iOS simulator.
+
 ## Why it matched "1:1" on Dec 5 and not on her phone (Megan: "why not this time???")
 - **Not a regression.** Every round 1-6 telltale is in today's code (table above). Later rounds stayed out of onboarding: the maker update added `lib/layouts/`, `app/maker.tsx`, `lib/editor/`, an Issue-type row in `app/(tabs)/issue.tsx` and small Home/Issue/Journal heading tweaks (`2026-12-05-maker-check.md` item 8); the print rounds (Dec 5-7) changed print files and the Order button only, protected hashes PASS each time. Images are still bundled (`lib/launchAssets.ts` require map), fonts are still Inter Tight (`constants/colors.ts` F). One read-only ask_question for the git log timed out (60 s), so this rests on code reads + the check docs, not git.
 - **"1:1" was never proven on an iPhone.** Rounds 1-6 were graded from Replit's web screenshots at 390x844 (react-native-web) plus code. On web, `MagazineCover.tsx` measures the name with a canvas and shrinks it, so the name looks right; on iOS it relies on `adjustsFontSizeToFit` with a line height below the font size, so the top of the name is cut. Same for image timing: web loads from the browser cache, her phone loads every bundled image over the Replit tunnel in Expo Go.
@@ -86,7 +97,10 @@ ISSUE11 onboarding fixes. ONE update. Layout, loading and dev-only fixes only. D
 - lineHeight at least 1.0x the font size (never lower). Keep the name's baseline where it is now (adjust bottom/marginBottom), add paddingTop if Inter Tight's ascent needs it.
 - numberOfLines={1}, adjustsFontSizeToFit, minimumFontScale 0.4, box width = cover width - 11.5k left - 60k barcode column.
 - No overflow:hidden on a parent that cuts the glyphs (the cover's own frame may clip only the photo).
+- Leave at least 6pt between the name and the barcode: reserve 66k on the right instead of 60k (today the gap is under 1pt).
 Acceptance: "MIA", "MEGAN", "ALEXANDRIA" and a 24-character name show in full, no top, bottom or side clipping, at 375, 390 and 430pt widths, on the iOS simulator. The ISSUE11 masthead stays fully visible.
+
+1b. The "Hi {name}. Your cover's waiting." pill on A03/B03 must sit under the date row and never touch the ISSUE11 masthead (Intro.tsx Reward, top 150*(w/280) today). Megan's phone still shows it on the logo, most likely an old bundle. Prove it on the iOS simulator (375, 390, 430pt): pill top below the date row, logo fully visible. Make sure Expo Go serves this new bundle (no stale cache).
 
 2. Text and image appear together on every slide (Megan: "There is a lag between text and image").
 a. kit.tsx RevealProvider: one reveal per screen for everything: photo, text, buttons, TopChrome, the A01 logo and progress bar. Wrap the Pain screens' (Intro.tsx A13-A18) text and buttons in RevealView too (today only their photo waits).
@@ -105,10 +119,14 @@ b. No text truncated: check every onboarding headline and answer at 375pt wide b
 
 5. Dev-only member preview reachable on a phone (Megan approved Dec 5: dev builds only, __DEV__, stripped from release; paywall/RevenueCat untouched). In lib/devMemberPreview.ts keep today's checks and add an in-memory toggle with a subscribe hook so useMemberAccess() re-renders. Inside if (__DEV__) only, show a small "Dev: member preview on/off" text button at the bottom of components/LimitedPreview.tsx. Never write it to storage, never change membership state. Re-run the production-strip test: no sentinel in a release bundle.
 
+6. Payoff + Reward background (Reward pending Megan). Megan changed her own design, Dec 8: "Either all black or a blurry image". On A07/B07 Payoff ("Your Issue is already taking shape."), and on A03/B03 Reward, replace the radial grey glow and pink bloom with solid black #0B0B0B (L.stage): in Intro.tsx Payoff and Reward drop the `stage` prop so BleedScreen shows its plain L.stage base. Do not change DarkStage for the other screens (A28, A36, A38, A39, B11). The cover reflection keeps fading into #0B0B0B.
+
+7. Early onboarding covers have NO photo (Megan, Dec 8: "the cover shouldn't have an image on it yet"). Today coverOf(c) falls back to DEFAULT_COVER_PHOTO (a model photo) whenever she has not added her own. Change components/launch/types.ts coverOf: blank: true when c.state.coverPhoto is empty and the style is 'photo'. Red and Noir styles stay as they are. Result on A07/B07 Payoff: the blank cream paper cover like A03, with the ISSUE11 masthead in ink, the date row, the topic cover lines (e.g. MY OWN THING, GLOW-UP, MONEY & FREEDOM), the INSIDE list, THE COVER STAR and the name, all in ink. The same applies to every onboarding cover before she adds her own photo (A28/B10): the PaperTop mini cover on A05-A35 and B05-B14, A28/B10 until a photo is picked, B11, A38/B15, A39/B16. Her photo shows only once she adds one. Do not change covers outside onboarding (Home, Issue) in this update.
+
 Checks: typecheck, artifacts/issue11/tests, scripts/security-dependencies.test.cjs, protected SHA-256 unchanged. iOS simulator screenshots of A01, A02, A03 (names "Mia" and "Alexandria"), A07, A13, A36, A39 at 390x844, next to design/onboarding/final-2026-12-03 HTML. One line per item in EVIDENCE-NOTES.md. Save everything. Don't publish.
 ```
 
-After it lands, verify: `MagazineCover.tsx` name uses `toUpperCase()`, no `textTransform` on the name, lineHeight >= font size, `minimumFontScale={0.4}`; `kit.tsx` cap `300`, PhotoBg/DarkStage `transition={0}`; Pain inside RevealView; `lib/preload.ts` uses `Image.prefetch`; `maxFontSizeMultiplier` in kit.tsx; `devMemberPreview.ts` toggle inside `__DEV__`; protected hashes.
+After it lands, verify: `MagazineCover.tsx` name uses `toUpperCase()`, right reserve `66 * k`, no `textTransform` on the name, lineHeight >= font size, `minimumFontScale={0.4}`; `kit.tsx` cap `300`, PhotoBg/DarkStage `transition={0}`; Pain inside RevealView; `lib/preload.ts` uses `Image.prefetch`; `maxFontSizeMultiplier` in kit.tsx; `devMemberPreview.ts` toggle inside `__DEV__`; protected hashes; `Intro.tsx` Payoff/Reward without `stage`; `types.ts` coverOf sets `blank` when there is no coverPhoto.
 
 ## Suggestions
 - **Readability where her own design is low contrast (Megan's OK):** A09 unselected names #B0B0B0 → #8A8A8A (3.1:1, 30pt); A23 struck lines #9A9A9A → #6B6B6B (4.8:1); A33 day names and A38 pending lines white45 → white65; on A02/A08/A32/A37 the same soft bottom scrim as A04 (or a stronger text shadow, black 55%); labels 11pt → 12pt. Small, one Replit item each once she says yes.

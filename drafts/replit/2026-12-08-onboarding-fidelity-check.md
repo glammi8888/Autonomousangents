@@ -1,0 +1,78 @@
+# Onboarding fidelity check (Dec 8, 2026)
+
+Dev Lead, read-only. Nothing sent to Replit (coordinator HOLD, Dec 8: Megan answered "No" to the summary; clarifying first).
+Trigger, Megan Dec 8: "The app doesn't look like what i designed at all", "the corrections I made about the onboarding haven't been fixed", "The images are loading slowly between every slide", "There is a lag between text and image".
+Skills: expo-native-ui, react-native-best-practices. Map: graphs/app/GRAPH_REPORT.md. Rules: design/VISUAL-QA.md.
+App: "ISSUE11 Final" (5ab9cbce-8aa9-40b5-ad7e-4bf21b96cafc), timeUpdated 2026-12-08T16:19:54Z (the auto-print r2 round). Files read today in `artifacts/issue11/`: `components/launch/Intro.tsx`, `Build.tsx`, `kit.tsx`, `shells.tsx`, `MagazineCover.tsx`, `types.ts`, `components/LaunchOnboarding.tsx`, `lib/stageRhythm.ts`, `lib/launchAssets.ts`, `lib/preload.ts`, `lib/devMemberPreview.ts`, `package.json`, `app/write.tsx`, `app/closeup.tsx`.
+
+## Were the Dec 5 fixes ever sent?
+Yes. The Dec 5 fix list (marked NOT sent in `2026-12-05-onboarding-screens-2-3-check.md`) went out as item A8 a-i of fidelity round 1 (`drafts/replit/2026-12-05-fidelity-round1.md` L30-39, sent ~02:00 UTC Dec 5). Round 1 check graded it done (`2026-12-05-fidelity-round1-check.md` L22). Today's code still has it.
+
+## The 9 bugs + 2 iPhone items (current code)
+
+| # | Item | Status | Evidence |
+|---|---|---|---|
+| 1 | "Hi name" pill over the masthead | FIXED | `Intro.tsx` Reward: `top: 150 * (w / 280)` (logo ends at 82.7k, date row 86.5k) |
+| 2 | Back button over the cover | FIXED (A03) · matches design (A07) | Reward cover top = `ins.top + 72` (`shells.tsx`) `- 6` = ins.top+66, back circle ends ins.top+62 (`kit.tsx` TopChrome). Payoff `marginTop: -22` = ins.top+50 = the HTML (A07_Payoff top 100, left 55): the HTML itself puts the back button over the cover corner, so this matches her design |
+| 3 | Big gap under the cover | FIXED | Reward `<View style={{ height: 34 }} />` (flex spacer gone) |
+| 4 | Long names run off the pill | FIXED | pill `maxWidth: width - 48`, `numberOfLines={1} adjustsFontSizeToFit` |
+| 5 | A02 photo position | FIXED | NameScreen `PhotoBg position="55% 40%" scale={1.23} shiftY={-190}` |
+| 6 | KeyboardAvoidingView re-crops A02 | FIXED | `LaunchOnboarding.tsx` has no KeyboardAvoidingView; `shells.tsx` ScrollView `automaticallyAdjustKeyboardInsets`, photo stays outside the ScrollView |
+| 7 | Part B progress one step behind | FIXED | `types.ts` `Math.min(1, Number(screen.slice(1)) / 14)` |
+| 8 | Dark StatusBar on dark screens | FIXED | `shells.tsx` BleedScreen `<StatusBar style="light" />`, PaperScreen `dark ? 'light' : 'dark'`; Welcome, Pain, Vision light; PermissionShell dark |
+| 9 | Cover name clipped at the top | NOT FIXED | `MagazineCover.tsx` name Text: `lineHeight: 63.6 * k * 0.86` (below the font size) + `textTransform: 'uppercase'` + `adjustsFontSizeToFit`. On iOS a line height under the font size cuts the top of capitals. This most likely IS Megan's Dec 5 words "the name is cropped on the top of it" (we read it as the pill bug) |
+| i1 | "Hi megan." lowercase | FIXED | Reward `said = name[0].toUpperCase() + name.slice(1)`. Started "{name}'s first Issue" uses the raw name but sits in `Lbl` (uppercase), so it shows correctly |
+| i2 | Blank cream cover on A03 | OK (matches design) | `MagazineCover blank` |
+
+## Other onboarding corrections since Dec 3
+| Item (Megan) | Status | Evidence |
+|---|---|---|
+| Dec 4 "lack reading visibility" / "very first screen": scrims on photo screens | FIXED | `kit.tsx` `SCRIMS` drawn with react-native-svg stops |
+| Dark glass answer pills | FIXED | `kit.tsx` Glass `fill = L.black45, blur = 22` |
+| "look cheap": A03/A36/A39 stage | FIXED | `kit.tsx` DarkStage = `assets/launch/stage-bg.webp` |
+| Tall-iPhone dead gaps | FIXED | `lib/stageRhythm.ts` + BleedScreen spacer |
+| "background images load after the text" (Dec 4) and Dec 8 "lag between text and image" | PARTLY | `kit.tsx` RevealProvider fades text + photo together, BUT: (a) Pain A13-A18 text is not inside RevealView, so it shows at once and the photo pops in later; (b) stage screens (A03, A07, A28, A36, A38, A39, B11) never register, so text shows on black before `stage-bg.webp` paints; (c) the 600 ms cap lets text show on an empty background when the photo is slow; (d) PhotoBg's own `transition={150}` adds a second, separate fade; (e) TopChrome, Welcome logo and Bar sit outside the reveal |
+| Dec 8 "images are loading slowly between every slide" | PARTLY | Photos are bundled (`lib/launchAssets.ts` require map, 64 files). Preload exists but only for the next 2 screens (`LaunchOnboarding.tsx` `nextScreens`) and only via `Asset.loadAsync` (`lib/preload.ts`), which downloads the file but does not warm expo-image's own cache. In Expo Go every bundled image comes over the Replit tunnel, so each slide waits. Resize to max 1290 px was never confirmed (round 1 F1 partly, round 2 1.3 missing; file sizes not visible through the connector) |
+
+## Fidelity rounds 1-6 still in the code? (spot-check)
+Yes. `app/write.tsx` footer `paddingTop 7`, `marginTop: 31`, `Math.max(... + 46, 62)`, Pill `height: 56` (round 6 item 3); `app/closeup.tsx` `<AppTabBar active="explore" />`, `Editor ... bottom={88}`, See all → `/(tabs)/explore` with `q` (round 6 item 6); `kit.tsx` scrim/glass/stage (round 1); `lib/stageRhythm.ts` (round 2); `lib/devMemberPreview.ts` with `EXPO_OS === 'web'` guard (round 6 item 2).
+Auto-print rounds (Dec 6-7) touched only print files per their checks: `api-server` print routes, `lib/printOrder.ts`, `app/print.tsx`, `app/(tabs)/issue.tsx` (order button), `app.json`, `package.json`; protected hashes PASS. No onboarding or design file was in scope, and the onboarding code read today matches the round 1-6 state.
+
+## Cause: why Megan sees "not my design"
+Evidence points to her viewing an OLD bundle or the non-member view, not to missing code:
+- 8 of 9 bugs and both iPhone items have been in the code since Dec 5 ~02:50 UTC and are still there. If she still sees the pill over the logo, she is on a bundle older than that.
+- Dec 5 lesson: her screenshots already showed copy that was not in the code (stale Expo Go bundle).
+- The old project "ISSUE11 mobile app" was deleted Dec 4 (lessons), so that is not it, unless an old TestFlight build from it is still installed.
+- In Expo Go she is always a non-member, so after onboarding she sees LimitedPreview, not the designed Home/Issue/Explore/You. The dev member preview is NOT reachable on her phone: `lib/devMemberPreview.ts` turns on only with `EXPO_PUBLIC_DEV_MEMBER_PREVIEW=1` (the `dev` script in `package.json` does not set it) or a `?memberPreview=1` web URL.
+- Real, open issues she can see on any build: cover name clipping (bug 9), text/image lag and slow slides (above).
+
+Verify with Megan (one question): where is she looking (Expo Go via the Replit QR, or TestFlight, and which build number/date)? Telltale for a current bundle: on screen 3 the black "Hi Megan." pill sits under the date row, below the ISSUE11 logo.
+
+## Paste-ready Replit fix message (NOT sent, HOLD)
+
+```
+ISSUE11 onboarding fixes. ONE update. Layout, loading and dev-only fixes only. Do NOT change any copy, screen order or onboarding logic. Do NOT touch Paywall.tsx, lib/membership.tsx, lib/membershipAccess.ts, RevenueCat, entitlements, purchase/Restore, or any print, Stripe or Lulu code (api-server print routes, lib/printOrder.ts, app/print.tsx).
+
+1. Cover name cut at the top (components/launch/MagazineCover.tsx, "The cover star" name). lineHeight is 63.6k*0.86, below the font size, so iOS clips the top of the capitals. Render name.toUpperCase() instead of textTransform (auto-shrink measures better), set lineHeight to at least the font size, and keep the name's bottom where it is now (negative marginBottom if needed). Test "Mia", "Megan", "Alexandria" on the A03 cover (280 wide), the 40x52 mini cover and the A39 cover: no clipping.
+
+2. Text and image must appear together on every slide (Megan: "There is a lag between text and image").
+a. kit.tsx RevealProvider: one reveal per screen for everything: photo, text, buttons, TopChrome, Welcome logo and progress bar. Wrap the Pain screens' (Intro.tsx A13-A18) text and buttons in RevealView too.
+b. Stage screens (A03, A07, A28, A36, A38, A39, B11): DarkStage registers with the reveal and calls loaded() on its onLoad.
+c. Cap 300 ms instead of 600. When the image is already preloaded (item 3) it shows in the first frame.
+d. PhotoBg and DarkStage: transition 0. The reveal fade (180 ms) is the only fade, so text and image move together.
+
+3. Slides load instantly (Megan: "The images are loading slowly between every slide").
+a. Resize every photo in assets/launch to a longest side of max 1800 px, JPEG quality 80, keeping the same file names. Write before/after KB per file in attached_assets/testing_screenshot/2026-12-08/EVIDENCE-NOTES.md.
+b. During the splash (app/_layout.tsx preloadFirstPaint), load the A01-A04 and B01-B04 photos, stage-bg.webp and the logos, then keep loading every other onboarding photo in flow order in the background. Use Asset.loadAsync, then expo-image Image.prefetch(localUri, 'memory-disk'), and give expo-image the local file uri, so it never fetches the same image again from the dev server.
+c. LaunchOnboarding.tsx: prefetch the next 3 screens with the same helper, including stage screens and the A26/A27 vision images.
+
+4. Dev-only member preview reachable on a phone (Megan approved Dec 5: dev builds only, __DEV__, stripped from release; paywall/RevenueCat untouched). In lib/devMemberPreview.ts keep today's checks and add an in-memory toggle with a subscribe hook so useMemberAccess() re-renders. Inside if (__DEV__) only, show a small "Dev: member preview on/off" text button at the bottom of components/LimitedPreview.tsx. Never write it to storage, never change membership state. Re-run the production-strip test: no sentinel in a release bundle.
+
+Checks: typecheck, artifacts/issue11/tests, scripts/security-dependencies.test.cjs, protected SHA-256 unchanged. Screenshot A01, A02, A03, A07, A13, A36, A39 at 390x844 next to design/onboarding/final-2026-12-03 HTML. Write one line per item into EVIDENCE-NOTES.md. Save everything. Don't publish.
+```
+
+After it lands, verify: `MagazineCover.tsx` name uses `toUpperCase()` and lineHeight >= font size; `kit.tsx` cap `300`, PhotoBg `transition={0}`; Pain inside RevealView; `lib/preload.ts` uses `Image.prefetch`; `devMemberPreview.ts` toggle inside `__DEV__`; protected hashes.
+
+## Suggestions
+- **Megan tests on a TestFlight build, not Expo Go** · release builds bundle images locally and are the real App Store experience; Expo Go over the Replit tunnel exaggerates slow images and can keep stale bundles · Megan builds (no credits). **Recommended**: it is also the build Apple will review.
+- Before every Megan test, tell her the telltale to look for (screen 3 pill under the date row) so a stale bundle is caught in 5 seconds · free.

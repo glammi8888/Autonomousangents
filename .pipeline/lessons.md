@@ -1,4 +1,5 @@
 # 📈 Pipeline lessons learned
+- 2026-12-09 DECISION (Megan): she told Replit to delete the old app screens and redo them with the new ones. Her words: "If this doesn't work we will be starting a new project". FACT: non-members see the LimitedPreview after closing the paywall, so the designed screens only show for members. Paywall.tsx was never matched to C01_Paywall.html because we locked the file and never asked her OK. Fallback: a new Replit project made from the Claude Design HTML (Replit's import-claude-design-from-url), with the api-server print/Stripe/Lulu code and the RevenueCat code copied over.
 
 Every pipeline agent reads this before starting and adds max 2 dated lines at the end of its step.
 Format: `- YYYY-MM-DD · <Planner|Builder|QA|Reviewer> · <lesson>`

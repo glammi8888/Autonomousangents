@@ -40,7 +40,7 @@ Print only appears at 40/40 pages (`issue.tsx`, `count >= MAX_PAGES`). Old App P
 → Fix (Megan, App Store Connect): attach the screen recording of her real order and paste the new review note (`testflight-submit-STEPS.md` steps 13-14); App Privacy from `drafts/legal/2026-12-07-print-legal-DRAFT.md` section 3 with **User ID = Linked** (step 11).
 
 ## Not an Apple blocker, Megan's call
-- The app screens don't match her designs yet ("it's like a stranger's app"). The HTML port is ready to send (`2026-12-09-html-port-READY.md`) once her HTML export is in Replit. If it hasn't landed and been checked by submit time, she decides: submit with today's screens (a later update can fix them) or wait a day.
+- The app screens don't match her designs yet ("it's like a stranger's app"). The HTML port was sent Dec 9 (`2026-12-09-html-port-SENT.md`). If it hasn't landed and been checked by submit time, she decides: submit with today's screens (a later update can fix them) or wait a day.
 
 ## Suggestions
 - **Use Megan's real print order as the review video** · one recording proves live print works end to end AND gives Apple a way to see the 40/40 flow · 0 extra effort · **recommended**: it closes blockers 2, 4 and 5 with one action she does anyway.

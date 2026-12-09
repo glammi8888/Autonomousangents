@@ -1,6 +1,6 @@
-# App screens HTML port: READY, NOT SENT (Dev Lead, Dec 9, 2026)
+# App screens HTML port: SENT (Dev Lead, Dec 9, 2026)
 
-Status: **ready, not sent.** No Replit credits spent. This is app screens fix **round 2 of 3** (round 1 = `2026-12-09-app-screens-r1-SENT.md`, graded in `2026-12-09-app-screens-r1-check.md`).
+Status: **SENT** once with update_app_using_prompt, Dec 9. Replit idle before send (ask_question: "No."). Reply phase "updating"; app timeUpdated 2026-12-09T00:46:09Z. Approval: Megan, Dec 9, "Yes that is Claude design export" (relayed by the coordinator, who told her yes = send now); within Dev Lead standing permission (fidelity to her approved designs). Step 0 now names the zip attached_assets/ISSUE11_app_screens_final_1796777951972.zip. This is app screens fix **round 2 of 3** (round 1 = `2026-12-09-app-screens-r1-SENT.md`, graded in `2026-12-09-app-screens-r1-check.md`).
 Why: Megan, Dec 9: "it's like a stranger's app". Replit only had JPGs of the app screens, so it guessed sizes. The onboarding went over as HTML and came out right (`2026-12-09-planB-claude-design-import.md`).
 Approved scope: Megan's 49 designs (`design/app-v1-screens/`), her Dec 9 tap answers (YO6 live price, CP4 copy) and her Dec 4/Dec 8 rules in `.pipeline/lessons.md`. Nothing new is added.
 Skills used: expo-overview, expo-native-ui (native ports, no WebView), app-store-review. Map: `graphs/app/GRAPH_REPORT.md` still maps the old starter, so the Replit files were read directly.
@@ -17,11 +17,11 @@ Note: `attached_assets/` already has `ISSUE11_app_screens_final_1796777951972.zi
 
 ## Message to paste (one message)
 
-App screens round 2: port my app screens 1:1 from their HTML source. My HTML export is in attached_assets/app-screens-html/. It replaces the JPGs as the source of truth for every screen below. The JPGs in attached_assets/app-screens/ are only for comparison.
+App screens round 2: port my app screens 1:1 from their HTML source. My HTML export goes in attached_assets/app-screens-html/ (step 0). It replaces the JPGs as the source of truth for every screen below. The JPGs in attached_assets/app-screens/ are only for comparison.
 
 SOURCE CHECK. These HTML files are expected (one file per screen, named by its code, or one file with every screen labelled by its code):
 MH2Home · IS1Issue · IS2Reader · IS3Pick · IS4Layout · IS5Added · IS6Edit · IS7Print · IS8Name · EX1Images · EX2CloseUp · EX5Saved · EX6Search · EX7Missing · JR1Wall · JR2Write · JR3Done · JR4Entry · JR5Empty · JR6Editor · FC1Pick · FC2Own · FC3NotYet · FC4Smaller · FC5Lands · FC6Done · YO1You · YO2Improve · YO3Thanks · YO4Notifications · YO5Issues · YO6Membership · YO7Icon · ED0Home · ED0Explore · ED0Issue · ED1Open · ED2Chat · ED4Suggest · ED5Settings · CP3Delete · CP4Deleted · CP5Consent (43 screens).
-Step 0: list attached_assets/app-screens-html/ (unzip any zip there first, into that folder, not /tmp). Write the list of HTML files found, matched to these codes, in attached_assets/testing_screenshot/2026-12-09-html/NOTES.md. If a code has no HTML, do not build that screen from the JPG or from a description. Leave it as it is today and list it as "no source".
+Step 0, before any porting: my Claude Design HTML export is attached_assets/ISSUE11_app_screens_final_1796777951972.zip. Unzip it into attached_assets/app-screens-html/ (not /tmp) and keep it there. Then run the SOURCE CHECK: list every file found, match each to the 43 codes above, and write in attached_assets/testing_screenshot/2026-12-09-html/NOTES.md which of the 43 are present and which are missing (plus any extra screens in the export, which you don't build). If a code has no HTML, do not build that screen from the JPG or from a description. Leave it as it is today and list it as "no source".
 
 How to port:
 - Port each screen from its HTML and CSS into the existing Expo screen that shows it today, with native components (View, Text, Image, Pressable, ScrollView, expo-image). Do NOT embed the HTML, no WebView.

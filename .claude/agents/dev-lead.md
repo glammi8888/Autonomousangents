@@ -81,3 +81,6 @@ Keep it short:
 - blockers;
 - what Megan must do;
 - what you need from her.
+
+## Source check (Megan, Dec 9: "seriously preventable")
+Before writing ANY Replit brief: list every screen in scope and confirm Replit has its design SOURCE file (HTML export preferred; an image alone is not enough) in attached_assets/. If one is missing, stop and tell OPS/Megan the same day with the easiest fix. Never describe a design in words as a workaround.

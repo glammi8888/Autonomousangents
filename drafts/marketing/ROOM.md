@@ -89,6 +89,14 @@ Hand-off by files, not by calling each other: new article URLs come from the AEO
 - 🖋 **The Editor (not run this round):** Wallpaper pack v1 done. Vision Board Kit + Journal Prompts wait on your layout pick.
 
 ## 5c. Cycle stand-up (latest first)
+**Cycle 43 · Dec 9, 22:25 UTC (daily, Wednesday)**
+- 💚 Growth Lead: 3 carousels v2 (Megan's own hook lines, verified word for word in her hooks doc / editorial bible) sent to Megan Dec 8; no "go" yet, so nothing scheduled. The Dec 9 slot passed: on go, the dates shift to the next 3 free days, ~2 days apart.
+- ⚠️ Launch risk (FACT, lessons Dec 9): the app is not submitted yet (app screens being redone in Replit). Apple review usually takes about 1–2 days [A], so Dec 14 is tight. Carousel 3 and the press pitches say "Dec 14": once OPS confirms the submit date, one pass updates them (no re-ask; OPS owns the date).
+- 🔎 SEO/AEO: Dec 9 published how-to-start-a-journal + how-to-make-a-magazine; meta + internal-link blocks. AI monitor: score 5, visibility 4.7%, 28 citations (logged Dec 9).
+- 📌 Pinterest: 3/day + click-test (CV pins from Dec 10); BP01–04 wait on Megan; Apify at cap; read Dec 12.
+- 🧵 Reddit / 💸 Media Buyer / 🎬 Viral: waiting on Megan (Reddit go; no paid pins; carousel go).
+- 💡 No new ideas: execution mode (Megan Dec 8). Subagents: 0.
+
 **Cycle 42 · Dec 8, 22:25 UTC (daily, Tuesday)**
 - 💚 Growth Lead: Megan Dec 8: "I don't need a plan I need execution" + "And I'm not paying for pins" → no paid pins; room ships finished work. Shipped: 3 ready-to-post carousels (drafts/social/slideshows-2026-12-08/), sent to Megan; IG + TikTok are connected in Metricool, so they can be scheduled on her "go" (Dec 9/11/13). Today: copy re-aligned to Megan's editorial sources (her Dec 7 rule: "messaging is weak… superficial") before anything goes out (1 subagent run).
 - 🎬 Viral Formats: carousels v1 done; v2 copy pass running. Waiting on Megan's "go" to schedule.

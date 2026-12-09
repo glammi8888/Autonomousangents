@@ -1,10 +1,10 @@
-# App screens fix round 1 of 3: READY, NOT SENT (Dec 9, 2026)
+# App screens fix round 1 of 3: SENT (Dec 9, 2026, ~00:26 UTC)
 
-Status: **held**. Before sending I asked Replit (ask_question, read-only) whether it was idle. Its answer: "Task 5 — Prepare an app privacy policy for submission" is "marked in progress (not waiting for input), meaning a background task agent may be actively working on it". The Dev Lead rule says never message while a Replit task is in progress, so this was not sent.
-Approval: Megan's Dec 9 tap answers, logged in `.pipeline/lessons.md` ("Yes, send now" · YO6 "Yes, show it" · CP4 "Add it").
-Open question for Megan: CP4's JPG says "Your account is deleted." and "gone from our servers". v1 has no accounts and keeps data on the phone, so those words would be untrue. The message below swaps in the minimum fix (marked). Megan OKs this wording, or gives her own, before it goes out.
-Based on: `drafts/replit/2026-12-08-app-screens-check.md` (measurements in pt at 390 wide, from `design/app-v1-screens/`).
-When sent: rename this file to `2026-12-09-app-screens-r1-SENT.md` and log one line in `.pipeline/lessons.md`.
+Status: **sent** once with update_app_using_prompt at about 00:26 UTC. Replit answered phase "updating"; the app's timeUpdated moved to 2026-12-09T00:26:06Z.
+Hold overruled: a Dev Lead ask_question showed Replit Task 5 (privacy policy) "in progress". The coordinator (OPS) overruled the hold, citing Megan's Dec 8 standing rule ("once she says send, send") and Replit's reply that a new request won't interrupt Task 5. The message keeps out of the privacy-policy files.
+Approval: Megan's Dec 9 tap answers in `.pipeline/lessons.md` ("Yes, send now" · YO6 "Yes, show it" · CP4 "Add it"). The CP4 wording ("Your data is deleted." / "...gone from this phone. Thank you for being here.") was approved per the coordinator ("Yes, use that", Dec 9). That answer was relayed to me, not seen by me in the repo.
+Based on: `drafts/replit/2026-12-08-app-screens-check.md`.
+Next: check this round with `2026-12-09-app-screens-r1-check.md` once Replit is idle. Telltales: `attached_assets/app-screens/`, `attached_assets/testing_screenshot/2026-12-09-app/`, the "Each one opens the exact screen" string in YouPanels.tsx, the "Your data is deleted." screen.
 
 ---
 
@@ -50,7 +50,6 @@ Do NOT touch: components/Paywall.tsx, lib/membership.tsx, lib/membershipAccess.t
    - Copy (the image says "account" and "our servers", which is wrong for this app: there are no accounts and data lives on the phone):
      "Your data is deleted."
      "Your issues, photos and journal are gone from this phone. Thank you for being here."
-     [CP4 COPY: confirm with Megan before sending]
    - The delete itself stays exactly as it is now.
 
 7. Screenshots: capture the member screens with the existing dev member preview (lib/devMemberPreview.ts: `?memberPreview=1` on the web preview, or EXPO_PUBLIC_DEV_MEMBER_PREVIEW=1 in the development workflow only). Never set it in a production or build environment, and remove it afterwards. Save every screen at 390x844 next to its design as attached_assets/testing_screenshot/2026-12-09-app/<CODE>-app.png, plus <CODE>-design.jpg copied from attached_assets/app-screens/. Include at least MH2, IS1, IS2, EX1, JR1, YO1, YO4, YO6, ED1, CP4. In a NOTES.md there, list any screen you could not match and why.

@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-09 12:2x UTC · HOLD: same as 00:2x (Apify at cap; BP01–04 v3 waiting for Megan; next read Dec 12).
 - 2026-12-09 08:2x UTC · HOLD: same as 00:2x (Apify at cap; BP01–04 v3 waiting for Megan; next read Dec 12).
 - 2026-12-09 04:2x UTC · HOLD: same as 00:2x (Apify at cap; BP01–04 v3 waiting for Megan; next read Dec 12).
 - 2026-12-09 00:2x UTC · HOLD: Apify $19.0 of $19 (resets Dec 24), viral watch skipped; BP01–04 v3 waiting for Megan's go; next read Dec 12.

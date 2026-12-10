@@ -240,3 +240,26 @@ Recorded as the creator gives it. Some of today's fastest-growing products make 
 - **Label:** give her a **manifestation archetype / "cover persona"** she'd proudly claim (e.g. "The Visionary", "The Romantic", "The Builder") shown on her masthead and shareable; or a status ("Issue 12 subscriber", "Founding reader").
 - **Flex:** the **cover of her Issue** is the brag-worthy snapshot. Shareable cover card for Stories/TikTok with the ISSUE11 mark; **inviting a friend unlocks** something (an extra cover style, a bonus page, a friend's "guest feature"). Being seen = growth (also ties to Viral App Launch referral notes).
 - *Factual note:* invite-to-unlock is allowed, but Apple prohibits paying/incentivizing **App Store ratings or reviews**; invites are fine.
+
+---
+
+## 11. "6 psychology principles that change how you design" · UX Peak (UX course channel; sponsored by Mobbin; name not stated) · added Dec 10, 2026
+
+Recorded as the creator gives it. "Most apps fail not because they look bad, but because they ignore how people actually think." Each principle with a before/after.
+
+**Key points [SOURCE]**
+1. **Smart defaults (decision fatigue).** Blank forms = a decision per field → people leave. Columbia jam study: **24 flavors → 3% bought; 6 flavors → 30%.** **70–90% of users never change defaults**: a default reads as a **recommendation** ("what most people pick"). Fix: pre-fill every field with the most common choice; the button shows what's waiting ("Search · 12 results"). The job becomes "scan and adjust", not "fill from scratch".
+2. **Goal-gradient effect (never start at zero).** Car-wash loyalty study: 8 empty stamps vs **10 stamps with 2 pre-filled** (same 8 washes needed) → the head-start group completed at **nearly double** the rate. Onboarding at **0%** with 5 empty steps feels like standing still; the same form showing **20% done** with step 1 checked (count account creation as step 1) feels like momentum. LinkedIn's profile-strength meter **never starts at zero**. "That artificial head start creates real motivation."
+3. **Reciprocity (give before you ask).** Don't blur the user's results behind "Create an account to see your report" ("holding their results hostage"; like asking for a credit card before showing the menu). Give a **real partial result first** (score, top issues, what passed), then "Want the complete breakdown? **Save your report.**" Cialdini: reciprocity among the most powerful drivers; free samples can raise purchases dramatically (he cites up to 2,000%). Costco samples, Spotify 30-day premium, Notion usable before paying: "not generous, strategic."
+4. **IKEA effect + endowment effect (let them build before signing up).** People value what they built (IKEA effect) and what they feel they own (endowment). A plain email/password signup has nothing of theirs → easy to close. Instead let them **choose their name, title, color palette, card style** before signup; the button says **"Continue"**, not "Sign up": "leaving feels like abandoning something they made." Duolingo: language, goal and first lesson done before the signup screen (~10 minutes invested).
+5. **Loss aversion (frame what they'll lose).** Kahneman: losing hurts ~**2×** more than gaining pleases. Weak: a storage-upgrade screen selling features with an easy "Maybe later". Strong: the same offer showing **the user's actual files by name** about to be affected, **with a countdown**, and the dismiss link reads **"I'll risk it."** "The first screen is a pitch; the second is a threat, and threat wins." Status quo bias: people protect what they have. **Rule: flip the framing; show the cost of inaction.**
+6. **Contrast effect (never show a cost in isolation).** A $50/month protection plan alone → "$600/year, no thanks". The same $50 right under a **$1,900 laptop** in the cart, labeled **"just 2.6%"** → a rounding error. Restaurants list a $90 steak to make the $40 salmon look reasonable; real-estate agents show an overpriced house first. **Control what the user sees first: that first number becomes the ruler.**
+- **Summary (his):** users aren't logical: defaults feel like recommendations, the first number sets the anchor, a gift creates a debt, building makes it yours, and progress, "even a fake one", creates real momentum.
+
+**How it could apply to ISSUE11 [SYNTHESIS] (Megan decides; conflicts with her rules are pointed out, not removed)**
+- **Smart defaults:** pre-picked cover style, template and Issue name ("Issue 01 · Your 2027"); she adjusts instead of choosing from scratch.
+- **Goal gradient:** onboarding/first Issue starts visibly underway (e.g. "Your Issue: 20% · cover chosen ✓").
+- **Reciprocity:** show a **real preview of her personalized cover** before account/paywall; then "Save your Issue".
+- **IKEA/endowment:** she picks her magazine name, cover photo, colors **before signup**; button "Continue" (matches Finch's hatch-and-name, #2). *Note:* onboarding copy is locked (vibe-to-pro-ui rule 7).
+- **Contrast:** show the annual price next to the monthly equivalent or next to what a printed magazine costs; annual first.
+- *Conflict note:* principle 5 (countdowns, "I'll risk it", threat framing) is the kind of fake-urgency/guilt Megan's rule 5 currently rules out; pointed out for her decision.

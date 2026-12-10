@@ -88,3 +88,28 @@ Recorded as the creator gives it. Core message: **AI gets you from 0 to 80% fast
 - **v1 | v2 comparison** is already the skill's review method; this confirms it.
 - **"Let the content do the talking"** = Megan's rule 4 (magazine is the hero): neutral UI chrome so her covers and photos carry the color.
 - **Inspiration library:** Megan's saved references (Pinterest/Eagle-style) can feed the design reference file the builds use.
+
+---
+
+## 4. "How I make my apps feel 10× better than default iOS" · Chris Raroque (@raroque; apps Luna, Ellie, Lily; same creator as our 📱 CONSULTANT — Chris Raroque) · added Dec 10, 2026
+
+Recorded as the creator gives it. Core message: **a premium feel is not one big thing, it's a hundred small details added up.** "We're not Apple": Apple's defaults serve a billion users; an indie app can go further.
+
+**Key points [SOURCE]**
+1. **Motion and interaction everywhere it fits.** Default iOS tab switches appear instantly; in Luna pages **slide** between tabs. Ellie's dictation: send button **rotates into a check mark**, background **expands from the microphone**, "listening" text fades with a **spring** animation. Done 100 times across an app, this adds up to "premium".
+   - **AI tip: never one-shot a complex animation.** Break it into sub-animations and ask for each ("rotate the arrow into a check mark", "expand the background from the mic", "fade the text in/out"). Apple's animation API is well known to AI coding tools; describe steps in plain English. (Built with Claude Code; once took him 5 days by hand, now < 1 hour.)
+2. **Custom illustrations, especially for empty states.** Not just "No tasks today". Lily has a **ghost mascot**; AI image tools generate endless variations from a base mascot (ghost searching for empty search, taking notes during a meeting, sleeping, drinking coffee). Best: commission an illustrator for the **base** character (not as expensive as you think), then vary it with AI. If using AI only, feed many varied references and push the prompt to avoid copying them. Next level: **animate the illustrations** (Rive).
+3. **Haptic feedback on almost every tap** (Apple's own apps barely use it). **Vary strength**: light for frequent taps (entering a transaction), heavier for bigger actions (changing tabs). Done right it's satisfying, "like clicking a pen"; people tap around for fun.
+4. **Icons matter a lot.** SF Symbols are fine but generic. He spends time choosing an icon pack: **Heroicons, thin version** in Luna (clean, minimal, free).
+   - **Pick the style deliberately:** thin/minimal vs filled/heavy vs detailed. Each sends a different message and changes the whole feel.
+   - **Stay consistent**: mixing icon styles makes the app feel less cohesive.
+   - **Exception that adds depth:** use the **thin icon for inactive** and the **filled/heavier icon for the selected** tab (Apple's Phone app only changes color).
+5. **Train your taste constantly:** follow good designers on X/Twitter and bookmark what you like; browse **Mobbin** (sponsor; thousands of real app screenshots) a few minutes a day or week for inspiration, and to answer specific questions (search "tab bar" to see how top apps do it, which icon sets they use).
+- (His earlier video covers mood boarding and wireframing.)
+
+**How it applies to ISSUE11 [SYNTHESIS] (Megan decides; her rules in SKILL.md still win)**
+- **Motion:** page-turn when flipping the Issue, cover "printing" reveal, editor actions; brief Replit **one sub-animation at a time**.
+- **Empty states:** blank World / no Issue yet → a branded illustration (e.g. an empty magazine stand) instead of plain text; base art by an illustrator or Megan's own visuals.
+- **Haptics:** light taps for adding photos/text, a stronger one for "Publish".
+- **Icons:** one consistent set; thin when inactive, filled when selected in the tab bar.
+- **Consultant link:** Chris Raroque is already on the Consultant Bench (📱 CONSULTANT — Chris Raroque); this transcript can also go to his KB.

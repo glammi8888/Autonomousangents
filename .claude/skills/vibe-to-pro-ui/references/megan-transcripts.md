@@ -211,3 +211,23 @@ Recorded as the creator gives it. A fundamentals checklist.
 - **Covers and photo pages:** text over photos via gradient or progressive blur, never a flat dark overlay (keeps her images the hero).
 - **One font:** consistent with her locked font (Inter Tight).
 - **Micro-interactions:** e.g. "Saved to your World" chip after adding an image; pairs with transcript #4 (haptics, motion).
+
+---
+
+## 9. "The component libraries I use with Claude (and how to make it use them)" · AI-design-workflow YouTuber (name not stated) · added Dec 10, 2026
+
+Recorded as the creator gives it. Core message: **stop letting AI build every component from scratch.** It builds toasts, menus, drawers, loading states with default styling and without knowing how they should behave. Component libraries are "the fastest way to give the model someone else's taste."
+
+**Key points [SOURCE]**
+1. **Foundations** (shadcn/ui, Base UI, Radix): the *behavior* of components (keyboard navigation, focus, accessibility); you do the styling. Use for most of the app: buttons, inputs, dialogs, dropdowns, tabs.
+   - ⚠️ **Default shadcn has become an "AI look" of its own** (same radius, same grey, same fonts). Use it as a start, then change **radius, colors and type**: "those three carry most of the personality." Example: **tighter radius + a serif heading** turns the same components into an **editorial product** instead of a SaaS template. shadcn copies code into your project, so Claude can edit all of it; give Claude your brand colors and fonts up front.
+2. **Specialists** (one component done really well): **Sonner** (toasts: stacking, expand on hover, animate in/out), **Vaul** (drawers you drag up from the bottom on mobile and flick down to close), **cmdk** (Command-K menus), **NumberFlow** (numbers that tick over instead of jumping). You notice them when missing: AI-built toasts pile up or vanish too fast, homemade drawers don't drag, homemade command menus break with the keyboard. "These are the details that make a product feel finished, and exactly the details AI skips." Emil Kowalski (maker of Sonner and Vaul) has a **"pick UI library" skill** that tells Claude which library to use for each component, with one sentence on why.
+3. **Design components** (finished, styled, copied into your project): **AI-interface components** (streaming text, agent approval cards, diff views, agent screens; he recommends a library built specifically for AI products), **flashy/animated** sets (animated buttons, text effects, interactive backgrounds; Magic UI has 150+ free animated components on top of shadcn), **landing-page effects** (3D cards, background beams, marquees; Aceternity UI), and **21st.dev** (marketplace of components from many design engineers).
+   - **Rule: one big standout moment per page** (one animated hero *or* one interactive background). "Ten of them on the same page is how you end up with the next AI-generated look, where everything glows and moves and nothing stands out."
+4. **How to get Claude to use them:** **name the library in the prompt** ("use shadcn for base components and Sonner for toasts"); install via the library's **CLI/registry so the code lives in your project** (Claude can read and edit it); or install the pick-UI-library skill to choose automatically.
+
+**How it applies to ISSUE11 [SYNTHESIS] (Megan decides; her rules in SKILL.md still win)**
+- These libraries are **web (React)**: directly relevant to **issue11.app** and any web pages. For the **iOS app** (React Native/Expo, see expo-native-ui / react-native-best-practices skills), apply the same idea with native equivalents: name a proven bottom-sheet/drawer, toast and animated-number component in the Replit brief instead of letting it hand-build them (Replit picks; verify in code).
+- **"Tighter radius + serif heading = editorial"** fits a magazine product, but Megan's font (Inter Tight) is locked: only explore a serif for magazine *content* (covers, headlines inside the Issue) if she wants.
+- **One standout moment per page:** e.g. the cover reveal is the one big moment; everything else calm (matches transcript #3 "let the content do the talking").
+- **Install note (factual):** any new library or skill (pick-UI-library etc.) follows Megan's Oct 15 security-scan rule before install.

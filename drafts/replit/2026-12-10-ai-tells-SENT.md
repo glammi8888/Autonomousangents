@@ -2,7 +2,7 @@
 
 Approved by Megan, Dec 10 (word for word): "ok send the entire checklist to replit pls".
 Source: drafts/replit/2026-12-10-ai-app-tells-checklist.md (Design 12 · Dev 14 · Content 12, plus "Our app today" top 5). Sources and the rationale are left out to keep the message short; every item and every fix is in.
-Status: SENT only after the maker-fixes round was checked and Replit was idle (see the log line in .pipeline/lessons.md).
+Status: SENT Dec 10, after the maker-fixes round was checked (drafts/replit/2026-12-10-maker-fixes-check.md, 9 done · 2 partly) and Replit was idle. Phase "updating" after the send. Part 0 = the store-guard leftover from that check.
 
 ## Message sent
 

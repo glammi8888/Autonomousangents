@@ -8,6 +8,10 @@ Status: SENT only after the maker-fixes round was checked and Replit was idle (s
 
 App polish round: remove the "AI-built app" tells. Keep the current look 1:1 (fonts, colours, spacing). This is a quality pass, not a redesign.
 
+PART 0. ONE LEFTOVER FROM THE MAKER ROUND
+- lib/editor/pageBatch.ts / store addSpread: refuse a 2-page spread that would start on an odd page (the rule is now even starts p.2..38 only). Today pageBatch(…, 38, …) still accepts p.39–40. Update the test "paired pages are all-or-nothing at 40…" to the new rule (a spread at 38 existing pages returns null; at 37 it is accepted as p.38–39).
+- Don't migrate any saved page (the odd-start split still waits for Megan's OK).
+
 PART A. FIX THESE FIRST (found in the code on Dec 10)
 1. VoiceOver:
    - components/ui.tsx Pill: accessibilityRole="button" and accessibilityState={{ disabled }}.
@@ -79,6 +83,6 @@ DON'T TOUCH (list instead of changing):
 PROVE IT:
 - Run typecheck and all tests, and give the counts.
 - Screenshots to testing_screenshot/2026-12-10-polish/ (web is fine, ?memberPreview=1 for member screens): a sheet open, the maker step 1 and step 3, the Issue tab.
-- Reply with a table: item (A1…A7, D1…D12, V1…V14, C1…C12) → found where (file) → fixed / not applicable / needs Megan. Then the "for Megan" copy list.
+- Reply with a table: item (0, A1…A7, D1…D12, V1…V14, C1…C12) → found where (file) → fixed / not applicable / needs Megan. Then the "for Megan" copy list.
 
 Save everything. Don't publish.

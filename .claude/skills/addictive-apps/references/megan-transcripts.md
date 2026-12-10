@@ -263,3 +263,27 @@ Recorded as the creator gives it. "Most apps fail not because they look bad, but
 - **IKEA/endowment:** she picks her magazine name, cover photo, colors **before signup**; button "Continue" (matches Finch's hatch-and-name, #2). *Note:* onboarding copy is locked (vibe-to-pro-ui rule 7).
 - **Contrast:** show the annual price next to the monthly equivalent or next to what a printed magazine costs; annual first.
 - *Conflict note:* principle 5 (countdowns, "I'll risk it", threat framing) is the kind of fake-urgency/guilt Megan's rule 5 currently rules out; pointed out for her decision.
+
+---
+
+## 12. "I analyzed 100+ viral AI apps making millions: 3 things they do" · founder of Posted (UGC creator platform) and Puff Count (says ~$1.3K/day; Posted ~$150K/month); name not stated · added Dec 10, 2026
+
+Recorded as the creator gives it (includes a pitch for his own UGC platform). Apps shown with Sensor Tower revenue estimates: an app at ~$2M/mo, Lazy Fit ~$700K, Rock Identifier ~$300K, CoinSnap ~$700K, Impulse ~$700K, **Cal AI ~$2M**, **I Am – Daily Affirmations ~$600K/mo** (a direct ISSUE11 competitor), Reframe.
+
+**The common build [SOURCE]:** **one core feature · a long onboarding · a hard paywall** + **marketing volume**. "Most successful apps are not complex at all." Success = identifying a **marketable pain point**.
+
+1. **Long questionnaire onboarding (3+ minutes in Cal AI):** intro, "where did you hear about us", questions about the problem, customizing the plan, **set a goal and commit** → sunk-cost buy-in. "If the first thing they see is a paywall, you won't convert anyone." Reframe's onboarding looks almost the same as Cal AI's.
+   - **Ask for a rating during onboarding, before the paywall** ("why Cal AI has so many ratings, 4.8★").
+   - Then push notification permission, referral code, custom plan.
+2. **Three-screen paywall (his "best way right now"):** screen 1 **priming**: "We want you to try Cal AI for free" → "Try now for $0"; screen 2 **priming**: "We'll send you a reminder before your free trial ends"; screen 3 **real paywall** with a timeline reminder of the trial process → payment. "Builds so much trust… an absolute no-brainer."
+3. **Maximize LTV so you can outspend on ads:** they A/B test paywalls for the highest price; **free trial only on the yearly plan** (Cal AI ~$30/yr, Reframe ~$99/yr, Lazy Fit ~$40/yr) → collect the year upfront after the trial → can afford huge ad spend.
+4. **Marketing volume:** all run Meta ads at volume (one ~700 active ads, Cal AI ~500, Lazy Fit ~640). Validate content organically, then scale winners on paid. "Marketing is 90% of the success."
+
+**His roadmap [SOURCE]:** pick an idea that solves a real problem; **validate** (competitors' revenue, Google Trends search volume, concept already viral on social media); **build in 2–4 weeks max**: a vibe-coding platform gets you ~70% (front end/shell), then **hire an Upwork developer** (~$500–2,000) for the last 30% (bugs, App Store compliance, analytics, Superwall paywall); **don't make it perfect** (every app has bugs and bad reviews); post a lot organically → scale winners on paid; charge as much as you can, **yearly plan**.
+
+**How it could apply to ISSUE11 [SYNTHESIS] (Megan decides; conflicts are pointed out, not removed)**
+- **Competitor benchmark:** "I Am" affirmations app at ~$600K/mo shows the category pays; study its onboarding/paywall (Mobbin) and its Meta ads (Ads Library).
+- **Onboarding:** long, personal questionnaire + commit-to-a-goal step before the paywall (matches #10 "mirror", #11 IKEA effect). *Note:* Megan's onboarding copy is locked (vibe-to-pro-ui rule 7).
+- **Paywall:** test the 3-screen priming flow (free → reminder promise → real paywall), trial on yearly only (Viral App Launch KB §22: 5–9-day trials convert best).
+- **Rating prompt in onboarding:** *factual note:* Apple's in-app review prompt (SKStoreReviewController) is allowed but Apple limits how often it shows; incentivizing reviews is prohibited.
+- **Content volume:** ties to Viral App Launch KB (picture ads + UGC/AI UGC, 10×10×10 tests).

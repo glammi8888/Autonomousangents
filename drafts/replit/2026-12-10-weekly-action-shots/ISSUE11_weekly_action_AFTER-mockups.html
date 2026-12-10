@@ -680,7 +680,7 @@ function aHomeDone(){
   <div class="hero">${img('f187cd67','50% 22%')}<div class="shade"></div></div>
   <div class="mhead"><img src="${P(LOGO_W)}" alt="ISSUE11" style="height:40px;width:auto;display:block">${label('Issue 01 · Week 14','#fff')}</div>
   <div style="position:absolute;left:24px;right:24px;top:346px;color:#fff">
-    ${label('Done this week ✓','rgba(255,255,255,.85)')}
+    ${label('Done this week','rgba(255,255,255,.85)')}
     <div class="coverline">${ACTION}</div>
     <div style="margin-top:12px;font-size:15px;font-weight:600;color:rgba(255,255,255,.85)">Next week: Book yourself a facial.</div></div>
   <div class="meta"><span>Issue 01 · 13 actions · 10 of 40 pages</span></div>
@@ -736,10 +736,8 @@ function aFlip(){
   ${statusBar('#fff')}${homeBar('#fff')}</div>`;
 }
 function aFinaleEnd(){
-  return hFinale(true).replace(/<div class="fin-btns">[\s\S]*?<\/div>\n?\s*\$?/, '')
-   .replace(/<div class="fin-btns">.*?<\/button><\/div>/s,
-   `<div class="fin-btns" style="bottom:24px"><button class="cta inv">Order my print</button><button class="cta ghostw">Download my issue</button><button class="txt w" style="height:44px;text-align:center;text-decoration:underline;text-underline-offset:4px">Start Issue 02</button></div>`)
-   .replace('top:520px','top:470px');
+  return hFinale(true).replace('<div class="fin-btns"><button class="cta inv">Order my print</button><button class="cta ghostw">Start Issue 02</button></div>',
+   '<div class="fin-btns" style="bottom:24px"><button class="cta inv">Order my print</button><button class="cta ghostw">Download my issue</button><button class="txt w" style="height:44px;text-align:center;text-decoration:underline;text-underline-offset:4px">Start Issue 02</button></div>').replace('top:520px','top:470px');
 }
 function aLift(){
   return `<div class="scr dark">
@@ -751,7 +749,7 @@ function aLock(){
   return hLock().replace('Sunday, November 23','Monday, November 23').replace(ACTION+' p.10 is ready when you are.','p.10 is ready when you are.');
 }
 function aWidgets(){
-  return hWidgets().replace(/<span class="wbtn">.*?<\/span><\/span>/s,'<span style="font-size:13px;font-weight:600;color:#6b6b6b">p.10 next</span>').replace(/<span class="wbtn">[\s\S]*?<\/svg><\/span>/,'<span style="font-size:13px;font-weight:600;color:#6b6b6b">p.10 next</span>');
+  return hWidgets().replace('<span class="wbtn">'+OK+'</span>','<span style="font-size:13px;font-weight:600;color:#6b6b6b">p.10 next</span>');
 }
 function aNext(){
   const S=[['Same again','Go to the gym twice this week.','18cd93ba'],['Your self-care','Book yourself a facial.','69f2b9ba'],['Your time','Phone in another room for one evening.','891a2009'],['Your money','Put 50 dollars in the Paris fund.','6728e0b1']];

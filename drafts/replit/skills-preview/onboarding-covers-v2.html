@@ -1,0 +1,57 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{background:#fff;padding:40px;font-family:'Inter Tight',sans-serif;color:#0d0d0d;width:1500px}
+h1{font-size:40px;letter-spacing:-.03em}.lead{font-size:19px;color:#5E5E5E;margin:8px 0 30px}
+.row{display:grid;grid-template-columns:390px 390px 1fr;gap:36px;align-items:start}
+.tag{font-size:13px;font-weight:600;letter-spacing:.08em;margin-bottom:10px}.b{color:#6E6E6E}.a{color:#D40806}
+.phone{width:390px;height:844px;border-radius:44px;overflow:hidden;position:relative;background:#F3F3F1;box-shadow:0 0 0 2px #ddd}
+.phone>img{width:100%;height:100%}
+.status{height:54px;display:flex;justify-content:space-between;align-items:center;padding:0 32px;font-weight:600;font-size:16px}
+.dot{position:absolute;width:28px;height:28px;border-radius:50%;background:#D40806;color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px #fff;z-index:9}
+.notes h2{font-size:28px;letter-spacing:-.02em;margin-bottom:14px}
+.n{display:grid;grid-template-columns:36px 1fr;gap:8px;margin-bottom:14px;font-size:18px;line-height:1.38}
+.n b.num{width:28px;height:28px;border-radius:50%;background:#0d0d0d;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:14px}
+.r{font-size:12px;font-weight:700;padding:2px 7px;border-radius:6px;margin-right:6px;vertical-align:2px;background:#FCD2DD}
+.opt{display:flex;flex-direction:column;align-items:center;gap:7px;width:76px}
+.t{width:72px;height:96px;border-radius:4px;background-size:cover;background-position:center}
+.sel .t{outline:2px solid #0d0d0d;outline-offset:3px}
+.l{font-size:13px;color:#5E5E5E;font-weight:500}.sel .l{color:#0d0d0d;font-weight:600}
+</style></head><body>
+<h1>Pick your cover · pro polish (vibe-to-pro-ui + ui-ux-pro-max)</h1>
+<p class="lead">Left: the version you saw. Right: after the fixes. Same font, colors, covers and copy.</p>
+<div class="row">
+<div><div class="tag b">BEFORE</div><div class="phone"><img src="ONB-before.png"></div></div>
+<div><div class="tag a">AFTER</div>
+<div class="phone">
+ <div class="status"><span>9:41</span><span>●●● ▮</span></div>
+ <div style="display:flex;align-items:center;gap:14px;padding:4px 20px 0">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0d0d0d" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg>
+  <div style="flex:1;height:3px;background:#dcdcd8;border-radius:2px"><div style="width:72%;height:3px;background:#0d0d0d;border-radius:2px"></div></div>
+ </div>
+ <div style="padding:22px 24px 0"><div style="font-size:40px;font-weight:700;letter-spacing:-.045em;line-height:1">Pick your cover.</div></div>
+ <div style="margin:20px auto 0;width:236px;height:306px;background:url(cov-classic-big.png) center/cover;box-shadow:0 16px 34px rgba(0,0,0,.22);position:relative"></div>
+ <div style="display:flex;justify-content:center;gap:12px;margin-top:22px">
+  <div class="opt sel"><div class="t" style="background-image:url(cov-classic-big.png)"></div><span class="l">Classic</span></div>
+  <div class="opt"><div class="t" style="background-image:url(cov-paper.png)"></div><span class="l">Paper</span></div>
+  <div class="opt"><div class="t" style="background-image:url(cov-minimal.png)"></div><span class="l">Minimal</span></div>
+  <div class="opt"><div class="t" style="background:#E6E6E2;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0d0d0d" stroke-width="1.6"><rect x="3" y="5" width="15" height="13" rx="2"/><path d="M3 15l4-4 4 4 3-3 4 4"/><path d="M19 3v5M16.5 5.5h5"/></svg></div><span class="l">My photo</span></div>
+ </div>
+ <div style="position:absolute;left:24px;right:24px;bottom:112px;text-align:center;font-size:16px;color:#3a3a3a"><b style="color:#0d0d0d">You can always change it later</b> in your Issue.</div>
+ <div style="position:absolute;left:24px;right:24px;bottom:40px;height:56px;border-radius:28px;background:#0d0d0d;color:#fff;font-size:18px;font-weight:600;display:flex;align-items:center;justify-content:center">Next</div>
+ <div class="dot" style="top:62px;right:14px">1</div>
+ <div class="dot" style="top:240px;left:56px">2</div>
+ <div class="dot" style="top:500px;left:20px">3</div>
+ <div class="dot" style="top:500px;right:20px">4</div>
+</div></div>
+<div class="notes"><h2>8 fixes</h2>
+<div class="n"><b class="num">1</b><div><span class="r">HIGH</span><b>Back arrow + a thin progress bar</b> instead of the ALL-CAPS "BUILD YOUR ISSUE" label. She always knows where she is and can go back (iPhone pattern; caps labels are an AI tell).</div></div>
+<div class="n"><b class="num">2</b><div><span class="r">HIGH</span><b>One big live preview</b> of the cover she picked, like picking a TikTok template. The tile grid made 4 small covers compete; now the magazine is the hero. In the app it shows her name and photo when she has them.</div></div>
+<div class="n"><b class="num">3</b><div><span class="r">HIGH</span><b>All 4 options the same size and shape</b> (magazine 3:4), in one row like Instagram filters. Before, Paper was cut short with cream bars.</div></div>
+<div class="n"><b class="num">4</b><div><span class="r">MED</span><b>No dashed box.</b> "My photo" is a calm tile with a photo icon (SF Symbol "photo.badge.plus"); tapping it opens her camera roll and the preview updates.</div></div>
+<div class="n"><b class="num">5</b><div><span class="r">MED</span><b>Selected = thin black outline + bold label</b>, no checkmark badge cut off at the corner. VoiceOver reads "Classic cover, selected".</div></div>
+<div class="n"><b class="num">6</b><div><span class="r">MED</span><b>One helper line, not two.</b> "Pick the one that feels like you" is dropped; "You can always change it later" (your note) stays by Next.</div></div>
+<div class="n"><b class="num">7</b><div><span class="r">POLISH</span>Tapping an option gives a light selection tick (haptic) and the preview crossfades in 0.2 s (plain swap with Reduce Motion).</div></div>
+<div class="n"><b class="num">8</b><div><span class="r">POLISH</span>Every tap area is at least 44 pt; option labels pass contrast (4.5:1).</div></div>
+</div></div>
+</body></html>

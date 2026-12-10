@@ -551,7 +551,7 @@ const pill=(t,extra='')=>`<button style="width:100%;height:54px;border-radius:99
 const secHead=(n,name,line)=>`<div style="height:1.5px;background:#0d0d0d"></div><div style="display:flex;justify-content:space-between;align-items:baseline;margin:12px 0 14px"><div style="font-weight:600;font-size:40px;letter-spacing:-.055em;line-height:.95">${n} / ${name}.</div>${label('p.'+n,GREY)}</div><div style="font-weight:600;font-size:30px;letter-spacing:-.055em;line-height:.94">${line}</div>`;
 
 /* 1 · Home, action first. States: open · done · none · smaller (#1). Write, Vision and Your issue stay below (Megan's call). */
-function hHome(st='open'){
+function hHome(st='open',dark=false){
   const done=st==='done';
   const pages=done?10:9, acts=done?13:12;
   const thumbs=(done?[8,9,10]:[7,8,9]).map(n=>{const p=n===10?NEWPAGE:PAGE_KIT[n-1];
@@ -598,7 +598,7 @@ function hHome(st='open'){
     ${pill('Open my issue','margin-top:18px')}
   </div></div></div>
   ${tabBar('Home')}
-  ${statusBar('#fff')}${homeBar()}</div>`;
+  ${statusBar(dark?INK:'#fff')}${homeBar()}</div>`;
 }
 
 /* 2A · build-up: the cover lifts, no loader (#7), one success haptic on the tap (#22), tap to skip */
@@ -739,7 +739,7 @@ function hLock(){
   ${statusBar('#fff')}${homeBar('#fff')}</div>`;
 }
 
-const H={home:()=>hHome('open'),homeBelow:()=>hHome('open'),homeDone:()=>hHome('done'),homeNone:()=>hHome('none'),homeSmaller:()=>hHome('smaller'),lift:hLift,land:()=>hLand(false),keep:()=>hLand(true),next:hNext,surprise:hSurprise,weeks:()=>hWeeks('weeks'),days:()=>hWeeks('days'),rhythm:hRhythm,finale:()=>hFinale(false),finaleEnd:()=>hFinale(true),widgets:hWidgets,lock:hLock};
+const H={home:()=>hHome('open'),homeBelow:()=>hHome('open',true),homeDone:()=>hHome('done'),homeNone:()=>hHome('none'),homeSmaller:()=>hHome('smaller'),lift:hLift,land:()=>hLand(false),keep:()=>hLand(true),next:hNext,surprise:hSurprise,weeks:()=>hWeeks('weeks'),days:()=>hWeeks('days'),rhythm:hRhythm,finale:()=>hFinale(false),finaleEnd:()=>hFinale(true),widgets:hWidgets,lock:hLock};
 document.querySelectorAll('.f2').forEach(el=>{el.innerHTML=H[el.dataset.h]();if(el.dataset.scrollto){const s=el.querySelector('.hs');s.scrollTop=+el.dataset.scrollto;}});
 
 /* the finale flips like the print, then lands on the cover, then replays. Tap to skip. */

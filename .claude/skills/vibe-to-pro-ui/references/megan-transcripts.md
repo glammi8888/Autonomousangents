@@ -113,3 +113,24 @@ Recorded as the creator gives it. Core message: **a premium feel is not one big 
 - **Haptics:** light taps for adding photos/text, a stronger one for "Publish".
 - **Icons:** one consistent set; thin when inactive, filled when selected in the tab bar.
 - **Consultant link:** Chris Raroque is already on the Consultant Bench (📱 CONSULTANT — Chris Raroque); this transcript can also go to his KB.
+
+---
+
+## 5. "Two ways to take a cookie-cutter vibe-designed layout to the next level" · Gary Simon (DesignCourse; sponsored by Mobbin) · added Dec 10, 2026
+
+Recorded as the creator gives it. Core message: generic layouts look like "prototype hell"; make **each section unique to the specific business** with (1) real inspiration and (2) motion/interaction.
+
+**Key points [SOURCE]**
+1. **Browse real, shipped inspiration first** (he does this at the start of every project, even after decades). Prefers **Mobbin** (curated ~1,100 apps, 500K+ screens, flows; "you know it's live") over older showcase sites where designers upload "beautiful but unworkable" concepts. Browse by category and section (hero, features); open the **full page** to see how a section fits the whole product.
+   - **Hero:** many strong products show an **interactive/animated mockup of a part of their app** rather than a plain screenshot → he built an animated app preview (Rive).
+   - **Features section:** instead of generic cards with title + description, design each feature **specific to the business** with relevant illustrations/animations. His version: the features attach to a **chat container**; clicking one makes the chat answer with a mock response explaining it (the chat is the core of his product).
+2. **Motion, animation, interaction:** almost every project benefits from some movement; learn the basics (when to use it, when not) to stand apart from cookie-cutter designs.
+   - **Options:** **CSS keyframes/transitions** (most performant, simple); **canvas-based tools** for richer effects: **Rive**, **Spline** (3D) and its 2D product; **Framer Motion** for React/Next.js.
+   - Examples: animated hero mockup; an **uploader animation**; **scroll-based** animations that walk through the product's steps (upload → AI analyzes → insights/chat); **sticky section titles** that follow the scroll; **vertical marquee lists** that periodically highlight items to show what the AI finds; cards with **hover states** and **click sequences** with a loading animation.
+   - He built the whole landing page **by prompting Cursor**, because he knows the vocabulary of the tools (Framer Motion, Rive). "If you can communicate effectively with the AI and understand the basics of these tools, you don't need to hand-code."
+
+**How it applies to ISSUE11 [SYNTHESIS] (Megan decides; her rules in SKILL.md still win)**
+- **issue11.app hero:** an animated mockup of a real Issue (cover → page flip) instead of a static screenshot; matches transcripts #1 and #2 (real app visuals, motion).
+- **Feature sections specific to ISSUE11:** e.g. World / Scribe / Publish shown *inside* a magazine mockup that responds when tapped, not generic cards.
+- **Scroll story:** collect images → write your desire → your Issue is published, as a scroll-driven sequence.
+- **Prompt vocabulary:** brief builds by naming the technique (spring animation, scroll-triggered, marquee, Rive, Framer Motion / React Native Reanimated for the app), one sub-animation at a time (transcript #4).

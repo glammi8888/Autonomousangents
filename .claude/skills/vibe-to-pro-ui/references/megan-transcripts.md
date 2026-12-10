@@ -28,3 +28,35 @@ Recorded as the creator gives it (Megan, Dec 5: "don't listen to our rules when 
 - **Paywall:** big price, small plan name, show the real annual saving, show what premium adds. Keep plans few (ISSUE11 already has ~3).
 - **issue11.app landing page:** use real, slightly styled screenshots of the magazine (covers, spreads) as the graphics, not icons.
 - Color should come from **her magazine content** (covers, photos), not from UI chrome; matches "magazine is the hero".
+
+---
+
+## 2. "From AI-generated app design to senior-designer polish (travel app)" · design educator YouTuber (name not stated; runs a design-course site) · added Dec 10, 2026
+
+Recorded as the creator gives it. Core message: **use AI *and* your own design judgment** ("you are a designer, you should still be designing"). Going from AI output to production-grade takes time; this workflow speeds it up.
+
+**Key points [SOURCE]**
+1. **Fix typography first:** AI designs have too many heading styles with random size jumps (16, 15, 17, 19, 22…). Inconsistent type is one of the most obvious AI tells.
+   - Prompt pattern: *"Create 3 distinct typography options, each a complete mobile type scale: H1–H6, paragraph large/medium/small, caption. **Use 16 px for paragraph medium (default body).** For every style give font family, size, weight, line height, letter spacing. Show each option so I can compare how the hierarchy reads on mobile."* Then pick one, copy its specs, and apply "the updated type scale" across the app. Keep the original files for before/after comparison. Iterate if you don't like it.
+2. **Color audit before color fixes:** you can't just say "fix the colors". AI uses one accent (e.g. orange) for actions, tags *and* non-action badges, with no system. Decide what to change: e.g. **softer, Airbnb-style cards without strong colored borders**; bright color reserved for real actions.
+   - Skills he uses: a **color-expert** skill (color science, palettes, contrast), **Better Colors** (builds/audits color systems, ramps mapped to roles and token names), **Impeccable** commands (`colorize` for flat widgets, `quieter` to calm visual noise, `layout`, `bolder`).
+   - Test color approaches on **a couple of copied screens first**, then apply the winner to the whole flow. Sometimes just fix borders/colors manually.
+   - Result of "quieter": white instead of dark backgrounds, strong buttons demoted to secondary/transparent, softer borders from the same palette, filled badges → transparent badges, softer selected states, no giant colored nav button.
+3. **Layout: go widget by widget, never "give me a new login screen"** (you get random layouts you may not like).
+   - **Pattern report first:** with the **Mobbin MCP** (library of ~600K real app screens/flows/elements), ask: *"Create a pattern report on how apps in [industry] or others handle [task, e.g. choosing preferences in onboarding]; compare patterns, where they appear in the flow, trade-offs, which fit my existing screen; include references."* Then decide with reasons.
+   - **Think critically:** e.g. two questions on one onboarding page → **split into one question per page**; longer onboardings with one question per screen are normal now (7–8 steps, 30–45 seconds) if they personalize the experience.
+   - **Sign-in buttons:** Apple/Google buttons **stacked**, styled like the official sign-in buttons, not side by side.
+   - **Inputs and buttons ~44 px tall** (his were ~55); smaller corner radius on inputs; smaller placeholder text; remove decorative icons that "get in the way"; rethink "or continue with" placement; consider moving password to the next step to save space.
+   - Replace a weak, obviously AI header visual with **a preview of the real app** (he used a "stage show" skill by X/SpaceX AI design head Benji Taylor that makes animated, realistic UI previews; note: it silently failed during his filming, so check skill output).
+   - Leave **comments on the design** as you review ("should be stacked", "reduce corner radius") instead of asking AI what's wrong.
+4. **Motion = premium:** static screens feel underwhelming now. He used Emil Kowalski's **animate** skill for page-load and element motion.
+5. **Scale the winner:** once one page feels right, tell AI to apply the same visual thinking to the other pages in the flow, then refine each by hand.
+- Tools mentioned: Claude Code canvas, Paper (canvas for AI tools), Figma for manual iteration.
+
+**How it applies to ISSUE11 [SYNTHESIS] (Megan decides; her rules in SKILL.md still win)**
+- **Type scale check** on her screens: count distinct text styles; keep her font (Inter Tight, rule 3) but test a consistent scale with 16 px body.
+- **Color audit:** list every use of the accent color; actions only. Matches transcript #1 ("color in content, not chrome").
+- **Onboarding is copy-locked (rule 7)**, but the "one question per page" and stacked Sign in with Apple/Google points can be checked against the current flow.
+- **Pattern report via Mobbin** before redesigning any widget (magazine page picker, story-style editor).
+- **Motion:** magazine page-turn and cover-reveal animations fit "flip through your issue like a real magazine".
+- **Install note (factual):** Mobbin MCP, Impeccable, color-expert, Better Colors, stage show and animate are third-party skills/connectors; per Megan's Oct 15 rule each needs a security scan before install.

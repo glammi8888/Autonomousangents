@@ -134,3 +134,33 @@ Recorded as the creator gives it. Core message: generic layouts look like "proto
 - **Feature sections specific to ISSUE11:** e.g. World / Scribe / Publish shown *inside* a magazine mockup that responds when tapped, not generic cards.
 - **Scroll story:** collect images → write your desire → your Issue is published, as a scroll-driven sequence.
 - **Prompt vocabulary:** brief builds by naming the technique (spring animation, scroll-triggered, marquee, Rive, Framer Motion / React Native Reanimated for the app), one sub-animation at a time (transcript #4).
+
+---
+
+## 6. "Vibe-code security best practices: a checklist" · Matt (Matt Palmer, Replit) · added Dec 10, 2026 · **Topic: security** (Megan: "This one is about security I think")
+
+Recorded as the creator gives it. Goal: cover the **80–90% most important, low-hanging security fixes** for vibe-coded apps in ~20 minutes of prompting, and learn "what you don't know". **Prompting AI to do it doesn't remove your responsibility: always check that it actually did it.** Understand what happens end-to-end when a user taps a button (form → backend → database).
+
+**Checklist [SOURCE]** (what Replit covers by default is noted; otherwise prompt it and verify)
+1. **HTTPS everywhere.** Replit and most modern platforms do it by default; check if building locally.
+2. **Input validation and sanitization** (front end) against XSS. Prompt: *"Validate and sanitize inputs to protect against XSS attacks."* Replit uses an ORM on the database side.
+3. **Don't store sensitive data in the browser.** Keep a front end → back end → database structure; sensitive work happens in the back end. Check: *"Is my app storing sensitive data in the front end?"*
+4. **CSRF protection** for forms. Prompt: *"Help me implement CSRF tokens for forms."*
+5. **No secrets in local storage or client-side code; never expose API keys in the front end.** Anyone can open the browser's developer tools (console, network tab) and see requests and data. Use the platform's secret storage; make calls with keys from the server.
+6. **Authentication:** use established libraries / built-in auth (e.g. Replit Auth); **never store plain-text passwords** (hash and salt). Protect other personal data (emails, names): users trust you with it.
+7. **Authorization checks** ⚠️: every screen, endpoint and action that should be protected must check permission **before** acting, especially as the app grows.
+8. **API endpoint protection** ⚠️: only your app should call your endpoints (CORS, tokens if public API). Prompt: *"How do I properly authenticate the endpoints in my app?"*
+9. **SQL injection prevention:** use an ORM with a typed schema; never raw SQL with user input.
+10. **Basic security headers** (X-Frame-Options, X-Content-Type-Options, Content-Security-Policy, etc.); check at securityheaders.com. Careful: some can break the app.
+11. **DDoS protection:** handled by the hosting (Replit deploys behind Google Cloud Armor).
+12. **Keep dependencies updated** (most vulnerabilities come from outdated libraries). Ask: *"Are my packages out of date? Can you check?"*
+13. **Error handling:** don't expose sensitive details in error messages or **console logs** in production. Ask: *"Am I printing insecure info to the console?"*
+14. **Secure cookies** (HttpOnly, Secure, SameSite) when you have sessions. Prompt: *"Help me implement secure cookies."*
+15. **File upload security:** restrict file types and sizes, check for malicious files; store in private cloud storage with access controls.
+16. **Rate limiting** on all API endpoints, especially auth-related. Prompt: *"Help me rate-limit my app on [endpoint]."*
+
+**How it applies to ISSUE11 [SYNTHESIS] (Megan decides)**
+- ISSUE11 is built on **Replit** and handles **personal photos and private writing**, so items 3, 5, 6, 7, 8, 13, 15 and 16 matter most: each user can only see her own World, Scribe and Issues; photo uploads restricted and private; AI keys server-side only; rate limits on AI/Publish endpoints (also protects AI cost, see Viral App Launch KB §20).
+- Matches Benji's checklist (Viral App Launch KB §20: database security rules on every table, test with two accounts that neither sees the other's data, AI key on the server, daily cap on AI calls, spend limit).
+- **Before Dec 11 launch:** run this as a one-pass security check in the Replit brief ("verify in code" step of SKILL.md), plus the two-account test.
+- Fits the skill's "verify in code after Replit says done; never take its summary on trust."

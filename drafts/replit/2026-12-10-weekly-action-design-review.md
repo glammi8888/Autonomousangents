@@ -106,3 +106,12 @@ Under her rule "whichever is the most intuitive to humans": #2 Not now, #10 Same
 - **Recommend first: #1 + #13 (the Home states).** They're the screen she sees 6 days out of 7, and the cheapest fix with the biggest daily effect. Effort small.
 - Track one number from v1.1: the share of "I did it" taps that end in a kept page. If it's low, the reveal has too many steps.
 - Megan's TikTok feel: on the contact sheet, a long press on a frame could peek the page (native context menu). Polish, later.
+
+## Update: v2 made (Dec 10, later)
+Megan, relayed by OPS: "yes to all" (all 23, with the recommended answers; "whichever is the most intuitive to humans" for anything else). Dev Lead applied all 23 to a copy: `design/app-v1-screens/weekly-action-2026-12-10/ISSUE11_weekly_action_v2.html`. The v1 checksum is unchanged. v2 has no em dashes, no control under 44 pt and no console errors. Print order was tested in Playwright (the flip shows p.2 | p.3; the first spread is p.10 | p.11).
+- New phones: Home done / no action yet / smaller / below the cover, Your days, You · Your rhythm.
+- Calls made under the intuitive rule: Write and Vision are renumbered 01 and 02 under the cover; a done week with no page shows the words on paper.
+- One calendar: the issue starts Sep 1, Week 14 = Nov 30 to Dec 6, and the reminder fires Monday at 9:00.
+- Photo swaps for VISUAL-QA: gym page = runway walk; money photo moved to the Money page.
+
+Boards: `drafts/replit/2026-12-10-weekly-action-shots/v2-BOARD-1.png`, `v2-BOARD-2.png`. Replit prompt (not sent): `drafts/replit/2026-12-10-weekly-action-PROMPT.md`.

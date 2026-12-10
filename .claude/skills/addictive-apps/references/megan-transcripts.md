@@ -207,3 +207,8 @@ Recorded as the creator gives it. (Also saved, with the same content, in the Vir
 - **Add Proof** ("it came true") as a ceremony (e.g. a "MANIFESTED" stamp on the original page), not a checkbox.
 - **"Your Year in Issues"** each December (Wrapped-style) for returning users.
 - Pairs with transcripts #1 (slot machine), #5 (emotional design) and vibe-to-pro-ui #4 (motion, haptics).
+
+---
+
+## 9. (pointer) "The commodity ceiling" · Tim, ZipZap · added Dec 10, 2026
+Filed in full in `../vibe-to-pro-ui/references/megan-transcripts.md` #10 (premium UI). Retention-relevant points: **one bad experience** makes ~⅓ of people leave (2018 survey); a failure handled really well can make people happier than no failure (**service recovery paradox**); **design every error/empty state** (break the product on purpose) and keep the whole product consistent.

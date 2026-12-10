@@ -42,5 +42,10 @@ Three stacked mechanisms ("gamification is the product, not decoration"):
 3. **Invisible scoreboard:** visible progress, community and real human connection; metrics as a mirror (compare to others).
 Audit questions: Where is the surprise? What is the one metric? Where can a user "finish"? What would they lose by stopping? Who else sees their progress?
 
+## Build order (transcript #4, Tim/ZipZap)
+1. **Experience foundation:** the core job done fastest; written strategy doc → screen maps → wireframes/prototypes, before visuals.
+2. **Interface boosting:** pass the ~50 ms trust test; high contrast only on revenue-driving CTAs, lower contrast elsewhere.
+3. **Emotional design integration:** pick the few moments where emotion moves the business (onboarding, the daily core action, milestones) and design them deliberately.
+
 ## Status
-v0.4: framework (#1), Finch (#2), progression architecture (#3). More transcripts incoming.
+v0.5: framework (#1), Finch (#2), progression architecture (#3), 3 layers (#4). More transcripts incoming.

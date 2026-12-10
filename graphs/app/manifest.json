@@ -36,8 +36,10 @@
 "tools/framer/i11-add-post.mjs": "0f7dbac0f1f9571194cbca28f08103b3750a6245",
 "tools/framer/i11-draft.mjs": "eda4baa4450139e3d3cb802e71e813fcef3fe407",
 "tools/framer/i11-fields.mjs": "e18e1fa05ecc668bd64bf8941cc4b768ba8403bb",
+"tools/framer/i11-head.mjs": "b3cdc8dd3a4ce8559560e9a09d2e6d20fb4b3c9a",
 "tools/framer/i11-list.mjs": "5bef71e8b9ad0243b6863a36d237fd98c16bb9e6",
 "tools/framer/i11-publish-one.mjs": "8ee75295d7a4d5189923356c0f0a6926303d3e8b",
+"tools/framer/i11-rawfield.mjs": "debd2f626e49b8d1a34067be20e37dbccd754116",
 "tools/framer/i11-set-cover.mjs": "e643da8088a7b724bc59ddea6b99da28d5bd97e9",
 "tools/framer/related.mjs": "dda835feafd42c0ea900e4827f47860e250bd4b8",
 "tools/graphs/graphs.py": "11a29a62524ccc32589b321566388b8d8b7dfa6a"

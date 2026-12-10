@@ -1,9 +1,10 @@
 # Founder's letter (approved by Megan, Dec 10, 2026)
 
-Approved copy, word for word (she wrote it). Don't edit it without her OK:
+Approved copy, word for word (line 3 added Dec 10 so gift issues work too; Megan: "A works") (she wrote it). Don't edit it without her OK:
 
 > At ISSUE11, we believe everyone holds the power to create their reality.
 > This app was made to walk beside you as you become the creator of your own story, your own dream girl, and your personal magazine.
+> And if someone made this issue for you, it's because your story matters to them.
 >
 > Megan, Founder
 

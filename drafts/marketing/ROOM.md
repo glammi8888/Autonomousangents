@@ -89,6 +89,14 @@ Hand-off by files, not by calling each other: new article URLs come from the AEO
 - 🖋 **The Editor (not run this round):** Wallpaper pack v1 done. Vision Board Kit + Journal Prompts wait on your layout pick.
 
 ## 5c. Cycle stand-up (latest first)
+**Cycle 44 · Dec 10, 22:25 UTC (daily, Thursday)**
+- 💚 Growth Lead: carousels v2 still waiting on Megan's "go" (asked Dec 8 + Dec 9; not asking again today). Nothing scheduled.
+- ⚠️ Launch: official date still Mon Dec 14 (lessons), but as of Dec 10 the app is not submitted and Megan added the weekly-action features to v1 (Dec 10 decision). Dec 14 looks at risk [A: Apple review ~1–2 days]. Anything that says "Dec 14" (carousel 3, press pitches, emails, Product Hunt) gets one update pass as soon as OPS logs the real date.
+- 🔎 SEO/AEO: Dec 10 published how-to-start-over + journal-ideas; drafted wedding-newspaper.
+- 📌 Pinterest: CV click-test pins started Dec 10 (4th slot); BP01–04 wait on Megan; read Dec 12.
+- 🧵 Reddit / 💸 Media Buyer: no change (Reddit go pending; no paid pins).
+- Subagents: 0.
+
 **Cycle 43 · Dec 9, 22:25 UTC (daily, Wednesday)**
 - 💚 Growth Lead: 3 carousels v2 (Megan's own hook lines, verified word for word in her hooks doc / editorial bible) sent to Megan Dec 8; no "go" yet, so nothing scheduled. The Dec 9 slot passed: on go, the dates shift to the next 3 free days, ~2 days apart.
 - ⚠️ Launch risk (FACT, lessons Dec 9): the app is not submitted yet (app screens being redone in Replit). Apple review usually takes about 1–2 days [A], so Dec 14 is tight. Carousel 3 and the press pitches say "Dec 14": once OPS confirms the submit date, one pass updates them (no re-ask; OPS owns the date).

@@ -164,3 +164,23 @@ Recorded as the creator gives it. Goal: cover the **80–90% most important, low
 - Matches Benji's checklist (Viral App Launch KB §20: database security rules on every table, test with two accounts that neither sees the other's data, AI key on the server, daily cap on AI calls, spend limit).
 - **Before Dec 11 launch:** run this as a one-pass security check in the Replit brief ("verify in code" step of SKILL.md), plus the two-account test.
 - Fits the skill's "verify in code after Replit says done; never take its summary on trust."
+
+---
+
+## 7. "Figma prototyping is being replaced by vibe coding" · UX/UI design YouTuber (name not stated) · added Dec 10, 2026
+
+Recorded as the creator gives it. Core message: designers can now go from final UI/wireframes straight to a **working, coded MVP** instead of a clickable Figma prototype, which adds value but has real pitfalls.
+
+**Key points [SOURCE]**
+- **Old way:** Figma prototypes animate between screens to simulate the app for user testing before developers code it. Testers often hit "half-baked" spots, so designers watch over their shoulder.
+- **New way:** after final UI/wireframes, build a **functional MVP** with vibe-coding tools (Lovable, Bolt, Firebase Studio, Cursor), even by uploading Figma screens. Real installable apps, with backends (forms, data in real time), and features added by describing them. **Real apps feel and behave more like real apps than prototypes** → better user tests, demos for founders/investors, internal testing on real devices, release before a developer touches it. Developers can use the code as a **reference app** to fix and build from, saving time and money. Designers become "more than pixel tweakers".
+- **Challenges:**
+  - Without **prompting skill and debugging knowledge** you lose time instead of saving it; practice first.
+  - Developers' criticism: vibe-coded apps often have **duplicated/redundant code and unnecessary logic** ("overthought" by the AI); designers don't understand the code → **miscommunication with developers**; junior devs becoming dependent on AI.
+  - Some companies/founders don't want it in their workflow.
+- **Tool picks (his):** **Cursor** = most freedom (native Android/iOS/web; e.g. build an APK and install it); **Firebase Studio** = all-in-one with Gemini AI and Firebase backend, third-party APIs; **Lovable / Bolt** = web apps (membership, sign-in) shared via the web.
+
+**How it applies to ISSUE11 [SYNTHESIS] (Megan decides; her rules in SKILL.md still win)**
+- Matches how ISSUE11 is built (Megan's HTML designs → Replit). His warning about **redundant code and unnecessary logic** supports the skill's step 7 ("verify in code; never take Replit's summary on trust") and the "logic first, then screens, then ONE Replit message" rule.
+- **Test on a real phone build**, not just rendered HTML, before Dec 11 (his "real apps feel like real apps" point; TestFlight already does this).
+- If a developer ever joins, treat the Replit code as a **reference app** and keep a short logic doc so they understand it.

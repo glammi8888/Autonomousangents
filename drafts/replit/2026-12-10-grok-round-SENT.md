@@ -1,0 +1,38 @@
+# Replit message: Grok fix round 1 + dev-only sample issue (CURRENT build)
+
+Megan, Dec 10, word for word (relayed by OPS): Grok calls "3. Yes But founding member price is correct at 39.99" and test button "4. Sure".
+Source: drafts/replit/grok-review/2026-12-10-grok-triage.md section 2, with OPS's calls: keep "Founding member price" ($39.99 is true, ends Jan 11); the 4 copy lines as written; the privacy-policy rate-limit sentence; #8A8A8A to #6E6E6E; onboarding unchanged; item 15 dropped (done: Pill has `haptic`); Home cover video NOT added (v1.1). Toast announce (item 11 part) already done in ui.tsx, dropped.
+NOT in this message (not approved): printed back cover / founder's letter, default cover from onboarding.
+Round 1 of 3 for "Grok fixes". This goes into the MAIN workspace (the build Megan submits today), not a background task.
+
+---
+
+Bug and accessibility round for the CURRENT build (main workspace, not a background task). Keep the look 1:1 (fonts, colors, spacing, copy) except where an item gives new words. Fix only what is listed; if an item is already done, say so in the results table and skip it. Write the results table to artifacts/issue11/docs/2026-12-10-grok-round.md.
+
+DON'T TOUCH: api-server/src/print/ and routes/print.ts; the 40-of-40 print block in app/(tabs)/issue.tsx; components/Paywall.tsx except the accessibility props in item 11; lib/membership.tsx, lib/membershipAccess.ts, lib/billingTerms.ts (keep "Founding member price" as it is); onboarding (components/launch/, components/LaunchOnboarding.tsx); the v1.1 win loop files (app/win.tsx, lib/winLoop.ts); any price or AI wording. Don't add the Home cover video on iPhone.
+
+1. Feedback mail (app/(tabs)/explore.tsx sendFeedback, app/(tabs)/you.tsx): make sendFeedback return true or false. Check Linking.canOpenURL('mailto:') and catch openURL errors. Show the sent state only when the mail composer opened. Otherwise keep the typed message and show: "No mail app here. Email us at support@issue11.app." with the address selectable.
+2. Keyboard (app/write.tsx, components/ui.tsx Sheet): use react-native-keyboard-controller's KeyboardAvoidingView everywhere (already used in maker.tsx and Editor.tsx). In write mode, shrink the 320 pt photo header to a compact bar while the keyboard is open and restore it when it closes. Test on a 375 pt wide screen.
+3. Journal saving (app/write.tsx): remove the direct persist(value, photo) from onChangeText. Keep the 600 ms debounce. Flush on Done, Close, Add to my issue, and when the app goes to background or inactive (AppState).
+4. Heart and saves (lib/store.tsx toggleSave): add the save to state immediately (heart fills on tap), then copy the photo in the background and set localUri when done. If the copy fails and there is no cached local file, keep the save with its remote URL; remove it only if the image can't be shown at all, with the existing "Image not saved…" toast.
+5. Explore grid (explore.tsx): stop repeating images (no pool[i % pool.length]). Show each catalogue image once; at the end show the existing "What are we missing?" card once. Keep two columns.
+6. Maker discard (app/maker.tsx): when there are unsaved photos or words, ask before closing, for both the Close X and swipe-down (beforeRemove listener, or gestureEnabled off while dirty). Title "Discard this page?", text "Your photos and words on this page won't be saved.", buttons "Keep editing" · "Discard". No prompt when nothing changed or right after Keep page.
+7. Photo size (lib/files.ts): when copying a picked photo, resize so the long edge is at most 3600 px, JPEG quality 0.9 (expo-image-manipulator). Smaller photos stay as they are. Never change the original in the photo library; don't re-process saved photos. Keep print quality (300 dpi).
+8. Explore tiles (explore.tsx): add placeholder (C.track), cachePolicy="memory-disk" and recyclingKey to tile images, like the maker grid.
+9. Tabs (components/AppTabBar.tsx, app/(tabs)/_layout.tsx): use navigation.navigate(route) from the tab bar props instead of router.replace, so each tab keeps its scroll and search. Keep the paywall check for Explore and Journal.
+10. Tap targets at least 44×44 pt (hitSlop or minHeight, look unchanged): issue.tsx title sheet "Cancel" and "Let the Editor name it"; reader.tsx Edit sheet "Cancel"; explore.tsx clear-search X; write.tsx read-mode Edit and Share; you.tsx "Manage subscription"; components/Editor.tsx 988lifeline.org link (also accessibilityRole="link").
+11. VoiceOver: AppTabBar.tsx tabs get accessibilityRole="tab", accessibilityState={{ selected }}, label = tab name. Paywall.tsx plan rows only: accessibilityRole="radio", accessibilityState={{ selected: on }}, label = title + price (no logic change). explore.tsx: image tiles labelled "Image, {topic}", the Heart "Save image" / "Saved", the Images/Saved segments accessibilityRole="tab" + selected state.
+12. Dynamic Type: minHeight instead of fixed height where text sits inside (Pill 54/38, tab bar 50, Explore chips 32, maker chips 36). No clipped labels at the largest accessibility size.
+13. Bundle report only: list every font and image in the app bundle by size, largest first, plus the total, in the results file. Delete nothing.
+14. Docs: in threat_model.md, say the Editor rate limits are Postgres counters keyed by sha256 hashes of the install ID and IP, expiring after about a day, and that a client can rotate its install ID, so the IP and global caps are the real cost limit. In docs/app-store-review.md, note that UserDefaults reason 1C8F.1 is for the widgets' App Group.
+15. Privacy policy (approved): in docs/app-privacy-policy-draft.md, and anywhere else in the project the same policy text appears, replace "including short-lived rate limits in memory" with: "including rate-limit counters kept on our server for about a day, stored as one-way hashes of your anonymous installation identifier and IP address." Change nothing else in the policy. List every file you changed for this.
+16. Copy: Explore Saved line becomes "Your saves, sorted into boards." Home greeting by local time: "Good morning," before 12, "Good afternoon," from 12 to 5pm, "Good evening," after 5pm (same style, then the name).
+17. Contrast: constants/colors.ts C.inactive #8A8A8A becomes #6E6E6E. Don't change onboarding colors.
+18. ui.tsx Progress: animate width changes (about 250 ms); jump straight to the value when Reduce Motion is on.
+19. app/(tabs)/index.tsx Cover: remove the opacity loop (1 to 0.98, invisible). Leave the photo and the web video as they are.
+20. Launch flash (app/_layout.tsx): keep the splash screen up until the store has loaded (hideAsync once fonts, first-paint assets and loaded are all ready), so there's no blank paper screen. Don't change the membership logic.
+21. Dev-only "Fill sample issue" switch, so you can screenshot member screens: add it next to the existing dev member preview (lib/devMemberPreview.ts). It fills the local issue with sample pages, actions and saves from the app's own bundled sample images. It must only exist when __DEV__ is true (or ?memberPreview=1 on the dev web preview): no button, route or code path in a production build, never visible to real users, never sends anything anywhere, and it never overwrites real data without a "Clear sample" undo. Add a test that the switch is not rendered when __DEV__ is false.
+
+PROVE IT: run typecheck and all tests and give the counts. Screenshots (web is fine, ?memberPreview=1 + the sample issue) to testing_screenshot/2026-12-10-grok/: Explore end of list, the maker discard prompt, the journal with the keyboard open, Home with the sample issue. Fill the results table (item → file → done / not done, why).
+
+Save everything. Don't publish.

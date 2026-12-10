@@ -1,0 +1,152 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d0d0d;--paper:#F3F3F1;--pink:#F65AAD;--blush:#FCD2DD;--red:#D40806;--grey:#5E5E5E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff;font-family:'Inter Tight',sans-serif;color:var(--ink);padding:48px;width:1500px}
+h1{font-size:44px;letter-spacing:-.03em;line-height:1.05}
+.sub{font-size:20px;color:var(--grey);margin:10px 0 36px}
+.row{display:grid;grid-template-columns:390px 390px 1fr;gap:36px;margin-bottom:56px;align-items:start}
+.tag{font-family:'IBM Plex Mono';font-size:15px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.tag.b{color:var(--grey)} .tag.a{color:var(--red)}
+.phone{width:390px;height:844px;border-radius:44px;overflow:hidden;position:relative;background:var(--paper);box-shadow:0 0 0 2px #ddd}
+.phone>img.full{width:100%;height:100%;object-fit:cover}
+.notes h2{font-size:30px;letter-spacing:-.02em;margin-bottom:16px}
+.n{display:grid;grid-template-columns:40px 1fr;gap:10px;margin-bottom:16px;font-size:19px;line-height:1.35}
+.n b.num{display:inline-flex;width:32px;height:32px;border-radius:50%;background:var(--ink);color:#fff;align-items:center;justify-content:center;font-size:16px}
+.pill{font-family:'IBM Plex Mono';font-size:12px;padding:2px 7px;border-radius:6px;margin-right:6px;vertical-align:2px}
+.ui{background:#e8e8e6}.hb{background:var(--blush)}
+.dot{position:absolute;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px #fff;z-index:9}
+/* shared after-phone chrome */
+.status{height:50px;display:flex;justify-content:space-between;align-items:center;padding:0 30px;font-weight:600;font-size:16px}
+.tabbar{position:absolute;bottom:0;left:0;right:0;height:84px;background:var(--paper);border-top:1px solid #e2e2df;display:flex;justify-content:space-around;padding-top:10px;font-size:12px;color:#6E6E6E}
+.tabbar div{text-align:center}.tabbar .on{color:var(--ink);font-weight:600}
+.tabbar svg{width:24px;height:24px;display:block;margin:0 auto 4px}
+.mono{font-family:'IBM Plex Mono';font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.btn{height:52px;border-radius:26px;background:var(--ink);color:#fff;font-weight:600;font-size:17px;display:flex;align-items:center;justify-content:center;gap:8px}
+</style></head><body>
+<h1>ISSUE11 with your 2 new skills applied</h1>
+<p class="sub">Left: today. Right: after "vibe-to-pro-ui" + "addictive-apps". Same fonts, colors and photos as your designs. Red numbers match the notes. <span class="pill ui">UI</span> = looks less AI-made · <span class="pill hb">HABIT</span> = brings her back</p>
+
+<!-- ROW 1 HOME -->
+<div class="row">
+ <div><div class="tag b">Before · Home</div><div class="phone"><img class="full" src="home.jpg"></div></div>
+ <div><div class="tag a">After · Home</div>
+ <div class="phone">
+  <div class="status"><span>9:41</span><span>●●● ▮</span></div>
+  <div style="padding:6px 24px 10px;display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--ink);margin:0 24px;padding-left:0;padding-right:0">
+   <img src="logo.png" style="height:56px" alt="ISSUE11">
+   <span class="mono" style="text-align:right;line-height:1.5">Issue 01<br>Dec 2026</span></div>
+  <div style="position:absolute;top:122px;left:0;right:0;bottom:84px;background:url(p_home.jpg) center/cover"></div>
+  <div style="position:absolute;top:122px;left:0;right:0;bottom:84px;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.78) 78%)"></div>
+  <div style="position:absolute;left:24px;right:24px;bottom:104px;color:#fff">
+   <div style="font-size:38px;font-weight:700;letter-spacing:-.03em;line-height:1.08;margin-bottom:18px">Who told you your destiny was already written?</div>
+   <div style="border-top:1px solid rgba(255,255,255,.5);padding-top:12px;margin-bottom:14px">
+     <div class="mono" style="opacity:.85;margin-bottom:6px">This week's cover line</div>
+     <div style="font-size:21px;font-weight:600;letter-spacing:-.01em">Book yourself a facial.</div></div>
+   <div class="btn" style="background:#fff;color:var(--ink);height:56px;border-radius:28px">I did it</div>
+   <div class="mono" style="margin-top:12px;opacity:.85;display:flex;justify-content:space-between"><span>9 actions · 15 of 40 pages</span><span>12 weeks</span></div>
+  </div>
+  <div class="dot" style="top:330px;right:14px">1</div>
+  <div class="dot" style="top:668px;right:14px">2</div>
+  <div class="dot" style="top:748px;left:6px">3</div>
+  <div class="tabbar">
+   <div class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg>Home</div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Explore</div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 8h6M9 12h6"/></svg>Issue</div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg>Journal</div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>You</div>
+  </div>
+ </div></div>
+ <div class="notes"><h2>Home: the action is the cover line</h2>
+  <div class="n"><b class="num">1</b><div><span class="pill hb">HABIT</span><b>Her action becomes the cover line.</b> Today it sits below the cover, out of sight on a phone. Real magazines sell with cover lines. <i>Skill: "paved path", the app opens straight onto the one thing to do.</i></div></div>
+  <div class="n"><b class="num">2</b><div><span class="pill hb">HABIT</span><span class="pill ui">UI</span><b>One big "I did it" button, in thumb reach.</b> It's the only main button on the screen. <i>Skill: "lazy thumb", one tap, the biggest button, at the bottom.</i></div></div>
+  <div class="n"><b class="num">3</b><div><span class="pill hb">HABIT</span><b>Counts that only go up:</b> "9 actions · 15 of 40 pages · 12 weeks". Nothing ever resets. <i>Skill: "piggy bank" (she sees what she'd lose by leaving) + the infinite game (lifetime totals).</i></div></div>
+  <div class="n"><b class="num">·</b><div><span class="pill ui">UI</span>Your floating 11 Editor button stays as it is. A thin line icon set replaces the mixed icons. The text gets a gradient behind it so it's readable on any photo (vibe-to-pro-ui fixes).</div></div>
+ </div>
+</div>
+
+<!-- ROW 2 DONE -->
+<div class="row">
+ <div><div class="tag b">Before · After "I did it"</div><div class="phone" style="background:var(--ink);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:36px">
+  <div class="mono" style="opacity:.7;margin-bottom:14px">01 / Focus</div>
+  <div style="font-size:52px;font-weight:700;letter-spacing:-.03em;line-height:1.02">You did the thing.</div>
+  <div style="margin-top:40px" class="btn"><span style="background:#fff;color:var(--ink);width:100%;height:52px;border-radius:26px;display:flex;align-items:center;justify-content:center">See my page</span></div>
+  <div style="font-size:15px;opacity:.6;margin-top:16px;line-height:1.4">Then she has to build the page herself in the maker.</div>
+ </div></div>
+ <div><div class="tag a">After · The page reveal</div>
+ <div class="phone" style="background:var(--ink);color:#fff">
+  <div class="status"><span>9:41</span><span>●●● ▮</span></div>
+  <div class="mono" style="text-align:center;opacity:.75;margin:10px 0 16px">Your new page · p.16</div>
+  <div style="margin:0 auto;width:300px;height:430px;background:var(--paper);color:var(--ink);transform:rotate(-2.5deg);box-shadow:0 24px 50px rgba(0,0,0,.5);padding:14px;position:relative">
+    <div style="height:250px;background:url(p_home.jpg) center 40%/cover"></div>
+    <div class="mono" style="font-size:10px;margin:12px 0 6px;color:var(--red)">Your self-care · Dec 10</div>
+    <div style="font-size:30px;font-weight:800;letter-spacing:-.035em;line-height:1">I booked myself a facial.</div>
+    <div style="position:absolute;bottom:12px;right:14px;font-family:'IBM Plex Mono';font-size:10px">16</div>
+  </div>
+  <div class="dot" style="top:118px;right:30px">4</div>
+  <div class="dot" style="top:560px;left:30px">5</div>
+  <div style="position:absolute;left:24px;right:24px;bottom:40px">
+   <div style="text-align:center;font-size:17px;opacity:.85;margin-bottom:18px">16 of 40. Your issue is getting thicker.</div>
+   <div class="btn" style="background:#fff;color:var(--ink)">Keep it in my issue</div>
+   <div style="display:flex;justify-content:center;gap:28px;margin-top:16px;font-size:16px;opacity:.8"><span>Change photo</span><span>Not now</span></div>
+  </div>
+  <div class="dot" style="bottom:150px;right:16px">6</div>
+ </div></div>
+ <div class="notes"><h2>"I did it" pays off right away</h2>
+  <div class="n"><b class="num">4</b><div><span class="pill hb">HABIT</span><b>The reward is her own page, made for her.</b> Her words become the headline, with the date and a photo, on a layout the Editor picks. <i>Skill: "slot machine" done ethically. The surprise is which layout she gets, never anything tied to money.</i></div></div>
+  <div class="n"><b class="num">5</b><div><span class="pill hb">HABIT</span><span class="pill ui">UI</span><b>A payoff moment, not a report.</b> About 1 s of anticipation, then the page turns in like a Story with one success haptic (a crossfade when Reduce Motion is on). <i>Skill: lean in → landing → echo (Jonathan Maxim).</i></div></div>
+  <div class="n"><b class="num">6</b><div><span class="pill ui">UI</span><b>One main button, two quiet links.</b> Not three equal buttons. "Not now" still counts the action as done, so nothing is lost. Keeping the page shows a toast with Undo, never a system pop-up.</div></div>
+ </div>
+</div>
+
+<!-- ROW 3 ISSUE -->
+<div class="row">
+ <div><div class="tag b">Before · Issue</div><div class="phone"><img class="full" src="issue.jpg"></div></div>
+ <div><div class="tag a">After · Issue</div>
+ <div class="phone">
+  <div style="height:330px;background:url(p_issue.jpg) center/cover;position:relative">
+   <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.7))"></div>
+   <div style="position:absolute;left:24px;bottom:18px;color:#fff;font-size:40px;font-weight:700;letter-spacing:-.03em;line-height:1">The Freedom Issue.</div>
+  </div>
+  <div style="padding:18px 24px 0">
+   <div style="display:flex;align-items:baseline;gap:10px"><span style="font-size:40px;font-weight:700;letter-spacing:-.03em">16 / 40</span><span style="color:#6E6E6E;font-size:16px">pages</span></div>
+   <div style="height:4px;background:#ddd;margin:10px 0 6px;position:relative"><div style="width:40%;height:4px;background:var(--ink)"></div>
+     <div style="position:absolute;left:50%;top:-4px;width:2px;height:12px;background:var(--red)"></div></div>
+   <div style="font-size:15px;margin-bottom:16px"><b>4 pages</b> to your next layout <span style="color:#6E6E6E">· p.20 your cover story</span></div>
+   <div class="mono" style="margin-bottom:8px">Contact sheet · Showing up 12 weeks</div>
+   <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:5px">
+    <div style="aspect-ratio:3/4;background:url(t0.jpg) center/cover"></div>
+    <div style="aspect-ratio:3/4;background:url(t1.jpg) center/cover"></div>
+    <div style="aspect-ratio:3/4;background:#e6e6e3"></div>
+    <div style="aspect-ratio:3/4;background:url(t2.jpg) center/cover"></div>
+    <div style="aspect-ratio:3/4;background:url(t3.jpg) center/cover"></div>
+    <div style="aspect-ratio:3/4;background:url(t4.jpg) center/cover"></div>
+    <div style="aspect-ratio:3/4;background:url(t5.jpg) center/cover"></div>
+    <div style="aspect-ratio:3/4;background:url(t6.jpg) center/cover"></div>
+    <div style="aspect-ratio:3/4;background:#e6e6e3"></div>
+    <div style="aspect-ratio:3/4;background:url(p_issue.jpg) center/cover"></div>
+    <div style="aspect-ratio:3/4;background:url(p_home.jpg) center/cover"></div>
+    <div style="aspect-ratio:3/4;border:1.5px dashed var(--ink);display:flex;align-items:center;justify-content:center;font-size:20px">+</div>
+   </div>
+   <div class="btn" style="margin-top:18px">Read my issue</div>
+  </div>
+  <div class="dot" style="top:400px;right:14px">7</div>
+  <div class="dot" style="top:470px;left:6px">8</div>
+  <div class="dot" style="top:545px;right:14px">9</div>
+  <div class="tabbar">
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg>Home</div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Explore</div>
+   <div class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 8h6M9 12h6"/></svg>Issue</div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg>Journal</div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>You</div>
+  </div>
+ </div></div>
+ <div class="notes"><h2>Issue: progress she can see and keep</h2>
+  <div class="n"><b class="num">7</b><div><span class="pill hb">HABIT</span><b>The next unlock is always in view:</b> "4 pages to your next layout · p.20 your cover story". Every 5 pages something new opens, as you approved Oct 23. <i>Skill: open loops + goal gradient.</i></div></div>
+  <div class="n"><b class="num">8</b><div><span class="pill hb">HABIT</span><b>The contact sheet stands in for a streak.</b> One frame per week. A skipped week is a plain blank frame: no red X, nothing resets. "Showing up 12 weeks" only goes up. <i>Skill: infinite game + piggy bank.</i></div></div>
+  <div class="n"><b class="num">9</b><div><span class="pill ui">UI</span><b>One main button</b> ("Read my issue"). "New page" moves into the + frame. Today there are 2 equal pills competing. The "25 to print" line is gone: print stays an option, not the finish line.</div></div>
+ </div>
+</div>
+</body></html>

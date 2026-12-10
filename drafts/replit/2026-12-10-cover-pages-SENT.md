@@ -3,7 +3,7 @@
 Approved by Megan: A in "Yes let's make the app addictive and irresistible" (Dec 10). Upload confirmed by her "uploaded".
 Source check: `attached_assets/ISSUE11_cover_and_pages_v2_1796871061999.html` is in Replit (list_app_files, Dec 10). Local copy: design/app-v1-screens/cover-and-pages-2026-12-10/ISSUE11_cover_and_pages_v2.html.
 Based on drafts/replit/2026-12-10-cover-and-spreads-PROMPT.md (current version). Parts already done in the maker and round 3 rounds are marked "already done, don't redo".
-Idle check: on the first check, Replit tasks #37 and #38 (font/layout) were in progress, so the send waited until they finished.
+Idle check: on the first check, Replit tasks #37 and #38 (font/layout) were in progress, so the send waited. Sent once ask_question said both were finished (they, and #35 and #36, are now implemented and waiting for Megan's merge in Replit). Phase "updating" after the send.
 
 ## Message sent
 

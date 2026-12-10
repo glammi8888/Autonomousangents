@@ -57,7 +57,7 @@ All used as of Nov 19 except: thanksgiving turkey woman (saved for a Thanksgivin
 | 1lFo7SPRRVlzHdxe_rBFssqn6E_wYFwUr | Graduation, influencer style | unused (graduation magazine is a spring row, P4) |
 | 1VEQD9e2sMExb7VxlcEGyzUJ5l9OacvV8 | Graduation, editorial style | unused (P4, spring) |
 | 1dyYS3yK_MGUiNhzINGSTR6ni_omsbJ81 | Wedding or engagement, indie magazine 2 | unused |
-| 1dHdGWugTUTuZAFWJAfuvAuQzb07vcTXR | Wedding or engagement, indie magazine 1 | unused |
+| 1dHdGWugTUTuZAFWJAfuvAuQzb07vcTXR | Wedding or engagement, indie magazine 1 | USED: wedding-newspaper cover (Dec 10) |
 | 1oBPVE1FjfSt6BfHNWIU00TbVBE5bWZ_Q | Wedding or engagement, indie magazine 0 | unused |
 | 1G2bGx1DABfgjr0GnCf3IIp9iP5TxaDTp | Group of friends in winter knits, 70s film style | USED Dec 4: cover winter-bucket-list |
 | 1KNkTFZbaQzAy3kHq4KdJjmwavyY3T9ev | "A gift", pink, zoomed out | USED Dec 6: cover christmas-magazine (no text in image) |

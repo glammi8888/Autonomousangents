@@ -35,5 +35,12 @@ Details, examples and numbers: `references/megan-transcripts.md` #1.
 ## Mechanics bank (worked example: Finch, transcript #2)
 Identity-first onboarding (name/choose before signing up) · tiny starter goals · streak that starts at 1 + repairs/freezes (creator warns streaks can backfire) · "come back in X hours" events (adventures, shop re-roll every 6 h) · growth/evolution of something the user owns · character asks for permissions (notifications) · icon badging + widgets only when they fit · earnable currency via invites · cosmetic customization · profile as progress showcase (collections, discoveries).
 
+## Progression architecture (transcript #3, Tim/ZipZap)
+Three stacked mechanisms ("gamification is the product, not decoration"):
+1. **Craving machine:** mostly predictable rewards + controlled surprise; one visible progress system users obsess over.
+2. **Infinite game:** no "done" state; streaks that compound into something worth keeping; resets that preserve earned status; lifetime totals that never cap.
+3. **Invisible scoreboard:** visible progress, community and real human connection; metrics as a mirror (compare to others).
+Audit questions: Where is the surprise? What is the one metric? Where can a user "finish"? What would they lose by stopping? Who else sees their progress?
+
 ## Status
-v0.3: framework (#1) + Finch breakdown (#2). More transcripts incoming.
+v0.4: framework (#1), Finch (#2), progression architecture (#3). More transcripts incoming.

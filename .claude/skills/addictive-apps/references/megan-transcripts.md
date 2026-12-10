@@ -147,3 +147,29 @@ Recorded as the creator gives it. Anyone can build fast now (APIs, no-code, AI),
 - **Revolut layer (premium):** ISSUE11 is a premium, beauty-adjacent brand → luxurious onboarding and welcome moment, a **3D tactile magazine** (cover tilts and catches light, pages turn with physics), tactile progress (drag through your Issues on the shelf).
 - **Phantom layer (trust):** onboarding asks for personal photos and private desires: playful, warm micro-interactions + clear privacy cues reduce hesitation.
 - Pairs with vibe-to-pro-ui transcripts #4 (motion, haptics, empty-state illustrations) and #9 (one standout moment per page).
+
+---
+
+## 6. "Why some apps are impossible to put down: 5 stacked principles" · app-builder YouTuber (maker of BlockWalk, an app that locks addictive apps until you hit your steps; name not stated) · added Dec 10, 2026
+
+Recorded as the creator gives it. The most addictive apps **stack** several psychological principles. He closes: "these principles on their own, and if leveraged properly, are not actually that harmful; you can use them for user retention, better recommendations… that don't hurt your users but help your business."
+
+**The 5 principles [SOURCE]**
+1. **Variable ratio reinforcement:** you never know what you'll get (next video, post, message). Not every item is good, and that's part of the thrill: within a few swipes you *might* find something great. "If every video was amazing and super relevant, you'd get bored."
+2. **No stopping cues:** like a buffet (no waiter asking "more?"), you keep going without deciding to. Endless feeds (TikTok, Instagram, YouTube) never ask "are you sure you want to keep swiping?"
+3. **Zeigarnik effect:** the brain prioritizes **unfinished** things (unread messages, mentions, unwatched stories); closing the loop releases dopamine → you go back to check.
+4. **Social reinforcement:** we crave validation and status (likes, comments, reactions, messages, matches, followers) = a non-stop feed of approval.
+5. **Loss aversion / sunk cost:** losing what you built hurts more than building it felt (leveled-up characters, Snap streaks: "breaking it feels like breaking a friendship"). Apps make leaving feel like losing connection, status, time.
+
+**The "addiction loop" per app (trigger → action → reward → investment) [SOURCE]**
+- **TikTok:** bored → open, swipe → random great video → feed gets better the more you use it → endless loop.
+- **Instagram:** notification → pull to refresh → likes/comments (social reward) → unwatched stories keep you engaging.
+- **Snapchat:** streak-ending warning → send a snap → friend replies (social reward) → longer streak you don't want to lose.
+- **Duolingo:** daily reminder → one short lesson → **random prize** keeps it interesting → streaks + unfinished units + sunk cost.
+
+**How it could apply to ISSUE11 [SYNTHESIS] (Megan decides; conflicts with her current rules are pointed out, not removed)**
+- **ISSUE11 loop draft:** *trigger* (feeling of wanting her future / Sunday ritual reminder) → *action* (add one image or line) → *variable reward* (how the page/cover comes out) → *investment* (her World and archive of Issues grow).
+- **Zeigarnik:** an Issue "in progress" (e.g. 3 of 5 pages filled) pulls her back to finish; one open loop at a time.
+- **Social reinforcement:** only if sharing/community is added (opt-in; content is private by default).
+- **Stopping cues:** a printed 40-page magazine has a natural end; continue into the next Issue rather than infinite scroll.
+- *Conflict note:* Snapchat-style "your streak is about to end" warnings use loss/guilt; Megan's rule 5 currently says no streak shame. Her decision.

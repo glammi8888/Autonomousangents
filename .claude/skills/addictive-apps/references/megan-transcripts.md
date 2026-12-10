@@ -186,3 +186,24 @@ Recorded as given. **Content is almost word for word the same as transcript #5**
 - Dates Phantom's refresh to **late 2023** (#5 said mid-2023).
 
 **[SYNTHESIS]** No new ISSUE11 actions beyond #5. Two creators repeating the same emotional-design case = stronger signal that Megan values this layer (see SKILL.md emotional design toolkit).
+
+---
+
+## 8. "Payoff moments: lean in → landing → echo" · Jonathan Maxim (Viral App Launch; 300+ app launches) · added Dec 10, 2026
+
+Recorded as the creator gives it. (Also saved, with the same content, in the Viral App Launch consultant KB §12 in Notion.) Core claim: **how the user receives a result matters as much as the result**, "the cheapest retention lever you're probably not pulling."
+
+**Key points [SOURCE]**
+- **Examples:** Apple tuned the iPhone box lid to slide off slowly (a room dedicated to it) so users *feel* something before touching the product. **Robinhood** added full-screen confetti on trades (2016) and lottery-ticket-style free-stock claims; Massachusetts regulators objected (2021); he says Robinhood paid a **~$7.5M** fine (2024) and the order bans celebratory imagery tied to trading frequency: "a piece of UI animation powerful enough that they had to write laws against it… behavioral machinery."
+- **Science (as he tells it):** neuroscientist **Kent Berridge** (1989): dopamine is the **anticipation** chemical, not the pleasure chemical; it spikes while a good outcome is still uncertain. Same reward + a moment of buildup → stronger habit than a flat delivery.
+- **Test:** does your app deliver its payoff moments (match, result, score, milestone, report) like an **event** or like a **bank statement** (flat "Congratulations" modal)?
+- **Stage 1, the lean in:** a moment of uncertainty before the result (opening a Pokémon/sports card pack). **Multiple results → reveal one at a time** = several dopamine events instead of one (Duolingo reward chests, spinning animations, the pause before you see what you won). Ask: "Is there even **two seconds of buildup** I could add?"
+- **Stage 2, the landing:** the reveal carries weight: visual flair, **haptics, sound**, the **number animating upward** instead of just appearing. Use that machinery on moments that are **good for users** (workout logged, lesson finished, first payout). Take your most transactional screen and give it weight.
+- **Stage 3, the echo (most skipped, where long-term retention lives):** let it breathe. **Spotify Wrapped** gates a year of data and reveals it slide by slide, ending with a share CTA (he says 200M users in one day): "Wrapped isn't a report, it's a **ceremony**." **Tinder** turns a database match into a full-screen celebration (he says users open ~11×/day). **Snapchat streaks** turn a habit into property. The moment becomes **identity** (your streak, your Wrapped, your collection) → leaving feels like abandoning an investment. After the reveal, give **something to keep** (badge, stat worth sharing, something screenshot-worthy); don't rush them back into the interface.
+
+**How it could apply to ISSUE11 [SYNTHESIS] (Megan decides)**
+- **The Publish reveal = ISSUE11's biggest payoff:** lean in ("your Issue is going to print…" + short printing animation) → landing (cover slides out like unboxing a magazine, haptic tap, page-turn sound) → echo (cover saved to her shelf + a share card for Stories).
+- **Reveal page by page** (cover → editor's letter → spreads), not all at once.
+- **Add Proof** ("it came true") as a ceremony (e.g. a "MANIFESTED" stamp on the original page), not a checkbox.
+- **"Your Year in Issues"** each December (Wrapped-style) for returning users.
+- Pairs with transcripts #1 (slot machine), #5 (emotional design) and vibe-to-pro-ui #4 (motion, haptics).

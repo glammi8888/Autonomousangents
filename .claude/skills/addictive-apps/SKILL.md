@@ -52,5 +52,8 @@ Audit questions: Where is the surprise? What is the one metric? Where can a user
 - **Trust (Phantom):** polish = trust signal in scary categories; friendly, approachable, built for non-experts.
 - **Premium (Revolut):** luxurious first impression, tactile charts, 3D cards, subtle motion everywhere.
 
+## Payoff moments (transcript #8, Jonathan Maxim)
+For every result the app hands the user: **lean in** (≥2 s of anticipation; multiple results revealed one by one) → **landing** (motion, haptics, sound, numbers counting up) → **echo** (something to keep or share; a ceremony, not a report). Test: event or bank statement?
+
 ## Status
-v0.6: framework (#1), Finch (#2), progression (#3), 3 layers (#4), emotional design (#5). More transcripts incoming.
+v0.7: framework (#1), Finch (#2), progression (#3), 3 layers (#4), emotional design (#5, #7), 5 principles (#6), payoff moments (#8). More transcripts incoming.

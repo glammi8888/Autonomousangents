@@ -47,5 +47,10 @@ Audit questions: Where is the surprise? What is the one metric? Where can a user
 2. **Interface boosting:** pass the ~50 ms trust test; high contrast only on revenue-driving CTAs, lower contrast elsewhere.
 3. **Emotional design integration:** pick the few moments where emotion moves the business (onboarding, the daily core action, milestones) and design them deliberately.
 
+## Emotional design toolkit (transcript #5, Tim/ZipZap)
+- **Habit (Duolingo):** instant micro-feedback on repeated actions, celebrate small wins, mascot expressions, progress animations. (DAU 14.2M → 34M+ after their character animation system, among other factors.)
+- **Trust (Phantom):** polish = trust signal in scary categories; friendly, approachable, built for non-experts.
+- **Premium (Revolut):** luxurious first impression, tactile charts, 3D cards, subtle motion everywhere.
+
 ## Status
-v0.5: framework (#1), Finch (#2), progression architecture (#3), 3 layers (#4). More transcripts incoming.
+v0.6: framework (#1), Finch (#2), progression (#3), 3 layers (#4), emotional design (#5). More transcripts incoming.

@@ -43,3 +43,11 @@ Worked examples (Dec 10): `references/maker-ux-review.md` (magazine-building flo
 - Unvirtualized lists and full-size images in small tiles (lag).
 - Generic icons and emoji, stacked equal buttons (one primary per screen), system alert pop-ups for errors.
 - AI copy: triplets, "it's not X, it's Y", "elevate / seamless / journey / unlock your", mixed "..." and "…", claims the code doesn't do.
+
+## From Megan's transcripts (Dec 10; full notes in references/megan-transcripts.md #1–#10)
+Hunt these AI tells and apply these fixes (her sources outrank generic advice; her rules above still win where they differ):
+- **AI tells:** emojis as icons · AI-picked bright colors / default purple · borders on everything · repeated stat cards · gradient initials avatar · ALL-CAPS labels · icons misaligned or too big (icon size = line height) · elements that do nothing · inconsistent type scale · default shadcn look · 10 effects on one page.
+- **Fixes:** one font, a consistent type scale (16 px body; big headings −2/−3% letter spacing, 110–120% line height) · color only for meaning, content carries the color · calmer cards (no strong borders) · one standout moment per page · real app visuals (animated mockups) instead of icons on landing pages · proven components named in the brief, not hand-built toasts/drawers · every button/input state (pressed, disabled, loading, focus, error) · micro-interactions, motion and haptics, one sub-animation per prompt · text over photos via gradient or progressive blur.
+- **Premium = evidence:** design every state (what happened / undo / what next), keep 80 screens consistent, break the product on purpose (offline, failed payment, empty lists).
+- **Method:** pattern research on real apps first (Mobbin), widget by widget, v1 | v2 comparisons, refine by hand (AI does 80%, you do the last 20%).
+- **Security (#6):** keys server-side, auth + authorization on every screen/endpoint, input validation, rate limits, private uploads; verify in code.

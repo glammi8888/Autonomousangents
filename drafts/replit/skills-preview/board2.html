@@ -1,0 +1,103 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d0d0d;--paper:#F3F3F1;--pink:#F65AAD;--blush:#FCD2DD;--red:#D40806;--grey:#5E5E5E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff;font-family:'Inter Tight',sans-serif;color:var(--ink);padding:48px;width:1500px}
+h1{font-size:44px;letter-spacing:-.03em;line-height:1.05}
+.sub{font-size:20px;color:var(--grey);margin:10px 0 36px}
+.row{display:grid;grid-template-columns:390px 390px 390px 1fr;gap:36px;margin-bottom:56px;align-items:start}
+.tag{font-family:'IBM Plex Mono';font-size:15px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.tag.b{color:var(--grey)} .tag.a{color:var(--red)}
+.phone{width:390px;height:844px;border-radius:44px;overflow:hidden;position:relative;background:var(--paper);box-shadow:0 0 0 2px #ddd}
+.phone>img.full{width:100%;height:100%;object-fit:cover}
+.notes h2{font-size:30px;letter-spacing:-.02em;margin-bottom:16px}
+.n{display:grid;grid-template-columns:40px 1fr;gap:10px;margin-bottom:16px;font-size:19px;line-height:1.35}
+.n b.num{display:inline-flex;width:32px;height:32px;border-radius:50%;background:var(--ink);color:#fff;align-items:center;justify-content:center;font-size:16px}
+.pill{font-family:'IBM Plex Mono';font-size:12px;padding:2px 7px;border-radius:6px;margin-right:6px;vertical-align:2px}
+.ui{background:#e8e8e6}.hb{background:var(--blush)}
+.dot{position:absolute;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px #fff;z-index:9}
+/* shared after-phone chrome */
+.status{height:50px;display:flex;justify-content:space-between;align-items:center;padding:0 30px;font-weight:600;font-size:16px}
+.tabbar{position:absolute;bottom:0;left:0;right:0;height:84px;background:var(--paper);border-top:1px solid #e2e2df;display:flex;justify-content:space-around;padding-top:10px;font-size:12px;color:#6E6E6E}
+.tabbar div{text-align:center}.tabbar .on{color:var(--ink);font-weight:600}
+.tabbar svg{width:24px;height:24px;display:block;margin:0 auto 4px}
+.mono{font-family:'IBM Plex Mono';font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.btn{height:52px;border-radius:26px;background:var(--ink);color:#fff;font-weight:600;font-size:17px;display:flex;align-items:center;justify-content:center;gap:8px}
+</style></head><body>
+
+<style>body{width:1950px} .cap{font-size:17px;line-height:1.4;margin-top:12px;color:#333}</style></head><body>
+<h1>v2: Home hybrid + 3 options for "You did it!"</h1>
+<p class="sub">Screen 3 (Issue) stays as you approved. Pick one per row.</p>
+
+<div class="row">
+ <div><div class="tag b">Before · your Home</div><div class="phone"><img class="full" src="home.jpg"></div></div>
+ <div><div class="tag a">Hybrid · your Home + the cover line</div>
+ <div class="phone"><img class="full" src="home.jpg">
+  <div style="position:absolute;left:0;right:0;top:680px;height:80px;background:linear-gradient(180deg,rgba(46,31,34,.6),rgba(46,31,34,1) 8px)"></div>
+  <div style="position:absolute;left:24px;right:24px;top:694px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px">
+    <div><div class="mono" style="font-size:11px;opacity:.85">This week's cover line</div><div style="font-size:17px;font-weight:600;letter-spacing:-.01em;margin-top:3px">Book yourself a facial.</div></div>
+    <div style="height:44px;padding:0 20px;border-radius:22px;background:#fff;color:var(--ink);font-weight:600;font-size:16px;display:flex;align-items:center;white-space:nowrap">I did it</div>
+  </div>
+  <div style="position:absolute;left:24px;right:24px;top:746px;display:flex;align-items:center;gap:10px;color:#fff">
+    <span class="mono" style="font-size:10px">9 actions · 15 of 40 pages</span><span style="flex:1;height:2px;background:rgba(255,255,255,.35)"><span style="display:block;width:37%;height:2px;background:#fff"></span></span><span class="mono" style="font-size:10px">12 wks</span></div>
+ </div>
+ <div class="cap">Everything above stays exactly yours: big logo, greeting, full cover, headline, the 11. Only the small line under the headline changes: it becomes her action + "I did it".</div></div>
+ <div></div>
+ <div class="notes"><h2>Home hybrid</h2>
+  <div class="n"><b class="num">1</b><div>Your original layout, same size and crop. No zoom, full-size logo.</div></div>
+  <div class="n"><b class="num">2</b><div>The grey line "A different future begins..." becomes <b>this week's cover line</b> (her action), with a compact <b>"I did it"</b> pill (44 pt, easy to tap).</div></div>
+  <div class="n"><b class="num">3</b><div>Your "15 of 40 pages" bar stays, now with "9 actions" and "12 wks" (counts only go up).</div></div>
+ </div>
+</div>
+
+<div class="row">
+ <div><div class="tag a">Option A · The full page</div>
+ <div class="phone" style="background:var(--ink);color:#fff">
+  <div style="text-align:center;font-size:44px;font-weight:800;letter-spacing:-.035em;margin-top:64px">You did it!</div>
+  <div class="mono" style="text-align:center;opacity:.7;margin:6px 0 18px">Here's your new page · p.16</div>
+  <div style="margin:0 30px;height:430px;background:var(--paper);color:var(--ink);position:relative;box-shadow:0 20px 40px rgba(0,0,0,.5)">
+    <div style="height:290px;background:url(p_home.jpg) center 40%/cover"></div>
+    <div style="padding:14px 18px"><div class="mono" style="font-size:10px;color:var(--red)">Your self-care · Dec 10</div>
+    <div style="font-size:31px;font-weight:800;letter-spacing:-.035em;line-height:1;margin-top:6px">I booked myself a facial.</div></div>
+    <div class="mono" style="position:absolute;bottom:10px;right:14px;font-size:10px">16</div></div>
+  <div style="position:absolute;left:24px;right:24px;bottom:40px"><div class="btn" style="background:#fff;color:var(--ink)">Keep it in my issue</div>
+  <div style="display:flex;justify-content:center;gap:28px;margin-top:16px;font-size:16px;opacity:.8"><span>Change photo</span><span>Not now</span></div></div>
+ </div><div class="cap"><b>A.</b> A straight, flat magazine page (no tilt, no white frame), like a page from your layouts.</div></div>
+
+ <div><div class="tag a">Option B · Into your issue</div>
+ <div class="phone" style="background:var(--ink);color:#fff">
+  <div style="text-align:center;font-size:44px;font-weight:800;letter-spacing:-.035em;margin-top:64px">You did it!</div>
+  <div class="mono" style="text-align:center;opacity:.7;margin:6px 0 34px">Page 16 just went into Issue 01</div>
+  <div style="display:flex;margin:0 14px;height:300px;box-shadow:0 20px 40px rgba(0,0,0,.5)">
+   <div style="flex:1;background:url(p13.jpg) center/cover;position:relative;border-right:1px solid rgba(0,0,0,.25)"><div class="mono" style="position:absolute;bottom:6px;left:8px;font-size:9px;color:#fff">15</div></div>
+   <div style="flex:1;background:var(--paper);color:var(--ink);position:relative">
+    <div style="height:170px;background:url(p_home.jpg) center 40%/cover"></div>
+    <div style="padding:8px 10px"><div class="mono" style="font-size:8px;color:var(--red)">Self-care · Dec 10</div>
+    <div style="font-size:19px;font-weight:800;letter-spacing:-.03em;line-height:1;margin-top:4px">I booked myself a facial.</div></div>
+    <div class="mono" style="position:absolute;bottom:6px;right:8px;font-size:9px">16</div></div>
+  </div>
+  <div style="text-align:center;font-size:16px;opacity:.8;margin-top:22px">← swipe to flip back through your issue</div>
+  <div style="position:absolute;left:24px;right:24px;bottom:40px"><div class="btn" style="background:#fff;color:var(--ink)">Keep it in my issue</div>
+  <div style="display:flex;justify-content:center;gap:28px;margin-top:16px;font-size:16px;opacity:.8"><span>Change photo</span><span>Not now</span></div></div>
+ </div><div class="cap"><b>B.</b> The open magazine: her new page lands on the right of a spread, next to her last page. "Flip through your issue like a real magazine."</div></div>
+
+ <div><div class="tag a">Option C · Story style</div>
+ <div class="phone" style="background:url(p_home.jpg) center 40%/cover;color:#fff">
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 45%,rgba(0,0,0,.85) 80%)"></div>
+  <div style="position:absolute;top:56px;left:14px;right:14px;display:flex;gap:2px"><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,1)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,1)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,1)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,1)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,1)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,1)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,1)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,1)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,1)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,1)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,1)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,1)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,1)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,1)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,1)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,1)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span><span style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,0.3)"></span></div>
+  <div class="mono" style="position:absolute;top:70px;left:14px;font-size:11px">p.16 of 40</div>
+  <div style="position:absolute;left:24px;right:24px;top:110px;font-size:46px;font-weight:800;letter-spacing:-.035em">You did it!</div>
+  <div style="position:absolute;left:24px;right:24px;bottom:150px">
+   <div class="mono" style="font-size:11px;opacity:.85">Your self-care · Dec 10</div>
+   <div style="font-size:40px;font-weight:800;letter-spacing:-.035em;line-height:1;margin-top:8px">I booked myself a facial.</div></div>
+  <div style="position:absolute;left:24px;right:24px;bottom:40px"><div class="btn" style="background:#fff;color:var(--ink)">Keep it in my issue</div>
+  <div style="display:flex;justify-content:center;gap:28px;margin-top:16px;font-size:16px;opacity:.9"><span>Change photo</span><span>Not now</span></div></div>
+ </div><div class="cap"><b>C.</b> Full screen like an Instagram Story. The 40 bars at the top are her 40 pages, and 16 are lit. "Edit it like an Instagram Story."</div></div>
+
+ <div class="notes"><h2>"You did it!" · 3 options</h2>
+  <div class="n"><b class="num">·</b><div>All three: your words "You did it!", her action becomes a ready-made page, one main button, one haptic, nothing lost on "Not now".</div></div>
+  <div class="n"><b class="num">★</b><div><b>My pick: B.</b> It's the most "magazine" of the three, and she sees the issue getting thicker. A is the simplest. C feels most like TikTok and Instagram.</div></div>
+ </div>
+</div>
+</body></html>

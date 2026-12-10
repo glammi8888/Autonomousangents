@@ -1,5 +1,7 @@
 # Megan's transcripts for addictive-apps (her chosen sources; they outrank generic advice)
 
+> **Naming (Megan, Dec 10, 2026):** "Lucky star is now named the editor" and "scribe is 'journal'". In the notes below, read Lucky Star = the Editor and Scribe = Journal.
+
 Added as she pastes them, recorded as the creator gives the advice. Each: title · creator · key points [SOURCE] · how it could apply to ISSUE11 [SYNTHESIS].
 
 ---

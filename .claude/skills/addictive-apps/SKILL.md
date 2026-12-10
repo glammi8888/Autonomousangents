@@ -63,8 +63,9 @@ For every result the app hands the user: **lean in** (≥2 s of anticipation; mu
 ## Onboarding & paywall patterns (transcripts #11, #12)
 Smart defaults (70–90% keep them) · never start progress at 0% · give a real result before asking for signup · let them build/own something before signup ("Continue", not "Sign up") · long questionnaire + commit to a goal before a hard paywall · 3-screen paywall (try free → reminder promise → real paywall), trial on yearly · contrast pricing (never show a cost alone) · loss framing.
 
-## Open decision for Megan
-Several creators use guilt, streak loss, countdowns and "I'll risk it" threat framing (#3, #4, #6, #11). vibe-to-pro-ui rule 5 (Megan's) currently says no guilt, no streak shame, no fake urgency. Until Megan decides, agents present these as options and say where they conflict.
+## Guilt / streak loss / urgency mechanics: decided case by case
+Megan, Dec 10, 2026, verbatim: "Case by case". Creators recommend guilt for missed days, losing accumulated streaks/rewards, countdowns and "I'll risk it" threat framing (#3, #4, #6, #11). These are **not banned and not default**: for each feature, an agent proposes the mechanic as an option, names the creator/source, says how it would work in ISSUE11 and what it conflicts with (vibe-to-pro-ui rule 5), and **Megan decides that specific case**. Record each decision here.
+- *(no case decisions yet)*
 
 ## Status
 v1.0, Dec 10, 2026: 12 transcripts (#1–#12). Earlier: v0.7: framework (#1), Finch (#2), progression (#3), 3 layers (#4), emotional design (#5, #7), 5 principles (#6), payoff moments (#8). More transcripts incoming.

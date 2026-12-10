@@ -23,7 +23,7 @@ Worked examples (Dec 10): `references/maker-ux-review.md` (magazine-building flo
 2. **Feel:** "Pick a page like a TikTok template, edit it like an Instagram Story, flip through your issue like a real magazine."
 3. **1:1 to her designs.** Fonts, colors, spacing come from her HTML files. Change only what a numbered fix she approved says. Her font (Inter Tight) and her approved visuals stay unless she says otherwise.
 4. **Magazine is the hero, AI invisible until useful.** The Editor suggests, she decides; it never rewrites her words.
-5. **Irresistible, never manipulative.** The reward IS the magazine. No guilt, streak shame, counts that reset, fake urgency or hard-to-cancel flows.
+5. **Irresistible, never manipulative.** *(Dec 10: guilt / streak-loss / urgency mechanics are now decided by Megan **case by case**, see addictive-apps SKILL.md; until she approves a specific case, the rule below stands.)* The reward IS the magazine. No guilt, streak shame, counts that reset, fake urgency or hard-to-cancel flows.
 6. **Logic first, then screens, then ONE Replit message.** Never describe a screen in words to Replit: it needs her design file (HTML) in attached_assets/.
 7. **No em dashes** in any copy. Onboarding copy is locked.
 

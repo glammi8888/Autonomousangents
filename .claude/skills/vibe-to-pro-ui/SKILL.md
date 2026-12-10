@@ -15,6 +15,7 @@ description: >-
 
 Built Dec 10, 2026 from Megan's request, word for word: "I think we should create a skill that is Vibe code to pro UI UX".
 Source of truth for the lists: `references/ai-tells-checklist.md` (38 tells + sources) and `references/irresistible-playbook.md` (32 principles + the never-do list). Read the parts you need; don't paste them whole into briefs.
+Worked examples (Dec 10): `references/maker-ux-review.md` (magazine-building flow), `references/cover-pages-review-example.md` (22 fixes), `references/weekly-action-review-example.md` (23 fixes), `references/grok-review-triage.md` (44-item outside review triaged against code). Megan's own sources go in `references/megan-transcripts.md` and outrank generic advice.
 
 ## Megan's rules (they win over any generic advice)
 1. **"whichever is the most intuitive to humans"** decides every open call. Familiar iPhone patterns (Photos, Instagram, TikTok), the main action always visible, no hidden gesture as the only way.

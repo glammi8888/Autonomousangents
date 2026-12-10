@@ -60,3 +60,31 @@ Recorded as the creator gives it. Core message: **use AI *and* your own design j
 - **Pattern report via Mobbin** before redesigning any widget (magazine page picker, story-style editor).
 - **Motion:** magazine page-turn and cover-reveal animations fit "flip through your issue like a real magazine".
 - **Install note (factual):** Mobbin MCP, Impeccable, color-expert, Better Colors, stage show and animate are third-party skills/connectors; per Megan's Oct 15 rule each needs a security scan before install.
+
+---
+
+## 3. "My system to make AI-built designs look less like AI" · UI designer YouTuber (10+ years UI design; name not stated) · added Dec 10, 2026
+
+Recorded as the creator gives it. Core message: **AI gets you from 0 to 80% fast; the last 20% (refining) takes the longest and is what removes the "AI slop" look.** AI uses an *average* of everything online, so untouched designs all look average.
+
+**Key points [SOURCE]**
+- **His 3-step system:** (1) let the AI build whatever you asked, don't worry about design yet; (2) apply ready-made design prompts or skills (free or paid) to modify it; (3) **spend time refining by hand-directed tweaks** (the step most people skip).
+- **Design prompts from a UI course** (a friend's "UI design course" site) per module, e.g. **typography** prompt (more consistent, more legible fonts; more unified search-bar text) and **spacing & layout** prompt (more breathing room). Treat them as a **foundation, not rules**; it's fine to undo parts you don't like (he scaled fonts back down for a compact directory).
+- **Keep v1 and make a v2** to compare side by side after each prompt.
+- **Keep an inspiration library** (he uses the app Eagle to save website elements, videos, images); reference what you like to develop **your own style and brand look**.
+- **His specific "AI tell" fixes:**
+  - **Remove all emojis** ("one of the quickest ways to make a UI look cheap and generic").
+  - **Remove borders everywhere** (on cards, buttons, sections): "overusage of borders".
+  - **Remove the default AI purple.**
+  - Shrink oversized elements that don't need emphasis; remove random decorative shapes (a stray "diamond").
+  - **Align icons with the item name** (not vertically centered on the whole block); **smaller icons**; **remove ALL-CAPS** link text.
+  - Tighten the gap between navigation and content; adjust list width, padding and spacing.
+  - **Masonry layout** for lists of different lengths (fills gaps); subjective choice.
+- **Let the content do the talking:** for content-heavy products, neutral blacks/greys (or one accent color) and legible, condensed information beat fancy decoration. Design is subjective; personal taste is allowed.
+- Result: ~15 minutes of targeted tweaks turned "cheap and generic" into "cleaner, classier".
+
+**How it applies to ISSUE11 [SYNTHESIS] (Megan decides; her rules in SKILL.md still win)**
+- Add to the AI-tells hunt: **borders on everything · default purple · ALL-CAPS labels · icons mis-aligned with their labels · stray decorative shapes · oversized minor elements**.
+- **v1 | v2 comparison** is already the skill's review method; this confirms it.
+- **"Let the content do the talking"** = Megan's rule 4 (magazine is the hero): neutral UI chrome so her covers and photos carry the color.
+- **Inspiration library:** Megan's saved references (Pinterest/Eagle-style) can feed the design reference file the builds use.

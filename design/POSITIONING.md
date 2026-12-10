@@ -120,7 +120,7 @@ Used by: design/ONBOARDING-V3.md (pain cards, mirror, paywall), Lucky Star Audio
 
 *Manager notes (not Megan's words):*
 - *Marketing guardrail: don't claim "vision boards don't work" or cite research as proof. Say "most vision boards get forgotten", which is honest.*
-- *Product guardrail (architecture lock): "small actions" stay gentle and inside Scribe / Lucky Star. No task lists, streaks or goal trackers, so ISSUE11 never becomes a productivity app.*
+- *Product guardrail (architecture lock): "small actions" stay gentle and inside Scribe / Lucky Star. One gentle action per period, tracked as pages and a rhythm that never resets. No task lists, scores or guilt, so ISSUE11 never becomes a productivity app.*
 
 ## Grant positioning (Megan, Oct 22, 2026, word for word)
 "ISSUE11 helps women close the gap between the lives they envision and the actions they take to create them. By combining behavioral psychology, guided reflection, visualization, and small achievable actions, it transforms aspirations into consistent progress. The personalized editorial magazine makes that journey tangible, motivating, and emotionally engaging."

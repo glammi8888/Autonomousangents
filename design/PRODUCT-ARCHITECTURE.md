@@ -50,7 +50,7 @@ This is a hard product rule. It overrides earlier Design Room proposals wherever
 >
 > Lucky Star also remembers what the user wants and can suggest **one simple "Next Move" per week** to help them embody the person they want to become.
 >
-> Do NOT turn ISSUE11 into a productivity, task-management, goal-setting, or chatbot app.
+> ISSUE11 is a low-pressure habit tracker for one small action at a time, and your progress shows up as pages of your own magazine. Do NOT turn it into a productivity, task-management, goal-setting or chatbot app: no task lists, no scores, no counts that reset, no guilt. (Megan, Dec 10: "Yes let's make the app addictive and irresistible")
 >
 > ### PRODUCT PHILOSOPHY
 >

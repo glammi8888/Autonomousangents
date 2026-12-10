@@ -32,5 +32,8 @@ Get them in → hook them → bring them back. Audit any app/feature with these 
 6. **Piggy bank:** if the user uninstalls today, what do they lose? Are we storing their progress/taste and showing it growing?
 Details, examples and numbers: `references/megan-transcripts.md` #1.
 
+## Mechanics bank (worked example: Finch, transcript #2)
+Identity-first onboarding (name/choose before signing up) · tiny starter goals · streak that starts at 1 + repairs/freezes (creator warns streaks can backfire) · "come back in X hours" events (adventures, shop re-roll every 6 h) · growth/evolution of something the user owns · character asks for permissions (notifications) · icon badging + widgets only when they fit · earnable currency via invites · cosmetic customization · profile as progress showcase (collections, discoveries).
+
 ## Status
-v0.2: framework from transcript #1. More transcripts incoming.
+v0.3: framework (#1) + Finch breakdown (#2). More transcripts incoming.

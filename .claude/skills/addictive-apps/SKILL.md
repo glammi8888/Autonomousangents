@@ -55,5 +55,10 @@ Audit questions: Where is the surprise? What is the one metric? Where can a user
 ## Payoff moments (transcript #8, Jonathan Maxim)
 For every result the app hands the user: **lean in** (≥2 s of anticipation; multiple results revealed one by one) → **landing** (motion, haptics, sound, numbers counting up) → **echo** (something to keep or share; a ceremony, not a report). Test: event or bank statement?
 
+## Make them feel seen (transcript #10, Tim/ZipZap)
+- **Mirror:** long, personal quiz onboarding → "composing" moment → tailored reveal (effort makes the result feel earned; Barnum effect).
+- **Label:** an identity they're proud to claim (type / status / role), shown off in the product → people don't churn from their identity.
+- **Flex:** a true, flattering snapshot users want to post; make sharing it the same action that grows the app (invite to unlock).
+
 ## Status
-v0.7: framework (#1), Finch (#2), progression (#3), 3 layers (#4), emotional design (#5, #7), 5 principles (#6), payoff moments (#8). More transcripts incoming.
+v0.8 (adds #10). Earlier: v0.7: framework (#1), Finch (#2), progression (#3), 3 layers (#4), emotional design (#5, #7), 5 principles (#6), payoff moments (#8). More transcripts incoming.

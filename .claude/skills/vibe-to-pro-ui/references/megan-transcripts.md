@@ -184,3 +184,30 @@ Recorded as the creator gives it. Core message: designers can now go from final 
 - Matches how ISSUE11 is built (Megan's HTML designs → Replit). His warning about **redundant code and unnecessary logic** supports the skill's step 7 ("verify in code; never take Replit's summary on trust") and the "logic first, then screens, then ONE Replit message" rule.
 - **Test on a real phone build**, not just rendered HTML, before Dec 11 (his "real apps feel like real apps" point; TestFlight already does this).
 - If a developer ever joins, treat the Replit code as a **reference app** and keep a short logic doc so they understand it.
+
+---
+
+## 8. "Every UI/UX basic in 10 minutes" · UI designer YouTuber (7 years designing; sponsored by Mobbin; likely the same creator as transcript #1) · added Dec 10, 2026
+
+Recorded as the creator gives it. A fundamentals checklist.
+
+**Key points [SOURCE]**
+1. **Signifiers:** the UI should show how it works without instructions. A container groups related items; a filled container = selected; greyed text = inactive. Use press states, active nav highlights, hover states, tooltips to show what's possible.
+2. **Hierarchy (size, position, color, contrast):** most important things **near the top, bigger, bolder or colorful**; secondary info smaller and below. **Images** whenever possible (color + easy scanning, like Uber). Make the key value stand out (e.g. price top-right in the accent color). Replace labels with **icons + lines** where they explain themselves (from → to route). Not an exact science.
+3. **Grids are guidelines, white space matters more:** 12/8/4-column grids help structured, repeating content and responsiveness (desktop/tablet/mobile); custom pages often ignore them. Let things **breathe**: e.g. **32 px between items**, tighter spacing for items that belong together (another form of hierarchy). **4-point grid:** all spacing in multiples of 4 for consistency (you can always halve).
+4. **Typography:** **one sans-serif font is enough** for almost any design; don't spend much time choosing. **"Hack":** for large headings, **letter spacing −2% to −3%** and **line height 110–120%** → instantly more pro. Landing pages: **no more than ~6 font sizes**; dashboards: rarely above **24 px** (dense info).
+5. **Inspiration from real shipped designs** (Mobbin; search a specific section).
+6. **Color:** start with **one primary (brand) color**; lighten it for backgrounds, darken it for text → subtle color and the start of a **color ramp**. Let color find you through **semantic colors**: blue = trust, red = danger/urgency, yellow = warning, green = success (announcement bar, input focus, "new" chip). **Color for purpose, not decoration.**
+7. **Dark mode:** lower border contrast; no shadows, so make **cards lighter than the background** for depth; dim bright chips (less saturation/brightness); deep purples, reds, greens work, not only navy/grey.
+8. **Shadows (light mode):** most are too strong → **lower opacity, more blur**; cards need little, floating elements (popovers) more; inner + outer shadows can make tactile raised buttons. "If the shadow is the first thing you notice, you're not using it right."
+9. **Icons:** usually too big → **icon size = the text's line height** (e.g. 24 px), then tighten the text.
+10. **Buttons:** sidebar links are **ghost buttons** (background on hover). Padding guideline: **horizontal padding ≈ 2× the height**. Primary + secondary CTA side by side is common.
+11. **Every interaction needs a response.** Buttons need at least **default, hover, active/pressed, disabled** (+ loading spinner when needed). Inputs need **focus, error (red border + message), warning** states. Loading spinners when fetching, success messages when done, small animations on scroll/swipe.
+12. **Micro-interactions:** feedback taken a notch further (e.g. copy button → a "Copied" chip slides up); practical to playful.
+13. **Text over images:** don't flatten the image with a full overlay; use a **linear gradient** from image to readable background, or a **progressive blur** on top of the gradient for a modern look.
+
+**How it applies to ISSUE11 [SYNTHESIS] (Megan decides; her rules in SKILL.md still win)**
+- **Quick audit list for any ISSUE11 screen:** states for every button/input (incl. disabled + loading), icon size = line height, shadows subtle, 4-pt spacing, ≤6 text sizes, big headings tightened (−2/−3%, 110–120%), semantic colors only where they mean something.
+- **Covers and photo pages:** text over photos via gradient or progressive blur, never a flat dark overlay (keeps her images the hero).
+- **One font:** consistent with her locked font (Inter Tight).
+- **Micro-interactions:** e.g. "Saved to your World" chip after adding an image; pairs with transcript #4 (haptics, motion).

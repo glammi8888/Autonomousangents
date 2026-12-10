@@ -22,5 +22,15 @@ Created Dec 10, 2026. Megan, word for word: "I also want to create another skill
 2. Apply to the product as `[SYNTHESIS]` options; Megan decides.
 3. For ISSUE11, check against the locked product decisions in vibe-to-pro-ui SKILL.md (Megan's rules) and say where a mechanic would conflict, so she can choose.
 
+## Core framework (transcript #1, Megan: "This transcript is GOLD")
+Get them in → hook them → bring them back. Audit any app/feature with these 6 questions:
+1. **Itch:** what *feeling* does the app answer, when does the user feel it, and do our notifications speak to that feeling (not "we miss you")?
+2. **Lazy thumb:** what is the one core action? Is it one tap, the biggest button, at the bottom? Is the bar for "done" as low as possible?
+3. **Paved path:** does the app open straight into the core action? Does every decision have a default?
+4. **Slot machine:** what is the reward, and is it unpredictable in timing/size yet frequent?
+5. **Bottomless pit:** list every dead end (empty states, end of lists, errors, "done" screens); does each lead to a next step?
+6. **Piggy bank:** if the user uninstalls today, what do they lose? Are we storing their progress/taste and showing it growing?
+Details, examples and numbers: `references/megan-transcripts.md` #1.
+
 ## Status
-v0.1 skeleton. Mechanics list and checklist get written once Megan's transcripts are in.
+v0.2: framework from transcript #1. More transcripts incoming.

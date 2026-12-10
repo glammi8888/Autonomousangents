@@ -173,3 +173,16 @@ Recorded as the creator gives it. The most addictive apps **stack** several psyc
 - **Social reinforcement:** only if sharing/community is added (opt-in; content is private by default).
 - **Stopping cues:** a printed 40-page magazine has a natural end; continue into the next Issue rather than infinite scroll.
 - *Conflict note:* Snapchat-style "your streak is about to end" warnings use loss/guilt; Megan's rule 5 currently says no streak shame. Her decision.
+
+---
+
+## 7. "Why are some apps so addictive? Emotional design" · a second creator re-presenting the same material as #5 (says he "built six apps in the last week"; sign-off "go build something great", likely Jonathan Maxim of Viral App Launch) · added Dec 10, 2026
+
+Recorded as given. **Content is almost word for word the same as transcript #5** (Duolingo character animation system 2022, DAU 14M → 34M+, paid subs doubled; Phantom brand refresh, ghost mascot, #2 in Utilities, CEO Brandon Millman "polish"; Revolut premium onboarding, glowing tactile charts, 3D cards; same takeaways: micro-interactions, celebrate small wins, mascot expressions, progress animations; polish = trust; nail the first impression). See #5 for the full notes.
+
+**Only differences [SOURCE]:**
+- Frames emotional design as **"the magic"** and as "the same hidden strategy used in gambling machines, video games and tech giants".
+- Building is no longer the hard part ("anyone can build an app in a few days"); winners combine business model, timing, community, organic content, ads, **and** how the app makes people feel after they close it.
+- Dates Phantom's refresh to **late 2023** (#5 said mid-2023).
+
+**[SYNTHESIS]** No new ISSUE11 actions beyond #5. Two creators repeating the same emotional-design case = stronger signal that Megan values this layer (see SKILL.md emotional design toolkit).

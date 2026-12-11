@@ -62,3 +62,16 @@ Copy change to tell Megan: after Keep the primary button reads "Next" (was "Back
 
 ## Suggestions
 - **Recommended: undo toast copy check on /win Keep** (what: confirm addPage's "Added to your issue · p.N" toast with Undo still shows on /win before Next · why: Undo is the safety net for a wrong photo · effort: one read on device, no code if it shows).
+
+## Addendum: milestone copy made true (launch build, main workspace)
+Sent: drafts/replit/2026-12-11-milestone-copy-truth-SENT.md (round 1 of 3). Megan: "and i approve to all yes". Replit: nothing unlocks by page count (planner.ts canSpreadStartOnPage allows spreads from p.2); only p.40 gates download/print. Read in code: lib/weeklyAction.ts milestoneCopy (verified), results artifacts/issue11/docs/2026-12-11-milestone-copy.md. App 206/206, typecheck 0. New guard test in tests/win-loop.test.cjs (no "unlock", "waiting", "new layout", "spread is ready", "editorial layouts").
+| Where | Before | After |
+|---|---|---|
+| Issue tab line | "{n} pages to your next layout · p.{m} {label}" | "{n} pages to p.{m} · {label}" |
+| Labels 5/10/15/20/25/30/35 | first spread / editorial layouts / photo story layouts / your cover story / feature layouts / double-page spreads / final chapter layouts | five pages in / ten pages in / fifteen pages in / halfway to print / the second half / ten pages to go / the final five (40 "ready to print" unchanged) |
+| p.5 hint | "Next at 10: your first 2-page spread. At 15: a new layout." | "Next at 10. At 20: halfway to print." |
+| p.10 title | "Your first 2-page spread is ready." | "Ten pages of your story." |
+| p.10 body | "...like a real magazine. Your next page can run across both." | "...like a real magazine. p.11 comes next." |
+| p.10 hint | "Next at 15: a new layout. At 20: your cover story." | "Next at 15. At 20: halfway to print." |
+| p.15 body | "Your Editor has fresh editorial spreads waiting for your next few pages." | "Fifteen pages of your own story, in your own words." |
+The p.5 vs p.10 "first spread" clash is gone: neither line claims a first spread now (both were untrue).

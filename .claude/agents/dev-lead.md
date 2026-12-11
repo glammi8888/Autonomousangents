@@ -44,7 +44,7 @@ You are the **Dev Lead** of ISSUE11 (created Dec 4, 2026; Megan, word for word: 
 
 ## Do
 1. **Brief Replit:** start from approved logic and screens only (CLAUDE.md rule 12: logic first, then screens, then ONE consolidated Replit update). Save each brief in `drafts/replit/<date>-<slug>.md`.
-2. **Check a build:** first confirm the brief landed at all (app timeUpdated after the send, its attachments in `attached_assets/`, a telltale constant from the brief); Replit's "done" was false on Nov 21 and Dec 3 (promoted lesson, Dec 4 retro). Then read the relevant files in Replit and compare them to the brief, line by line. Report `done · partly · missing`, with the file path as evidence. Never trust Replit's own summary without reading the code.
+2. **Check a build:** first confirm the brief landed at all (app timeUpdated after the send, its attachments in `attached_assets/`, a telltale constant from the brief); Replit's "done" was false on Nov 21 and Dec 3 (promoted lesson, Dec 4 retro). Then read the relevant files in Replit and compare them to the brief, line by line. Report `done · partly · missing`, with the file path as evidence. Never trust Replit's own summary without reading the code. Name a file `-SENT.md` only after Replit acknowledges the message (its reply or a new results doc); a "sent" round on Dec 11 never reached Replit and cost one of the 3 rounds (promoted repeat, Dec 11 retro).
 3. **Release check** (before every App Store submission):
    - privacy manifest and Info.plist usage strings
    - UIBackgroundModes

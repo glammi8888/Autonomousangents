@@ -8,3 +8,7 @@ Tiny text-only change for the launch build, in the MAIN workspace (not a backgro
 5. Do NOT touch: artifacts/api-server/src/print/, Stripe checkout, the order flow, pricing, Paywall, membership files, onboarding, app.json, components/StoryShareSheet.tsx, lib/winLoop.ts. No em dashes. Typecheck 0, all app tests pass. List changed files in artifacts/issue11/docs/2026-12-11-holiday-note.md.
 
 Save everything. Don't publish.
+
+---
+## Check (Dev Lead, Dec 11)
+Megan: "let's add it" + "we can also formulate it like they did". Sent with the final wording (no correction needed). Read in code: lib/printOrder.ts `HOLIDAY_SHIPPING_NOTE` = "Shipping may be delayed during the holiday rush. Your copy may not arrive before Dec 25." (exact), `holidayShippingNote(now)` local date, shown when year < 2027 or Jan 1 to 5 2027, null from Jan 6 2027. issue.tsx: under the Order Pill, above print-tax-note, inside printEnabled, T v="small" regular, C.ink, testID print-holiday-note (per results file). app/print.tsx is only a redirect, untouched. Test tests/print-order.test.cjs; app 207/207, typecheck 0. Changed: printOrder.ts, issue.tsx, test, doc. No protected file, no app.json, no StoryShareSheet/winLoop.

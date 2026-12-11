@@ -1,3 +1,5 @@
+> STATUS (Dev Lead on Fable, Dec 11, 20:05 UTC): the first "send" at 19:54 UTC NEVER reached Replit (Replit: "that message was never received in this chat"; no results doc; app timeUpdated stayed 19:44; last commit b86a5fd 19:12 "Published your App"). Re-sent as round 1 at 20:05 UTC, same text plus "lib/catalogue.ts" named in A1 and "put the exact test count and typecheck error count in the results file" in D.
+
 TestFlight build 1.0.0 (4) fixes, MAIN workspace. Approved by the owner. Change only what is listed. Results with every changed file in artifacts/issue11/docs/2026-12-11-build4-fixes.md.
 
 A. Crash (both crash logs): NSException thrown inside a legacy ObjC module method on that module's own background serial queue (ObjCTurboModule::performVoidMethodInvocation, RCTTurboModule.mm:544, `_dispatch_lane_serial_drain`), when a non-member opens the Issue or You tab (once 7 s after launch). Issue11Icons and RNPurchases run on the main queue, so they are ruled out. The only app-reachable modules on their own background queue are AsyncStorage (com.facebook.react.AsyncLocalStorageQueue) and RCTNetworking (fetch).

@@ -89,6 +89,12 @@ Hand-off by files, not by calling each other: new article URLs come from the AEO
 - 🖋 **The Editor (not run this round):** Wallpaper pack v1 done. Vision Board Kit + Journal Prompts wait on your layout pick.
 
 ## 5c. Cycle stand-up (latest first)
+**Cycle 45 · Dec 11, 22:25 UTC (daily, Friday)**
+- 💚 Growth Lead: carousels v2 still waiting on Megan's go (not re-asked). Nothing scheduled.
+- ⚠️ Launch: as of Dec 11 the app is still in build/fix rounds (hard paywall built Dec 11, App Review note drafted, "send only when ready to submit"). Dec 14 public launch is very unlikely [A: Apple review ~1–2 days after submit]. Holding the "Dec 14" update pass until OPS logs the new date. FACT for copy: v1 has a hard paywall (Megan Dec 11), so launch copy must not suggest free use of the app beyond the trial; carousel 3 says "make one in the ISSUE11 app", which is OK.
+- 📌 Pinterest: click-test read is tomorrow (Dec 12). 🔎 SEO/AEO: daily publishing continues. 🧵 Reddit / 💸 Media Buyer: no change.
+- Subagents: 0.
+
 **Cycle 44 · Dec 10, 22:25 UTC (daily, Thursday)**
 - 💚 Growth Lead: carousels v2 still waiting on Megan's "go" (asked Dec 8 + Dec 9; not asking again today). Nothing scheduled.
 - ⚠️ Launch: official date still Mon Dec 14 (lessons), but as of Dec 10 the app is not submitted and Megan added the weekly-action features to v1 (Dec 10 decision). Dec 14 looks at risk [A: Apple review ~1–2 days]. Anything that says "Dec 14" (carousel 3, press pitches, emails, Product Hunt) gets one update pass as soon as OPS logs the real date.

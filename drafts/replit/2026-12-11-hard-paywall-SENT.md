@@ -21,3 +21,25 @@ Hard paywall, MAIN workspace. Approved by the owner: "People shouldn't access th
 10. Tests: a non-member state renders only the gate paywall (no Stack, no tab bar, no Close button, Restore + Terms (EULA) + Privacy present); a member state renders the Stack and no gate; LimitedPreview.tsx does not exist and nothing imports it or MemberGate; the Yearly card still has its pricePerMonthString line and the rowPerMonth style, unchanged; lib/membership.tsx is byte-identical to before this round (compare with git). All existing tests pass or are updated only where they asserted the removed preview. Typecheck 0. `npx expo install --check` clean. Give all numbers and `git diff --stat` for lib/membership.tsx, lib/membershipAccess.ts, components/launch and artifacts/api-server.
 
 Save everything. Don't publish.
+
+---
+## Check (Dev Lead, read in Replit after the round; results doc artifacts/issue11/docs/2026-12-11-hard-paywall.md exists = received)
+| Item | Result | Evidence |
+|---|---|---|
+| 1 Gate: non-member sees only the paywall | done | app/_layout.tsx `if (!memberAccess) return <Paywall gate />;` after the onboarding and name checks; Stack + Toast only for members; paywall Modal, paywallDue and recordPaywall effects removed |
+| 2 No Close on the gate | done | components/Paywall.tsx `{!gate ? <Pressable testID="paywall-close" ...> : null}`; buy/restore skip onClose when gate |
+| 3 "$3.33/month" line kept (Megan: "This is good actually we should Keep") | done, unchanged | Paywall.tsx `perMonth` Text + `rowPerMonth` style still there |
+| 4 LimitedPreview removed | done | components/LimitedPreview.tsx no longer in the components folder; Replit lists 15 screens cleaned |
+| 5 Expired member: same gate, data untouched | done by design | the gate is render-only; lib/store.tsx not in the changed files |
+| 6 __DEV__ member preview from the gate | done | Paywall.tsx cover long-press inside `__DEV__` |
+| 7 Diagnostics reveal on the gate | done | Paywall.tsx headline 3 s long-press, breadcrumb "gate.paywall" |
+| 8 lib/membership.tsx untouched | done | read again: identical to the version after the key fix (line 13 fallback only); Replit git diff --stat empty for membership, membershipAccess, components/launch, api-server |
+| 10 Tests | Replit's numbers: 225/225, typecheck 0, expo install --check up to date | tests/hard-paywall.test.cjs |
+
+Not read by me line by line: the 15 cleaned screens and AppTabBar/you.tsx after the removal (typecheck 0 covers missing imports).
+
+Think-ahead (no change made):
+- A paying member with NO internet on the very first launch after install, or whose first check takes over 10 s, lands on the gate until she is online (Retry / Restore). Later launches offline work (RevenueCat cache). A fix would touch lib/membership.tsx = Megan's OK first.
+- "Delete all my data" is on the You tab, so a non-member or expired member cannot reach it. v1 has no accounts and all data is on the phone (deleting the app erases it), so 5.1.1(v) does not apply; check the privacy page does not promise in-app deletion "at any time" for everyone.
+- App Review: the reviewer must start the free trial in sandbox to see the app. Put that in the Review Notes.
+- Megan must Republish again before building (last "Published your App" checkpoint was 20:57 UTC, before this round).

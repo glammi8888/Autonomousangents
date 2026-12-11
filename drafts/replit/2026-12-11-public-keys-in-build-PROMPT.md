@@ -1,4 +1,4 @@
-# Public keys into the iPhone build (PREPARED, NOT SENT; Dev Lead, Dec 11, 2026)
+# Public keys into the iPhone build (prepared Dec 11; SENT 20:35 UTC after Megan's "ok", see 2026-12-11-public-keys-and-build4-corrections-SENT.md)
 
 **Waits for Megan's explicit OK** (touches the RevenueCat reader in the protected lib/membership.tsx: CLAUDE.md rule 4). The Manager says when.
 

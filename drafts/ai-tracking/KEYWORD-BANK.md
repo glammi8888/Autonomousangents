@@ -69,6 +69,11 @@
 | B11 | manifestation journal | 3,100 KD 27 | 27 | DONE Dec 9: draft manifestation-journal (dated Dec 5; 7 setup pages + daily routine + examples + 30-day plan; SERP: products + thin guides DA 8 and DA 29; cover glitter star + light trails 1zvHqTR) |
 | B12 | how to set intentions | 730 KD 17 | 17 | DONE Dec 9: draft how-to-set-intentions (dated Dec 6; 4 steps + 50 examples by time frame; SERP #1 DA 16, #2 DA 20; cover silver cellophane 1GVdE) |
 | B13 | affirmation app · best affirmation apps · free affirmation app | 13,000 KD 26 + 100 KD 23 + 280 | 23 to 26 | DONE Dec 10: draft best-affirmation-apps (listicle, Megan Dec 10; dated Dec 2 so it publishes next; 6 apps, facts from official sites/App Store Dec 10; NO COVER yet, waiting on new photos) |
+| B14 | canva vision board | 17,900 KD 28 | 28 | DONE Dec 11: draft canva-vision-board (tutorial + "the easier way: ISSUE11", Megan Dec 11; SERP #1 DA 31, #4 DA 3; NO COVER yet) |
+| B15 | 🔥 NEXT (ISSUE11-led, Megan Dec 11) digital vision board | 2,700 KD 25 | 25 | NEXT: ISSUE11 as the main way + free options; publish launch week with App Store link |
+| B16 | 🔥 ISSUE11-led: vision board maker · make a vision board online | 2,500 KD 41 + 570 KD 31 | 31 to 41 | queued (ISSUE11 first, alternatives honest) |
+| B17 | 🔥 ISSUE11-led: vision board wallpaper | 450 KD 26 | 26 | queued |
+| B18 | 🔥 ISSUE11-led: vision board app free · magazine app | 360 KD 25 + 330 KD 41 | 25 to 41 | queued (free tier only if it exists at launch) |
 | P4 | 🎓 graduation magazine · graduation magazine cover | 100 + 90 | n/a | SEASONAL spring: write in April for May/June graduations |
 | P2 | pinterest mood board | 4,000 | 31 | DONE Dec 1: draft pinterest-mood-board (dated Nov 25, cover Drive 1KK-_3z8). Was: candidate (how to make one + turn it into a magazine) |
 | P3 | magazine collage | 1,600 | 29 | DONE Nov 21 magazine-collage (DRAFT dated Nov 17, publishes next; cover Drive scissors collage). Was: NEXT, EASY (SERP Nov 21: weak sites, #3 is a DA 12 blog with 1 referring domain, how-to intent; AI Overview + PAA). Angle: how to make a magazine collage (vision board style), link magazines-for-vision-board. Megan asked Nov 21 |

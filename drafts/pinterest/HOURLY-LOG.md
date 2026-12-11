@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-11 20:2x UTC · HOLD: same as 08:2x (waiting on Megan; Apify at cap; click read Dec 12).
 - 2026-12-11 16:2x UTC · HOLD: same as 08:2x (waiting on Megan; Apify at cap; next read Dec 12).
 - 2026-12-11 12:2x UTC · HOLD: same as 08:2x (waiting on Megan; Apify at cap; next read Dec 12).
 - 2026-12-11 08:2x UTC · HOLD: waiting on Megan (BP01–04, a new doll pin for Dec 12 15:37 offered); Apify at cap; next read Dec 12.

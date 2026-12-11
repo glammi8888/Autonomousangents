@@ -9,7 +9,7 @@ ISSUE11 has no accounts and no sign-in. Everything a member makes stays on her i
 
 It is a subscription app: after the short onboarding, the paywall is the only way in. To review the app, choose a plan and start the subscription with your sandbox account (Yearly includes a 7-day free trial). After purchase the app opens on Home with all five tabs. "Restore purchases", the Terms (EULA) and the Privacy Policy are on the paywall.
 
-Printed copies (physical goods, guideline 3.1.3(e)): when an Issue has all 40 pages, the Issue screen shows "Order my print · $29.99". This is a printed, mailed magazine, paid with Stripe Checkout (Apple Pay or card) in a Safari view, not with in-app purchase. It does not unlock any digital content or membership. Before ordering, the member ticks a consent box; the Issue PDF and shipping details then go to our payment provider (Stripe) and our print partner (Lulu) for that order only. The print service is live, so please do not complete a print order; the order screen can be opened without paying.
+Printed copies (physical goods, guideline 3.1.3(e)): when an Issue has all 40 pages, the Issue screen shows "Order my print · $29.99". This is a printed, mailed magazine, paid with Stripe Checkout (Apple Pay or card) in a Safari view, not with in-app purchase. It does not unlock any digital content or membership. Before ordering, the member ticks a consent box; the Issue PDF and shipping details then go to our payment provider (Stripe) and our print partner (Lulu) for that order only. The print service is live: an order is charged, printed and mailed like any customer order.
 
 You > Delete all my data erases everything the app stored on the phone.
 ```

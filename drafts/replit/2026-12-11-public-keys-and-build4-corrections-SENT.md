@@ -10,3 +10,8 @@ PART 2 = corrections after reading round 1 code:
 - C. Report only: every ObjC module and its queue (New Architecture gives each legacy module without methodQueue its own serial queue), which are called on tab change, paywall Modal, StatusBar style change, native-driver Animated, KeyboardProvider; most likely crash module + confidence.
 
 Fences: Paywall purchase logic, membershipAccess.ts, membership.tsx except line 13, api-server, onboarding, copy, package.json + lockfile. Ends "Save everything. Don't publish."
+
+## Round 3 of 3 (sent about 20:50 UTC, Dev Lead): JS error capture
+Why: Replit's module audit (docs/2026-12-11-public-keys-in-build.md, 2C) says the crash signature fits an unhandled JS exception sent through RCTExceptionsManager.reportException -> RCTFatal on React Native's shared serial queue (about 65 %), not AsyncStorage. The crash log never holds the JS message.
+Sent: recordError() in lib/breadcrumbs.ts (name + message + 2 stack lines, 300 characters, on device only); ErrorUtils global handler in app/_layout.tsx that records then calls the default handler; ErrorBoundary records too; hidden reveal by a 3 second long-press on the Home tab (Alert) because the You tab itself crashed; tests; a true/false-only prefix check of app.json extra; git diff stat of the protected files; expo install --check + expo-doctor. Fences as before. Ends "Save everything. Don't publish."
+No further Replit round for this feature without OPS/Megan.

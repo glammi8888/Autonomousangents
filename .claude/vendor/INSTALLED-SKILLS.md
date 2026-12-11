@@ -386,3 +386,12 @@ Megan, Dec 11: "I'm talking development mostly", "DEV". Nothing installed, nothi
 - **Not verified:** whether Megan can reach the Replit-created Expo project from her own Expo account, and so whether EAS Update can work with Launch at all (ask Replit support); the files of the listed 1.12.5 (the shallow clone has no history or tags) and the bundle the directory actually serves; the `@expo/agent-cli`, `eas-cli` and `create-expo-module` npm packages (not downloaded, not read); the Expo MCP server (mcp.expo.dev, not connected); Apple's current wording on OTA updates.
 - **Staged, not active:** `.claude/vendor/staged/expo-6ec5639/<skill>/` (not under `.claude/skills`, so nothing loads). Same pattern as Dec 4: SKILL.md + references (+ RECIPES.md) + LICENSE; left out `agents/openai.yaml`; removed the "Submitting Feedback" section from all 4; removed `allowed-tools` from eas-update; appended an "ISSUE11 overrides" block to each SKILL.md. Diff against upstream checked: those are the only changes. Install after Megan's OK = move the folder into `.claude/skills/`, then update `expo-overview` override line 7 and `.claude/agents/dev-lead.md` "Load first".
 - **Recommendation:** install expo-animation + expo-design-system now (useful for polish, zero risk). Keep expo-module and eas-update staged until there is a real need after launch.
+
+## Installed · Dec 11, 2026 (OPS — Manager)
+Megan, word for word: "ok let's get them all" and "yes install and apply to our app" (development skills).
+Source: github.com/expo/skills, plugins/expo v1.17.11, MIT, pinned sha 6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f. Scan: 18 files / 2,543 lines read in full, markdown only, no scripts, hooks, network calls, key or .env reads, or hidden instructions. Each SKILL.md carries an "ISSUE11 overrides" block.
+- `expo-animation`: installed. Sends nothing online.
+- `expo-design-system`: installed. Sends nothing online. Audit and report only; the locked brand wins.
+- `expo-module`: installed as REFERENCE ONLY. Never run `create-expo-module`, prebuild or pod install; native code = new build + Megan's spec approval.
+- `eas-update`: installed as REFERENCE ONLY. Upstream `allowed-tools` pre-approval line removed. No agent ever publishes an OTA update. The app cannot receive OTA updates today (no expo-updates, no EAS project); turning it on is a /pipeline task.
+Left out: "Submitting Feedback" sections, agents/openai.yaml, hooks, the Expo MCP.

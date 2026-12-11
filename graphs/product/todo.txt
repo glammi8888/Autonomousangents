@@ -1,1 +1,5 @@
-/home/user/Autonomousangents/design/magazine/app-layouts/export/MANIFEST.md
+/home/user/Autonomousangents/design/EDITOR-LOGIC.md
+/home/user/Autonomousangents/design/POSITIONING.md
+/home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md
+/home/user/Autonomousangents/design/SMALL-ACTION-GAME-LOGIC.md
+/home/user/Autonomousangents/design/V1.1-WIN-LOOP-LOGIC.md

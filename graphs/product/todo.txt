@@ -3,3 +3,4 @@
 /home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md
 /home/user/Autonomousangents/design/SMALL-ACTION-GAME-LOGIC.md
 /home/user/Autonomousangents/design/V1.1-WIN-LOOP-LOGIC.md
+/home/user/Autonomousangents/design/V1.2-MILESTONES-MONTH-LOGIC.md

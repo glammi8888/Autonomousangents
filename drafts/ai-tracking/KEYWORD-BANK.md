@@ -71,8 +71,8 @@
 | B13 | affirmation app · best affirmation apps · free affirmation app | 13,000 KD 26 + 100 KD 23 + 280 | 23 to 26 | DONE Dec 10: draft best-affirmation-apps (listicle, Megan Dec 10; dated Dec 2 so it publishes next; 6 apps, facts from official sites/App Store Dec 10; NO COVER yet, waiting on new photos) |
 | B14 | canva vision board | 17,900 KD 28 | 28 | DONE Dec 11: draft canva-vision-board (tutorial + "the easier way: ISSUE11", Megan Dec 11; SERP #1 DA 31, #4 DA 3; NO COVER yet) |
 | B15 | 🔥 ISSUE11-led: digital vision board | 2,700 KD 25 | 25 | DONE Dec 11: draft digital-vision-board (4 ways, ISSUE11 first + Canva, Pinterest, notes; SERP after Canva/Adobe: DA 20, DA 17; NO COVER yet). NEXT: B16 vision board maker |
-| B16 | 🔥 ISSUE11-led: vision board maker · make a vision board online | 2,500 KD 41 + 570 KD 31 | 31 to 41 | queued (ISSUE11 first, alternatives honest) |
-| B17 | 🔥 ISSUE11-led: vision board wallpaper | 450 KD 26 | 26 | queued |
+| B16 | 🔥 ISSUE11-led: vision board maker · make a vision board online | 2,500 KD 41 + 570 KD 31 | 31 to 41 | SKIP as an article (Dec 11 SERP = 10 tool pages: Canva, Adobe, Kittl, Creately, Milanote, Venngage). Belongs on the App Store listing + landing page after launch (ASO/landing, Megan OK needed for landing copy) |
+| B17 | 🔥 ISSUE11-led: vision board wallpaper | 450 KD 26 | 26 | SKIP for now (Dec 11 SERP: Canva templates, Pinterest, Unsplash, Pexels, videos; covered by the sizes section of canva-vision-board) |
 | B18 | 🔥 ISSUE11-led: vision board app free · magazine app | 360 KD 25 + 330 KD 41 | 25 to 41 | queued (free tier only if it exists at launch) |
 | P4 | 🎓 graduation magazine · graduation magazine cover | 100 + 90 | n/a | SEASONAL spring: write in April for May/June graduations |
 | P2 | pinterest mood board | 4,000 | 31 | DONE Dec 1: draft pinterest-mood-board (dated Nov 25, cover Drive 1KK-_3z8). Was: candidate (how to make one + turn it into a magazine) |

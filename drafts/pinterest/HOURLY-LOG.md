@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-11 08:2x UTC · HOLD: waiting on Megan (BP01–04, a new doll pin for Dec 12 15:37 offered); Apify at cap; next read Dec 12.
 - 2026-12-11 04:2x UTC · HOLD: doer pin scheduled Dec 11 15:37 PT in chat with Megan; BP01–04 waiting; Apify at cap; next read Dec 12.
 - 2026-12-11 00:2x UTC · HOLD: Apify $19.0 of $19 (resets Dec 24), viral watch skipped; BP01–04 v3 waiting for Megan's go; next read Dec 12.
 - 2026-12-11 · Daily scheduler + site run: nothing new. Metricool (Dec 11–18 PT): 3 active pins/day through Dec 18, plus the approved CV click-test slot at 15:37 (Dec 11, 12, 14, 16); 6 blog article pins stay drafts. Megan's Dec 4 "stick to 3" rule wins over the 5/day brief, and no unscheduled pin has her go (VP01–06, BP01–04, Q01, Q11, KN01–06, ED/EV/EP waiting). No "ready for Framer" article image (ArticlePinSM rejected), so no Framer change or publish. Pinterest Save button still off: it needs pinit.js (third-party script and cookies), which is a privacy call for Megan.

@@ -29,6 +29,14 @@ Megan, word for word: "Then editor can help with: ok what would make you accompl
 - **Where:** rewards live in a "Rewards" space (from You or the 11), not on Home (Megan: "doesn't need to be in home page").
 - **Back cover = "Your achievements":** everything unlocked, cumulative, never reset ("11 actions lived · 3 cities · Level 4"). Prints on the back of her magazine.
 
+## 4b. Addictive-apps skill audit (Dec 12) → 4 additions, approved by Megan
+Audit: .claude/skills/addictive-apps (6-question framework, Tim/ZipZap progression, Jonathan Maxim payoff moments). Megan's answers, word for word: "1. Yes could be fireworks or something like that And mentioning how proud they should be about themselves" · "2. Yesss we need to add that. Maybe in the \"you\" section" · "3. Yesss" · "4. Ok day 1".
+1. **"It happened" ceremony:** on a manifestation, "Mark as real ✨" → lean-in (2 s build-up) → **fireworks** over the screen + success vibration → a line telling her how proud she should be of herself (draft for her OK: "You made this real. Be so proud of yourself.") → the manifestation becomes a feature spread in her magazine: "IT HAPPENED: [her manifestation]" (her photo + her words), plus a big reward.
+2. **Level-up ceremony, in the You tab:** her level lives in **You** (Megan's pick). Level up → 2 s build-up → the new level revealed, numbers counting up, vibration → a shareable level card ("Level 4 · Main character era").
+3. **No dead end:** when a list is done, the Editor asks "What's the next step?" → a new list from her answer. There's always a next move.
+4. **Day 1:** her first manifestation and first list happen in the first session, on the first Home visit right after onboarding (onboarding stays locked).
+- **Open case decision (skill: "Case by case"):** streak style. OPS recommendation: no loss ever + a gentle "weeks in a row" counter with a free rest week that protects it. Waiting for Megan.
+
 ## 5. Not magazine content
 Actions themselves never become pages (no "Book yourself a facial" pages). Her magazine = her world (saves, photos, journal, manifestations as vision pages, proof photos she chooses) + the rewards that decorate it.
 

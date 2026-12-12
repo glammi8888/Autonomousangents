@@ -6,6 +6,9 @@ Megan, Dec 12, word for word: "Maybe you unlock stickers or add ons to your maga
 
 Keeps: Nov 6 rule (pages are always free to make; nothing is blocked). Not a goal tracker: no streaks, no points, no guilt. The reward is your own life in print, decorated. Sits on top of the open loop decision (A / B / C, decided after tester feedback).
 
+
+> ✅ **Megan, Dec 12, word for word: "Every pack is its own reward and the user should be able to pick".** Each pack (pink chrome Y2K, girly, makeup, money, That Girl, travel, cocktails/moments, watercolor, animals, workout, astrology, angel numbers, balloon letters, chrome objects) is its own reward. When she earns a reward, SHE PICKS which pack to unlock. No pack is auto-assigned by action area. Mixing styles on a page is her choice.
+
 ## 1. How you earn them
 - Finish this week's action with proof ("I did it" + a photo or a line) → the Editor makes the proof page → **you unlock one add-on pack** tied to that kind of action.
 - The unlock moment: the new pack "drops" onto your proof page during "Watch the Editor work", with the success vibration on Keep.

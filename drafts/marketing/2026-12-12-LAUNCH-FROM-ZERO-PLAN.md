@@ -8,7 +8,8 @@ Why this bet:
 - **Timing.** New Year is this category's best window: apps with New Year promotions got 14% more new paying customers a day, and Health & Fitness stayed 11% above baseline through January ([RevenueCat holiday data](https://www.revenuecat.com/blog/growth/holiday-offers-subscription-apps)). Our founding price ($39.99 until Jan 11) is a real deadline, so no fake promo is needed.
 - **Format.** Videos that show the app in use converted 0.5% to 1% of views to installs, memes 0.05% to 0.2% (Flame founder, Superwall podcast, via the Growth Plan). A magazine cover reveal is made to be shown.
 - **Founder-led works with no audience.** Stella's founder reused one viral affirmation format and put the app in as the answer (Growth Plan, Engine 1). Benji: founder-led content first, about 3 posts a day, keep what gets traction, paid only later ([Viral App Launch KB §19](https://app.notion.com/p/429997ea48108162b701f6d35bacad8d)). Hunter Isaacson: test content early, then keep seeding with small creators ([Growth KB](https://app.notion.com/p/40b997ea481081b3b3eadfa6efc0dc5a)).
-- **What not to lean on.** Product Hunt with no audience: 5 upvotes, 0 sales (Textfold, Oct 2026, via the Growth Plan). We still do it once, as a cheap spike.
+- **Founders who did it with their own face (deep search, Dec 12):** Candle's 3 cofounders filmed themselves daily on 3 TikTok accounts: 5M, 7.1M and 1.8M views, about 60K downloads and $30K in 4 months (Sensor Tower, via [Social Growth Engineers](https://www.socialgrowthengineers.com/candle-30k-3-3-founders-going-viral)). BePresent's founders Jack and Charles Winston: founder videos + selfie-then-app-screenshot slideshows, about 1 hour a week to make, best slideshow 8.9M views, about 40K downloads a month and $20K MRR (Jan 2025, [case study](https://reelsfarm.com/blog/bepresent-tiktok-marketing-case-study)). Alberto Pérez (Flowfy): slideshows only, 2M to 5M views a month, 100K downloads, warns against automated posting ([Tap & Swipe](https://tap-and-swipe.com/episodes/alberto-tiktok-slideshows)). Coconote: about 25 part-time creators with 5K to 10K followers and a personal email in bio, no agency creators, $1M ARR in 4 months with no paid ads ([RevenueCat Sub Club](https://www.revenuecat.com/blog/growth/brett-zack-coconote-sub-club-podcast-2026)). All self-reported or tool estimates, not audited.
+- **What not to lean on.** Product Hunt with no audience: 5 upvotes, 0 sales (Textfold, Oct 2026, via the Growth Plan); another launch got 1 upvote ([Indie Hackers postmortem](https://www.indiehackers.com/post/postmortem-our-product-hunt-launch-got-1-upvote-heres-everything-that-went-wrong-56ee98d76d)). We still do it once, as a cheap spike. No source found with real numbers for comment marketing or a New Year vision-board launch, so §7 is a test we measure, not a proven engine.
 Megan's hour: 20 min film + post · 25 min comments from the agent's list (§7) · 15 min replies and creator DMs.
 
 ## 1. Launch-day link switch (waits on the live App Store URL)
@@ -60,7 +61,7 @@ Skip: BetaList (all submissions paid, BetaList's own help page, Nov 24).
 
 ## 5. Calendar
 **Launch days, lighter (R to Dec 25):** R: switch links (§1), Product Hunt saved, Search Ads on (§6) · R+1 to R+2: sites §2 · daily: 1 video + comments if Megan has time · Dec 21 to 23: film 4 videos ahead for Christmas week · Dec 24 to 25: off.
-**New Year window** (Pinterest max 3 pins a day; each video = Megan, phone, real app screens):
+**New Year window** (Pinterest max 3 pins a day; each video = Megan, phone, real app screens; on busy days post it as a slideshow: selfie on slide 1, app screens after, the BePresent format):
 
 | Day | Pinterest focus | Megan's video | Blog/SEO push |
 |---|---|---|---|

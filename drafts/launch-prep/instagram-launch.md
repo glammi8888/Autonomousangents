@@ -1,12 +1,13 @@
 # ❤️ BRAND + 💜 PR · Instagram launch kit (@issue11.app)
 Oct 1, 2026 · DRAFT. Nothing gets posted without Megan's OK. Also usable on TikTok (@issue11.app) for the reels.
+**Dec 12 · launch dates removed from the copy** (Megan, word for word: "so any launch dates anywhere should be removed" + "so no \"coming soon\" \"launch dec11\" \"launch dec14\""). Until the app is live, no date; once live, "now on the App Store" with the real link.
 Voice: editorial, confident, a little edgy, never preachy. Positioning (Megan, Sep 30): **"Your future self is the cover story."** Rules followed: no fake numbers or reviews, no outcome promises ("you WILL manifest"), no health claims, no visible AI, never say the reader "lacks design skills".
 
-## Bio (134 characters, limit 150)
+## Bio (123 characters, limit 150)
 ```
 Your future self is the cover story.
 A manifestation journal that becomes your own magazine.
-iPhone · Jan 11, 2027
+For iPhone
 Join the waitlist ↓
 ```
 **Link:** `issue11.com?utm_source=instagram&utm_medium=bio` (the holding page; the UTM shows how many sign-ups come from Instagram). Name field: `ISSUE11 · manifestation magazine` (searchable words).
@@ -14,7 +15,7 @@ Join the waitlist ↓
 ## 3 Story highlights
 1. **THE ISSUE** (what ISSUE11 is, screen previews)
 2. **THE EDITOR** (Megan, founder story, behind the scenes)
-3. **EARLY ACCESS** (waitlist, App Store launch Dec 14)
+3. **EARLY ACCESS** (waitlist; App Store link once live)
 Covers: cream #f5eee0 circle, black Archivo Black label, one pink #f65aad dot. Flat and printed, no 3D.
 
 ## Format notes
@@ -28,13 +29,13 @@ Covers: cream #f5eee0 circle, black Archivo Black label, one pink #f65aad dot. F
 Suggested dates (Hey Helen wants a live profile with 3–6 posts in the second half of October): Oct 14 · 15 · 17 · 20 · 22 · 24. Post 6 goes live the day the holding page is live.
 
 ### Post 1 · Carousel (5 slides) · "The future issue"
-- **Direction:** slide 1 = magazine cover: full-bleed editorial photo, wavy ISSUE11 wordmark, cover line "THE FUTURE ISSUE". Slides 2–4 = one word per slide on cream, huge and tight: SEE IT. / WRITE IT. / BECOME IT. Slide 5 = "Launching on iPhone · Jan 11, 2027 · issue11.com".
+- **Direction:** slide 1 = magazine cover: full-bleed editorial photo, wavy ISSUE11 wordmark, cover line "THE FUTURE ISSUE". Slides 2–4 = one word per slide on cream, huge and tight: SEE IT. / WRITE IT. / BECOME IT. Slide 5 = "For iPhone · issue11.com".
 - **Caption:**
   > Every magazine has a cover story. This one is yours.
   > ISSUE11 is a manifestation journal that turns your dreams, intentions and journal pages into your own personal magazine.
   > See it. Write it. Become it.
-  > Coming to iPhone January 11, 2027. Early access: link in bio.
-- **Alt text:** "Magazine-style cover with the ISSUE11 logo and the words The Future Issue, followed by slides reading See it, Write it, Become it, and the launch date January 11, 2027."
+  > Made for iPhone. Early access: link in bio.
+- **Alt text:** "Magazine-style cover with the ISSUE11 logo and the words The Future Issue, followed by slides reading See it, Write it, Become it, and a last slide reading For iPhone."
 - **Hashtags:** #manifestation #futureself #journaling #visionboard #issue11
 
 ### Post 2 · Reel (30–45 s) · Founder story · Megan to camera
@@ -86,12 +87,11 @@ Suggested dates (Hey Helen wants a live profile with 3–6 posts in the second h
 - **Hashtags:** #manifestation #selfexpression #intentionalliving #futureself #issue11
 
 ### Post 6 · Single image or carousel · Early access is open
-- **Direction:** cover style. Headline "EARLY ACCESS IS OPEN". Lines: "On the App Store · 12.11 · issue11.app".
+- **Direction:** cover style. Headline "EARLY ACCESS IS OPEN". Line: "issue11.app".
 - **Caption:**
-  > The first issues are almost ready.
+  > Early access is open.
   > Request access at issue11.app (link in bio) to hear first when ISSUE11 opens.
-  > On the App Store December 14.
-- **Alt text:** "ISSUE11 announcement graphic: Early access is open, on the App Store December 14, issue11.app."
+- **Alt text:** "ISSUE11 announcement graphic: Early access is open, issue11.app."
 - **Hashtags:** #waitlist #appLaunch #manifestationapp #futureself #issue11
 - Date: Megan, Nov 20: "No I want it to be on App Store on dec 11" (public launch, no TestFlight beta for the waitlist).
 

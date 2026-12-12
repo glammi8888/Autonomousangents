@@ -105,6 +105,8 @@ Glossy, holographic, chrome accents, butterflies, hearts, stars, sparkles, word 
 | Pastel Y2K Holographic Stickers: shiny retro emblems (marked AI-generated) | Adobe Stock | https://stock.adobe.com/images/pastel-y2k-holographic-stickers-shiny-retro-emblems-for-digital-print-design/1253118127 | Extended: quote needed | Extended | **OK with Extended**; no exclusivity (AI) | 4 | not confirmed |
 | Y2K 3D hologram star / chrome sparkle | Adobe Stock | https://stock.adobe.com/images/y2k-3d-hologram-star-icon-chrome-sparkle-element-sticker-futuristic-retro-spark-star-iridescent-emoji-cartoon-space-object-winter-snowflake-symbol-cartoon-magic-crystal-vector-illustration/1338893703 | Extended: quote needed | Extended | **OK with Extended**; vector | 4 | vector |
 | Y2K Retro Stickers Pack V3 | Envato Elements | https://elements.envato.com/y2k-retro-stickers-pack-v3-XCDA29K | subscription | Elements licence | **NOT OK** (on-demand / template ban, see above) | 3 | about 1500 x 1500 px: too small for print |
+| Y2K 2000s Sticker Sheet Printable (Megan's example) | Etsy | https://www.etsy.com/listing/4586676546/y2k-2000s-sticker-sheet-printable | unknown (Etsy blocks automated reading; not indexed by search) | shop terms | **NOT OK until proven otherwise.** A "printable sticker sheet" is normally one sheet image (PDF/JPG) for home printing, usually licensed personal use only. Even with a commercial licence we would have to cut each sticker out of the sheet, and in-app use by our users is still not covered. Use it as a style reference only | 4 (per Megan) | unknown; sheets are typically letter/A4 at 300 dpi |
+| Y2K metallic sticker illustrations set | Adobe Stock (template) | https://stock.adobe.com/se/templates/y2k-metallic-sticker-illustrations-set/575041704 | Extended: quote needed | Extended | **OK with Extended**; separate editable elements (template file). Check if mostly chrome: flag if so | 3 to 4 | vector/template |
 | 90s Y2K Clip Art Pack, hand-drawn PNG (butterflies, smileys; listing says "for Stickers, Scrapbooking & POD") | Etsy | https://www.etsy.com/listing/4457003444 | unknown (403) | shop terms | UNVERIFIED; "POD" here means the buyer's products, not our users. Ask seller | 2 (flat, hand-drawn) | unknown |
 | 3D Stickers by RiverVisual | Creative Market | https://www.creativemarket.com/RiverVisual/292289638-3D-Stickers | not confirmed | Extended Commercial | NOT OK as-is; ask seller | 3 (unverified) | not confirmed |
 None of these is mostly chrome bubble letters. **Word stickers ("xoxo", "bestie", "girly", "I did it")**: no licensed pack found with those exact words; build them from the bought alphabet (#1) so they match and add no extra licence.
@@ -146,7 +148,7 @@ Ask only the shops we would actually buy from (LarysaZabrotskaya on Creative Mar
 3. The licence is perpetual and covers app updates; how many units/downloads before a new licence.
 
 ## Next steps (recommended order)
-1. Megan opens the yourdesignmate listing and sends screenshots of price + "Item details" + "Shop policies" (2 min).
+1. Megan opens the yourdesignmate listing and the Y2K sticker sheet listing (4586676546) and sends screenshots of price + "Item details" + "Shop policies" (2 min). Etsy blocks automated reading.
 2. Ask Adobe Stock for an Extended licence quote for 3 assets on her account type (or confirm a Teams credit pack is needed).
 3. Only after a written yes: buy. Then Visual QA (`design/VISUAL-QA.md`) and log each licence (receipt + licence PDF) in a licence register before the art ships.
 

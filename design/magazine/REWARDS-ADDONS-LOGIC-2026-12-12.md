@@ -1,0 +1,38 @@
+# Rewards: unlockable add-ons for your magazine · LOGIC DRAFT (Dec 12, 2026) · first update after launch
+
+Megan, Dec 12, word for word: "Maybe you unlock stickers or add ons to your magazine" · "I think like cute animal stickers / Cute icons like 3D chrome stars or other objects / Balloon letters / A trip icon like a passport stamp / A beauty level up rank".
+
+Keeps: Nov 6 rule (pages are always free to make; nothing is blocked). Not a goal tracker: no streaks, no points, no guilt. The reward is your own life in print, decorated. Sits on top of the open loop decision (A / B / C, decided after tester feedback).
+
+## 1. How you earn them
+- Finish this week's action with proof ("I did it" + a photo or a line) → the Editor makes the proof page → **you unlock one add-on pack** tied to that kind of action.
+- The unlock moment: the new pack "drops" onto your proof page during "Watch the Editor work", with the success vibration on Keep.
+- Skipping a week never removes anything. Packs you earned are yours forever.
+
+## 2. The packs (Megan's picks; area → pack)
+| Area of the action | Pack | Examples |
+|---|---|---|
+| Self love / softness | **Cute animals** | a sleepy kitten, a bunny with a bow, a tiny dog in sunglasses |
+| Money / career / big wins | **3D chrome objects** | chrome stars, a chrome heart, a chrome key, a chrome champagne glass |
+| Any finished action | **Balloon letters** | puffy letters to spell a word on a page ("YES", "MINE", her name) |
+| Travel / adventure | **Passport stamps** | dated city stamps ("PARIS · 03.27"), "ARRIVED", a boarding-pass stub |
+| Beauty / glow up | **Glow-up level** | a level badge for her pages: Level 1 "First glow" → Level 5 "Main character". It counts beauty actions she DID, never how she looks. |
+
+More packs later (seasonal, birthday, gift Issue), each designed in ISSUE11 art direction.
+
+## 3. Using them (stays indie and premium)
+- Tweak → **Add-ons** → pick one → place it; drag, pinch to size, rotate a little. The Editor can suggest a spot.
+- **Max 2 add-ons per page**, never over a face, never over the headline, kept inside the print safe zone.
+- They export and print exactly as they look (high-resolution art).
+
+## 4. What it needs
+- Art: about 6 pieces per pack × 5 packs = 30 pieces, made in our style (Megan's Midjourney presets / Claude Design), transparent PNG at print resolution, then Visual QA. Megan picks.
+- App: earned packs saved on the phone with her Issue (no accounts), an Add-ons tray in Tweak, placement on the page, print/PDF support.
+
+## 5. Rule change (needs Megan's OK)
+The page maker's indie rule said "Never: stickers, clip-art". Proposed: **"Only earned add-ons in ISSUE11 art direction, max 2 per page, placed by her. No generic clip-art."**
+
+## 6. Questions for Megan (recommended first)
+1. The Glow-up level counts actions she did, never her looks? **(recommended) Yes.** Why: keeps it motivating without any body-image pressure, true to "challenge the doctrine, nurture the believer".
+2. Max 2 add-ons per page? **(recommended) Yes.** Why: keeps pages editorial, not scrapbook clutter.
+3. First update (with video export and "Goes to print")? **(recommended) Yes.** Why: the art takes a few days to make well; launch stays focused.

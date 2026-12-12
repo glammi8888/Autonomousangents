@@ -148,7 +148,7 @@ f. **You:** Y1 remove the "YOU" label · Y2 for non-members "Become a member" is
 g. **Paywall, look only:** P1 cover ~170 × 226 pt, straight, soft shadow · P2 "Close" ink semibold, 44 pt · P3 "Plans didn't load" as a calm centred message above Retry (same words) · P4 Restore purchases / Terms (EULA) / Privacy with 44 pt tap areas. No change to plans, prices, purchase or restore logic, or legal text.
 h. **All pages:** S1 spread halves as one object (shared shadow, centre fold) · S3 sample pages get a sample photo and vertical words shrink to fit (no "Slo…").
 i. **Cover:** C2 the cover in use gets an ink ring + tick and goes first if it isn't in the first 6 · C3 tiles 146 pt.
-j. Not in this part (copy waiting for the owner): R4, Y4, S2, C1, F5. [If Megan says yes to Q2, add here as 7e-bis: R4 slider "Cover" / "Back cover" · Y4 headers "Your issue", "Membership and the Editor", "Help and privacy" · S2 outline pill "Edit cover" · C1 tile names "Classic", "Paper masthead", "Minimal" · F5 no tab bar on Focus.]
+j. Owner-approved copy (Dec 12, "Let's do all that"), word for word: R4 Reader slider "Cover" / "Back cover" · Y4 You tab headers "Your issue", "Membership and the Editor", "Help and privacy" · S2 outline pill "Edit cover" · C1 cover tile names "Classic", "Paper masthead", "Minimal" · F5 no tab bar on Focus. M6: 2-part progress bar, "Step 1 of 2" (Pick → Your page). The Editor only arranges her exact words (headline, intro, body, captions picked from what she wrote); it never rewrites them in this build.
 k. Test `tests/uiux-pass.test.cjs`: one assertion per id above that can be read in code (colors, sizes ≥ 44 pt, labels, no nested button in Journal cards, R5 hidden mark, Y6 guard).
 
 ### Finish

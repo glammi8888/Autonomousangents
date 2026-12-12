@@ -395,3 +395,10 @@ Source: github.com/expo/skills, plugins/expo v1.17.11, MIT, pinned sha 6ec5639db
 - `expo-module`: installed as REFERENCE ONLY. Never run `create-expo-module`, prebuild or pod install; native code = new build + Megan's spec approval.
 - `eas-update`: installed as REFERENCE ONLY. Upstream `allowed-tools` pre-approval line removed. No agent ever publishes an OTA update. The app cannot receive OTA updates today (no expo-updates, no EAS project); turning it on is a /pipeline task.
 Left out: "Submitting Feedback" sections, agents/openai.yaml, hooks, the Expo MCP.
+
+## Dec 12, 2026: ux-heuristics + design-critique + ux-copy: SCANNED, INSTALLED
+Megan, Dec 12: "look into skills online that help with app logic by applying some principles", then "Ok let's install both". Reason: build 6 felt confusing, repetitive and "cheap" to Megan; logic audit in progress.
+- ux-heuristics: github.com/wondelai/skills @ 436074a, folder ux-heuristics (SKILL.md + 7 reference files, 2,504 lines, MIT). Krug, Nielsen's 10 heuristics, cognitive walkthrough, trunk test, severity ratings, dark patterns, WCAG.
+- design-critique + ux-copy: github.com/anthropics/knowledge-work-plugins @ ac1fedc, design/skills (Anthropic, first party). ONLY these 2 SKILL.md files copied. NOT installed: the plugin's .mcp.json (it would connect Slack, Figma, Linear, Asana, Atlassian, Notion and more) and its other skills.
+- Scan: every file read via greps + key files; no scripts, no install commands, no network calls, no reading of keys/.env, no allowed-tools lines, no hidden characters (machine check), no HTML comments, no instructions aimed at the agent. Only links: nngroup.com article + 2 Amazon book links (affiliate tag) in ux-heuristics, text only.
+- Sends online: nothing. Edit: CONNECTORS.md pointer replaced with an ISSUE11 note in both Anthropic skills.

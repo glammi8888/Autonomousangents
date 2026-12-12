@@ -53,19 +53,19 @@ Link in bio:
 
 ## 3 · How to make a birthday magazine (the gift they'll keep) · 8 slides
 Folder: `3-birthday-magazine/` · Post: **Sun Dec 13, 5:23pm PT** (the day before launch, Christmas gift timing)
-Hook (slide 1): "what if we made magazines about the lives we're creating instead of the lives we admire?" + "start with someone you love: a whole magazine about them, in 6 steps." → what goes in → 6 steps → cover lines to copy → page ideas by person → pro tip → CTA: "your future deserves a cover story." + make theirs, then yours, in the ISSUE11 app, on the App Store Dec 14. No price claims. Pillar: the editorial universe (art directing your life) + belief 7 (your dream life, not the feed's).
+Hook (slide 1): "what if we made magazines about the lives we're creating instead of the lives we admire?" + "start with someone you love: a whole magazine about them, in 6 steps." → what goes in → 6 steps → cover lines to copy → page ideas by person → pro tip → CTA: "your future deserves a cover story." + make theirs, then yours, in the ISSUE11 app (no launch date: Megan Dec 12). No price claims. Pillar: the editorial universe (art directing your life) + belief 7 (your dream life, not the feed's).
 
 **TikTok caption**
-what if we made magazines about the lives we're creating instead of the lives we admire? start with someone you love 🎁 6 steps + cover lines you can copy. works for christmas too. make one in the ISSUE11 app, on the App Store Dec 14
+what if we made magazines about the lives we're creating instead of the lives we admire? start with someone you love 🎁 6 steps + cover lines you can copy. works for christmas too. make one in the ISSUE11 app
 #birthdaymagazine #diygift #giftideas #bestfriendgift #christmasgiftideas
 
 **Instagram caption**
 what if we made magazines about the lives we're creating instead of the lives we admire?
 start with someone you love: a magazine about their year. 6 steps, the pages to include and cover lines you can copy. send this to the friend who's planning the next birthday (or a christmas gift).
-your future deserves a cover story. make theirs, then yours, in the ISSUE11 app, on the App Store Dec 14. link in bio.
+your future deserves a cover story. make theirs, then yours, in the ISSUE11 app. link in bio.
 #birthdaymagazine #diygift #giftideas #personalizedgift #christmasgiftideas
 
-Link in bio (homepage until the App Store link is live; after Dec 14 swap to the App Store link):
+Link in bio (homepage until the App Store link is live; once live, swap to the App Store link and say "now on the App Store". No launch date anywhere: Megan, Dec 12):
 - TikTok: https://issue11.app/?utm_source=tiktok&utm_medium=social&utm_campaign=slideshow-birthday-magazine
 - Instagram: https://issue11.app/?utm_source=instagram&utm_medium=social&utm_campaign=slideshow-birthday-magazine
 Article (for comments asking "how"): https://issue11.app/blog/birthday-magazine

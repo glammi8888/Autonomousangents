@@ -174,7 +174,19 @@ Rule used here: a source counts only if its published licence text (quoted, with
 | Matcha Girl Aesthetic Stickers PLR (50+ PNG) and other MRR & PLR packs | Digital Biz PLR | https://digitalbizplr.com/products/matcha-girl-stickers-plr | £5.35 (currently sold out) | "PLR (Private Label Rights) means you can edit, rebrand and resell this product as your own"; listing says it includes full PLR and MRR; Women Empowerment pack: sell "as-is (MRR)" | **OK** (PLR is wider than our use). Check each product says MRR & PLR | 2 (flat green matcha; nearest to "that girl", not Y2K, likely AI-made) |
 | 3dicons | 3dicons.co | https://3dicons.co/ | free | "The current version of 3dicons is under CC0" | **OK** | 2 (clay gradient) |
 | Fluent Emoji 3D | GitHub (Microsoft) | https://github.com/microsoft/fluentui-emoji | free | "MIT license" | **OK** (lipstick, money bag, dollar banknote, credit card, luggage, airplane, sunglasses, cocktail exist as emoji) | 2 to 3 (small, emoji look) |
-| Megan's Etsy references: Watercolor Lifestyle Clipart (4406115431), Pink Chrome Clipart PNG Bundle Y2K (4378696540), 80 Y2K Clipart PNG Bundle Pink Girly (4423492469), 25 Pcs Make Up Cosmetics (4517995894), Money PNG (1166709213), That Girl Aesthetic (4633205971), Girls Trip PNG Bundle (4507062686), Travel Clipart (1449962016) | Etsy | etsy.com/listing/<id> | not readable | Etsy returns 403; no seller site or non-Etsy mirror with the licence was found. The only indexed text for 4378696540 says "Personal & Commercial Use included" and the original files cannot be resold or redistributed, which is the usual Etsy wording | **NOT COUNTED.** Style references only | 5 (Megan's picks) |
+| Megan's Etsy references (all 9, grouped by pack below) | Etsy | etsy.com/listing/<id> | not readable | Etsy returns 403; no seller site or non-Etsy mirror with the licence was found. The only indexed text for 4378696540 says "Personal & Commercial Use included" and the original files cannot be resold or redistributed, which is the usual Etsy wording | **NOT COUNTED.** Style references only | 5 (Megan's picks) |
+
+### Megan's Etsy references, grouped by pack (style only, licences unreadable)
+| Pack | Etsy reference (listing id) | Clean equivalent (below) |
+|---|---|---|
+| Pink chrome Y2K | Pink Chrome Clipart PNG Bundle Y2K (4378696540) | Buy #1, #2 |
+| Pink girly Y2K | 80 Y2K Clipart PNG Bundle Pink Girly (4423492469) | Buy #2, #4 |
+| Beauty | 25 Pcs Make Up Cosmetics Clip Art Bundle (4517995894) | Buy #5 |
+| Money | Money PNG / Money clipart / Bitcoin PNG (1166709213) | Buy #6 (no crypto) |
+| That girl lifestyle | That Girl Aesthetic Clipart Bundle Girly (4633205971) | PLR Matcha Girl + Fluent Emoji, or make |
+| Travel | Girls Trip PNG Bundle Travel Clipart (4507062686); Travel Clipart, Travel Illustration (1449962016) | Buy #7 |
+| Moments: drinks | Cocktail Clipart 24 Tropical Summer PNG (4570607108) | Buy #8 |
+| Watercolor (separate pack) | Watercolor Clipart Lifestyle Clipart (4406115431) | Optional watercolor buy |
 
 **What this means:** outside Adobe Stock Extended, the only published licences that say yes are PLR sticker shops, and none sells the pink chrome / Y2K girly look. So the no-messaging path is Adobe Stock Extended for the hero packs, free CC0/MIT for filler, and our own art for gaps.
 
@@ -191,7 +203,8 @@ Pick each after viewing the preview on Megan's account. IDs from earlier researc
 | 5 | Beauty (lipstick, perfume, compact, nail polish, mascara) | "Pink 3D beauty makeup icon set" or the watercolor pink makeup clipart set (search: pink makeup) | 4 | $79.99 |
 | 6 | Money (cash stacks, $100 bills, coins, $ sign, card) | "Set of 3D money icons with cash stack and gold coin" + "Minimal Pink 3D Money Bag Icon with Dollar Sign" (search: cash icon) | 3 to 4 | $79.99 to $159.98 |
 | 7 | Travel (suitcase, passport, plane, sunglasses, cocktail) | "vacation themed clipart collection, suitcase, passport, airplane, tropical drink, sunglasses" (search: traveling women clipart) | 3 | $79.99 |
-| | **Full set total** | 7 to 8 assets | | **$559.93 to $639.92** |
+| 8 | Moments drinks (cocktails, tropical, summer) | "Festive pink cocktail set" (Cosmopolitan, Watermelon Margarita, Lychee Martini...) or 140012545 "Tropical cocktails set" (search: pink cocktail) | 3 to 4 (flat vector, not 3D) | $79.99 |
+| | **Full set total** | 8 to 9 assets | | **$639.92 to $719.91** |
 
 Watercolor lifestyle pack (Megan's Etsy reference 4406115431, not readable, style reference only): optional separate pack on Adobe Stock Extended, e.g. 288237515 "Set of books, house plants, coffee cups, letters, candles and leaves", watercolor, isolated on white (needs background removal), $79.99. **Do not mix watercolor and 3D glossy stickers in one pack or on one page: they clash.** Offer watercolor as its own pack, or skip it.
 "That girl" lifestyle (iced coffee, matcha, laptop, planner, pilates, candles, bags): no Adobe set found with these together. Cheapest clean option: Digital Biz PLR Matcha Girl (£5.35, when back in stock) for matcha/candles, plus Fluent Emoji (MIT) for laptop, coffee and bags; or make it ourselves with our presets.

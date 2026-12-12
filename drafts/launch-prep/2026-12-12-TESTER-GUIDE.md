@@ -26,11 +26,12 @@ Everything is free in the test version, no card charged. Thank you 💗
 4. Look through your whole Issue.
 5. Find where you'd order a printed copy (don't order).
 
-## 5 questions after (send by text)
+## 6 questions after (send by text)
 1. What did you think ISSUE11 was for, in your own words?
 2. Where did you hesitate or feel lost, even for a second?
 3. Which page you made did you like most, and why?
 4. What felt cheap, confusing or annoying?
 5. Would you pay $39.99 a year for it? Why or why not?
+6. Would you want to set one goal or desire for your Issue, and have finishing it unlock special pages (like a feature spread or your cover)? Why or why not?
 
 Megan pastes their answers into the OPS room; OPS sorts them into must-fix vs later against design/SHIP-BAR.md.

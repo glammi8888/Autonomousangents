@@ -98,11 +98,12 @@ a. **Order:** compose the page first (Part 3a). Start playing the moment composi
    3. the intro and body flow in (opacity + short translateY, line by line or block by block);
    4. the page color washes in (opacity of the page color layer over paper);
    5. the page number and furniture appear;
-   6. the 11 mark stamps the corner (scale 1.1 → 1 + opacity, one light haptic in the same frame).
+   6. the 11 mark stamps the corner (scale 1.1 → 1 + opacity; finish haptic in the same frame, see f).
    Easing: `Easing.bezier(0.23, 1, 0.32, 1)` for entrances; no `ease-in`, no bounce. Spreads play both halves as one.
 b. **Skip:** tap anywhere on the page → jump straight to the final frame (all values set to their end state).
 c. **Reduce Motion** (`useReducedMotion()`): no movement, the composed page fades in over 0.5 s.
 d. **Screen-recordable:** while it plays, only the page is on screen (Keep / Another look / Tweak and the header fade in at the end). No debug overlays, no toasts during play.
+f. **Haptics** (owner, Dec 12: "we can make it start like a vibration or finish it with a vibration on the phone"): `expo-haptics` (already installed, no new package). Start: one `impactAsync(ImpactFeedbackStyle.Light)` the frame the first photo drops. Finish: one `notificationAsync(NotificationFeedbackType.Success)` the frame the 11 stamps (replaces the light haptic in step 6). Skip: only the finish haptic. Reduce Motion: finish haptic only at the end of the fade. Wrapped in try/catch, never awaited on the UI path; the phone's own system haptics setting is respected automatically. Test: exactly 1 start + 1 finish call per play, 1 call on skip.
 e. **Never blocks:** when play ends (or is skipped), Keep / Another look / Tweak are enabled the same frame (Keep still follows the empty-frame rule in 3c). **Another look** composes the next option and plays it again (tap to skip). Leaving the screen mid-play cancels the animation cleanly.
 f. Put the step order and timings in one pure module `lib/editor/watchEditor.ts` (`export const WATCH_EDITOR_STEPS`, total duration helper, `reducedMotion` variant) so it can be tested in Node; the component only reads it.
 g. Tests `tests/watch-editor.test.cjs`: step order exactly as listed; total 3,000 to 5,000 ms; Reduce Motion path = one 500 ms fade, no translate or scale; skip sets the final state and enables the buttons; after the end the buttons are enabled (Keep enabled when frames are full); no Editor request is made by the animation; the played page uses the same layout id and text as the kept page.

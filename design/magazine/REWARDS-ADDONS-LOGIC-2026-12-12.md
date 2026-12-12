@@ -13,13 +13,16 @@ Keeps: Nov 6 rule (pages are always free to make; nothing is blocked). Not a goa
 | Area of the action | Pack | Examples |
 |---|---|---|
 | Self love / softness | **Cute animals** | a sleepy kitten, a bunny with a bow, a tiny dog in sunglasses |
-| Money / career / big wins | **3D chrome objects** | chrome stars, a chrome heart, a chrome key, a chrome champagne glass |
+| Money / career / big wins | **3D chrome objects** | chrome stars, a chrome heart, a chrome key, a chrome champagne glass, **dollar signs** (Megan, Dec 12: "some dollar sign stickers") |
+| Fitness / body / energy | **Workout** (Megan, Dec 12: "Some dumbbells or a workout machine") | pink dumbbells, a kettlebell, a Pilates reformer, a treadmill, a yoga mat, a water bottle |
 | Any finished action | **Balloon letters** | puffy letters to spell a word on a page ("YES", "MINE", her name) |
 | Travel / adventure | **Passport stamps** | dated city stamps ("PARIS · 03.27"), "ARRIVED", a boarding-pass stub |
 | Beauty / glow up | **Glow-up level** | a level badge for her pages: Level 1 "First glow" → Level 5 "Main character". It counts beauty actions she DID, never how she looks. |
 | Friends / fun / going out | **Moments** (Megan, Dec 12: "Some circumstancial stickers like \"I did it\" \"Best friend\" \"bestie\" \"girly\" \"xoxo\" Or a cocktail stickers too") | word stickers "I did it", "Best friend", "Bestie", "Girly", "xoxo"; a cocktail, a martini with a cherry, a champagne pop |
 | Any (identity) | **Astrology** (Megan: "Astrology signs : \"Virgo sticker\" Scorpio sticker etc... + their icons but sticker version") | all 12 signs: word sticker ("Virgo") + the sign's icon as a sticker. Her own sign could be unlocked from the start (she picks it once) |
 | Manifestation / signs | **Angel numbers** (Megan, Dec 12: "Angel numbers on stickers too") | 111, 222, 333, 444, 555, 777, 888, 999, 1111, each as a sticker with its one-word meaning (e.g. 222 "alignment", 444 "protection"; same meanings as our live pins) |
+
+**Emojis (always available, not earned)** (Megan, Dec 12: "Even some emojis if they want to"): any emoji as a sticker. For print and PDF we use an open-licensed emoji set (e.g. Noto Emoji or Twemoji, checked before use), not Apple's emoji art, because Apple's emoji images aren't licensed for printed products we sell. Same placement rules (max 2 add-ons per page).
 
 **Page backgrounds (a new kind of add-on):** animal print page options (Megan: "Animal print pages options (zebra, cheetah, etc)"): zebra, cheetah, leopard, snake, cow. Used as a full page background or a band behind the headline; text stays readable (the Editor checks contrast and adds a flat band if needed). Max 1 print per spread.
 
@@ -31,7 +34,7 @@ More packs later (seasonal, birthday, gift Issue), each designed in ISSUE11 art 
 - They export and print exactly as they look (high-resolution art).
 
 ## 4. What it needs
-- Art: about 6 pieces per pack × 7 packs + 9 angel numbers + 12 astrology signs (word + icon) + 5 animal-print backgrounds ≈ 80 pieces, made in our style (Megan's Midjourney presets / Claude Design), transparent PNG at print resolution, then Visual QA. Megan picks.
+- Art: about 6 pieces per pack × 8 packs + 9 angel numbers + 12 astrology signs (word + icon) + 5 animal-print backgrounds ≈ 85 pieces + an open-licensed emoji set, made in our style (Megan's Midjourney presets / Claude Design), transparent PNG at print resolution, then Visual QA. Megan picks.
 - App: earned packs saved on the phone with her Issue (no accounts), an Add-ons tray in Tweak, placement on the page, print/PDF support.
 
 ## 5. Rule change (needs Megan's OK)

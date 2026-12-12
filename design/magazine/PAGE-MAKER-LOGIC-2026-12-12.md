@@ -35,7 +35,7 @@
 - PDF and print use exactly the same page.
 
 ## 5. Privacy and cost
-- Her words go to the AI only for step 3, only with the AI consent she already gave, and nothing is stored by the AI provider beyond the request. Photos stay on the phone (only counts, orientation, faces and colors are used, on the phone).
+- Her words go to the AI only for step 3, only with the AI consent she already gave, handled exactly like today's Editor requests and as the live privacy page describes (Dev Lead verifies before building; any change to that handling needs Megan's OK). Photos stay on the phone (only counts, orientation, faces and colors are used, on the phone).
 - AI cost: one short request per page made, plus re-edits (capped per day per member).
 
 ## 6. Launch scope (recommended)

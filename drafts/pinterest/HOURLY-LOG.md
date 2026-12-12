@@ -1,5 +1,7 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-12 12:2x UTC · HOLD: same as 04:2x (winners-v2 waiting for Megan; Apify at cap).
+- 2026-12-12 08:2x UTC · HOLD: same as 04:2x (winners-v2 waiting for Megan; Apify at cap).
 - 2026-12-12 04:2x UTC · HOLD: winners-v2 (7 pins in top formats) made in chat, waiting for Megan's go; Apify at cap.
 - 2026-12-12 00:2x UTC · HOLD: Apify at cap (resets Dec 24), viral watch skipped; click-test day-7 read planned for a later run today (after a full Dec 11 of data).
 - 2026-12-11 20:2x UTC · HOLD: same as 08:2x (waiting on Megan; Apify at cap; click read Dec 12).

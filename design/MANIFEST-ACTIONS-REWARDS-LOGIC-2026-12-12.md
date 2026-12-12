@@ -35,7 +35,7 @@ Audit: .claude/skills/addictive-apps (6-question framework, Tim/ZipZap progressi
 2. **Level-up ceremony, in the You tab:** her level lives in **You** (Megan's pick). Level up → 2 s build-up → the new level revealed, numbers counting up, vibration → a shareable level card ("Level 4 · Main character era").
 3. **No dead end:** when a list is done, the Editor asks "What's the next step?" → a new list from her answer. There's always a next move.
 4. **Day 1:** her first manifestation and first list happen in the first session, on the first Home visit right after onboarding (onboarding stays locked).
-- **Open case decision (skill: "Case by case"):** streak style. OPS recommendation: no loss ever + a gentle "weeks in a row" counter with a free rest week that protects it. Waiting for Megan.
+- **Streaks, decided (Megan, Dec 12, word for word: "Yes we can do streaks when it only goes up"):** a streak counter that only ever goes up: every week with at least one action adds 1, a quiet week adds nothing and never removes anything. No resets, no "you lost your streak", no guilt.
 
 ## 5. Not magazine content
 Actions themselves never become pages (no "Book yourself a facial" pages). Her magazine = her world (saves, photos, journal, manifestations as vision pages, proof photos she chooses) + the rewards that decorate it.

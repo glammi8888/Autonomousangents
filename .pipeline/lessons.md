@@ -1221,3 +1221,4 @@ Format: `- YYYY-MM-DD · <agent> · <what> · why · cost`
 - 2026-12-12 · Megan "Let's do all that" (after chips + indie rules): taken as yes to the 3 open questions too: M6 "Step 1 of 2"; copy R4/Y4/S2/C1 word for word + F5 no tab bar on Focus; Editor arranges her exact words, no rewriting this build. Indie magazine rule added to page maker logic.
 - 2026-12-12 · RULE (Megan): ship only when design/SHIP-BAR.md passes (8 criteria), never on a date alone. "I refuse to have that kind of experience."
 - 2026-12-12 · Megan: "I think the onboarding feels premium ish / But not the app". RULE: the onboarding (components/launch/, locked) is the visual bar for in-app screens: full-bleed photos, big confident type, few elements, generous spacing, same buttons.
+- 2026-12-12 · Megan: "Yes we like full bleed". Prefer full-bleed photography in app screens and photo-led magazine pages (text in the print safe zone; flat band, never gradient, when text sits on a photo).

@@ -153,3 +153,52 @@ Ask only the shops we would actually buy from (LarysaZabrotskaya on Creative Mar
 3. Only after a written yes: buy. Then Visual QA (`design/VISUAL-QA.md`) and log each licence (receipt + licence PDF) in a licence register before the art ships.
 
 Sources (checked Dec 12, 2026): Adobe Stock Product Specific Terms (Jan 16, 2026 PDF via adobe.com/go/stockterms); creativemarket.com/licenses and /licenses/general; Creative Market support "Graphics Use in On-Demand Services"; magnific.com/legal/terms-of-use; Envato Elements help centre licence summary (full terms page returned 403); Yellow Images item 156052 and help article 360017116758; 3dicons.co; github.com/microsoft/fluentui-emoji.
+
+## Follow-up Dec 12: licenses that allow our use without messaging
+
+Megan, word for word: "i mean can we find equivalents that have commercial license i really dont want to be messaging people".
+Our use, restated: stickers live inside a paid app, users place them on their own pages, pages are flattened into PDFs or prints we sell; users can never download a sticker on its own.
+Rule used here: a source counts only if its published licence text (quoted, with URL, readable without messaging) covers that. Nothing bought, downloaded or messaged.
+
+### Results (checked Dec 12, 2026)
+
+| Pack / source | Site | Link | Price | Quoted licence clause | Verdict | Style match 1 to 5 |
+|---|---|---|---|---|---|---|
+| Any single Adobe Stock asset or set, Extended License | Adobe Stock | https://stock.adobe.com/plans | **US$79.99 per asset** shown as the Extended price on a listing (item 213847934, via search; page itself blocks automated reads); 20% off for some subscribers ("You may purchase Extended licenses with some subscriptions at a 20% discount") | Product Specific Terms s.3.3(A): Extended allows "electronic templates and design template applications" and "'print on demand' services", "provided the recipient is only permitted to use or access the Work as incorporated into the merchandise or template" (full quotes in the table above) | **OK. The only marketplace licence that clearly covers us.** Not on an Unmetered/Unlimited plan (s.9). | depends on asset (see buys) |
+| Corporate License (Business tier) | Design Bundles | https://designbundles.net/license-explorer/corporate | not shown | Covered/Limited only: graphics in "a platform where customers can modify, overlay, and combine elements" must first be modified per the Transformative Guidelines; Not Covered: "Creating a digital product where graphics are used as-is or nearly as-is" and a product "made only of font characters, such as an alphabet set, for customers to make their own text" | **NOT OK** for as-is stickers, and explicitly NOT OK for a letter alphabet | n/a |
+| Premium / Unlimited tier | Design Bundles | https://designbundles.net/license | subscription | "Reselling or redistributing raw design or font files as-is" and "transferring raw files to third parties for their own use is strictly prohibited" | **NOT OK** | n/a |
+| Subscription and Single Sales licences | Creative Fabrica | https://www.creativefabrica.com/subscription-license/ | subscription | Pages return 403 to automated reads. Indexed snippet of the Single Sales licence: may not "Resell, sub-license, share or (re)distribute any of the digital files"; help centre: not allowed "to upload Graphics and Crafts as-is, without your own complementary design elements" | **NOT OK / unverified**: readable fragments forbid as-is use | n/a |
+| Pro Standard / Pro Business | Vecteezy | https://www.vecteezy.com/licensing-agreement | subscription | Not permitted: "Using Content within software applications which allow a third party to generate on-demand designs", including "print-on-demand software applications in which an end user has access to use the Content as they design" | **NOT OK** at every tier | n/a |
+| Y2K Chrome Shapes (40 PNG) + all items | Pixel Buddha | https://pixelbuddha.net/license | not shown | All tiers: no use "where customers or other unrelated end users can select, manipulate, or use the Assets to create their own designs"; cannot offer an asset "as part of a bundle, template, or stock library" | **NOT OK**, even Extended | 3 (silver chrome) |
+| PLR sticker products (incl. MRR clipart) | PLR Fairy | https://plrfairy.com/pages/plr-license (updated 19 Oct 2026) | about £7 to £19 per set | Stickers: "Create and sell digital sticker products under Personal Use Only terms" and "Incorporate stickers into your own designs"; end customers "may not" resell or "Redistribute the digital files". Clipart (not stickers) "must form part of a finished design rather than being redistributed as standalone artwork" | **OK for their sticker products** (our users get personal use and never get the files). Clipart-only items: borderline, skip | 1 (catalogue is kids, seasonal, Christmas; no pink chrome / Y2K found) |
+| Matcha Girl Aesthetic Stickers PLR (50+ PNG) and other MRR & PLR packs | Digital Biz PLR | https://digitalbizplr.com/products/matcha-girl-stickers-plr | £5.35 (currently sold out) | "PLR (Private Label Rights) means you can edit, rebrand and resell this product as your own"; listing says it includes full PLR and MRR; Women Empowerment pack: sell "as-is (MRR)" | **OK** (PLR is wider than our use). Check each product says MRR & PLR | 2 (flat green matcha; nearest to "that girl", not Y2K, likely AI-made) |
+| 3dicons | 3dicons.co | https://3dicons.co/ | free | "The current version of 3dicons is under CC0" | **OK** | 2 (clay gradient) |
+| Fluent Emoji 3D | GitHub (Microsoft) | https://github.com/microsoft/fluentui-emoji | free | "MIT license" | **OK** (lipstick, money bag, dollar banknote, credit card, luggage, airplane, sunglasses, cocktail exist as emoji) | 2 to 3 (small, emoji look) |
+| Megan's Etsy references: Pink Chrome Clipart PNG Bundle Y2K (4378696540), 80 Y2K Clipart PNG Bundle Pink Girly (4423492469), 25 Pcs Make Up Cosmetics (4517995894), Money PNG (1166709213), That Girl Aesthetic (4633205971), Girls Trip PNG Bundle (4507062686), Travel Clipart (1449962016) | Etsy | etsy.com/listing/<id> | not readable | Etsy returns 403; no seller site or non-Etsy mirror with the licence was found. The only indexed text for 4378696540 says "Personal & Commercial Use included" and the original files cannot be resold or redistributed, which is the usual Etsy wording | **NOT COUNTED.** Style references only | 5 (Megan's picks) |
+
+**What this means:** outside Adobe Stock Extended, the only published licences that say yes are PLR sticker shops, and none sells the pink chrome / Y2K girly look. So the no-messaging path is Adobe Stock Extended for the hero packs, free CC0/MIT for filler, and our own art for gaps.
+
+### Recommended buys (Adobe Stock Extended, no messaging needed)
+Pick each after viewing the preview on Megan's account. IDs from earlier research are exact assets; "search" rows are the closest found, to pick on the spot.
+
+| # | Covers | Asset | Style | Extended cost |
+|---|---|---|---|---|
+| 1 | Pink chrome Y2K clipart (hearts, stars, bow, cloud, moon, wings) | 569495722 inflated chrome elements set, transparent PNG 7000 x 4000 | 5 | $79.99 |
+| 2 | Y2K holo stickers (heart, star, bow, butterfly, sparkle) | "Y2K Holographic Iridescent Element Clipart Set" (search: holographic sticker) | 5 | $79.99 |
+| 3 | Pink balloon alphabet A to Z + 0 to 9 (also words: xoxo, bestie, angel numbers) | 1140505149 pink inflated balloon letters and numbers, vector | 4 | $79.99 |
+| | **Core total** | 3 assets | | **$239.97** |
+| 4 | Pink girly / coquette (cherries, bows, lips) | "Coquette cherry and bows set" (search: pink girly) | 4 | $79.99 |
+| 5 | Beauty (lipstick, perfume, compact, nail polish, mascara) | "Pink 3D beauty makeup icon set" or the watercolor pink makeup clipart set (search: pink makeup) | 4 | $79.99 |
+| 6 | Money (cash stacks, $100 bills, coins, $ sign, card) | "Set of 3D money icons with cash stack and gold coin" + "Minimal Pink 3D Money Bag Icon with Dollar Sign" (search: cash icon) | 3 to 4 | $79.99 to $159.98 |
+| 7 | Travel (suitcase, passport, plane, sunglasses, cocktail) | "vacation themed clipart collection, suitcase, passport, airplane, tropical drink, sunglasses" (search: traveling women clipart) | 3 | $79.99 |
+| | **Full set total** | 7 to 8 assets | | **$559.93 to $639.92** |
+
+"That girl" lifestyle (iced coffee, matcha, laptop, planner, pilates, candles, bags): no Adobe set found with these together. Cheapest clean option: Digital Biz PLR Matcha Girl (£5.35, when back in stock) for matcha/candles, plus Fluent Emoji (MIT) for laptop, coffee and bags; or make it ourselves with our presets.
+Money flag: skip bitcoin/crypto coins in the money pack (reads as financial-advice-adjacent); cash, coins and cards are fine.
+
+### Conditions before buying
+1. Buy on a credit pack or per asset, never via an Unmetered/Unlimited plan (s.9 "No Print On Demand"). Confirm the $79.99 shows at checkout on Megan's account type.
+2. App rule (s.7.1(A)): users can never save, share or export a sticker as its own file; only flattened pages, PDFs and prints leave the app.
+3. Save each licence receipt in a licence register before the art ships, then Visual QA (`design/VISUAL-QA.md`).
+
+Sources (checked Dec 12, 2026): designbundles.net/license and /license-explorer/corporate; vecteezy.com/licensing-agreement; pixelbuddha.net/license; plrfairy.com/pages/plr-license; digitalbizplr.com product pages; stock.adobe.com/plans; Adobe Stock search snippets (item pages block automated reads); creativefabrica.com licence pages (403; search snippets only).

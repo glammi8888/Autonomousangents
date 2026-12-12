@@ -35,7 +35,8 @@ Megan, Dec 12, word for word: "Maybe the logic could have some graphic design sk
 7. **White space:** breathing room is part of the design, but no dead zone (an empty area bigger than a photo frame = wrong template).
 8. **Spread balance:** left and right pages work as one: one heavy, one lighter; the image on the outer side; the headline never split across the fold.
 9. **Rhythm across the issue:** no same template twice in a row; alternate dense pages and breathers; a photo-led page after two text-led pages (MISE-EN-PAGE section 8).
-10. **Final check on every page** (automatic, before she sees it): MISE-EN-PAGE section 11 checklist. A page that fails gets "Another look" automatically before it's shown.
+11. **Indie magazine feel** (Megan, Dec 12, word for word: "Let's make sure the layouts look like a indie magazine"): generous margins and white space; confident asymmetry (one strong off-center move per page, never random); dramatic scale contrast (a huge word or photo next to small, quiet text); small running heads and folios on every page (section · issue no. · page number, like ISSUE11 already does); full-bleed photos allowed (the print safe zone still kept for text); captions small and precise; one idea per page; pacing like a printed indie (opener, essay, photo story, breather, quote page). Never: stickers, clip-art, drop shadows, gradients, rounded "app card" boxes, centered-everything, or more than one display size fighting.
+12. **Final check on every page** (automatic, before she sees it): MISE-EN-PAGE section 11 checklist. A page that fails gets "Another look" automatically before it's shown.
 
 ## 3. What she sees: a finished page
 - The page (or spread) full size, labelled plainly: **"Page 7"** or **"Pages 6–7"**, with a clear center fold on spreads.

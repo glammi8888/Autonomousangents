@@ -310,5 +310,44 @@
     "/blog/google-business-profile-optimization"
    ]
   ]
+ },
+ "/aeo-for-interior-designers": {
+  "label": "< For interior designers >",
+  "who": "clients",
+  "asks": [
+   "Who is a good interior designer for a warm modern kitchen remodel in Los Angeles?",
+   "How much does an interior designer charge for a whole-home project?",
+   "Which interior design firm near me specializes in small spaces?"
+  ],
+  "looks": "Clients describe the style, project type and budget they want when they ask AI for a designer. AI tools lean on what they can check: a clear niche on your site, a page for each finished project that names the space and the area, a process page that explains how you charge, a complete Google Business Profile and reviews that describe the project. Mentions in local press, design publications, Houzz and partner websites help AI connect your firm with the style people ask about.",
+  "mistakes": "The most common gaps we see: a beautiful portfolio with almost no words AI can read, one 'services' page that says full-service design, pricing only after a call and a firm name that differs between the website, Instagram and directories. We give AI the words first: project pages, a process page and a consistent profile everywhere.",
+  "faq": [
+   [
+    "How long does AEO take for an interior design firm?",
+    "Most firms see first changes in AI answers within one to three months, once project pages, the process page and listings are in place. We re-check the same client questions every month so you can see what moved."
+   ],
+   [
+    "Do I need to show prices for AI to recommend me?",
+    "A starting point or typical range helps. Clients often ask AI what a designer costs, and AI tends to name firms that answer that clearly on their own site."
+   ],
+   [
+    "Do Instagram and Pinterest count for AI search?",
+    "They help people recognize your work, but AI tools read your website, Google profile, reviews and directories more reliably. Link your pins and posts to project pages that say in plain words what you designed and where."
+   ]
+  ],
+  "reads": [
+   [
+    "Interior design marketing",
+    "/blog/interior-design-marketing"
+   ],
+   [
+    "Google Business Profile optimization checklist",
+    "/blog/google-business-profile-optimization"
+   ],
+   [
+    "How to rank in ChatGPT",
+    "/blog/how-to-rank-in-chatgpt"
+   ]
+  ]
  }
 }

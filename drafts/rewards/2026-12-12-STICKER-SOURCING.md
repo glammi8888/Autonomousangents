@@ -1,0 +1,140 @@
+# Sticker sourcing for reward packs: buy, don't generate (research, Dec 12, 2026)
+
+For: Megan. Packs from `design/magazine/REWARDS-ADDONS-LOGIC-2026-12-12.md`. Style refs: `design/magazine/inspo/2026-12-12-chrome/` (puffy liquid chrome star; glossy candy-pink balloon letters "FEEL").
+Status: research only. Nothing bought, no seller contacted, no paid file downloaded.
+
+## The short answer
+Our use is two things at once:
+1. **The art ships inside a paid app and users place it themselves** (they pick a letter and put it on their page). In licence language this is a "template / design application" or "create-on-demand" use: the end user, not us, makes the final design.
+2. **Those pages get printed and sold** ($29.99 print-on-demand magazine).
+
+Most marketplace licences ban exactly this combination, even at the top tier. Only one marketplace licence says yes in writing: **Adobe Stock Extended License**. Everything else needs either a written custom licence from the seller, or free open-licensed art (CC0 / MIT), or art we make ourselves (the original plan in the rewards doc).
+
+## The licence rules, quoted (checked Dec 12, 2026)
+
+| Marketplace | Tier that matters | What it says about our use | Verdict |
+|---|---|---|---|
+| **Adobe Stock** | Extended License | Product Specific Terms, last updated Jan 16, 2026, s.3.3(A): Extended grants use "for incorporation into merchandise and template files intended for sale or distribution, without limitation on the number of reproductions or viewers, provided the recipient is only permitted to use or access the Work as incorporated into the merchandise or template" and "For clarity, you may use the Work in connection with (a) electronic templates and design template applications; (b) merchandise ... and (c) 'print on demand' services". Limits: s.7.1(A) must not let a third party "use, download, extract or access the Stock Assets (1) as a stand-alone file"; s.9 "No Print On Demand" for assets licensed under an Unmetered or Unlimited plan. Standard license s.3.1 bans templates and merchandise. | **OK with Extended License**, bought per asset (not on an Unmetered/Unlimited plan). Users must never be able to save a sticker as its own file (only flattened into their page/PDF/print). Price: not shown publicly; Adobe help pages (Mar 2026) say Extended is sold to team contracts/credit packs, not individual plans. Historic price $79.99 per asset. Needs a quote. |
+| **Creative Market** | Extended Commercial | Licence page: Commercial "Cannot be used for: Native apps, web apps, or games". Extended Commercial: "One native app, web app, or game downloaded or sold up to 250,000 times" and "up to 250,000 end products for sale". BUT the on-demand rule (support centre, "Graphics Use in On-Demand Services"): "Any use that allows anyone other than the Licensee, such as an end user, to customize a digital or physical end product using the Licensed Asset is prohibited", including print-on-demand and create-on-demand. | **NOT OK** as-is (users customise pages with the asset). OK only with a written custom licence from the shop. |
+| **Envato Elements** | Subscription licence (one tier) | Envato help centre licence summary: items "cannot be used in on-demand services" (a site where a customer customises a product and orders it), "cannot be offered as part of a print-on-demand service, a custom product configurator, or any similar build-your-own or made-to-order workflow", cannot be "redistributed, even with modifications, as stock assets, templates, tools, or source files"; merchandise only if "the item itself is not the primary commercial value". Also: new projects stop when the subscription ends. | **NOT OK**, no upgrade exists. Skip Envato for this. |
+| **Freepik / Magnific** (freepik.com now redirects to magnific.com) | Premium / Plus / Pro | Terms of use s.8.1 item 5: no use in "printed or electronic items (e.g. t-shirts, cups, postcards ... apps, NFTs, videogames ...) aimed to be resold, in which the Magnific Content is the main element" and "In case of doubt about whether the content is main element, it shall be deemed that the content is main element." s.8.1 item 3: no use "in a database, archive or in any other media/stock product, collection, set ... or library, for distribution or resale". s.8.1 item 4: no "sublicense". Only Pro (s.9.3.4) adds a "Merchandise License" for physical products, max 100,000 units per asset. | **NOT OK**: a sticker library inside an app is a "collection ... for distribution" and the sticker is the main element. Pro's merch licence covers printing but not giving the art to app users. |
+| **Yellow Images** | Extended Commercial ($130 on the item below) | Help centre ("on-demand applications"): "Any use that allows anyone other than the Licensee, such as an end user, to" customise products in print-on-demand, made-to-order or download-on-demand apps is prohibited. Personal tier: "cannot be used in apps". | **NOT OK** as-is. Ask seller for custom licence. |
+| **Etsy shops** (incl. yourdesignmate) | Shop's own terms | Etsy pages blocked automated reading (HTTP 403), so terms could not be read. Typical Etsy digital-art terms seen in other shops: "No digital reselling", POD needs an extended licence, caps like 100 or 2,000 products. | **UNVERIFIED, treat as NOT OK** until the seller confirms in writing (see questions below). |
+| **3dicons.co** | CC0 | "The current version of 3dicons is under CC0 - Creative Commons License." | **OK** (public domain). Clay/gradient style, limited objects. |
+| **Microsoft Fluent Emoji 3D** (GitHub) | MIT | "MIT license" | **OK** for app and print. Small PNGs (about 256 px, verify) so only for small stickers. |
+
+## yourdesignmate: "Pink Chrome Alphabet Bundle" (Megan's find)
+Listing: https://www.etsy.com/listing/4531531995/pink-chrome-alphabet-bundle-3d-bubble
+- **Could not open it.** Etsy returned HTTP 403 to every automated fetch (listing and shop), and no search engine has indexed the listing or the shop. Price, file count, resolution and licence are unconfirmed. Megan, please open it on your phone and screenshot "Item details" + "Shop policies / FAQ".
+- **Does the marketing text cover us? No.** "Create eye-catching logos, t-shirts, branding, stickers, invitations ... perfect for designers, crafters, small businesses, and print-on-demand creators" describes **the buyer** making finished products. "Print-on-demand creators" means *you* design a shirt and a POD shop prints it. It does not give *your customers* the raw letters to build their own designs. In our app the letters themselves are offered to users as design elements, which nearly every licence treats as redistributing the asset (the asset is the main value). "Stickers" in that text means printed stickers the buyer sells, not a digital sticker library inside an app.
+- **Verdict: NOT OK until the seller says yes in writing** to: in-app use by end users + printed magazines sold + no file export. Same for her holographic chrome alphabet (36 PNG, A to Z + 0 to 9) from the same shop.
+- Two-line message to send: see "Questions for sellers" below.
+
+## Options per category
+
+Style match: 1 = off, 5 = matches Megan's refs. "Ask seller" = would be OK only with a written custom licence.
+
+### 1. Pink glossy inflated balloon alphabet (A to Z + 0 to 9)
+| Name | Marketplace | Link | Price | Licence tier | Verdict | Style | Resolution |
+|---|---|---|---|---|---|---|---|
+| 3D Bubble Type, "Pink Plastic" style (+ 7 more styles incl. Iridescent, Chrome) by LarysaZabrotskaya | Creative Market | https://creativemarket.com/LarysaZabr/280526150-3D-Bubble-Type-Letters-and-Numbers | $26 Commercial / **$120 Extended Commercial** | Extended Commercial | NOT OK as-is (on-demand rule); **ask seller**, best style fit and covers category 2 too | 5 | letters about 2100 to 2900 x 3000 px, 300 dpi, 61 chars per style (26 + 10 + 25 symbols) |
+| Bold bubble font, pink plastic Y2K alphabet, transparent background | Adobe Stock | https://stock.adobe.com/images/bold-bubble-font-pink-plastic-typescript-y2k-alphabet-groovy-letters-and-numbers-3d-display-font-three-dimensional-round-typeface-isolated-on-transparent-background/1425733233 | Extended: quote needed (historic $79.99) | Extended | **OK with Extended** | 4 (page blocked; check preview) | not confirmed (page 403) |
+| Pink bubble font, inflated 3D balloon letters and numbers (vector set) | Adobe Stock | https://stock.adobe.com/images/pink-bubble-font-inflated-alphabet-3d-ballon-letters-and-numbers-vector-set-vector-illustration/1140505149 | Extended: quote needed | Extended | **OK with Extended**; vector = any print size | 4 | vector |
+| Pink Balloon Font by Handmadefont | Yellow Images | https://yellowimages.com/stock/pink-balloon-font-156052 | $52 Commercial / $130 Extended | Extended Commercial | NOT OK as-is (on-demand ban); ask seller | 4 | 4000 x 4000 px per PNG + OTF |
+| Pink Chrome Alphabet Bundle (yourdesignmate) | Etsy | https://www.etsy.com/listing/4531531995/pink-chrome-alphabet-bundle-3d-bubble | unknown (403) | shop terms | UNVERIFIED, ask seller. Note: chrome look, and Megan's brief says "not chrome, pink gloss" | 3 to 4 | unknown |
+
+### 2. Holographic / iridescent liquid chrome alphabet
+| Name | Marketplace | Link | Price | Licence tier | Verdict | Style | Resolution |
+|---|---|---|---|---|---|---|---|
+| Liquid Chrome Iridescent 3D Type (Chrome + Iridescent Holo) by LarysaZabrotskaya | Creative Market | https://creativemarket.com/LarysaZabr/25417694-Liquid-Chrome-Iridescent-3D-Type | $14 Commercial / **$80 Extended** | Extended Commercial | NOT OK as-is; ask seller | 5 | about 2000 to 3000 x 3600 px, 72 items per style |
+| 3D Bubble Type, "Iridescent" style (same pack as cat. 1) | Creative Market | https://creativemarket.com/LarysaZabr/280526150-3D-Bubble-Type-Letters-and-Numbers | included in the $120 above | Extended Commercial | NOT OK as-is; ask seller | 4 | 2100 to 2900 x 3000 px |
+| Chrome liquid alphabet set, A to Z + numbers | Adobe Stock | https://stock.adobe.com/ee/images/chrome-liquid-alphabet-set-3d-metal-typography-letters-a-to-z-and-numbers/1593156308 | Extended: quote needed | Extended | **OK with Extended** (silver, not holo; check preview) | 3 | not confirmed |
+| 3D holographic alphabet letters, glossy gradient | Adobe Stock | https://stock.adobe.com/images/3d-holographic-aphabet-letters-glossy-with-gradient-texture-render/1376005541 | Extended: quote needed | Extended | **OK with Extended** | 4 | not confirmed |
+| yourdesignmate holographic chrome alphabet (36 PNG) | Etsy | listing URL not found (shop not indexed, Etsy 403) | unknown | shop terms | UNVERIFIED, ask seller | 5 (per Megan) | unknown |
+
+### 3. Puffy liquid chrome objects (star, heart, key, dollar sign, diamond, champagne glass)
+| Name | Marketplace | Link | Price | Licence tier | Verdict | Style | Resolution |
+|---|---|---|---|---|---|---|---|
+| Set of chrome elements: hearts, stars, flower, cloud, moon, wings, bow; inflated, glossy | Adobe Stock | https://stock.adobe.com/images/3d-rendering-illustration-set-of-chrome-elements-hearts-stars-flower-cloud-moon-wings-bow-inflated-elements-with-glossy-effect-y2k-concept/569495722 | Extended: quote needed | Extended | **OK with Extended**. No key, $, diamond, glass | 5 | 7000 x 4000 px, transparent PNG |
+| 3D Liquid Metal, 122 illustrations by Designessense | Creative Market | https://creativemarket.com/Designessense/42259320-3D-Liquid-Metal-Shapes-Collection | not confirmed | Extended Commercial | NOT OK as-is; ask seller. Mostly abstract shapes | 3 | brand's packs are 5000 x 5000 px |
+| 3dicons (star, heart, gift; no key/$/diamond) | 3dicons.co (CC0) | https://3dicons.co/ | free | CC0 | **OK** but clay/gradient, not chrome | 2 | check download size |
+**Gap:** no pack found with key, dollar sign, diamond and champagne glass in puffy chrome. Make these 4 ourselves to match the Adobe set, or buy single Adobe images per object (4 more Extended licences).
+
+### 4. 3D cute animals (bunny, kitten, puppy), glossy/clay
+| Name | Marketplace | Link | Price | Licence tier | Verdict | Style | Resolution |
+|---|---|---|---|---|---|---|---|
+| Cute 3D clay animals (search; several sets with cat, dog, bunny) | Adobe Stock | https://stock.adobe.com/search?k=clay+animals | Extended: quote needed | Extended | **OK with Extended** (pick one set) | 4 | varies |
+| 3D Animal Icons by RiverVisual | Creative Market | https://creativemarket.com/RiverVisual/292289488-3D-Animal-Icons | not confirmed | Extended Commercial | NOT OK as-is; ask seller | 3 (unverified species) | not confirmed |
+| Fluent Emoji 3D: rabbit, cat, dog, etc. | Microsoft GitHub (MIT) | https://github.com/microsoft/fluentui-emoji | free | MIT | **OK** | 3 | about 256 px: too small for print beyond tiny stickers |
+
+### 5. 3D beauty objects (lipstick, perfume, mirror, skincare jar)
+| Name | Marketplace | Link | Price | Licence tier | Verdict | Style | Resolution |
+|---|---|---|---|---|---|---|---|
+| "Cute 3D beauty and makeup accessories in pink, transparent background" (search) | Adobe Stock | https://stock.adobe.com/search?k=beauty+icons | Extended: quote needed | Extended | **OK with Extended** | 4 | varies |
+| 3D Beauty & Cosmetics Pack by Dudukbersama (via lipstick tag) | Creative Market | https://creativemarket.com/tags/lipstick | not confirmed | Extended Commercial | NOT OK as-is; ask seller; may be a 3D model, not PNG | 3 | not confirmed |
+| Fluent Emoji 3D: lipstick, mirror, lotion bottle | Microsoft GitHub (MIT) | https://github.com/microsoft/fluentui-emoji | free | MIT | **OK** | 3 | about 256 px |
+
+### 6. 3D workout objects (pink dumbbells, kettlebell, water bottle, yoga mat)
+| Name | Marketplace | Link | Price | Licence tier | Verdict | Style | Resolution |
+|---|---|---|---|---|---|---|---|
+| Pink 3D fitness equipment: yoga mat, kettlebell, water bottle, dumbbells (search) | Adobe Stock | https://stock.adobe.com/search?k=workout+pink | Extended: quote needed | Extended | **OK with Extended** | 4 | varies |
+| Pastel pink and purple fitness equipment, transparent background (search) | Adobe Stock | https://stock.adobe.com/search?k=gym+weights+pink | Extended: quote needed | Extended | **OK with Extended** | 4 | varies |
+| Cartoon Gym Icons by 2dvillShop | Creative Market | https://creativemarket.com/VitaliyVill/4368176-Cartoon-Gym-Icons-vector-set | not confirmed | Extended Commercial | NOT OK as-is; also 2D doodle | 1 | vector |
+No 3D glossy workout pack found on Creative Market.
+
+### 7. 3D travel objects / passport stamps
+| Name | Marketplace | Link | Price | Licence tier | Verdict | Style | Resolution |
+|---|---|---|---|---|---|---|---|
+| 3D passport + boarding pass, pastel | Adobe Stock | https://stock.adobe.com/images/3d-icon-passport-with-coupon-air-ticket-boarding-pass-leisure-touring-holiday-summer-vacation-concept-floating-on-isolated-pastel-background-travel-tourism-plane-trip-planning-world-tour-3d-rendering/542663285 | Extended: quote needed | Extended | **OK with Extended** (has a background; needs cut-out) | 3 | not confirmed |
+| Fluent Emoji 3D: luggage, airplane, passport control, globe | Microsoft GitHub (MIT) | https://github.com/microsoft/fluentui-emoji | free | MIT | **OK** | 3 | about 256 px |
+| Passport stamps (dated "PARIS · 03.27", "ARRIVED") | make ourselves | n/a | free | ours | **OK**: stamps are type + border, they must be dynamic (city, date), so no stock pack fits | n/a | vector |
+
+### 8. 3D astrology signs and angel numbers (glossy)
+| Name | Marketplace | Link | Price | Licence tier | Verdict | Style | Resolution |
+|---|---|---|---|---|---|---|---|
+| "3D Glossy Pink Zodiac Symbols with Orbit Ring and Golden Stars" (search) | Adobe Stock | https://stock.adobe.com/search?k=pink+zodiac | Extended: quote needed | Extended | **OK with Extended** | 4 | varies |
+| Gold Zodiac Circle & Signs by Marina Demidova | Creative Market | https://creativemarket.com/marinademidova/1020626-Gold-Zodiac-Circle-Signs | not confirmed | Extended Commercial | NOT OK as-is; flat gold, not 3D | 2 | 5000 x 5000 px |
+| Angel numbers (111 to 1111) | reuse the alphabet's number glyphs | n/a | included | same as alphabet | same verdict as the alphabet licence | 5 | same |
+Sign names ("Virgo") also come from the alphabet pack. Fluent Emoji (MIT) has the 12 zodiac symbols but on purple tiles, off-brand.
+
+## Recommended buy list
+**Recommendation: buy the two alphabets on Adobe Stock with Extended licences, and make the objects ourselves** (Megan's Midjourney presets, as the rewards doc already planned, matched to the Adobe chrome set). Why: the alphabets are the hardest to make consistent across 36+ characters, and Adobe is the only marketplace whose licence clearly says yes to "design template applications" and "print on demand". Objects are one-offs that our presets can match.
+
+| # | Item | Covers | Cost |
+|---|---|---|---|
+| 1 | Adobe Stock: pink inflated balloon alphabet (vector set 1140505149 or PNG 1425733233, pick after preview) | Cat. 1, angel numbers, sign names | Extended, about $80 (quote) |
+| 2 | Adobe Stock: holographic alphabet (1376005541) | Cat. 2 | Extended, about $80 (quote) |
+| 3 | Adobe Stock: inflated chrome hearts/stars set (569495722) | Cat. 3 (star, heart) + style master for the other chrome objects | Extended, about $80 (quote) |
+| 4 | Make ourselves: key, $, diamond, champagne glass, animals, beauty, workout, travel stamps, zodiac icons | Cat. 3 to 8 | $0 cash (Megan's time + existing tools) |
+| 5 | Free fallback: 3dicons (CC0) + Fluent Emoji 3D (MIT) for small stickers | gaps | $0 |
+| | **Total** | all 8 categories | **about $240 + Adobe's team-plan requirement (unknown; may need an Adobe Teams credit pack)** |
+
+All-buy alternative (no making): one Adobe Extended per category image/set, about 8 to 12 assets = **about $640 to $960** at the historic $79.99 price.
+Cheapest-if-seller-agrees alternative: LarysaZabrotskaya "3D Bubble Type" ($120 Extended) covers both alphabets in the exact style (pink plastic + iridescent), but only with her written OK for in-app end-user use and printed sales.
+
+## Categories with no clean-licence option to buy at a marketplace price today
+- **None has a clean option outside Adobe Stock Extended.** Creative Market, Envato, Freepik/Magnific and Yellow Images all ban end-user customisation in an app at every tier.
+- **Cat. 3 (key, dollar sign, diamond, champagne glass in puffy chrome):** no matching pack found anywhere, Adobe included. Make them.
+- **Cat. 7 passport stamps:** must be dynamic (city + date), so make them.
+- **Etsy (incl. yourdesignmate):** unverifiable without Megan opening the pages.
+
+## Top risk
+Adobe Extended is clean on paper but (a) help pages (Mar 2026) say Extended licences are sold only to team contracts, so the price and account type need an Adobe quote, and (b) the app must never let a user save or share a sticker as its own file (s.7.1(A)): stickers only leave the app flattened into a page, PDF or print. Also, many Adobe items are marked "Generated with AI": licence is still valid, but anyone can buy the same art (no exclusivity).
+
+## Questions for sellers (copy, fill in, send from Megan's account)
+Ask only the shops we would actually buy from (LarysaZabrotskaya on Creative Market, yourdesignmate on Etsy).
+
+**Two-line version (Etsy message):**
+> Hi! I'd love to buy your [pack name] for my iPhone app, where subscribers place the letters as stickers on their own magazine pages, and can order printed copies ($29.99, print on demand). Users can't download the PNG files themselves; would you sell a licence that covers this, and at what price?
+
+**What to get in writing (any seller):**
+1. Users of a paid app can place your letters/objects on their own pages (they never receive the files).
+2. Those pages can be printed and sold as magazines (print on demand), with a unit cap if any.
+3. The licence is perpetual and covers app updates; how many units/downloads before a new licence.
+
+## Next steps (recommended order)
+1. Megan opens the yourdesignmate listing and sends screenshots of price + "Item details" + "Shop policies" (2 min).
+2. Ask Adobe Stock for an Extended licence quote for 3 assets on her account type (or confirm a Teams credit pack is needed).
+3. Only after a written yes: buy. Then Visual QA (`design/VISUAL-QA.md`) and log each licence (receipt + licence PDF) in a licence register before the art ships.
+
+Sources (checked Dec 12, 2026): Adobe Stock Product Specific Terms (Jan 16, 2026 PDF via adobe.com/go/stockterms); creativemarket.com/licenses and /licenses/general; Creative Market support "Graphics Use in On-Demand Services"; magnific.com/legal/terms-of-use; Envato Elements help centre licence summary (full terms page returned 403); Yellow Images item 156052 and help article 360017116758; 3dicons.co; github.com/microsoft/fluentui-emoji.

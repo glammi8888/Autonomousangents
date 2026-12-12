@@ -1,3 +1,5 @@
+> ⛔ Send ONLY after the app is live on the App Store and the real link is pasted in (Megan, Dec 12: no launch-date discrepancies). Say "now on the App Store", never a future date.
+
 # ISSUE11 launch press release + 10 launch pitches · DRAFTS (Dec 12, 2026)
 💜 PR Lead for Megan. Skills: public-relations, copywriting, launch, graphify (map: graphs/marketing). Rules: drafts/pr/PITCHING-PLAYBOOK.md.
 Builds on: drafts/pr/press-release-launch.md (v3), drafts/pr/2026-12-01-launch-pitches.md, drafts/pr/MEDIA-LIST.md, the live issue11.app/press page (read Dec 12), CURRENT FACTS in .pipeline/lessons.md, drafts/marketing/2026-12-12-LAUNCH-FROM-ZERO-PLAN.md.

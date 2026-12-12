@@ -1,3 +1,5 @@
+> ⛔ Send ONLY after the app is live on the App Store and the real link is pasted in (Megan, Dec 12: no launch-date discrepancies). Say "now on the App Store", never a future date.
+
 # Backlink launch batch: ISSUE11 (Dec 14, 2026 to Jan 11, 2027)
 Dec 12, 2026 · 💚 GROWTH, Backlink Outreach · first run · skills: link-building, prospecting, cold-email, seo-authority, graphify (map: graphs/marketing/GRAPH_REPORT.md).
 **Drafts only.** Nothing was sent, no form was filled in and nobody was contacted. Megan sends every email from megan@issue11.app, starting **after the App Store link works (Dec 14)**.

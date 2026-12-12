@@ -21,6 +21,19 @@
 5. **Fit rule (always, AI or not):** every text area has a role (headline / intro / body / caption) with a min and max size; text is sized to fit, never cut off, never below print-readable size. Captions only under photos she captioned.
 6. **No AI available** (offline, consent off, error): the page is still made from steps 1, 2, 4 (shortlist picks the first fit) and 5, with her words as written.
 
+## 2b. Graphic design rules the Editor follows (on top of the templates)
+Megan, Dec 12, word for word: "Maybe the logic could have some graphic design skills underneath too? Like maybe it needs some rules to follow (outside of our templates)". The templates set the structure; these rules decide how each page is filled and fine-tuned inside the template's limits. Source of truth: design/magazine/MISE-EN-PAGE.md (grid, Inter Tight only, flat Electric Soft colors, images, page furniture, rhythm, the Editor's checklist), plus design/VISUAL-QA.md. The Editor never invents a new design.
+1. **Hierarchy:** one clear hero per page (the photo or the headline, never both fighting). Headline > intro > body > caption, each a clear step down in size.
+2. **Grid and margins:** everything sits on the template grid; safe margin kept for print (Lulu 0.5 in). Nothing touches the fold on a spread.
+3. **Type:** a fixed size scale (no random sizes); body line length about 45–75 characters; headline max 3 lines; no orphan word alone on a line; no text below print-readable size.
+4. **Photo crops:** faces never cut (forehead, chin, eyes inside the frame), eyes on the upper third, nobody looks off the page edge, no stray logos or readable signs (Visual QA), portrait photos in portrait frames.
+5. **Text on photos:** only where the photo area is calm; contrast checked, else a flat color band behind the text (no gradients, per MISE-EN-PAGE).
+6. **Color:** page color picked from the photo's palette within Electric Soft; max 2 colors plus ink per page.
+7. **White space:** breathing room is part of the design, but no dead zone (an empty area bigger than a photo frame = wrong template).
+8. **Spread balance:** left and right pages work as one: one heavy, one lighter; the image on the outer side; the headline never split across the fold.
+9. **Rhythm across the issue:** no same template twice in a row; alternate dense pages and breathers; a photo-led page after two text-led pages (MISE-EN-PAGE section 8).
+10. **Final check on every page** (automatic, before she sees it): MISE-EN-PAGE section 11 checklist. A page that fails gets "Another look" automatically before it's shown.
+
 ## 3. What she sees: a finished page
 - The page (or spread) full size, labelled plainly: **"Page 7"** or **"Pages 6–7"**, with a clear center fold on spreads.
 - **Three choices only:**
@@ -28,6 +41,9 @@
   - **Another look** → the Editor picks a different template + arrangement from the shortlist (and a new copy edit if she wants). Unlimited, free on the phone; AI copy re-edit capped per day.
   - **Tweak** → a small sheet: **Swap a photo** · **Edit words** (her text, and she can mark which part is the headline) · **Browse templates** (hidden here for people who really want to choose; only templates that fit her content are shown).
 - Retired from today's screen: the 48-layout row, Color, Flip, "Try another", photo counters, "SINGLE PAGE · P.3 BESIDE P.2 · 2-PAGE SPREADS START ON P.4".
+
+## 3b. Seeing all her pages (stays as it is)
+Megan, Dec 12: "The app user should still be able to see all the pages like it does". The Issue tab keeps showing every page of her Issue (the page overview and the reader), now in book order with spreads side by side ("Pages 6–7"). She can open any page and tap Tweak or Another look on it later. "Browse templates" (inside Tweak) still shows every template, with the ones that fit her content first.
 
 ## 4. Guarantees (tested on every template, before launch)
 - Every template is run with short / medium / long text and 1 / 2 / 3+ photos: **no cut text, no split sentence, no empty frame, no empty half-spread**. A template that fails is hidden until fixed.

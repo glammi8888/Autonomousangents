@@ -30,6 +30,9 @@ Keeps: Nov 6 rule (pages are always free to make; nothing is blocked). Not a goa
 
 More packs later (seasonal, birthday, gift Issue), each designed in ISSUE11 art direction.
 
+## Art direction for chrome objects (Megan, Dec 12, word for word: "when I say 3D chrome objects this is what I mean")
+Reference: design/magazine/inspo/2026-12-12-chrome/chrome-star-reference.png (a stock image from Magnific: reference only, we make our own). The look: **puffy, inflated liquid chrome**: soft rounded edges like a balloon, mirror-like silver reflections, soft studio light, a gentle shadow, isolated on a transparent background. Same treatment for every chrome object (star, heart, key, dollar sign, diamond, champagne glass).
+
 ## 3. Using them (stays indie and premium)
 - Tweak → **Add-ons** → pick one → place it; drag, pinch to size, rotate a little. The Editor can suggest a spot.
 - **No limit on add-ons** (Megan, Dec 12, word for word: "If someone wants to make their magazine look like a scrapbook that's fine no need to limit to 2 per page..."). The Editor's own pages stay clean by default; she can add as many as she likes. They never auto-cover a face or the headline (she can still drag one there on purpose), and stay inside the print safe zone.

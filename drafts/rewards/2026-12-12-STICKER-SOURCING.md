@@ -97,6 +97,18 @@ No 3D glossy workout pack found on Creative Market.
 | Angel numbers (111 to 1111) | reuse the alphabet's number glyphs | n/a | included | same as alphabet | same verdict as the alphabet licence | 5 | same |
 Sign names ("Virgo") also come from the alphabet pack. Fluent Emoji (MIT) has the 12 zodiac symbols but on purple tiles, off-brand.
 
+### 9. Y2K sticker collections (Megan, Dec 12: "we can look for sticker collections too y2k style")
+Glossy, holographic, chrome accents, butterflies, hearts, stars, sparkles, word stickers ("xoxo", "bestie", "girly"). Megan rejected "chrome bubbles" as the app/magazine look; earned stickers are fine, but packs that are mostly chrome bubble letters are flagged.
+| Name | Marketplace | Link | Price | Licence tier | Verdict | Style | Resolution |
+|---|---|---|---|---|---|---|---|
+| Y2K holographic iridescent element set: heart, star, bow, butterfly, lightning, crown, diamond, moon, cloud (search result title) | Adobe Stock | https://stock.adobe.com/search?k=holographic+sticker | Extended: quote needed | Extended | **OK with Extended**. Best fit: holo, not bubble letters | 5 | transparent PNG option; size not confirmed |
+| Pastel Y2K Holographic Stickers: shiny retro emblems (marked AI-generated) | Adobe Stock | https://stock.adobe.com/images/pastel-y2k-holographic-stickers-shiny-retro-emblems-for-digital-print-design/1253118127 | Extended: quote needed | Extended | **OK with Extended**; no exclusivity (AI) | 4 | not confirmed |
+| Y2K 3D hologram star / chrome sparkle | Adobe Stock | https://stock.adobe.com/images/y2k-3d-hologram-star-icon-chrome-sparkle-element-sticker-futuristic-retro-spark-star-iridescent-emoji-cartoon-space-object-winter-snowflake-symbol-cartoon-magic-crystal-vector-illustration/1338893703 | Extended: quote needed | Extended | **OK with Extended**; vector | 4 | vector |
+| Y2K Retro Stickers Pack V3 | Envato Elements | https://elements.envato.com/y2k-retro-stickers-pack-v3-XCDA29K | subscription | Elements licence | **NOT OK** (on-demand / template ban, see above) | 3 | about 1500 x 1500 px: too small for print |
+| 90s Y2K Clip Art Pack, hand-drawn PNG (butterflies, smileys; listing says "for Stickers, Scrapbooking & POD") | Etsy | https://www.etsy.com/listing/4457003444 | unknown (403) | shop terms | UNVERIFIED; "POD" here means the buyer's products, not our users. Ask seller | 2 (flat, hand-drawn) | unknown |
+| 3D Stickers by RiverVisual | Creative Market | https://www.creativemarket.com/RiverVisual/292289638-3D-Stickers | not confirmed | Extended Commercial | NOT OK as-is; ask seller | 3 (unverified) | not confirmed |
+None of these is mostly chrome bubble letters. **Word stickers ("xoxo", "bestie", "girly", "I did it")**: no licensed pack found with those exact words; build them from the bought alphabet (#1) so they match and add no extra licence.
+
 ## Recommended buy list
 **Recommendation: buy the two alphabets on Adobe Stock with Extended licences, and make the objects ourselves** (Megan's Midjourney presets, as the rewards doc already planned, matched to the Adobe chrome set). Why: the alphabets are the hardest to make consistent across 36+ characters, and Adobe is the only marketplace whose licence clearly says yes to "design template applications" and "print on demand". Objects are one-offs that our presets can match.
 
@@ -105,9 +117,10 @@ Sign names ("Virgo") also come from the alphabet pack. Fluent Emoji (MIT) has th
 | 1 | Adobe Stock: pink inflated balloon alphabet (vector set 1140505149 or PNG 1425733233, pick after preview) | Cat. 1, angel numbers, sign names | Extended, about $80 (quote) |
 | 2 | Adobe Stock: holographic alphabet (1376005541) | Cat. 2 | Extended, about $80 (quote) |
 | 3 | Adobe Stock: inflated chrome hearts/stars set (569495722) | Cat. 3 (star, heart) + style master for the other chrome objects | Extended, about $80 (quote) |
+| 3b | Adobe Stock: one Y2K holographic element set (heart, star, bow, butterfly...) | Cat. 9 + Moments pack | Extended, about $80 (quote) |
 | 4 | Make ourselves: key, $, diamond, champagne glass, animals, beauty, workout, travel stamps, zodiac icons | Cat. 3 to 8 | $0 cash (Megan's time + existing tools) |
 | 5 | Free fallback: 3dicons (CC0) + Fluent Emoji 3D (MIT) for small stickers | gaps | $0 |
-| | **Total** | all 8 categories | **about $240 + Adobe's team-plan requirement (unknown; may need an Adobe Teams credit pack)** |
+| | **Total** | all 9 categories | **about $320 (4 Adobe Extended licences at the historic $79.99) + Adobe's team-plan requirement (unknown; may need an Adobe Teams credit pack)** |
 
 All-buy alternative (no making): one Adobe Extended per category image/set, about 8 to 12 assets = **about $640 to $960** at the historic $79.99 price.
 Cheapest-if-seller-agrees alternative: LarysaZabrotskaya "3D Bubble Type" ($120 Extended) covers both alphabets in the exact style (pink plastic + iridescent), but only with her written OK for in-app end-user use and printed sales.

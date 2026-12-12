@@ -8,3 +8,13 @@ Rules: drafts/pr/PITCHING-PLAYBOOK.md · contacts: drafts/pr/PITCH-CONTACTS-2026
 | 2026-12-02 | Downtime | Alisha Ramos | alisha@downtimenewsletter.com | A | ☐ | +2 days | |
 | 2026-12-02 | The Verge · Installer | David Pierce | installer@theverge.com (check it's still in the latest issue) | C | ☐ | +2 days | |
 Drafts are in the Gmail account megansagents@gmail.com (the connected one), not Megannancyscott@gmail.com.
+| 2026-12-12 | Oprah Daily | Brigitt Earley | brigitt.earley@gmail.com | New Year vision board | ☐ | Dec 17 | |
+| 2026-12-12 | Brit + Co | Theresa Gonzalez | edit@brit.co | New Year vision board | ☐ | Dec 17 | |
+| 2026-12-12 | TechCrunch | Lauren Forristal | laurenf.techcrunch@gmail.com | New app | ☐ | Dec 17 | |
+| 2026-12-12 | Refinery29 | Lucy Jones | lucyannejones1@gmail.com | Manifesting + action | ☐ | Dec 17 | |
+| 2026-12-12 | The Zoe Report | Aemilia Madden | aemiliamadden@gmail.com | Self-care ritual | ☐ | Dec 17 | |
+| 2026-12-12 | theSkimm | Camryn LaSala | camrynrlasala@gmail.com | January wellness | ☐ | Dec 17 | |
+| 2026-12-12 | TechRadar | Paul Hatton | paulo.n.hatton@gmail.com | Resolution apps | ☐ | Dec 17 | |
+| 2026-12-12 | Entrepreneur | Brittany Robins | brobins@entrepreneur.com | Woman founder | ☐ | Dec 17 | |
+| 2026-12-12 | Kel Rakowski | Kel Rakowski | rakowwwski@gmail.com | Vision notebook | ☐ | Dec 17 | |
+| 2026-12-12 | Collage Club | Hannah Seo | a.hannah.seo@gmail.com | Scissorless collage | ☐ | Dec 17 | |

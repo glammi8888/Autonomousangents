@@ -18,3 +18,4 @@ Drafts are in the Gmail account megansagents@gmail.com (the connected one), not 
 | 2026-12-12 | Entrepreneur | Brittany Robins | brobins@entrepreneur.com | Woman founder | ☐ | Dec 17 | |
 | 2026-12-12 | Kel Rakowski | Kel Rakowski | rakowwwski@gmail.com | Vision notebook | ☐ | Dec 17 | |
 | 2026-12-12 | Collage Club | Hannah Seo | a.hannah.seo@gmail.com | Scissorless collage | ☐ | Dec 17 | |
+| 2026-12-12 | 💚 Growth backlinks (13 sites: Develop Good Habits, SUCCESS, Layers of Beauty, iPhone Life, iDrop News, iGeeksBlog, Artsydee, MakeUseOf, Digital Trends, Reedsy, HealthyWomen, ProWritingAid, Life Coach Hub) | see file | emails NOT yet Warmerly-verified | Backlink/roundup, drafts/growth/backlinks/2026-12-12-launch-batch.md | ☐ (send from Dec 14) | 5 to 7 days after send, 1 max | |

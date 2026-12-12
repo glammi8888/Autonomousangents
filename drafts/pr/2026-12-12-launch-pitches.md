@@ -11,13 +11,13 @@ Builds on: drafts/pr/press-release-launch.md (v3), drafts/pr/2026-12-01-launch-p
 
 ## 1. Press release (one page)
 
-**FOR IMMEDIATE RELEASE · [RELEASE DATE: the day the app is live]**
+**FOR IMMEDIATE RELEASE**
 
-# ISSUE11 launches on the App Store: turn your 2027 vision board into a personal magazine
+# ISSUE11 is now on the App Store: turn your 2027 vision board into a personal magazine
 
 *The new iPhone app turns your saves and your own words into a 40-page magazine about the life you want, with one small action at your own pace.*
 
-LOS ANGELES, [RELEASE DATE] - ISSUE11, a new vision board app for iPhone created by designer and founder Megan Scott Manolova, is available today on the App Store, just in time for New Year vision boards.
+LOS ANGELES - ISSUE11, a new vision board app for iPhone created by designer and founder Megan Scott Manolova, is now available on the App Store, just in time for New Year vision boards.
 
 Every December, vision boards come back for the year ahead, and more people want theirs to become something they can keep and come back to: collage pages, vision notebooks, personal magazines. ISSUE11 is built for that. You bring the Pinterest saves, screenshots and photos you have been collecting, add your own words, and ISSUE11 lays them out as a personal magazine about the life you want in 2027.
 

@@ -1,5 +1,7 @@
 # Rewards: unlockable add-ons for your magazine · LOGIC DRAFT (Dec 12, 2026) · first update after launch
 
+> ✅ **Approved by Megan, Dec 12** ("Yes" to section 6: glow-up level counts actions she did, never her looks · max 2 add-ons per page · first update after launch). Rule change in section 5 approved.
+
 Megan, Dec 12, word for word: "Maybe you unlock stickers or add ons to your magazine" · "I think like cute animal stickers / Cute icons like 3D chrome stars or other objects / Balloon letters / A trip icon like a passport stamp / A beauty level up rank".
 
 Keeps: Nov 6 rule (pages are always free to make; nothing is blocked). Not a goal tracker: no streaks, no points, no guilt. The reward is your own life in print, decorated. Sits on top of the open loop decision (A / B / C, decided after tester feedback).

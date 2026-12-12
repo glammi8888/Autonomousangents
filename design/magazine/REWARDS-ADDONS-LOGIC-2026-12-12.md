@@ -1,6 +1,6 @@
 # Rewards: unlockable add-ons for your magazine · LOGIC DRAFT (Dec 12, 2026) · first update after launch
 
-> ✅ **Approved by Megan, Dec 12** ("Yes" to section 6: glow-up level counts actions she did, never her looks · max 2 add-ons per page · first update after launch). Rule change in section 5 approved.
+> ✅ **Approved by Megan, Dec 12** ("Yes" to section 6: glow-up level counts actions she did, never her looks · no add-on limit (Megan: scrapbook is fine) · first update after launch). Rule change in section 5 approved.
 
 Megan, Dec 12, word for word: "Maybe you unlock stickers or add ons to your magazine" · "I think like cute animal stickers / Cute icons like 3D chrome stars or other objects / Balloon letters / A trip icon like a passport stamp / A beauty level up rank".
 
@@ -24,7 +24,7 @@ Keeps: Nov 6 rule (pages are always free to make; nothing is blocked). Not a goa
 | Any (identity) | **Astrology** (Megan: "Astrology signs : \"Virgo sticker\" Scorpio sticker etc... + their icons but sticker version") | all 12 signs: word sticker ("Virgo") + the sign's icon as a sticker. Her own sign could be unlocked from the start (she picks it once) |
 | Manifestation / signs | **Angel numbers** (Megan, Dec 12: "Angel numbers on stickers too") | 111, 222, 333, 444, 555, 777, 888, 999, 1111, each as a sticker with its one-word meaning (e.g. 222 "alignment", 444 "protection"; same meanings as our live pins) |
 
-**Emojis (always available, not earned)** (Megan, Dec 12: "Even some emojis if they want to"): any emoji as a sticker. For print and PDF we use an open-licensed emoji set (e.g. Noto Emoji or Twemoji, checked before use), not Apple's emoji art, because Apple's emoji images aren't licensed for printed products we sell. Same placement rules (max 2 add-ons per page).
+**Emojis (always available, not earned)** (Megan, Dec 12: "Even some emojis if they want to"): any emoji as a sticker. For print and PDF we use an open-licensed emoji set (e.g. Noto Emoji or Twemoji, checked before use), not Apple's emoji art, because Apple's emoji images aren't licensed for printed products we sell. Same placement rules.
 
 **Page backgrounds (a new kind of add-on):** animal print page options (Megan: "Animal print pages options (zebra, cheetah, etc)"): zebra, cheetah, leopard, snake, cow. Used as a full page background or a band behind the headline; text stays readable (the Editor checks contrast and adds a flat band if needed). Max 1 print per spread.
 
@@ -32,7 +32,7 @@ More packs later (seasonal, birthday, gift Issue), each designed in ISSUE11 art 
 
 ## 3. Using them (stays indie and premium)
 - Tweak → **Add-ons** → pick one → place it; drag, pinch to size, rotate a little. The Editor can suggest a spot.
-- **Max 2 add-ons per page**, never over a face, never over the headline, kept inside the print safe zone.
+- **No limit on add-ons** (Megan, Dec 12, word for word: "If someone wants to make their magazine look like a scrapbook that's fine no need to limit to 2 per page..."). The Editor's own pages stay clean by default; she can add as many as she likes. They never auto-cover a face or the headline (she can still drag one there on purpose), and stay inside the print safe zone.
 - They export and print exactly as they look (high-resolution art).
 
 ## 4. What it needs
@@ -40,9 +40,9 @@ More packs later (seasonal, birthday, gift Issue), each designed in ISSUE11 art 
 - App: earned packs saved on the phone with her Issue (no accounts), an Add-ons tray in Tweak, placement on the page, print/PDF support.
 
 ## 5. Rule change (needs Megan's OK)
-The page maker's indie rule said "Never: stickers, clip-art". Proposed: **"Only earned add-ons in ISSUE11 art direction, max 2 per page, placed by her. No generic clip-art."**
+The page maker's indie rule said "Never: stickers, clip-art". Proposed: **"Add-ons only in ISSUE11 art direction (earned packs + emojis), placed by her, any number (scrapbook is fine). The Editor's own pages stay clean. No generic clip-art."**
 
 ## 6. Questions for Megan (recommended first)
 1. The Glow-up level counts actions she did, never her looks? **(recommended) Yes.** Why: keeps it motivating without any body-image pressure, true to "challenge the doctrine, nurture the believer".
-2. Max 2 add-ons per page? **(recommended) Yes.** Why: keeps pages editorial, not scrapbook clutter.
+2. ~~Max 2 add-ons per page~~ → changed by Megan: no limit; scrapbook is fine.
 3. First update (with video export and "Goes to print")? **(recommended) Yes.** Why: the art takes a few days to make well; launch stays focused.

@@ -4,14 +4,18 @@ Megan, Dec 12, word for word: "the goal of the app is to change your life and cr
 
 **Replaces (needs Megan's explicit OK):** design/PRODUCT-ARCHITECTURE.md (Oct 3) "Never turn ISSUE11 into a ... goal-setting ... app" and the Nov 6 "weekly action stays an optional suggestion". New rule: **ISSUE11 is where your manifestations become actions and your actions become your magazine's rewards. The magazine stays the hero; actions are the game.**
 
-## 1. Write your manifestations (Journal → "My manifestations")
-- **She sees:** a "My manifestations" section at the top of Journal, in her language: "What are you calling in?" Up to 3 active manifestations per Issue (e.g. "Travel solo to Lisbon", "My glow-up year", "Earn $5k a month from my art").
-- **She does:** writes one in her words. Optional: a photo or save that pictures it.
-- **Underneath:** saved on the phone with her Issue. Each manifestation can also become a vision page in her magazine (her choice, via "Add to my issue").
+## 1. "What are you currently manifesting?" (Journal → My manifestations)
+Megan's copy, Dec 12, word for word: "What are you currently manifesting?" with examples "a glow up", "making money", "fix my skin" (Megan: the earlier "What are you calling in?" "sounds too ai").
+- **She sees:** the question, then tappable examples: **a glow up · making money · fix my skin** (+ "Something else" to type her own). Up to 3 active manifestations per Issue.
+- **She does:** taps one or writes her own. Optional photo or save that pictures it.
+- **Underneath:** saved on the phone with her Issue; can become a vision page via "Add to my issue" (her choice).
 
-## 2. The Editor breaks it into actions
-- **She sees:** right after saving: "The Editor's first steps for this" → 3 to 5 small, concrete actions (e.g. "Look up flights to Lisbon", "Open a travel savings note", "Book one solo dinner this week"). She keeps, edits, deletes or writes her own. Nothing is added without her OK.
-- **Underneath:** AI, only with her existing AI consent (and "Read my journal" for journal text). Rules: small and doable this week, her words and context only, no health/money advice, no outcome promises, no "becoming her", crisis words → the existing safety panel. No AI → she writes her own actions (template examples shown).
+## 2. The Editor asks, she talks, the Editor makes the list
+Megan, word for word: "Then editor can help with: ok what would make you accomplish this goal? What steps do you need to take? Then let them speak. Then make a list of actions based off that".
+- **The Editor asks** (one screen, big type): "What would make this happen? What steps do you need to take?"
+- **She speaks:** she answers freely, typing or talking (the iPhone keyboard's microphone dictation; no new permission needed). No word limit, no wrong answers.
+- **The Editor makes her list:** 3 to 5 small, concrete actions taken from HER answer (her words, her ideas, made doable this week). She keeps, edits, deletes or adds. Nothing is saved without her OK.
+- **Underneath:** AI only with her existing AI consent. Rules: her words and context only; small and doable; no outcome promises; no "becoming her"; "fix my skin" and other body/health topics → everyday actions only (e.g. "Book a dermatologist appointment", "Drink water before coffee"), never medical or diet advice; crisis words → the existing safety panel. No AI → her own answer becomes the list, one line per action.
 
 ## 3. Home: this week's actions as an aesthetic list
 - **She sees:** "This week" on Home: 1 to 3 actions as an editorial checklist (big type, a small manifestation label above each, e.g. "LISBON"). Tapping the circle = done. Not a to-do app look: one list, quiet, magazine typography, full-bleed photo of the manifestation behind it.
@@ -19,6 +23,7 @@ Megan, Dec 12, word for word: "the goal of the app is to change your life and cr
 - **She controls the pace:** 1, 2 or 3 actions a week (existing pace setting). Unfinished actions roll to next week quietly. No red, no "overdue", no guilt.
 
 ## 4. Rewards (the game)
+- **Levels** (Megan: "Once they apply that list of actions they get rewards and levels / The higher the level the more rewards and the better your life becomes as your manifestation are becoming real"): every done action counts toward her level; each new level unlocks bigger rewards (Level 1 stickers → higher levels: aesthetic editions, cover star, print perks). Levels only go up, never down. In-app copy celebrates what she DID ("Level 4 · 12 actions lived"), never promises outcomes; "your manifestations are becoming real" is the story we tell in marketing and on the back cover.
 - **Unlocks:** each done action unlocks rewards from design/magazine/REWARDS-ADDONS-LOGIC-2026-12-12.md (approved): sticker packs, glow-up level, passport stamps, aesthetic editions, mystery pack, print perks (10 actions = 20% off a print, 25 = free print; Lulu cost checked first).
 - **Her own treat** (Megan: "create their own reward system"): when she writes a manifestation she can set "After [5] actions, I'll treat myself to [a massage]". At 5: a "Treat yourself" moment with her own words, and it's marked in her Issue.
 - **Where:** rewards live in a "Rewards" space (from You or the 11), not on Home (Megan: "doesn't need to be in home page").

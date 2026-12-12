@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-12 00:2x UTC · HOLD: Apify at cap (resets Dec 24), viral watch skipped; click-test day-7 read planned for a later run today (after a full Dec 11 of data).
 - 2026-12-11 20:2x UTC · HOLD: same as 08:2x (waiting on Megan; Apify at cap; click read Dec 12).
 - 2026-12-11 16:2x UTC · HOLD: same as 08:2x (waiting on Megan; Apify at cap; next read Dec 12).
 - 2026-12-11 12:2x UTC · HOLD: same as 08:2x (waiting on Megan; Apify at cap; next read Dec 12).

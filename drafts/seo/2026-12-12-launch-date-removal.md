@@ -38,3 +38,10 @@ Special lines:
 - /support still says "Order your printed issue on issue11.app. Prints are sold on our website, not in the app." This contradicts /terms and /press ("from the ISSUE11 app"), and /order is a 404.
 - /press downloads (press release PDF, fact sheet PDF) are files; they may still carry the Dec 14 date and embargo. Not editable here.
 - /press headline "ISSUE11 launches on iPhone: ..." and the "App Store: Search ISSUE11 on the App Store" fact have no date but read as live.
+
+## Follow-up (same day): /support + press PDFs
+- /support (Framer version 3ba11ce12, re-curled live): "Finished all 40 pages? Order your printed issue on issue11.app. Prints are sold on our website, not in the app." -> "Finished all 40 pages? Order your printed issue ($29.99) in the ISSUE11 app."
+- /press links 4 PDFs (2 press releases, 2 fact sheets; all 4 are linked live). I checked them only and did not replace any. None say "coming soon". All 4 carry an old launch date, Friday December 11, 2026:
+  - Press releases (swN9p4c3zf3kGeeVbu8mM5Pm0Jg.pdf, bWXeh4NAfuXfue1A4eTS3kRFGaM.pdf): "EMBARGOED UNTIL FRIDAY, DECEMBER 11, 2026, 9:00 AM ET", "LOS ANGELES, December 11, 2026 - ... launches today on the App Store", "Launch offer: from December 11, the code ISSUE100...".
+  - Fact sheets (2EOXyI2QXVtPtadqZxw8avypukg.pdf, 2tjWB9CfU1AicT0tmAhhtrgQTLw.pdf): "LAUNCH: Friday, December 11, 2026. Available on the App Store for iPhone.", "From December 11, the code ISSUE100...", "LAUNCH: Fri, Dec 11, 2026".
+  - These need new PDF files (or the download cards hidden) before any press use. Megan decides.

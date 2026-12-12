@@ -4,11 +4,13 @@ Megan, Dec 12, word for word: "the goal of the app is to change your life and cr
 
 **Replaces (✅ approved by Megan, Dec 12: "Yes let's remove that rule"):** design/PRODUCT-ARCHITECTURE.md (Oct 3) "Never turn ISSUE11 into a ... goal-setting ... app" and the Nov 6 "weekly action stays an optional suggestion". New rule: **ISSUE11 is where your manifestations become actions and your actions become your magazine's rewards. The magazine stays the hero; actions are the game.**
 
+> ⛔ **Megan, Dec 12, word for word: "I did mention that goals/actions aren't part of the magazine".** Manifestations, goals and actions never enter the magazine: no vision pages from manifestations, no "IT HAPPENED" spread, no "Add to my issue" from a manifestation or action. They live in Journal (My manifestations), Home (This week) and You (Rewards). The only magazine touches are the rewards she earns (add-ons she places) and the achievements back cover (her own idea).
+
 ## 1. "What are you currently manifesting?" (Journal → My manifestations)
 Megan's copy, Dec 12, word for word: "What are you currently manifesting?" with examples "a glow up", "making money", "fix my skin" (Megan: the earlier "What are you calling in?" "sounds too ai").
 - **She sees:** the question, then tappable examples: **a glow up · making money · fix my skin** (+ "Something else" to type her own). Up to 3 active manifestations per Issue.
 - **She does:** taps one or writes her own. Optional photo or save that pictures it.
-- **Underneath:** saved on the phone with her Issue; can become a vision page via "Add to my issue" (her choice).
+- **Underneath:** saved on the phone with her Issue. Never becomes a magazine page.
 
 ## 2. The Editor asks, she talks, the Editor makes the list
 Megan, word for word: "Then editor can help with: ok what would make you accomplish this goal? What steps do you need to take? Then let them speak. Then make a list of actions based off that".
@@ -38,7 +40,7 @@ Audit: .claude/skills/addictive-apps (6-question framework, Tim/ZipZap progressi
 - **Streaks, decided (Megan, Dec 12, word for word: "Yes we can do streaks when it only goes up"):** a streak counter that only ever goes up: every week with at least one action adds 1, a quiet week adds nothing and never removes anything. No resets, no "you lost your streak", no guilt.
 
 ## 5. Not magazine content
-Actions themselves never become pages (no "Book yourself a facial" pages). Her magazine = her world (saves, photos, journal, manifestations as vision pages, proof photos she chooses) + the rewards that decorate it.
+Actions themselves never become pages (no "Book yourself a facial" pages). Her magazine = her world (saves, photos, journal, proof photos she chooses) + the rewards that decorate it.
 
 ## 6. Guardrails (her brand, research-backed)
 No streaks that reset · no punishments · no notifications that guilt ("You missed...") · celebration only on her action · she can pause any manifestation · "Delete all my data" covers it all.

@@ -1197,3 +1197,5 @@ Format: `- YYYY-MM-DD · <agent> · <what> · why · cost`
 - 2026-12-11 · Dev Lead · HARD PAYWALL built in Replit main (round 4, Megan's OK; drafts/replit/2026-12-11-hard-paywall-SENT.md): `if (!memberAccess) return <Paywall gate />` in app/_layout.tsx, no Close on the gate, LimitedPreview deleted, "$3.33/month" line kept (Megan: "This is good actually we should Keep"), lib/membership.tsx untouched (re-read). Tests 225/225 (Replit's numbers). OPEN for Megan: paying member offline on first launch lands on the gate; "Delete all my data" not reachable by non-members; Review Notes must say the trial is needed to see the app; Republish before building.
 
 - 2026-12-11 · Megan on the App Review note: print stays live during review; reviewers "can place an order if they want I don't care". Send her the note text only when we are ready to submit.
+
+- 2026-12-12 · Megan: "we might have to reorganize our workforce but not today (creating departments etc)". Parked for after launch; bring it to a Friday retro.

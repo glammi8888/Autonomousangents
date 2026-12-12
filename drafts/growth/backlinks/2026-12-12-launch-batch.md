@@ -144,3 +144,8 @@ Signature for every email:
 
 ## Rules followed
 Drafts only; nothing sent, posted, submitted or bought. No paid links, no swaps, and no link asked in exchange for a code. Each pitch makes one ask and lets the site choose the anchor text. Facts checked against issue11.app and issue11.app/press on Dec 12 (Dec 14 launch, iPhone only, 7-day trial on yearly, $39.99 founding rate until Jan 11, 2027, skip any week, no streaks) and CURRENT FACTS (no audio in v1, so no meditation claims; print not mentioned because the order page wasn't confirmed live). No reviews, users or press claimed. No em dashes.
+
+## Email check (OPS, Warmerly verify_email, Dec 12 01:23 UTC)
+- Catch-all (domain accepts all mail; address is published on the site's own contact page, so OK to send by hand, low volume): contact@layersofbeauty.com, contact@success.com, info@igeeksblog.com, kim@healthywomen.org, pitch@developgoodhabits.com, reviews@iphonelife.com, tips@idropnews.com
+- Unknown, do NOT email: editorial@digitaltrends.com (checker blocked by their server), info@artsydee.com (rejected as spam). Use their contact forms instead, or skip.
+- No address came back "valid" (no catch-all-free confirmation possible for these domains).

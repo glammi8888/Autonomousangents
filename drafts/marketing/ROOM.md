@@ -94,6 +94,7 @@ Hand-off by files, not by calling each other: new article URLs come from the AEO
 - 📌 Pinterest (real, Metricool, ANALYTICS.md): click test day 7 → impressions 14,043 → 22,483 (+60%), saves 105 → 236, outbound 5 → 9 (0.036% → 0.040%; goal 0.2%). Reach grows, clicks don't. Their read: next lever = kit landing pages (cover + page peek), needs Megan's go (Framer).
 - 🔎 SEO/AEO: Dec 12 published wedding-newspaper + couples-vision-board; stripped the launch-date line site-wide.
 - 🎬 Viral: carousels still waiting on Megan's go. 🧵 Reddit / 💸 Media Buyer: no change.
+- Done (PR subagent, commit 41cfc298): ~40 launch-date mentions removed from the press release, pitches, press kit, waitlist emails, IG launch and Product Hunt drafts; designed press PDFs re-rendered. In Megan's "THE NEWS" text only the date words changed ("launches today on the App Store" → "is now on the App Store"). Kept: the Jan 11, 2027 founding-price deadline (a price date, not a launch date). LEFT: the live issue11.app/press download images were made from the old files and may still show "Dec 11"; swapping them needs a Framer edit + publish → Megan's go.
 - Subagents: 1.
 
 **Cycle 45 · Dec 11, 22:25 UTC (daily, Friday)**

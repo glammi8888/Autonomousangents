@@ -18,6 +18,11 @@ Keeps: Nov 6 rule (pages are always free to make; nothing is blocked). Not a goa
 | Travel / adventure | **Passport stamps** | dated city stamps ("PARIS · 03.27"), "ARRIVED", a boarding-pass stub |
 | Beauty / glow up | **Glow-up level** | a level badge for her pages: Level 1 "First glow" → Level 5 "Main character". It counts beauty actions she DID, never how she looks. |
 
+| Friends / fun / going out | **Moments** (Megan, Dec 12: "Some circumstancial stickers like \"I did it\" \"Best friend\" \"bestie\" \"girly\" \"xoxo\" Or a cocktail stickers too") | word stickers "I did it", "Best friend", "Bestie", "Girly", "xoxo"; a cocktail, a martini with a cherry, a champagne pop |
+| Any (identity) | **Astrology** (Megan: "Astrology signs : \"Virgo sticker\" Scorpio sticker etc... + their icons but sticker version") | all 12 signs: word sticker ("Virgo") + the sign's icon as a sticker. Her own sign could be unlocked from the start (she picks it once) |
+
+**Page backgrounds (a new kind of add-on):** animal print page options (Megan: "Animal print pages options (zebra, cheetah, etc)"): zebra, cheetah, leopard, snake, cow. Used as a full page background or a band behind the headline; text stays readable (the Editor checks contrast and adds a flat band if needed). Max 1 print per spread.
+
 More packs later (seasonal, birthday, gift Issue), each designed in ISSUE11 art direction.
 
 ## 3. Using them (stays indie and premium)
@@ -26,7 +31,7 @@ More packs later (seasonal, birthday, gift Issue), each designed in ISSUE11 art 
 - They export and print exactly as they look (high-resolution art).
 
 ## 4. What it needs
-- Art: about 6 pieces per pack × 5 packs = 30 pieces, made in our style (Megan's Midjourney presets / Claude Design), transparent PNG at print resolution, then Visual QA. Megan picks.
+- Art: about 6 pieces per pack × 7 packs + 12 astrology signs (word + icon) + 5 animal-print backgrounds ≈ 70 pieces, made in our style (Megan's Midjourney presets / Claude Design), transparent PNG at print resolution, then Visual QA. Megan picks.
 - App: earned packs saved on the phone with her Issue (no accounts), an Add-ons tray in Tweak, placement on the page, print/PDF support.
 
 ## 5. Rule change (needs Megan's OK)

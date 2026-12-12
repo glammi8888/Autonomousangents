@@ -380,3 +380,18 @@ Megan, word for word: "there are bugs in the layouts and it's not clear whether 
 
 ## Next step (after Megan's answers)
 Draw the proposed screens as one HTML board (v1 | v2 per tab, from the real renders), Megan approves, upload to attached_assets/, then ONE Replit message together with the 44 approved fixes and the 4 bug fixes above. "Save everything. Don't publish."
+
+## Addendum (Megan, Dec 12, build 6, screenshot drafts/replit/testflight-build6/edit-p3-text-fit.png)
+Megan, word for word: "the problem is thst the text size on the layouts is fixed and doesn't make sense with what we're trying to make".
+Seen on Edit p.3 (Cool Girl layout + left page "Book"):
+- Her one sentence is split: headline shows "I am in the" only; the rest is chopped into tiny captions under each photo. Same on the left page ("Book yourself a" / "facial.").
+- Text sizes are fixed per layout slot, whatever the text length.
+- 3rd photo frame empty, its caption floats alone.
+- Label "SINGLE PAGE · P.3 BESIDE P.2 · 2-PAGE SPREADS START ON P.4" is confusing.
+Proposed fix (smart text fit), severity 4:
+1. Never split one sentence across headline and captions.
+2. Headline auto-sizes to fit (min/max per layout), never truncated.
+3. Long text flows into body text at a print-readable size (min ~9 pt at print scale).
+4. Photo captions render only when she wrote a caption for that photo; empty slot = no caption.
+5. Words panel: she can mark which part is the headline; default = first short phrase.
+6. Replace the label with "Pages 2–3" (and "Page 3" for a single page).

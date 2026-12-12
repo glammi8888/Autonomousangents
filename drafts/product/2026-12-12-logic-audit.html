@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ISSUE11 · Logic audit · build 6 · Dec 12</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,300&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F6F3EE;--pink:#F4E4E4;--rose:#C2207E;--ink:#0D0D0D;--grey:#5E5E5B;--line:rgba(13,13,13,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font:400 16px/1.45 'Inter Tight',system-ui,sans-serif;padding:28px 18px 60px}
+.wrap{max-width:1180px;margin:0 auto}
+.kick{font:600 11px/1 'Inter Tight';letter-spacing:.16em;text-transform:uppercase;color:var(--grey)}
+h1{font-weight:600;font-size:clamp(36px,7vw,64px);letter-spacing:-.05em;line-height:.95;margin:12px 0 10px}
+h2{font-weight:600;font-size:clamp(26px,4.4vw,36px);letter-spacing:-.04em;line-height:1;margin:44px 0 6px;border-top:1.5px solid var(--ink);padding-top:14px}
+h3{font-weight:600;font-size:19px;letter-spacing:-.02em;margin-bottom:8px}
+p.lead{max-width:760px;color:#2a2a28}
+.quote{font:italic 300 19px/1.35 'Inter Tight';margin:14px 0;max-width:760px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:22px 0}
+.stat{background:#fff;padding:14px 16px}
+.stat b{display:block;font-size:40px;letter-spacing:-.05em;line-height:1}
+.stat span{font-size:13px;color:var(--grey)}
+.stat.hot{background:var(--ink);color:#fff}.stat.hot span{color:#ddd}
+.tab{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+@media (max-width:720px){.tab{grid-template-columns:1fr}}
+.card{background:#fff;padding:16px 18px}
+.card.now{border-left:4px solid var(--grey)}
+.card.new{background:var(--pink);border-left:4px solid var(--ink)}
+.card .kick{margin-bottom:8px}
+ul{padding-left:18px}li{margin:3px 0}
+.primary{display:inline-block;margin-top:10px;background:var(--ink);color:#fff;font-weight:600;font-size:14px;padding:9px 16px;border-radius:40px}
+.count{display:inline-block;margin-top:10px;font-size:13px;font-weight:600;color:var(--rose)}
+.sev{display:inline-block;min-width:22px;text-align:center;font-weight:700;font-size:12px;padding:2px 6px;border-radius:10px;background:#fff;border:1px solid var(--ink)}
+.sev.s4{background:var(--rose);color:#fff;border-color:var(--rose)}
+.sev.s3{background:var(--ink);color:#fff}
+table{width:100%;border-collapse:collapse;background:#fff;margin-top:12px;font-size:14px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--grey);font-weight:600}
+.scroll{overflow-x:auto}
+.alert{background:var(--ink);color:#fff;padding:18px 20px;margin-top:14px}
+.alert h3{color:#fff}
+.alert .kick{color:#ddd}
+.spread{display:flex;gap:0;margin:12px 0;max-width:420px}
+.pg{flex:1;aspect-ratio:600/776;background:#D9B3FF;position:relative;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;text-align:center;padding:8px}
+.pg.l{background:#fff;box-shadow:inset -14px 0 14px -12px rgba(0,0,0,.25)}
+.pg.r{box-shadow:inset 14px 0 14px -12px rgba(0,0,0,.25)}
+.pg .ph{position:absolute;left:8%;right:8%;top:6%;height:38%;background:#bbb}
+.pg .tx{position:absolute;left:8%;right:8%;top:50%;height:40%;background:repeating-linear-gradient(#999 0 2px,transparent 2px 7px)}
+.empty-card{position:absolute;width:38%;height:30%;border-radius:8px;background:#cfa3f5;border:1.5px dashed #fff}
+.q{background:#fff;padding:16px 18px;margin-top:10px}
+.q b{display:block;margin-bottom:4px}
+.rec{color:var(--rose);font-weight:600}
+footer{margin-top:40px;font-size:13px;color:var(--grey)}
+</style>
+</head>
+<body><div class="wrap">
+
+<div class="kick">ISSUE11 · Logic audit · TestFlight build 6 · Dec 12, 2026 · read-only, nothing sent to Replit</div>
+<h1>One product.<br>Three of everything.</h1>
+<p class="quote">"The app is confusing tbh and lots of repetitive buttons and functions" · Megan</p>
+<p class="lead">Today vs proposed, tab by tab. Grey = today. Pink = proposed (one main button per screen, the magazine first). Full detail with file and line: drafts/product/2026-12-12-LOGIC-AUDIT.md</p>
+
+<div class="stats">
+  <div class="stat hot"><b>1</b><span>severity 4: a 2-page layout can be kept with an empty right page</span></div>
+  <div class="stat"><b>16</b><span>duplicates</span></div>
+  <div class="stat"><b>18</b><span>confusing spots</span></div>
+  <div class="stat"><b>8</b><span>layout bugs</span></div>
+  <div class="stat"><b>4 + 5</b><span>fully + partly fixed by the 44 approved v1.2 fixes</span></div>
+  <div class="stat"><b>5/10</b><span>usability score (Nielsen + Krug)</span></div>
+</div>
+
+<h2>Fix first: the empty 2-page layout</h2>
+<div class="alert">
+  <div class="kick">Severity 4 · blocks the magazine</div>
+  <h3>"The 2 page section layout was present but it's empty"</h3>
+  <p>A spread is two files (left + right). The left page takes your photos and words first. With 1 photo and a short line, the right page gets nothing: it shows empty cards, in the app and in the print file. The maker offers these spreads anyway and lets you keep them.</p>
+  <div class="spread"><div class="pg l"><div class="ph"></div><div class="tx"></div></div><div class="pg r"><div class="empty-card" style="left:6%;top:8%"></div><div class="empty-card" style="right:6%;top:5%"></div><div class="empty-card" style="left:9%;top:52%"></div><div class="empty-card" style="right:6%;top:55%"></div></div></div>
+  <p><b>Fix:</b> only offer a spread when your content fills both pages. If you pick one anyway, each empty frame shows "+ Add photo" and Keep waits until it's full. Never print an empty half.</p>
+</div>
+
+<h2>Where a spread starts and ends</h2>
+<p class="quote">"it's not clear whether the 2 page templates where they start vs where they finish" · Megan</p>
+<div class="tab">
+  <div class="card now"><div class="kick">Today</div><ul>
+    <li>A 1 px grey line as the fold, no spine</li>
+    <li>Reader says "p.2 of 40" on the 2 and 3 spread</li>
+    <li>Issue grid has 6 columns: p.6 and p.7 land on different rows</li>
+    <li>A single page sits next to a flat beige block, so it looks like half a spread</li>
+    <li>Spread tiles in the maker are 49 pt per page</li></ul></div>
+  <div class="card new"><div class="kick">Proposed rule</div><ul>
+    <li>A spread is always one object: two pages, one shadow, a soft spine</li>
+    <li>Always labelled "p.6 to 7 · 2-page spread", page numbers on the outer corners</li>
+    <li>Issue grid in book order: cover and p.1, then 2 and 3, 4 and 5</li>
+    <li>Spreads start on even pages only (already true)</li>
+    <li>Never an empty half</li></ul></div>
+</div>
+
+<h2>Home</h2>
+<div class="tab">
+  <div class="card now"><div class="kick">Today</div><ul>
+    <li>Cover with your action, logo 40 pt</li>
+    <li>7 buttons, "X of 40" shown 3 times</li>
+    <li>Write, Vision and Your issue each with a pill</li>
+    <li>Focus slides in by itself on a new period</li>
+    <li>"Tap to change it" cannot change it</li>
+    <li>96 pt of empty paper at the bottom</li></ul>
+    <span class="count">11 tappable things</span></div>
+  <div class="card new"><div class="kick">Proposed</div><ul>
+    <li>Logo back to your approved Home v2 size (about 156 pt wide)</li>
+    <li>Cover stays the hero, one count line, last 3 pages</li>
+    <li>Write and Vision become quiet cards you tap (Q1)</li>
+    <li>"Your issue" block and "Open my issue" go</li>
+    <li>Focus opens only when you tap</li>
+    <li>Bottom ends right under the last card</li></ul>
+    <span class="primary">I did it</span></div>
+</div>
+<p style="margin-top:10px;font-size:14px"><b>Logo:</b> changed on Dec 10 (Replit task #40, from our weekly action design file). Not in any fix you approved. <b>Made without your approval.</b></p>
+
+<h2>Issue</h2>
+<div class="tab">
+  <div class="card now"><div class="kick">Today</div><ul>
+    <li>Hero, cover card, count, See all pages, bar, next unlock</li>
+    <li>"Contact sheet" grid, long-press to edit</li>
+    <li>Read my issue, Who's this Issue for, Your weeks</li>
+    <li>Editor page ideas shown unasked, Download PDF</li></ul>
+    <span class="count">14 controls</span></div>
+  <div class="card new"><div class="kick">Proposed</div><ul>
+    <li>Hero: tap to read</li>
+    <li>"Your pages" in book order, tap to read, Edit inside the Reader</li>
+    <li>3 quiet rows: Cover · Your weeks · All pages</li>
+    <li>PDF moves to Reader, Share; ideas move behind the 11</li></ul>
+    <span class="primary">New page (p.N)</span></div>
+</div>
+
+<h2>Explore (My saves)</h2>
+<div class="tab">
+  <div class="card now"><div class="kick">Today</div><ul>
+    <li>Called Explore, Saved, Vision, Your vision and Your saves</li>
+    <li>Close-up: heart at the top and a Save button below</li>
+    <li>A tab bar on the close-up</li></ul></div>
+  <div class="card new"><div class="kick">Proposed</div><ul>
+    <li>One name: My saves</li>
+    <li>Close-up: one Save, no tab bar</li>
+    <li>Chips in sentence case, camera roll tile (approved E1, E3)</li></ul>
+    <span class="primary">Add to my issue</span></div>
+</div>
+
+<h2>Journal + Write</h2>
+<div class="tab">
+  <div class="card now"><div class="kick">Today</div><ul>
+    <li>"Make this a page" on cards, "Add to my issue" 3 times in Write</li>
+    <li>"Done" opens a sheet asking the same question again</li></ul></div>
+  <div class="card new"><div class="kick">Proposed</div><ul>
+    <li>One label everywhere: "Add to my issue" (Q3)</li>
+    <li>Write autosaves; Done just closes</li></ul>
+    <span class="primary">Write today's page</span></div>
+</div>
+
+<h2>You</h2>
+<div class="tab">
+  <div class="card now"><div class="kick">Today</div><ul>
+    <li>"Your pace" and "Your rhythm" as 2 rows</li>
+    <li>Feedback is the big black card</li>
+    <li>Tap your name to rename (no hint)</li></ul></div>
+  <div class="card new"><div class="kick">Proposed</div><ul>
+    <li>Pace and Rhythm in one panel</li>
+    <li>Membership is the one card (approved Y2)</li>
+    <li>A visible "Your name" row</li></ul>
+    <span class="primary">Become a member</span></div>
+</div>
+
+<h2>"You did it" moments</h2>
+<div class="tab">
+  <div class="card now"><div class="kick">Today: 3 flows</div><ul>
+    <li>"You did it!" (Win)</li>
+    <li>"Your page is coming in" then "Keep this page"</li>
+    <li>Focus "You did the thing." where "See my page" opens the maker</li>
+    <li>2 different pickers for the next action, 2 "Not now" in a row</li></ul></div>
+  <div class="card new"><div class="kick">Proposed: 1 flow (Q2)</div><ul>
+    <li>Win, Keep, milestone if any, pick next action, Home</li>
+    <li>"Not now" goes Home</li>
+    <li>Focus is the picker only</li></ul>
+    <span class="primary">Keep it in my issue</span></div>
+</div>
+
+<h2>Page maker + Reader</h2>
+<div class="tab">
+  <div class="card now"><div class="kick">Today</div><ul>
+    <li>"Step 1 of 3", step 2 is a spinner</li>
+    <li>Camera roll twice on step 1</li>
+    <li>Keep closes with no landing</li>
+    <li>2 readers, 3 different edit menus, one "Swap a photo" that opens layouts</li></ul></div>
+  <div class="card new"><div class="kick">Proposed</div><ul>
+    <li>2 steps: Pick, then Preview</li>
+    <li>After Keep: the Reader opens on your new page, "Added to your Issue · Undo"</li>
+    <li>One Reader with tap zones (approved R3), one page menu with Delete</li></ul>
+    <span class="primary">Keep page</span></div>
+</div>
+
+<h2>Top 5 to fix</h2>
+<div class="scroll"><table>
+<tr><th>Sev</th><th>What</th><th>Rule broken</th></tr>
+<tr><td><span class="sev s4">4</span></td><td>2-page layout kept with an empty right page</td><td>Prevent errors</td></tr>
+<tr><td><span class="sev s3">3</span></td><td>"Tap to change it" cannot change the action</td><td>Match the real world</td></tr>
+<tr><td><span class="sev s3">3</span></td><td>3 "you did it" flows; "See my page" opens the maker</td><td>Consistency</td></tr>
+<tr><td><span class="sev s3">3</span></td><td>Focus opens by itself</td><td>User control</td></tr>
+<tr><td><span class="sev s3">3</span></td><td>9 ways and 5 labels to start a page</td><td>Consistency, recognition</td></tr>
+</table></div>
+
+<h2>3 questions for you</h2>
+<div class="q"><b>1. Home: Write and Vision as quiet cards (no pills), and remove "Your issue" and "Open my issue"?</b><span class="rec">Recommend yes:</span> keeps your Home v2 look, 7 buttons become 1.</div>
+<div class="q"><b>2. One "you did it" flow: keep "You did it!" and retire the 2 older screens?</b><span class="rec">Recommend yes:</span> it's the one you tested, and the only one with Share.</div>
+<div class="q"><b>3. One label, "Add to my issue", everywhere you start from something, and "New page" only on the Issue tab?</b><span class="rec">Recommend yes:</span> 5 labels for one action become 2. It's a copy change, so it needs your word.</div>
+
+<footer>Dev Lead · read from the Replit code on Dec 12 · skills: vibe-to-pro-ui, ux-heuristics, design-critique, ux-copy, ui-ux-pro-max, expo-native-ui, graphify. Nothing sent to Replit.</footer>
+</div></body></html>

@@ -5,10 +5,10 @@
 Megan, word for word, after build 6: "The layouts feel meh to be honest and lots of it not making sense", "The app looks cheap and doesn't seem elevated to me", "The app is confusing tbh and lots of repetitive buttons and functions". Rule 12: logic first, then screens, then ONE Replit update.
 
 **Source:** Replit app `artifacts/issue11`, read with `read_app_file` on Dec 12 (tabs, focus, win, action-done, maker, write, closeup, reader, pages, weeks, IssueHero, AppTabBar, JournalPageIdeas). The connector returns no line numbers, so lines were counted by hand (`~` = within 3 lines); the testID next to each one is exact and searchable.
-**Skills:** vibe-to-pro-ui (method + AI tells, wins for ISSUE11), ui-ux-pro-max (nav-hierarchy, one primary per screen, back-behavior), expo-native-ui (HIG patterns), graphify (`graphs/app/GRAPH_REPORT.md` maps only the starter repo `issue11/`, so the Replit app was read live). Compared with `design/PRODUCT-ARCHITECTURE.md`, `design/brand-revamp/26-logic-per-tab.png`, `design/V1.2-MILESTONES-MONTH-LOGIC.md`, `drafts/replit/2026-12-11-uiux-pass-fixes.md` (44 approved fixes), `drafts/replit/2026-12-11-cleanup-audit.md`.
+**Skills:** vibe-to-pro-ui (method + AI tells, wins for ISSUE11), ux-heuristics (walkthrough, trunk test, Nielsen + severity), design-critique, ux-copy, ui-ux-pro-max (nav-hierarchy, one primary per screen, back-behavior), expo-native-ui (HIG patterns), graphify (`graphs/app/GRAPH_REPORT.md` maps only the starter repo `issue11/`, so the Replit app was read live). Compared with `design/PRODUCT-ARCHITECTURE.md`, `design/magazine/MISE-EN-PAGE.md`, `design/site-screens/15-home-v2-fit.jpg`, `design/app-v1-screens/weekly-action-2026-12-10/ISSUE11_weekly_action_v2.html`, `design/brand-revamp/26-logic-per-tab.png`, `design/V1.2-MILESTONES-MONTH-LOGIC.md`, `drafts/replit/2026-12-11-uiux-pass-fixes.md` (44 approved fixes), `drafts/replit/2026-12-11-cleanup-audit.md`.
 
 ## Verdict in one line
-The app has **one product and three of everything**: 3 ways to finish an action (win, action-done, focus), 2 action pickers, 2 readers, 3 page-edit menus, 9 ways to start a page under 5 labels, and "X of 40" shown 3 times on Home. That repetition is most of "confusing" and a big part of "cheap": every screen stacks 3 to 7 equal buttons, so nothing reads as the main thing.
+The core magazine feature has a **severity-4 bug** (a 2-page layout can be kept with an empty right page, section 6) and the app has **one product and three of everything**: 3 ways to finish an action (win, action-done, focus), 2 action pickers, 2 readers, 3 page-edit menus, 9 ways to start a page under 5 labels, and "X of 40" shown 3 times on Home. That repetition is most of "confusing" and a big part of "cheap": every screen stacks 3 to 7 equal buttons, so nothing reads as the main thing.
 
 ---
 
@@ -165,64 +165,172 @@ Reached from: Win "Not now" / "Next", and Home "See my page" when the action has
 
 ---
 
-## 2. Duplicates (16)
+## 2. Cognitive walkthrough + trunk test (ux-heuristics)
 
-| # | Same thing, many doors | Where | Keep ONE (recommended) · why |
+Method: ux-heuristics (Krug, Nielsen 1-10, severity 0 to 4), design-critique, ux-copy. Codes used below: **H1** visibility of status · **H2** match the real world · **H3** user control · **H4** consistency · **H5** error prevention · **H6** recognition over recall · **H7** flexibility · **H8** minimalist design · **H10** help · **K1** Krug "don't make me think" · **K3** "get rid of half the words" · **Trunk** Krug trunk test. Severity: 0 none · 1 cosmetic · 2 minor · 3 major · 4 blocks the task.
+
+### Walkthrough of Megan's 4 key tasks (iPhone, member, read from code)
+| Step | What you must do | Does the screen tell you? | Breaks |
 |---|---|---|---|
-| D1 | **Start a page: 9 doors, 5 labels** ("Next", "+", "Make p.N", "Make a page", "Add to my issue", "Make this a page", idea cards, "See my page") | index ~256 · issue ~362 · pages ~205 + empty cells · reader ~44 · closeup ~50 · write ~154/191/200 · journal ~103 · JournalPageIdeas · focus ~73 | **"New page" lives only on the Issue tab** (the dashed next slot, as the tab's one primary). Everywhere you start from content (image, journal entry) it is **"Add to my issue"**. Two labels instead of five; you always know which one you are on. |
-| D2 | **Finish an action: 3 flows** | win.tsx · action-done.tsx (lift + keep) · focus.tsx FC5Lands "You did the thing." → maker | **Keep Win ("You did it!")**: it is the Dec 11 reconnected loop, the only one with Share, and Megan tested it. Retire action-done lift/keep and the Focus done screen. |
-| D3 | **Pick the next action: 2 pickers** | focus.tsx ~185-197 (3 ideas + "Write my own action" + "This is my action") · action-done.tsx "next" (Same again + 3 + "Or write my own" + "Set it") | **Keep the Focus picker** as the one component, opened after Win's "Next". Same ideas, same words, one look. |
-| D4 | **I did it / Not yet: 2 places** | index ~283/285 · focus ~156/157 | **Keep Home** (on the cover, where the action is). Focus becomes the picker only. |
-| D5 | **Readers: 2 (3 with Finale)** | reader.tsx (horizontal) · pages.tsx "Read" modal (vertical, "Swipe up to flip") · finale flip-through | **Keep reader.tsx** (with the approved tap zones R3). Remove "Read" from All pages; Finale may keep its one-time flip. |
-| D6 | **Edit a page: 3 menus + 1 bug** | issue ~315 long-press Alert (Edit · Share) · reader ~115 sheet (3 rows) · pages ~232 sheet (3 rows + Delete) · pages flip "Edit" | **Keep the All pages sheet** (it has Delete) and open it from Reader "Edit" too. Drop the long-press Alert. Bug: in pages.tsx "Swap a photo" opens the same thing as "Pick a layout" (no `mode`), while Reader passes `mode: 'photo'`. Fidelity fix. |
-| D7 | **"X of 40" on Home 3 times** | count row ~214 · Progress ~222 · "Your issue" 56 pt count + 2nd Progress ~357-360 | **Keep the count row** under the cover; drop the "Your issue" block. Issue tab owns the big count. |
-| D8 | **Open the Issue from Home: 3 doors** | "Open my issue" ~361 · thumbnails ~229 · count row ~207 | **Keep the thumbnails** (they open real pages). "Open my issue" repeats the tab bar. |
-| D9 | **Explore from Home: 2 doors side by side** | vision grid ~336 · "Explore your vision" ~345 | **Keep the grid tap**, drop the pill. |
-| D10 | **Write today's page: Home + Journal** | index ~328 · journal ~63 | **Keep Journal's** as the primary. Home's 02 / Write becomes a quiet editorial card (tap → Write), no pill. |
-| D11 | **Your weeks: 2 doors, 2 "contact sheets", 2 settings** | Home count row → /weeks · Issue "Your weeks" ~389 · Issue grid labelled "Contact sheet" ~308 · You "Your pace" + "Your rhythm" | **One door: Issue → "Your weeks"**. Call the Issue grid "Your pages". Merge "Your rhythm" into the "Your pace" panel as one switch. |
-| D12 | **Feedback: 4 places, the loudest on You** | explore ~84 + ~62 · you ~117 · Help "Email support" | Already solved by approved **Y2** (membership becomes You's one black card, feedback a row). Keep Explore's end card (approved logic). |
-| D13 | **Download PDF: 4 places** | issue ~394 · issue 40/40 ~227 · reader share sheet · finale | **Keep it in Reader → Share** and on the 40/40 screen. Drop the Issue tab pill (a print file before 40 pages adds a choice nobody needs daily). |
-| D14 | **Save an image twice on one screen** | closeup heart ~41 + "Save" pill ~51 | **Keep the pill** next to "Add to my issue"; drop the top-right heart. |
-| D15 | **Camera roll: twice on maker step 1** | maker ~306 (inside Your saves) + Upload tab ~385 | Already solved by approved **M3** (Camera roll = first grid tile). Then remove the "Upload" tab: 2 tabs, "Photos" and "Words". |
-| D16 | **Two "Not now" in a row** | win ~205 → action-done next ~365 | Solved by D2 + D3: Win "Not now" goes Home. |
+| **A. Open the app** | land on Home | Monday or a new period: Focus slides in by itself (index ~68-76) before Home is seen | H3, K1 · sev 3 |
+| | understand "what now" | 7 buttons + 3 progress readouts on one scroll; "I did it" is the right one but competes with "Write today's page", "Explore your vision", "Open my issue" | H8, K1 · sev 3 |
+| **B. Make a page** | find where | 9 doors, 5 labels (D1). From Issue: the "+" cell is a 1/6-width dashed tile among 40 tiles | H4, H6 · sev 3 |
+| | pick content | "Your saves / Upload / Words" + an Upload button inside Your saves | H4, H8 · sev 2 |
+| | choose a layout | spreads are offered even when your content fills only the left half; the right half shows **empty** (L1) | H5, H1 · **sev 4** |
+| | keep it | "Keep page" closes the maker with no landing; you don't see where the page went (C8) | H1 · sev 3 |
+| **C. Finish an issue (40 pages)** | see progress | count shown, but "5 pages to p.20 · your cover story" (issue ~303) promises a reward that does not exist yet (v1.2 gap 1) | H2 · sev 2 |
+| | find a page to fix | long-press (hidden) or All pages → tap → sheet; 3 different menus (D6) | H6, H4 · sev 3 |
+| | know where a spread starts/ends | no spine, label "p.2 of 40" on a 2-3 spread, Issue grid splits spreads across rows (L2-L5) | H2, H4 · sev 3 |
+| **D. Print** | reach print | only at 40/40 (Issue tab turns into the print screen); no preview of this earlier except "N to print" in All pages | H1 · sev 2 |
+| | order | consent box + "Order my print · $29.99" is clear; but 4 more buttons under it (C18) | H8 · sev 2 |
+| | after paying | "I've ordered it" is a self-report button (print, noted only) | H1 · sev 2 |
 
-Also repeated on every tab: the wordmark masthead + a label that repeats the tab name ("YOU", "JOURNAL"). Approved **Y1** removes it on You; do the same on Journal (same fix, no new copy).
+### Trunk test (drop in cold: brand? which screen? sections? my options? where am I? search?)
+| Screen | Brand | Screen name | Sections | Options clear | You are here | Result |
+|---|---|---|---|---|---|---|
+| Home | yes, but the masthead shrank to 40 pt (H-1) | none on screen ("Issue 01 · Week 14" label) | tab bar | no: 7 equal buttons | tab bar | **partial** |
+| Explore | yes | "Images." / "Saved." · tab says Explore · Megan named it My saves | tab bar | yes | tab bar | **partial** (3 names) |
+| Issue | yes | "Your personal magazine" + title | tab bar | no: 14 controls | tab bar | **partial** |
+| Journal | yes | header shows the date, not "Journal" (empty state shows "Journal") | tab bar | yes | tab bar | **partial** |
+| You | yes | "You" | tab bar | mostly | tab bar | pass |
+| Focus | yes (wordmark = back) | "01 / Focus" + "p.01": reads like page 1 of your magazine | a tab bar shows "Home" active on a full-screen moment | yes | wrong (says Home) | **fail** |
+| Maker | no | "New page · Step 1 of 3" | none (modal, fine) | yes | step label | pass |
+| Reader | no | "p.N of 40" / "Cover" | none | Done / Edit / Share | slider | pass, spread label weak (L3) |
+
+**Heuristic score (ux-heuristics scoring): 5 / 10.** One severity-4 issue (empty spreads), eight severity-3 issues; navigation, consistency and minimalism rows of the Quick Diagnostic fail. To reach 9-10: fix L1, merge the duplicate flows (D1-D6), one primary per screen.
 
 ---
 
-## 3. Confusing (18)
+## 3. Duplicates (16)
 
-| # | What | Where | Why it confuses |
-|---|---|---|---|
-| C1 | "See my page" opens the **page maker** | focus.tsx ~73 | The label promises your page; you land on "What goes on this page?". |
-| C2 | "Tap to change it" can't change it | index ~179 → focus.tsx | With an open action, Focus only shows I did it / Not yet. No way to change the action. Dead end. |
-| C3 | Focus opens by itself | index ~68-76 | On the first open of a new period, a full-screen Focus slides over Home with no tap. Feels like a pop-up ad. |
-| C4 | Same row, two destinations | index ~211 | The count row opens Your weeks or All pages depending on a setting in You. |
-| C5 | Two things called "contact sheet" | issue ~308 vs weeks.tsx | The page grid and the film strip share a name. |
-| C6 | "Your pace" vs "Your rhythm" | you ROWS ~38 | Rhythm only shows or hides the counter. Two near-synonyms, one is a display toggle. |
-| C7 | "Step 1 of 3" where step 2 is a spinner | maker ~276, ~423 | Three steps promised, two real. Approved M6 (3-part bar) would make this louder: change it to 2 steps. |
-| C8 | Maker ends with no landing | maker `keep()` → `router.back()` | After "Keep page" the screen just closes. The action flow gets "You did it!", the maker gets nothing. You don't see where the page went. |
-| C9 | Hidden gestures | issue long-press ~346 · You name tap ~110 · Home tab 3 s · You footer 3 s | Edit/Share from the grid and renaming are invisible. Diagnostics must leave the App Store build (cleanup #9). |
-| C10 | Reader: swipe only, "p.1" on the cover | reader ~93-150 | Solved by approved **R3 + R4**. |
-| C11 | Focus has no visible back | focus ~88 | The wordmark is the back button. Solved by approved **F1**. |
-| C12 | A tab bar on full-screen moments | focus ~238 · closeup ~69 | Partly solved by **F5** (Focus). Close-up not covered. Note: these two use the `router.replace` fallback in AppTabBar, so **cleanup #17 is wrong**: do not delete that branch until both are gone. |
-| C13 | Done → another "Add to my issue" question | write ~190 → ~200 | "Done" opens a sheet that asks the same question as the button next to it. |
-| C14 | "Not now" leads to another task | win ~205 → action-done "next" | Saying not now gives you "Your next action" to fill in. |
-| C15 | AI cards shown unasked on Issue | issue ~393 JournalPageIdeas | "Page ideas from the Editor" sits between settings rows with "More ideas" + "Dismiss". Breaks "AI invisible until useful", and repeats Journal's "Make this a page". |
-| C16 | 4 names for one thing | Explore tab · "Saved." · Home "03 / Vision" + "Explore your vision" · close-up "Your vision" · maker "Your saves" | Megan named it **My saves** (Oct 16). |
-| C17 | "Who's this Issue for?" in the middle of Issue | issue ~385 | A once-per-issue setting sits between "Read my issue" and "Your weeks", and also auto-opens on a new issue (~72). |
-| C18 | 40/40 screen: 5 stacked buttons, one is "I've ordered it" | issue ~223-230 | Order, Download, Read, Play finale, I've ordered it. Print flow: noted only, not changed. |
+| # | Same thing, many doors | Where | Principle broken · sev | Keep ONE (recommended) · why |
+|---|---|---|---|---|
+| D1 | **Start a page: 9 doors, 5 labels** ("Next", "+", "Make p.N", "Make a page", "Add to my issue", "Make this a page", idea cards, "See my page") | index ~256 · issue ~362 · pages ~205 + empty cells · reader ~44 · closeup ~50 · write ~154/191/200 · journal ~103 · JournalPageIdeas · focus ~73 | H4 consistency, H6 · **3** | **"New page" lives only on the Issue tab** (the next slot, the tab's one primary). From content (image, journal entry) it is always **"Add to my issue"**. Two labels instead of five. |
+| D2 | **Finish an action: 3 flows** | win.tsx · action-done.tsx (lift + keep) · focus.tsx "You did the thing." → maker | H4, H8 · **3** | **Keep Win ("You did it!")**: the Dec 11 reconnected loop, the only one with Share, the one Megan tested. Retire action-done lift/keep and the Focus done screen. |
+| D3 | **Pick the next action: 2 pickers** | focus ~185-197 · action-done "next" | H4 · **2** | **Keep the Focus picker**, opened after Win's "Next". |
+| D4 | **I did it / Not yet: 2 places** | index ~283/285 · focus ~156/157 | H4, H8 · **2** | **Keep Home** (on the cover). Focus becomes the picker only. |
+| D5 | **Readers: 2 (3 with Finale)** | reader.tsx (horizontal) · pages.tsx "Read" modal (vertical) · finale | H4 · **2** | **Keep reader.tsx** (+ approved R3 tap zones). Remove "Read" from All pages. |
+| D6 | **Edit a page: 3 menus + 1 bug** | issue ~315 long-press Alert · reader ~115 sheet · pages ~232 sheet (+ Delete) · pages flip "Edit" | H4, H6 · **3** | **Keep the All pages sheet** (it has Delete), open it from Reader "Edit" too; drop the long-press Alert. Bug: pages.tsx "Swap a photo" passes no `mode`, so it equals "Pick a layout" (reader.tsx passes `mode: 'photo'`). |
+| D7 | **"X of 40" on Home 3 times** | count row ~214 · Progress ~222 · "Your issue" 56 pt count + 2nd bar ~357-360 | H8, K3 · **2** | **Keep the count row**; drop the "Your issue" block. |
+| D8 | **Open the Issue from Home: 3 doors** | "Open my issue" ~361 · thumbnails ~229 · count row ~207 | H8 · **1** | **Keep the thumbnails**; "Open my issue" repeats the tab bar. |
+| D9 | **Explore from Home: 2 doors side by side** | vision grid ~336 · "Explore your vision" ~345 | H8 · **1** | **Keep the grid tap**, drop the pill. |
+| D10 | **Write today's page: Home + Journal** | index ~328 · journal ~63 | H8 · **1** | **Keep Journal's** as the primary; Home's Write becomes a quiet tappable card. |
+| D11 | **Your weeks: 2 doors, 2 "contact sheets", 2 settings** | Home count row · Issue "Your weeks" ~389 · Issue grid "Contact sheet" ~308 · You "Your pace" + "Your rhythm" | H4, H2 · **2** | **One door: Issue → "Your weeks"**. Call the Issue grid "Your pages". Merge Rhythm into the Pace panel. |
+| D12 | **Feedback: 4 places, loudest on You** | explore ~84 + ~62 · you ~117 · Help | H8 · **1** | Already solved by approved **Y2**. |
+| D13 | **Download PDF: 4 places** | issue ~394 · 40/40 ~227 · reader share · finale | H8 · **1** | **Keep Reader → Share** and the 40/40 screen. |
+| D14 | **Save an image twice on one screen** | closeup heart ~41 + "Save" pill ~51 | H8, H4 · **1** | **Keep the pill**, drop the top heart. |
+| D15 | **Camera roll twice on maker step 1** | maker ~306 + Upload tab ~385 | H8 · **2** | Solved by approved **M3**; then remove the "Upload" tab (Photos · Words). |
+| D16 | **Two "Not now" in a row** | win ~205 → action-done ~365 | H3 · **2** | Solved by D2 + D3: Win "Not now" goes Home. |
 
-**Top 5 (most felt):** C2 "Tap to change it" dead end · D2/C1 three different "you did it" screens and "See my page" opening the maker · C3 Focus opening by itself · D1 nine ways and five labels to start a page · D6/C9 three edit menus, one only by long-press.
+Also on every tab: the wordmark masthead + a label repeating the tab name ("YOU", "JOURNAL"). Approved **Y1** removes it on You; do the same on Journal.
 
 ---
 
-## 4. Proposed SIMPLE logic (max 1 primary per screen, magazine first)
+## 4. Confusing (18)
+
+| # | What | Where | Principle broken · sev | Why it confuses |
+|---|---|---|---|---|
+| C1 | "See my page" opens the **page maker** | focus ~73 | H2, H4 · **3** | Promises your page; lands on "What goes on this page?". |
+| C2 | "Tap to change it" can't change it | index ~179 → focus | H2, H3 · **3** | Focus only offers I did it / Not yet when an action is open. Dead end. |
+| C3 | Focus opens by itself | index ~68-76 | H3, K1 · **3** | A full-screen modal slides over Home with no tap. |
+| C4 | Same row, two destinations | index ~211 | H4 · **2** | Count row opens Your weeks or All pages depending on a You setting. |
+| C5 | Two things called "contact sheet" | issue ~308 vs weeks.tsx | H4, H2 · **2** | Page grid and film strip share a name. |
+| C6 | "Your pace" vs "Your rhythm" | you ROWS ~38 | H2, K3 · **2** | Near-synonyms; one is only a show/hide toggle. |
+| C7 | "Step 1 of 3", step 2 is a spinner | maker ~276, ~423 | H1, H2 · **1** | Approved M6 would make it louder: use 2 steps. |
+| C8 | Maker ends with no landing | maker `keep()` → `router.back()` | H1 · **3** | You don't see where the page went; the action flow gets a celebration, the maker nothing. |
+| C9 | Hidden gestures | issue long-press ~346 · You name ~110 · Home tab 3 s · You footer 3 s | H6, H7 · **2** | Edit/Share and rename are invisible; diagnostics must leave the store build. |
+| C10 | Reader swipe only, "p.1" on the cover | reader ~93-150 | H6 · **2** | Solved by approved **R3 + R4**. |
+| C11 | Focus has no visible back | focus ~88 | H3 · **2** | Solved by approved **F1**. |
+| C12 | Tab bar on full-screen moments | focus ~238 · closeup ~69 | H4, Trunk · **2** | Partly solved by **F5**. These use AppTabBar's `router.replace` fallback, so **cleanup #17 is wrong**: keep that branch until both are gone. |
+| C13 | Done → asked again | write ~190 → ~200 | H8 · **2** | "Done" opens a sheet asking the button-next-to-it's question. |
+| C14 | "Not now" leads to another task | win ~205 → action-done "next" | H3 · **2** | Saying not now hands you "Your next action". |
+| C15 | AI cards shown unasked on Issue | issue ~393 | H8 + "AI invisible until useful" · **2** | Repeats Journal's "Make this a page". |
+| C16 | 4 names for one thing | Explore · "Saved." · "03 / Vision" · "Your vision" · "Your saves" | H4, H2 · **2** | Megan named it **My saves** (Oct 16). |
+| C17 | "Who's this Issue for?" mid-screen | issue ~385, auto-opens ~72 | H8 · **1** | A once-per-issue setting between daily rows. |
+| C18 | 40/40: 5 stacked buttons | issue ~223-230 | H8 · **2** | Print: noted only. |
+
+**Top 5 (most felt):** L1 empty spreads (sev 4) · C2 "Tap to change it" dead end · D2/C1 three "you did it" flows, "See my page" opens the maker · C3 Focus opening by itself · D1 nine doors and five labels to start a page.
+
+### UX copy for the confusing labels (ux-copy: verb first, outcome matches label, same term everywhere). Copy changes: need Megan's OK.
+| Today | Problem | Proposed |
+|---|---|---|
+| See my page (Focus, opens the maker) | outcome doesn't match | gone with D2, or "Make my page" |
+| Tap to change it | can't change | "Change this week's action" (and make it work) |
+| Make this a page / Add to my issue / Make p.N / Make a page / Next | 5 labels, 1 action | "Add to my issue" (from content) · "New page" (Issue tab) |
+| Contact sheet · Showing up N weeks (Issue grid) | same name as the film strip | "Your pages" |
+| Your rhythm | jargon | merged into "Your pace" as "Show my weeks" |
+| New page · Step 1 of 3 | step 2 is not a step | "New page · 1 of 2" |
+| Keep page (closes silently) | no outcome | keep the label; add the toast "Added to your Issue · Undo" (approved Nov 20 board) |
+| Saved. / Explore your vision / Your vision | 3 names | "My saves" |
+
+---
+
+## 5. Home: the logo and the empty bottom (Megan, Dec 12)
+
+Megan, word for word: "The logo in the homepage is too small which I hadn't agreed to." and "there is a lot of white space in the bottom of the homepage too".
+
+| | Today (code) | Approved | When it changed |
+|---|---|---|---|
+| **Logo** | `<Wordmark light size={40} />` on the photo, index.tsx ~170 = **40 pt tall** | Home v2, Megan Nov 20 (`design/site-screens/15-home-v2-fit.jpg`, logic board 26 "Home v2 (Megan, Nov 20)"): ink masthead on paper above the cover, about **118 pt tall x 156 pt wide** at 390 pt (measured: 164 px of 543 px wide image) | Dec 10: the Dev Lead weekly-action design `design/app-v1-screens/weekly-action-2026-12-10/ISSUE11_weekly_action_v2.html` (`hHome`, `.mhead` logo `height:40px`) put a 40 px white logo on the photo hero. Megan built it herself as **Replit task #40** from that file (`drafts/replit/2026-12-10-weekly-action-check.md`). The brief `2026-12-10-weekly-action-PROMPT.md` § 1 and the 23 numbered review fixes she approved ("yes to all") never mention the logo size. **Change made without Megan's approval.** |
+| **Bottom space** | ScrollView `paddingBottom: 96` (index.tsx ~146) under the last button "Open my issue"; the tab bar is a normal bar, not floating ((tabs)/_layout.tsx `tabBar` → AppTabBar in the layout flow), so the 96 pt is empty paper on top of the tab bar. Same pattern: Issue 110, Explore 110, Journal 110 | The approved Home file ends the scroll about 50 px after "Open my issue" (`hHome`: 2010 px scroll, tab bar 84 px outside it). Nothing else is designed below it | Same Dec 10 round (#40) or earlier; the 96 was sized for a floating tab bar |
+
+**Fix (fidelity, goes straight into the next batch):** masthead back to the approved Home v2 size (about 156 pt wide, full logo visible, never cropped). Bottom: padding = the 11 mark's height + 16 pt (same rule as approved J5 / E5), on all 4 tabs. If Megan says yes to Q1 the "Your issue" block goes too, and Home ends on the 03 Vision card.
+
+---
+
+## 6. Magazine layouts: spreads, and the empty 2-page layout (Megan, Dec 12)
+
+Megan, word for word: "there are bugs in the layouts and it's not clear whether the 2 page templates where they start vs where they finish" and "The 2 page section layout was present but it's empty". Rules: `design/magazine/MISE-EN-PAGE.md`.
+
+### 6a. Why a 2-page layout shows up empty (L1, **severity 4**, blocks the core magazine feature)
+1. A spread is two layout files, e.g. `lib/layouts/defs/Y01-L.ts` + `Y01-R.ts`. When a page has `spreadGroup`, `resolveNodes()` uses `pairFor()` (lib/layouts/engine.ts, "registry + spread pairing" near the end) to merge both halves into one 1200 x 776 spec with **global** slots: left photos first, then right photos; left text slots first, then right.
+2. Photos fill global slots in order (`P(i) = photoMap[side][i]`), words fill text slots in document order (`allocateText()`, engine.ts top). So the **left page eats everything first**.
+3. Example Y01: left = 1 photo + 2 body columns of 1,352 characters each; right = 4 photo cards + 4 standfirsts. With the usual 1 photo and a 1-line action, the right page gets **0 photos and 0 words**: it renders as 4 empty lilac cards on lilac. Empty text nodes are dropped (`if (!text || !text.trim()) return null`) and an image slot with no photo prints as an empty box (`if (n.photo === undefined) return '<div …></div>'` in the PDF renderer; the app renderer `lib/layouts/native.tsx` was not read, so check it on device).
+4. The maker offers it anyway: the template strip shows spreads whenever the slot allows (`asSpread = canSpreadAtN && spreadPartner(l.id) && l.side === 'left'`, maker.tsx ~440), the preview only *says* "This layout holds 5 photos (1 of 5 added). Add 4 more to fill every frame." (maker.tsx ~430), and **Keep is not blocked** (`keep-page` ~545). `addSpread()` then stores both halves with the same photos/words (maker.tsx `keep()`), and the empty half goes into the Reader and the print PDF.
+5. Breaks MISE-EN-PAGE § 5 "Every spread has photos: at least 1, and 2–6 is the norm" in spirit (one half has none) and MakerSpread's own rule "no invented content" keeps the empty half empty.
+
+**Fix (recommended, in order):**
+- (a) **Never offer a spread the content can't fill.** In `shortlistLayouts()` (lib/editor/planner.ts, not read in full: verify what it checks today) only include a spread when `photos.length >= getLayoutPlanningSlots(layout, true).photos.length` and the words reach at least one text slot on the right half; otherwise offer single pages only.
+- (b) If she picks one anyway from "See all": every empty frame shows **"+ Add photo"** inside the maker (tap = her saves / camera roll, Camera roll first), and **Keep is disabled** with "Add 4 photos, or pick a single page". Never fill from stock and never auto-pick her photos (her magazine, her choice).
+- (c) Guard in the store and the PDF: refuse to save or print a spread half with 0 filled photo slots and 0 words (test: every Y-spread with 1 photo + 10 words must be rejected by the shortlist).
+
+### 6b. Where a spread starts and ends: today
+| Where | What you see | File | Why it's unclear |
+|---|---|---|---|
+| Maker preview | two halves, a **1 px grey line** as the fold; a 10 pt chip "2-page spread" / "Single page" + grey text "Left & right together · p.6–7" | components/MakerSpread.tsx (divider `left: half - 0.5, width: 1`) · maker.tsx ~418-428 | No spine; the chip is tiny; on a single page the other half is a flat beige block (`C.paperWarm`), so a single page also looks like half a spread. |
+| Maker template strip | spread tiles 116 pt with both halves at 98 pt total; name has "(left)" stripped | maker.tsx `TemplateStripTile` ~40-80 | At 49 pt per half you can't tell one page from two. |
+| Reader | spreads side by side, but the label says **"p.2 of 40"** on the 2-3 spread; a missing facing page is a beige half with "p.N" | reader.tsx ~95 (`setIdx(slide.left ?? slide.right)`), blank half ~80 | Never says "p.2–3"; a single page reads as a broken spread. |
+| Issue tab grid | **6 columns, p.1 first**: pairs 2-3, 4-5 sit in a row, then **6 \| 7 splits across the row break** (also 18-19, 30-31) | issue.tsx ~331 `numColumns={6}` | The grid ignores spreads entirely. (Assumes `buildContactSheet()` starts at p.1; verify on device.) |
+| All pages | spread rows `[2,3] … [38,39]`, but the halves are separate tiles with a **4 pt gap** and separate shadows | pages.tsx `BOOK_ROWS`, `gap: 4` | Approved **S1** fixes this one (one shared shadow + centre fold). |
+| Home thumbs / Win | single pages only; the right half of a spread can show alone as "p.7" | index.tsx ~229 · win.tsx | A half page shown alone. |
+
+### 6c. Other layout bugs found
+| # | Bug | File | Sev |
+|---|---|---|---|
+| L2 | Issue grid splits every 3rd spread across rows (above) | issue.tsx ~331 | 3 |
+| L3 | Reader label "p.2 of 40" on a 2-page spread; blank beige half | reader.tsx ~95, ~80 | 2 |
+| L4 | No spine shadow anywhere in the app (MISE-EN-PAGE § 2: "a 100 px soft gradient centred on the fold") | MakerSpread.tsx divider · pages.tsx gap 4 | 2 |
+| L5 | Spread tiles too small to read in the strip | maker.tsx TemplateStripTile | 2 |
+| L6 | Layout data breaks the rules: Y01-R uses font **"Unbounded" 900** (§ 3: Inter Tight only) and **rotated sticker cards** (`tf: matrix(...)` rotations; § 5: never rotated collage). Likely in other generated defs too: add a test that fails on any `family` other than Inter Tight and any rotation | lib/layouts/defs/Y01-R.ts | 2 |
+| L7 | Y43-R has no Y43-L: a "right half" design used as a single page (the engine comment admits it) | lib/layouts/index.ts · engine.ts `spreadPartner` | 1 |
+| L8 | The default fallback layout is a right-half spread design: `resolveLayout()` falls back to `'Y39-R'` | components/PageView.tsx `resolveLayout` | 2 (verify which pages hit it) |
+
+### 6d. Proposed clear rule for spreads (needs Megan's OK for the look; the logic is a fix)
+1. **A spread is one object everywhere**: two halves side by side, one shared shadow, a soft spine in the middle (MISE-EN-PAGE § 2), in the maker, Reader, All pages, Issue grid and Home thumbs.
+2. **Always labelled as a pair**: "p.6–7 · 2-page spread" in the Reader and maker; folios bottom-outer on each half (left page number bottom-left, right page bottom-right).
+3. **Issue grid in book order**: row 1 = cover | p.1, then 2-3, 4-5 … (2 pairs per row = 4 columns), so a spread never breaks across a row. Same order as All pages and the print PDF.
+4. **Spreads start on even pages only** (already true: `canSpreadStartOnPage`), and the maker always shows the real facing page next to a single page, never a beige block.
+5. **Never an empty half** (6a): offered only when the content fills both halves; otherwise "+ Add photo" frames in the maker and Keep disabled.
+6. **Turning**: the Reader turns one spread per swipe or tap (already), and Home shows a spread as one double thumbnail.
+
+---
+
+## 7. Proposed SIMPLE logic (max 1 primary per screen, magazine first)
 
 | Screen | Today | Proposed | Primary |
 |---|---|---|---|
-| **Home** = this week | Cover + 7 buttons + 3 progress readouts + 3 sections with pills; Focus can open by itself | Cover with your action stays the hero. Under it: one count line + last 3 pages (tap = read). 02 Write and 03 Vision stay as **quiet editorial cards** (tap the card), no pills. "Your issue" block removed. Focus opens only on tap. | **I did it** (open) · **Pick this week's action** (none) · **See p.N** (done) |
-| **Issue** = the magazine | Hero + cover card + count + See all + bar + unlock + grid + Read + Who's it for + Your weeks + AI ideas + PDF | Hero (tap = read) · "Your pages" grid (tap = read, Edit inside the Reader) · next slot pinned as the one button · 3 quiet rows: Cover · Your weeks · All pages. "Who's this Issue for?" moves into the title sheet. AI ideas move behind the 11. PDF moves to Reader → Share. | **New page (p.N)** |
+| **Home** = this week | Cover + 7 buttons + 3 progress readouts + 3 sections with pills; Focus can open by itself | Cover with your action stays the hero. Under it: one count line + last 3 pages (tap = read). 02 Write and 03 Vision stay as **quiet editorial cards** (tap the card), no pills. "Your issue" block removed. Focus opens only on tap. Masthead back to the approved size; bottom padding = 11 mark + 16 pt. | **I did it** (open) · **Pick this week's action** (none) · **See p.N** (done) |
+| **Issue** = the magazine | Hero + cover card + count + See all + bar + unlock + grid + Read + Who's it for + Your weeks + AI ideas + PDF | Hero (tap = read) · "Your pages" grid in book order, 2 pairs per row so spreads never split (tap = read, Edit inside the Reader) · next slot pinned as the one button · 3 quiet rows: Cover · Your weeks · All pages. "Who's this Issue for?" moves into the title sheet. AI ideas move behind the 11. PDF moves to Reader → Share. | **New page (p.N)** |
 | **Explore** (My saves) | Images / Saved, upload tile, hearts, feedback card | Same, plus: one name (My saves) everywhere, chips in sentence case (E1), Camera roll tile (E3). | none (browsing); tile tap = close-up |
 | **Close-up** | Heart twice, Add, See all, tab bar | Back · image · **Add to my issue** + Save · More like this. No tab bar. | **Add to my issue** |
 | **Journal** | Header button + wall + card button | Same, cards use one label, card and its button are two targets (J6). | **Write today's page** |
@@ -230,7 +338,7 @@ Also repeated on every tab: the wordmark masthead + a label that repeats the tab
 | **You** | 11 rows + black feedback card + hidden name edit | Approved Y1 to Y5: grouped rows, membership as the one card; Pace + Rhythm merged; name row "Your name" visible. | **Become a member** (non-members only) |
 | **Action done** | Win, or action-done (4 steps), or Focus "You did the thing" | ONE: **Win** → Keep → (milestone moment if any) → Focus picker for next → Home. "Not now" → Home. | **Keep it in my issue** |
 | **Focus** | Picker + did-it screen + 2 done screens + pace sheet + tab bar | **Picker only**: 3 ideas + Write my own. ‹ back (F1), no tab bar (F5). Opened by tap. "Tap to change it" opens it with the current action pre-picked. | **This is my action** |
-| **Page maker** | 3 tabs, upload twice, fake step 2, strip + Try another, closes silently | 2 steps: **Pick** (Photos with Camera roll tile, Words) → **Preview** (strip + See all, Color, Flip; "Try another" removed). After Keep: open the Reader on the new page with "Added to your Issue · Undo" (approved Nov 20 logic board, step 3). | Next · then **Keep page** |
+| **Page maker** | 3 tabs, upload twice, fake step 2, strip + Try another, closes silently | 2 steps: **Pick** (Photos with Camera roll tile, Words) → **Preview** (strip + See all, Color, Flip; "Try another" removed). Spreads offered only when your content fills both halves; empty frames show "+ Add photo" and block Keep. After Keep: open the Reader on the new page with "Added to your Issue · Undo" (approved Nov 20 logic board, step 3). | Next · then **Keep page** |
 | **Reader** | Swipe only, 2nd reader in All pages, 3 edit menus | The only reader. Tap zones (R3), Cover/Back cover labels (R4), 11 hidden (R5). Edit = the one page sheet (with Delete). | none (reading) |
 
 ### Which approved v1.2 fixes (the 44) already solve these
@@ -246,10 +354,12 @@ Also repeated on every tab: the wordmark masthead + a label that repeats the tab
 | Y4 three groups in You | C6 (partly: Pace/Rhythm still 2 rows) |
 | J6 card and button as two targets | D1 (partly: the label stays different) |
 | M6 3-part progress bar | **conflicts** with C7: make it 2 parts |
+| S1 one shared shadow + centre fold (All pages) | L4 (partly: maker, Reader, Issue grid not covered) |
 
-**Count:** of 34 issues (16 duplicates + 18 confusing), **4 are fully solved and 5 partly solved** by the 44 approved fixes; 25 need the new logic above. The approved fixes are mostly look (35 of 44 are visual), which is why build 6 still feels repetitive: they polish each screen but don't remove any.
+**Count:** of 44 issues (16 duplicates + 18 confusing + 8 layout bugs + 2 Home fidelity), **4 are fully solved** (D12, D15, C10, C11) **and 5 partly** (D1, D4, C6, C12, L4 via S1) by the 44 approved fixes; 35 need the new logic, the layout fixes or a fidelity fix. The approved fixes are mostly look (35 of 44 are visual), which is why build 6 still feels repetitive: they polish each screen but don't remove any.
 
 ### Straight into the next batched Replit message (bug / fidelity, no OK needed)
+0. L1 empty spreads (6a a-c), L2 Issue grid in book order, L3 Reader "p.6–7" label, L6 font/rotation test, Home logo back to the approved size + bottom padding (section 5).
 1. pages.tsx "Swap a photo" passes no `mode`, so it equals "Pick a layout": pass `mode: 'photo'` like reader.tsx.
 2. "Tap to change it" must open Focus able to change the action (or the label is wrong).
 3. Focus "See my page" (FC5Lands) opens the maker: point it at the Reader, or retire the screen with D2.
@@ -262,7 +372,7 @@ Also repeated on every tab: the wordmark masthead + a label that repeats the tab
 
 ---
 
-## 5. Questions only Megan can answer (3)
+## 8. Questions only Megan can answer (3)
 
 1. **Home: keep 02 Write and 03 Vision as quiet tappable cards (no pills), and remove the "Your issue" block + "Open my issue"?** Recommend **yes**: it keeps your Home v2 magazine look and cuts Home from 7 buttons to 1 main one plus the cards.
 2. **One "you did it" flow: keep "You did it!" (Win) and retire the older dark "Your page is coming in / Keep this page" steps and the Focus "You did the thing." screen?** Recommend **yes**: Win is the one you tested on Dec 11 and the only one with Share; 3 screens become 1, and the next action is always picked in the same place.

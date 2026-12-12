@@ -1,8 +1,8 @@
 > ⛔ Send ONLY after the app is live on the App Store and the real link is pasted in (Megan, Dec 12: no launch-date discrepancies). Say "now on the App Store", never a future date.
 
-# Backlink launch batch: ISSUE11 (Dec 14, 2026 to Jan 11, 2027)
+# Backlink launch batch: ISSUE11 (launch week to Jan 11, 2027)
 Dec 12, 2026 · 💚 GROWTH, Backlink Outreach · first run · skills: link-building, prospecting, cold-email, seo-authority, graphify (map: graphs/marketing/GRAPH_REPORT.md).
-**Drafts only.** Nothing was sent, no form was filled in and nobody was contacted. Megan sends every email from megan@issue11.app, starting **after the App Store link works (Dec 14)**.
+**Drafts only.** Nothing was sent, no form was filled in and nobody was contacted. Megan sends every email from megan@issue11.app, starting **after the app is live and the App Store link works**.
 This file supports §5 of `drafts/marketing/2026-12-12-LAUNCH-FROM-ZERO-PLAN.md` (the "blog/SEO push") and doesn't repeat it. PR Lead lists checked first (`drafts/pr/PITCH-LOG.md`, `MEDIA-LIST.md`, `2026-12-01-outlets-100.md`, `media-list/`, `drafts/press/`). Every site below is new to all of them.
 
 ## Before Megan sends (3 things)
@@ -10,7 +10,7 @@ This file supports §5 of `drafts/marketing/2026-12-12-LAUNCH-FROM-ZERO-PLAN.md`
 2. **Postal address.** CAN-SPAM requires a real postal address in commercial emails. Every draft has a `[BUSINESS POSTAL ADDRESS]` placeholder: use a business address or PO box, never your home address.
 3. **Free codes.** Several drafts offer "a free code to try it". These only work if the launch plan's codes are approved and created (§2 and §8 of the launch plan; ISSUE100 codes come after App Review approves). No codes = delete that sentence. **Never make a code depend on a review or a link** (Apple 5.6 and Google's link spam rules).
 
-**Send order:** #1 to #5 on Mon Dec 14 or Tue Dec 15 · #6 to #10 on Wed Dec 16 · #11 to #13 on Thu Dec 17. Max 5 a day keeps the new domain safe. One follow-up only, 5 to 7 days later (template at the bottom). Stop as soon as someone replies or says no.
+**Send order:** #1 to #5 on day 1 after release · #6 to #10 on day 2 · #11 to #13 on day 3. Max 5 a day keeps the new domain safe. One follow-up only, 5 to 7 days later (template at the bottom). Stop as soon as someone replies or says no.
 
 ## The batch, in priority order
 
@@ -44,27 +44,27 @@ Signature for every email:
 **To:** pitch@developgoodhabits.com (verify first) · **Subject:** Two links on your vision board apps post
 > Hi S.J.,
 > I was reading your "10 Online Vision Board Apps" post and two links didn't work when I checked on Dec 12: the Google Play link for Subliminal Vision Boards gives a 404, and iwishbucketlist.com shows a server error.
-> In case you're swapping them out: I'm Megan, and I made ISSUE11, an iPhone app that turns your vision board into a personal magazine. You save the images you love, write a few lines about what you want, and it becomes your own Issue. It's on the App Store from Dec 14: [APP STORE LINK]
+> In case you're swapping them out: I'm Megan, and I made ISSUE11, an iPhone app that turns your vision board into a personal magazine. You save the images you love, write a few lines about what you want, and it becomes your own Issue. It's now on the App Store: [APP STORE LINK]
 > If it fits the list, I'd love for it to be considered. Either way, I hope the link note helps.
 
 ### 2. SUCCESS
 **To:** contact@success.com (verify first) or the contact form, subject "Feedback" · **Subject:** Your vision board apps article now opens the homepage
 > Hi SUCCESS team,
 > A quick heads-up: your article "10 Vision Board Apps for Manifesting & Achieving Goals" still shows up in Google, but its link (success.com/?p=74157) now lands on your homepage. Your "How to Create a Vision Board" guide also lists "vision board applications" without a link.
-> If you bring the apps list back or add a link there, I'd love for ISSUE11 to be considered. I'm Megan, the founder. It's an iPhone app that turns your vision board into a personal magazine, with one small step at your own pace. It goes live Dec 14: [APP STORE LINK]
+> If you bring the apps list back or add a link there, I'd love for ISSUE11 to be considered. I'm Megan, the founder. It's an iPhone app that turns your vision board into a personal magazine, with one small step at your own pace. It's now on the App Store: [APP STORE LINK]
 > Thanks either way.
 
 ### 3. Layers of Beauty
 **To:** contact@layersofbeauty.com (verify first) · **Subject:** An app pick for your vision board guide
 > Hi Jasmine,
 > Your vision board guide suggests Canva, a private Pinterest board, or "an app or widget", and puts the board on your lock screen, which is where most of us look all day.
-> If you'd ever like an app pick for that part: I'm Megan, and I made ISSUE11. It's an iPhone app that turns your vision board into a personal magazine. You save the images you love, write a little about what you want, and it lays the pages out as your own Issue. It's on the App Store from Dec 14: [APP STORE LINK]
+> If you'd ever like an app pick for that part: I'm Megan, and I made ISSUE11. It's an iPhone app that turns your vision board into a personal magazine. You save the images you love, write a little about what you want, and it lays the pages out as your own Issue. It's now on the App Store: [APP STORE LINK]
 > If you'd like to try it first, I can send you a free code.
 
 ### 4. iPhone Life
-**To:** reviews@iphonelife.com (verify first) · **Subject:** Review request: ISSUE11, a vision board that becomes a magazine (iPhone, Dec 14)
+**To:** reviews@iphonelife.com (verify first) · **Subject:** Review request: ISSUE11, a vision board that becomes a magazine (iPhone)
 > Hi iPhone Life team,
-> I'm Megan, the founder of ISSUE11, a new iPhone app on the App Store from Dec 14.
+> I'm Megan, the founder of ISSUE11, a new iPhone app, now on the App Store.
 > It turns your vision board into a personal magazine. You save images from your camera roll, write a few lines about what you want, and the app lays it out as your own Issue. There's one small, optional step each week. No streaks, and you can skip any week.
 > It might suit your New Year app coverage. I can send a free code so you can try the full version.
 > App Store: [APP STORE LINK] · Press kit: issue11.app/press
@@ -73,27 +73,27 @@ Signature for every email:
 **To:** tips@idropnews.com (verify first) · **Subject:** For your 2027 New Year's resolutions apps list
 > Hi iDrop News team (for Sergio Velasquez),
 > Your "10 Apps to Help You Crush Your New Year's Resolutions in 2026" leaned on goal trackers like Gola and Streaks. If a 2027 version is in the works, I'd love for you to look at ISSUE11.
-> It's a new iPhone app that turns your vision board into a personal magazine, for people who think in pictures more than checklists. I'm Megan, the founder. It's on the App Store from Dec 14: [APP STORE LINK]
+> It's a new iPhone app that turns your vision board into a personal magazine, for people who think in pictures more than checklists. I'm Megan, the founder. It's now on the App Store: [APP STORE LINK]
 > Happy to send a free code. No worries if it doesn't fit.
 
 ### 6. iGeeksBlog
 **To:** info@igeeksblog.com (verify first) · **Subject:** App to review for your New Year's resolutions list
 > Hi Dhvanesh,
 > Your "Best iPhone Apps for Your 2026 New Year's Resolutions" covers fitness, money, mindfulness, reading and languages. One thing it doesn't cover is the big picture: deciding what you want the year to look like.
-> That's why I made ISSUE11. I'm Megan, the founder. It's an iPhone app that turns your vision board into a personal magazine, and it's on the App Store from Dec 14: [APP STORE LINK]
+> That's why I made ISSUE11. I'm Megan, the founder. It's an iPhone app that turns your vision board into a personal magazine, and it's now on the App Store: [APP STORE LINK]
 > If you refresh the list for 2027 or review new apps in January, I'd love for you to try it. I can send a free code.
 
 ### 7. Artsydee
 **To:** info@artsydee.com (verify first) · **Subject:** A phone option for your digital vision board post
 > Hi Dee,
 > Your digital vision board post walks through Canva, Pinterest and Procreate, plus 30 templates. For readers who want to make one on their phone without designing a layout, there's a new option.
-> I'm Megan, and I made ISSUE11. It's an iPhone app that turns your vision board into a personal magazine: you add your images and a few words, and it lays out the pages for you. It's on the App Store from Dec 14: [APP STORE LINK]
+> I'm Megan, and I made ISSUE11. It's an iPhone app that turns your vision board into a personal magazine: you add your images and a few words, and it lays out the pages for you. It's now on the App Store: [APP STORE LINK]
 > If it feels right for the post, I'd love a mention. Happy to send a free code so you can try it first.
 
 ### 8. MakeUseOf (contact form, "Editorial Inquiries")
 > Hi MakeUseOf editors,
 > "The 7 Best Tools to Create a Vision Board" by Electra Nanou was last updated on Jan 6, 2023. With vision board season starting, here's a suggestion if it gets a refresh.
-> I'm Megan, the founder of ISSUE11, a new iPhone app that turns your vision board into a personal magazine. You save images, write a few lines about what you want, and it becomes your own Issue. It's on the App Store from Dec 14: [APP STORE LINK]
+> I'm Megan, the founder of ISSUE11, a new iPhone app that turns your vision board into a personal magazine. You save images, write a few lines about what you want, and it becomes your own Issue. It's now on the App Store: [APP STORE LINK]
 > I can send a free code to whoever updates it. Thank you!
 > Megan · Founder, ISSUE11 · megan@issue11.app
 
@@ -101,7 +101,7 @@ Signature for every email:
 **To:** editorial@digitaltrends.com (verify first) · **Subject:** Suggestion for your New Year's resolutions apps list
 > Hi Digital Trends team,
 > "The 10 best apps for your 2025 New Year's resolutions" still comes up when you search for resolution apps, and it was last updated Jan 1, 2025. If it gets a 2027 refresh, here's one suggestion: ISSUE11.
-> I'm Megan, the founder. It's a new iPhone app that turns your vision board into a personal magazine, for people who'd rather picture their year than track it. It's on the App Store from Dec 14: [APP STORE LINK]
+> I'm Megan, the founder. It's a new iPhone app that turns your vision board into a personal magazine, for people who'd rather picture their year than track it. It's now on the App Store: [APP STORE LINK]
 > Happy to send a free code to whoever covers it.
 
 ### 10. Reedsy (Google Form, Megan fills in; the form's fields weren't opened here)
@@ -116,20 +116,20 @@ Signature for every email:
 **To:** kim@healthywomen.org (verify first) · **Subject:** A digital option for your vision board guide
 > Hi Kim,
 > HealthyWomen's "How to Make a Vision Board" starts with grabbing a stack of last year's magazines. That ritual is exactly what I built ISSUE11 around.
-> I'm Megan, the founder. It's an iPhone app that turns your vision board into a personal magazine, for women who'd rather not hunt for scissors and glue. It's on the App Store from Dec 14: [APP STORE LINK]
+> I'm Megan, the founder. It's an iPhone app that turns your vision board into a personal magazine, for women who'd rather not hunt for scissors and glue. It's now on the App Store: [APP STORE LINK]
 > I know HealthyWomen doesn't endorse products, so this isn't a request for a plug. If the guide gets a 2027 refresh with a digital option, I'm glad to answer questions about making a vision board on your phone.
 
 ### 12. ProWritingAid (help centre form)
 > Hi ProWritingAid team,
 > Your "12 of the best journaling apps in 2026" includes visual picks like Zinnia and Goodnotes. If you update it for 2027, I'd like to suggest ISSUE11, a new iPhone app where your journal entries and saved images become a personal magazine.
-> I'm Megan, the founder. It's on the App Store from Dec 14: [APP STORE LINK]
+> I'm Megan, the founder. It's now on the App Store: [APP STORE LINK]
 > Happy to send a free code. Thanks for considering it.
 > Megan · Founder, ISSUE11 · megan@issue11.app
 
 ### 13. Life Coach Hub (contact form)
 > Hi Life Coach Hub team,
 > Your "Before You Make a 2027 Vision Board, Read This" has readers write "I want" sentences before they pick a single image. ISSUE11 works the same way, so it may be a useful tool to mention.
-> I'm Megan, the founder. ISSUE11 is an iPhone app that turns your vision board into a personal magazine: you write what you want, add the images that match, and it becomes your own Issue. It's on the App Store from Dec 14: [APP STORE LINK]
+> I'm Megan, the founder. ISSUE11 is an iPhone app that turns your vision board into a personal magazine: you write what you want, add the images that match, and it becomes your own Issue. It's now on the App Store: [APP STORE LINK]
 > If it fits the post, I'd be grateful for a mention.
 > Megan · Founder, ISSUE11 · megan@issue11.app
 
@@ -145,7 +145,7 @@ Signature for every email:
 - **Paid or wrong fit:** Apple World Today (paid press releases), ClassPop and ecoATM (customer-service inbox only), Guiding Tech (habit and productivity list, which goes against our positioning), Popular Science (2020 list).
 
 ## Rules followed
-Drafts only; nothing sent, posted, submitted or bought. No paid links, no swaps, and no link asked in exchange for a code. Each pitch makes one ask and lets the site choose the anchor text. Facts checked against issue11.app and issue11.app/press on Dec 12 (Dec 14 launch, iPhone only, 7-day trial on yearly, $39.99 founding rate until Jan 11, 2027, skip any week, no streaks) and CURRENT FACTS (no audio in v1, so no meditation claims; print not mentioned because the order page wasn't confirmed live). No reviews, users or press claimed. No em dashes.
+Drafts only; nothing sent, posted, submitted or bought. No paid links, no swaps, and no link asked in exchange for a code. Each pitch makes one ask and lets the site choose the anchor text. Facts checked against issue11.app and issue11.app/press on Dec 12 (iPhone only, 7-day trial on yearly, $39.99 founding rate until Jan 11, 2027, skip any week, no streaks) and CURRENT FACTS (no audio in v1, so no meditation claims; print not mentioned because the order page wasn't confirmed live). No reviews, users or press claimed. No em dashes.
 
 ## Email check (OPS, Warmerly verify_email, Dec 12 01:23 UTC)
 - Catch-all (domain accepts all mail; address is published on the site's own contact page, so OK to send by hand, low volume): contact@layersofbeauty.com, contact@success.com, info@igeeksblog.com, kim@healthywomen.org, pitch@developgoodhabits.com, reviews@iphonelife.com, tips@idropnews.com

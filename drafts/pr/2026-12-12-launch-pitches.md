@@ -5,19 +5,19 @@
 Builds on: drafts/pr/press-release-launch.md (v3), drafts/pr/2026-12-01-launch-pitches.md, drafts/pr/MEDIA-LIST.md, the live issue11.app/press page (read Dec 12), CURRENT FACTS in .pipeline/lessons.md, drafts/marketing/2026-12-12-LAUNCH-FROM-ZERO-PLAN.md.
 **Drafts only. Nothing sent, no one contacted, no Gmail drafts made.** Megan sends each pitch herself from her own Gmail, one at a time.
 
-**Timing:** send the 10 pitches Mon Dec 14, 7 to 10 AM PT (after the 9 AM ET embargo lifts, and only once the App Store link works) · one follow-up Thu Dec 17 to non-repliers · New Year angle pitches Sat Dec 26.
+**Timing:** send the 10 pitches the morning after the app is live, 7 to 10 AM PT (only once the App Store link works) · one follow-up 3 days later to non-repliers · New Year angle pitches Sat Dec 26.
 
 ---
 
 ## 1. Press release (one page)
 
-**FOR IMMEDIATE RELEASE · Monday, December 14, 2026**
+**FOR IMMEDIATE RELEASE · [RELEASE DATE: the day the app is live]**
 
 # ISSUE11 launches on the App Store: turn your 2027 vision board into a personal magazine
 
 *The new iPhone app turns your saves and your own words into a 40-page magazine about the life you want, with one small action at your own pace.*
 
-LOS ANGELES, December 14, 2026 - ISSUE11, a new vision board app for iPhone created by designer and founder Megan Scott Manolova, is available today on the App Store, just in time for New Year vision boards.
+LOS ANGELES, [RELEASE DATE] - ISSUE11, a new vision board app for iPhone created by designer and founder Megan Scott Manolova, is available today on the App Store, just in time for New Year vision boards.
 
 Every December, vision boards come back for the year ahead, and more people want theirs to become something they can keep and come back to: collage pages, vision notebooks, personal magazines. ISSUE11 is built for that. You bring the Pinterest saves, screenshots and photos you have been collecting, add your own words, and ISSUE11 lays them out as a personal magazine about the life you want in 2027.
 
@@ -51,7 +51,7 @@ ISSUE11 is a vision board app for iPhone that turns your vision board into a per
 - **Changed from v3 (Dec 1):** New Year / 2027 lead, "7-day free trial" wording, print is "ordered in the app" (issue11.app/order is still a 404 today, and the app order flow is where print lives), quote trimmed to your two approved sentences, FAQ and long mission paragraphs cut to fit one page.
 - **Left out on purpose:** ISSUE100. CURRENT FACTS says the code is created only after App Review approves, and the launch plan says it was made Dec 2. Add the line back once you see it live in App Store Connect. No user numbers, no outcome promises, no AI provider name.
 - **Trend line is worded as an observation, not a statistic.** It rests on what our media list found this season (vision notebooks, collage clubs, "2027 vision board" posts), not on a survey. Don't add a number unless we have a source.
-- **Fix on issue11.app/press before Dec 14 (OPS can do it, standing OK to publish):** "Printed Issue $29.99 on issue11.app" should say "ordered in the app", and the embargo banner should come down at 9 AM ET.
+- **Fix on issue11.app/press before sending (OPS can do it, standing OK to publish):** "Printed Issue $29.99 on issue11.app" should say "ordered in the app", and the embargo banner should come down at 9 AM ET.
 
 ---
 
@@ -142,7 +142,7 @@ Signature for every pitch:
 
 ## 3. Follow-up and New Year templates
 
-**Thu Dec 17 follow-up (one only, reply in the same thread, then stop):**
+**Follow-up 3 days later (one only, reply in the same thread, then stop):**
 > Hi [first name], a quick follow-up in case this got buried. [ONE NEW THING, e.g. "The first printed Issues are on their way" or "Founding pricing at $39.99 a year ends January 11."] Happy to send a press code or screens anytime. Megan
 
 **Sat Dec 26 New Year angle (to the backups + writers who replied "later"):** reuse the pitch for that writer, swap the first sentence for one line about their New Year or 2027 piece, and subject "Your 2027 vision board, as a magazine you can print". Founding price deadline (Jan 11) is the true, dated hook.
@@ -150,9 +150,9 @@ Signature for every pitch:
 ---
 
 ## 4. What Megan does
-1. **Before sending (Sun Dec 13 / Mon Dec 14 morning):** app released, paste the real App Store link into the release, check issue11.app/press opens on your phone.
+1. **Before sending (day after release):** app released, paste the real App Store link into the release, check issue11.app/press opens on your phone.
 2. **Press codes:** decide how writers try it (7-day trial only, or Apple offer codes for press). Several pitches offer "a press code"; if you don't want codes, delete that clause.
-3. **Send:** Mon Dec 14, 7 to 10 AM PT, from your own Gmail, one at a time, in table order. Tick "Sent" in drafts/pr/PITCH-LOG.md (rows added for these 10). Follow up Thu Dec 17; New Year angle Sat Dec 26.
+3. **Send:** the morning after release, 7 to 10 AM PT, from your own Gmail, one at a time, in table order. Tick "Sent" in drafts/pr/PITCH-LOG.md (rows added for these 10). Follow up 3 days later; New Year angle Sat Dec 26.
 
 ## Checks done on this file
 - Every email is ✅ valid in MEDIA-LIST.md (Warmerly check, Dec 3). Kel Rakowski and Collage Club posts re-read Dec 12; other pieces as listed in MEDIA-LIST.

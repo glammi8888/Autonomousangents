@@ -1205,3 +1205,4 @@ Format: `- YYYY-MM-DD · <agent> · <what> · why · cost`
 - 2026-12-12 · Megan: "we might have to reorganize our workforce but not today (creating departments etc)". Parked for after launch; bring it to a Friday retro.
 
 - 2026-12-12 · RULE (Megan, word for word): "when it comes to PR pitches i want to make sure the app is launched already so there aren't any discrepancies when it comes to launch dates". No PR pitch, backlink pitch or press-code offer goes out until the app is LIVE on the App Store (OPS opens the real App Store link first). Pitches say "now on the App Store", never a future date.
+- 2026-12-12 · RULE (Megan): "so any launch dates anywhere should be removed". No launch date in any copy (site, blog, press page, pins, pitches, App Store text). Say "now on the App Store" once live; before that, no date.

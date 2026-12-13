@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-13 20:2x UTC · HOLD: same as 08:2x (carousels-v2 with Megan; Apify at cap).
 - 2026-12-13 16:2x UTC · HOLD: same as 08:2x (carousels-v2 with Megan; Apify at cap).
 - 2026-12-13 12:2x UTC · HOLD: same as 08:2x (carousels-v2 with Megan; Apify at cap).
 - 2026-12-13 08:2x UTC · HOLD: carousels-v2 (4 viral formats) with Megan for feedback; 20 angel pins scheduled; Apify at cap.

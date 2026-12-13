@@ -1,6 +1,16 @@
 # Pinterest analytics (newest first)
 Numbers come only from Megan's screenshots or Pinterest/Metricool exports. Never estimate.
 
+## 2026-12-12 · Click test day-7 read (Metricool, account level)
+| Window | Impressions | Pin clicks | Outbound clicks | Outbound rate | Saves |
+|---|---|---|---|---|---|
+| Nov 28–Dec 4 (before) | 14,043 | 578 | 5 | 0.036% | 105 |
+| Dec 5–10 (test, Dec 11 not in yet) | 22,483 | 752 | 9 | 0.040% | 236 |
+- Impressions +60% and saves more than doubled. Outbound clicks did not move (0.04%, goal 0.2%).
+- MX pins (the test style) were rejected by Megan on Dec 7 and MX05/MX06 pulled; per-pin clicks not split here.
+- Megan's 30-day top pins (app, Dec 12): Project: Personal Rebrand notes 25,132 impressions, then scripting notes, lucky girl syndrome, 8888, glow up notes, angel numbers, 369.
+- Read: reach comes from notes / affirmation formats; clicks stay flat whatever the pin. Next lever is the landing pages (kit cover + peek), which needs Megan's go (Framer).
+
 ## 2026-12-03 · Megan's screenshot: overall performance, last 30 days (Nov 3 to Dec 3)
 Megan, Dec 3: "We need to make our pins more emotional and create more curiosity because we got hardly any clicks outbound".
 | Metric | Value |

@@ -1,12 +1,13 @@
-# Product Hunt launch · Mon Dec 14, 2026 (DRAFT for Megan)
+# Product Hunt launch · [launch day] (DRAFT for Megan)
 Nov 26, 2026 · 💚 GROWTH · skills: launch, copywriting, graphify (read graphs/marketing/GRAPH_REPORT.md).
 Megan, Nov 26: "Ok let's definitely do 3 and 2 And 4 too" (2 = Product Hunt on Dec 11).
 Drafts only. Megan creates the account, schedules, posts and replies herself.
+**Dec 12 · launch dates removed from the copy** (Megan, word for word: "so any launch dates anywhere should be removed" + "so no \"coming soon\" \"launch dec11\" \"launch dec14\""). Until the app is live, no date; once live, "now on the App Store" with the real link.
 
 **Reused, not redone:** the full Product Hunt kit in `drafts/press/backlink-submissions-2026-11-24.md` §5 (fields, limits, launch-day post) and the older tagline in `drafts/marketing/authority-mentions-list.md` §E. This file updates them with 3 fixes:
 1. **Price.** The Nov 24 comment says "$69.99 a year". The current decision (lessons, Nov 24 + Nov 26) is "7 days free, then $39.99 for your first year", founding rate until Jan 11, 2027.
 2. **Banned word.** The §E comment says "one small move a week". Now "action" (Megan's rule).
-3. **Launch is Mon Dec 14** (moved from Fri Dec 11 by Megan, Dec 7: "yes dec 14").
+3. **Launch day = [launch day]**, the day the App Store link works (no date in any copy, Megan Dec 12).
 
 ## ✅ Rules checked today (Nov 26, 2026, Product Hunt help center)
 - Launches go live at **12:01 AM Pacific** and run until midnight Pacific. You can schedule from tomorrow up to **30 days ahead**, or save a draft. Source: [Set your goals and pick your launch date](http://help.producthunt.com/en/articles/17734355-3-set-your-goals-and-pick-your-launch-date)
@@ -66,11 +67,11 @@ Optional: a 20 to 30 second screen recording (make pages → reveal). Only if Me
 ## 4. Maker checklist
 - [ ] **Now to Dec 10:** personal Product Hunt account with verified email. Comment honestly on 2 or 3 launches a day so the account has real activity (Nov 24 advice).
 - [ ] **By Dec 4:** create the launch as a **draft** with sections 1 to 3.
-- [ ] **When the App Store link works:** paste it, then **schedule for Mon Dec 14**. If the app isn't live, change the date. Never launch with only the waitlist link.
+- [ ] **When the App Store link works:** paste it, then **schedule for [launch day]**. Never launch with only the waitlist link.
 - [ ] Have the first comment in your Notes app, ready to paste.
 - [ ] Tell your own people the date (email, Instagram, friends). Ask them to try it and comment. Never "upvote".
 
-## 5. Megan's day, Mon Dec 14 (Pacific time)
+## 5. Megan's day, [launch day] (Pacific time)
 | Time | What |
 |---|---|
 | 12:01 AM | Launch goes live by itself. Paste the first comment. Then sleep. |
@@ -81,5 +82,5 @@ Optional: a 20 to 30 second screen recording (make pages → reveal). Only if Me
 | 12:00 PM | One break. Story with the Product Hunt link ("tell me what you think"). |
 | 1:00 to 6:00 PM | Replies every 30 to 60 min. Pinterest pins already scheduled with the App Store link. |
 | 8:00 PM | Last reply round. Screenshot the final page for the coverage log. |
-| Tue Dec 15 | Thank everyone who commented. Add the link to the coverage log in `drafts/press/backlink-submissions-2026-11-24.md`. |
+| [launch day] + 1 | Thank everyone who commented. Add the link to the coverage log in `drafts/press/backlink-submissions-2026-11-24.md`. |
 About 3 hours of real work spread over the day.

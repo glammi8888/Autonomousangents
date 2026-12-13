@@ -35,7 +35,7 @@ const S={
  {t:'list',img:IMG+'src-red-yellow-spread-megan.png',pos:'50% 50%',label:'COVER LINES YOU CAN COPY',title:'the part they’ll read twice',items:[['','“30 and thriving: the issue we’ve all been waiting for”'],['','“Inside: 25 photos her mom didn’t know existed”'],['','“Best friend of the year, again”'],['','“Special edition: messages from everyone who loves her”']]},
  {t:'list',img:IMG+'src-friends-winter-knits-megan.png',pos:'50% 8%',label:'ONE PAGE IDEA EACH',title:'who it’s for changes the pages',items:[['best friend','a “most likely to” list from the friend group.'],['partner','a “why I love you” list.'],['parent or grandparent','their best advice in their own words.']]},
  {t:'big',img:IMG+'src-pink-gift-bow-megan.png',pos:'50% 50%',label:'PRO TIP',title:'start with the cover.',sub:'once the cover looks real, the rest of the magazine is easy to finish.'},
- {t:'cta',img:IMG+'src-reading-own-magazine-megan.png',pos:'60% 40%',label:'ISSUE11',title:'your future deserves a cover story.',sub:'make theirs, then yours, in the ISSUE11 app: a personal magazine, made on your iPhone.',link:'on the App Store Dec 14 · link in bio'},
+ {t:'cta',img:IMG+'src-reading-own-magazine-megan.png',pos:'60% 40%',label:'ISSUE11',title:'your future deserves a cover story.',sub:'make theirs, then yours, in the ISSUE11 app: a personal magazine, made on your iPhone.',link:'link in bio'},
 ]};
 const css=`*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;overflow:hidden;position:relative;background:#0E0E0E;font-family:'Inter Tight',-apple-system,sans-serif;color:#F5F5F3}
 .ph{position:absolute;left:0;top:0;width:1080px;object-fit:cover}
@@ -58,7 +58,7 @@ const page=(s,i,n)=>{const num=`<div class="n">${i+1}/${n}</div>`;let body;
  <div class="t" style="margin-top:20px;font-size:${big?72:68}px;line-height:1.04">${s.title}</div>
  ${s.sub?`<div style="margin-top:26px;font-size:38px;line-height:1.3;color:rgba(245,245,243,.88);text-wrap:pretty">${s.sub}</div>`:''}
  ${s.t==='cover'?`<div style="margin-top:34px;font-family:'IBM Plex Mono',monospace;font-size:26px;letter-spacing:.12em;color:#F7C6D9">SWIPE →</div>`:''}</div>
- ${cta?`<div style="position:absolute;left:72px;right:72px;bottom:${s.note?160:70}px;display:flex;gap:18px;align-items:center"><span style="border:1.5px solid #F7C6D9;color:#F7C6D9;font-family:'IBM Plex Mono',monospace;font-size:24px;letter-spacing:.1em;padding:9px 16px;white-space:nowrap">${s.label==='FREE KIT'?'FREE':'DEC 14'}</span><span style="font-weight:500;font-size:34px">${s.link}</span></div>`:''}
+ ${cta?`<div style="position:absolute;left:72px;right:72px;bottom:${s.note?160:70}px;display:flex;gap:18px;align-items:center"><span style="border:1.5px solid #F7C6D9;color:#F7C6D9;font-family:'IBM Plex Mono',monospace;font-size:24px;letter-spacing:.1em;padding:9px 16px;white-space:nowrap">${s.label==='FREE KIT'?'FREE':'IPHONE'}</span><span style="font-weight:500;font-size:34px">${s.link}</span></div>`:''}
  ${s.note?`<div style="position:absolute;left:72px;right:72px;bottom:50px;font-size:28px;line-height:1.35;color:rgba(245,245,243,.78)">${s.note}</div>`:''}`;}
  return `<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap"><style>${css}</style></head><body>${body}
 <script>document.fonts.ready.then(()=>{const p=document.getElementById('p');const r=p.getBoundingClientRect();let ok=1;

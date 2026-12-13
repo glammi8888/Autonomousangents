@@ -65,7 +65,7 @@ Smart defaults (70–90% keep them) · never start progress at 0% · give a real
 
 ## Guilt / streak loss / urgency mechanics: decided case by case
 Megan, Dec 10, 2026, verbatim: "Case by case". Creators recommend guilt for missed days, losing accumulated streaks/rewards, countdowns and "I'll risk it" threat framing (#3, #4, #6, #11). These are **not banned and not default**: for each feature, an agent proposes the mechanic as an option, names the creator/source, says how it would work in ISSUE11 and what it conflicts with (vibe-to-pro-ui rule 5), and **Megan decides that specific case**. Record each decision here.
-- *(no case decisions yet)*
+- **Dec 12, 2026 · ISSUE11 actions loop · streaks:** Megan, verbatim: "Yes we can do streaks when it only goes up". Streak counts weeks with at least one action; it never resets or decreases. No loss framing, no guilt notifications. (design/MANIFEST-ACTIONS-REWARDS-LOGIC-2026-12-12.md)
 
 ## Status
 v1.0, Dec 10, 2026: 12 transcripts (#1–#12). Earlier: v0.7: framework (#1), Finch (#2), progression (#3), 3 layers (#4), emotional design (#5, #7), 5 principles (#6), payoff moments (#8). More transcripts incoming.

@@ -50,7 +50,7 @@ This is a hard product rule. It overrides earlier Design Room proposals wherever
 >
 > Lucky Star also remembers what the user wants and can suggest **one simple "Next Move" per week** to help them embody the person they want to become.
 >
-> ISSUE11 is a low-pressure habit tracker for one small action at a time, and your progress shows up as pages of your own magazine. Do NOT turn it into a productivity, task-management, goal-setting or chatbot app: no task lists, no scores, no counts that reset, no guilt. (Megan, Dec 10: "Yes let's make the app addictive and irresistible")
+> ISSUE11 is a low-pressure habit tracker for one small action at a time, and your progress shows up as pages of your own magazine. Do NOT turn it into a productivity, task-management or chatbot app: no giant task lists, no counts that reset, no guilt. **Updated Dec 12 (Megan: "Yes let's remove that rule"):** manifestations → actions → rewards and levels is now the core loop (design/MANIFEST-ACTIONS-REWARDS-LOGIC-2026-12-12.md); levels and streaks only go up. (Megan, Dec 10: "Yes let's make the app addictive and irresistible")
 >
 > ### PRODUCT PHILOSOPHY
 >
@@ -131,7 +131,7 @@ This is a hard product rule. It overrides earlier Design Room proposals wherever
 >
 > This should remain intentionally lightweight.
 >
-> ISSUE11 is **not** a task manager, productivity system or traditional goal-setting app. There are no giant task lists or project plans.
+> ISSUE11 is **not** a task manager or productivity system. There are no giant task lists or project plans. (Dec 12: goal-setting is in, as manifestations → small actions → rewards, see design/MANIFEST-ACTIONS-REWARDS-LOGIC-2026-12-12.md.)
 >
 > The purpose of the action is to **practice the desired identity in real life.**
 >

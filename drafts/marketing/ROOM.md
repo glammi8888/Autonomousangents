@@ -89,6 +89,13 @@ Hand-off by files, not by calling each other: new article URLs come from the AEO
 - 🖋 **The Editor (not run this round):** Wallpaper pack v1 done. Vision Board Kit + Journal Prompts wait on your layout pick.
 
 ## 5c. Cycle stand-up (latest first)
+**Cycle 47 · Dec 13, 22:25 UTC (daily, Sunday)**
+- 💚 Growth Lead: nothing new from Megan for this room (carousel "go" and /press image swap still open; not re-asked). Quiet cycle.
+- 📌 Pinterest (working live with Megan): her Dec 13 decision = keep replicating Pinterest's proven viral formats (Apify) and add carousels. 20 angel-number pins scheduled daily 17:59 PT Dec 13 → Jan 1 (her go); carousels-v2 with Megan.
+- 🔎 SEO/AEO: Dec 13 publishing blocked on cover photos; title refreshes done. FACT logged Dec 12: Small Business Program accepted (15% Apple commission).
+- 🎬 Viral / 🧵 Reddit / 💸 Media Buyer: no change. Launch date: none set (no dates in copy, Megan Dec 12).
+- Subagents: 0.
+
 **Cycle 46 · Dec 12, 22:25 UTC (daily, Saturday)**
 - 💚 Growth Lead: applied Megan's Dec 12 rule ("so any launch dates anywhere should be removed") to my lane: carousel 3 slide 8 + captions no longer say "Dec 14" (badge now "IPHONE", link line "link in bio"); re-rendered, slide 8 checked. A PR/launch-copy subagent is stripping dates from press release, pitches, press kit, waitlist emails, IG launch and Product Hunt drafts (1 run).
 - 📌 Pinterest (real, Metricool, ANALYTICS.md): click test day 7 → impressions 14,043 → 22,483 (+60%), saves 105 → 236, outbound 5 → 9 (0.036% → 0.040%; goal 0.2%). Reach grows, clicks don't. Their read: next lever = kit landing pages (cover + page peek), needs Megan's go (Framer).

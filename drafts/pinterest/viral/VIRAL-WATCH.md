@@ -6,6 +6,25 @@ carousels (Apify `apify~instagram-hashtag-scraper`, type Sidecar). The Pinterest
 flag and its like counts are mostly 0, so it isn't used for this. Raw data sits next to this file
 (`<date>-viral-carousels.json`). We copy **formats and hooks**, never someone's content, photos or wording.
 
+## 2026-12-14 · niche carousels (Megan: "scrape them in our niche (vision board, manifestation, goal setting, personalized magazine, behavioral change,...) and keep it USA/Canada/UK only if possible")
+Scraped: TikTok 7 searches x 20 (US proxy) + Instagram 5 hashtags x 30. Cost ~$0.77 (Apify $19.77 / $30). Region: neither source gives a country, so English-only is the closest filter (100 of 140 TikToks, 28 IG carousels, Spanish/Turkish/Persian dropped). "personalized magazine" returned nothing usable.
+Raw: 2026-12-14-viral-carousels.json
+
+| # | Post | Real numbers | Format + hook | ISSUE11 version |
+|---|---|---|---|---|
+| 1 | TikTok slideshow @blissfulmanifesting, Dec 9 2025 · tiktok.com/@blissfulmanifesting/video/7582003647886757138 | 114K saves · 296K likes · 2.1M plays | "the law of assumption explained" text slides | law of assumption explained, in her words (POV beliefs), journal prompt at the end |
+| 2 | TikTok slideshow @growing.diaries, Nov 30 2026 · /video/7713770060342381863 | 38K saves · 46K likes (saves ≈ likes = very saveable) | "50 tiny goals for 2027 and none of them are 'lose weight'" · "pick 5" | "tiny goals for 2027 (none are lose weight)", magazine pages |
+| 3 | TikTok slideshow @growing.diaries, Dec 6 2026 · /video/7716125898000452897 | 27K saves · 29K likes | "the 25-day reset before 2027 · two tiny tasks a day · which day do you need most?" | December reset countdown, a day per slide group |
+| 4 | IG carousel @theoryforsuccess, Nov 12 2026 · instagram.com/p/DfpD6BjjJGM | 25K likes · 9 slides | "Your 2027 deserves more than resolutions. give yourself a plan" | "2027 deserves a plan, not resolutions" → actions, links to rebrand kit |
+| 5 | IG carousel @littlejournalingco, Oct 18 2026 · /p/DeovqayDPRg | 22K likes · 120 comments · 5 slides | "30 things to add to your 2027 bucket list" | bucket list carousel (kit page not live yet) |
+| 6 | IG carousel @boba.udovicic, Dec 2 2026 · /p/DgdR83tiOuq (+ TikTok 5.8K saves) | 19.5K likes · 7 slides | "this is your sign to create your 2027 vision board" step-by-step guide | vision board how-to → /vision-board-kit (live) |
+| 7 | IG carousel @the.study.aesthetics, Nov 23 2026 · /p/DgFVLFuI3AV | 8.5K likes · 11 slides | "how to make a 2027 vision board that actually works for you" | same hook family as #6, merge |
+| 8 | IG carousel @iadore_selfcare, Dec 1 2026 · /p/Dgaasw9DA6F | 7.7K likes · 6 slides | "40 things to do in 2027 to become the woman you've always dreamed of being" | "things to do in 2027" list (never "becoming her") |
+| 9 | IG @glowingandwell (381 comments) + @thedailygrindplanner (718 comments) | comments >> likes | "comment LIFE for the guide" / "pick 3 habits" | comment-to-get tactic; IG only, not Pinterest |
+
+Patterns: (a) big-number lists ("50 tiny goals", "30 things", "40 things"); (b) "explained" / step-by-step how-tos; (c) countdown resets before the new year; (d) the anti-hook ("none of them are 'lose weight'"). Saves beat likes on list carousels, the same as our Pinterest notes winners.
+Not copied: no creator photos or full text; only format + hook structure.
+
 ## 2026-12-05 · 60 TikToks (11 slideshows) + 32 Instagram carousels (searches: how to make a vision board 2027, self discovery journal prompts, money mindset tips for women, winter reset routine · IG: #visionboard2027 #selfdiscovery #moneymindset #winterarc #journalingideas)
 
 **Top performers**

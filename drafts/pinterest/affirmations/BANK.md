@@ -118,7 +118,7 @@ See ANGEL-NUMBERS.md (✅ approved by Megan Nov 16: "Ok this is excellent". Use 
 - when your fake scenarios are so good, you get excited to go to bed>>>
 - Me when someone is better than me at the only thing I'm good at
 - YOU DON'T HAVE TO BE EVERYONE'S CUP OF TEA. BE GASOLINE. SET THAT SHIT ON FIRE.
-- I am both dumber and smarter than you think. do not estimate me
+- I am both dumber and smarter than you think. do not underestimate me (Megan, Dec 14: "I think it's \"do not underestimate me\"")
 - WHY BE MOODY WHEN YOU CAN SHAKE YO BOOTY (Megan sent it, Nov 17)
 - "Are you free tomorrow?" "No, I'm expensive every day." (Megan sent it, Nov 17)
 

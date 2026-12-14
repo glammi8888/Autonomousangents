@@ -65,6 +65,8 @@ A lesson that appears twice gets promoted into that agent's file in `.claude/age
 
 - 2026-12-14 WIN (Pinterest): 30 days = 80.7K impressions, 1.2K saves, 13 pins over 900 impressions, 3 over 10K. Replicating viral formats (notes lists, one-phrase, numbers) works; notes lists = ~45K. Megan: "Crazy we actually have multiple pins starting to go viral". Keep replicating; the next lever is clicks (landing page).
 
+- 2026-12-14 · RULE (Megan, carousel replicas): "maybe match the font to the original pin inspo". For carousels replicating a viral format, match the original's fonts and layout (Google Fonts look-alikes); the ISSUE11 logo + issue11.app stay. Exception to Inter Tight-only for these replicas.
+
 ## Suggestions" section to every check (what · why · effort, one recommended); design/copy/flow changes wait for her OK via Megan Today.
 - 2026-12-04 (Megan, word for word): "Keep dev agent working and looping" + "Without wasting too many replit credits please". RULE: Dev Lead loop checks with read-only Replit tools; at most ONE batched Replit message per round, never for tiny nits alone, no cap on sends while each one clearly moves the project forward (Megan: "no it can do more than 3 messages if it can bring the project forward"); stop an item that fails twice for the same reason and report.
 ## 📌 CURRENT FACTS (read first; OPS updates this box every Friday. Last: Dec 4, 2026)

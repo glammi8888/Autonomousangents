@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-14 20:19 UTC · hold: viral watch already done today; carousels-v3 VB has open feedback with Megan (waiting for her stickers + images folder), other jobs wait for her go.
 - 2026-12-14 16:19 UTC · hold: Apify at cap until Dec 24; 16 pins + perf-loop proposal still wait for Megan's go.
 - 2026-12-14 12:19 UTC · hold: Apify at cap until Dec 24; 16 pins + perf-loop proposal still wait for Megan's go.
 - 2026-12-14 08:19 UTC · hold: viral watch skipped (Apify at cap until Dec 24). No new job: 16 pins (R1–R3, top3 PK1–4 WH1–3, P1–P3, kit notes K1–K3) + perf-loop proposal wait for Megan's go.

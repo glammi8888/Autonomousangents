@@ -58,3 +58,10 @@ Mangools returned Bad Gateway twice (stopped, max 2 attempts), so this uses save
 | 30-day self improvement plan for 2027 | 136K broad | /rebrand-kit |
 | how to glow up in 2027 | 9,300 | /rebrand-kit |
 Already covered: vision board how-to (VB2), dream life (3,100), law of assumption, new year reset.
+
+## MOFU + BOFU (Dec 14 · Megan: "we need more Middle of funnel content now... goals are signups to our kits (MOFU), or to the app (BOFU)" · "How to be the art direction of your life / How to rebrand your life" · "the issue11 method, the new way of manifestation" · "we need some bofu ones for sure too")
+me.js, tested formats, 5 slides each:
+- AD how to be the art director of your life (MOFU → /rebrand-kit). Lexicon "art directing my life", BANK line "I create it page by page", rebrand kit psychology lines word for word.
+- RB how to rebrand your life in 2027 (MOFU → /rebrand-kit). Sequel to the 33.9K Personal Rebrand pin ("Project: Personal Rebrand 2.0").
+- ME the issue11 method, the new way of manifestation (BOFU). Steps follow design/MANIFEST-ACTIONS-REWARDS-LOGIC-2026-12-12.md (up to 3 manifestations, the Editor makes small actions from her answer, 1–3 a week, no guilt; actions never become magazine pages). App not on the App Store yet (Dec 14 check: no Apple listing, no App Store link on issue11.app), so ME-4 = pre-launch (free kit + "the issue11 app is coming soon"); ME-4-launch = Megan's line "check issue11 on the app store", swap in on launch day.
+Copy note: Megan's "If you stay consistent life WILL CHANGE" was written as "stay consistent. take part." (POV ethic: no outcome guarantees) and "take action everyday" as "1 to 3 small actions a week" (app logic).

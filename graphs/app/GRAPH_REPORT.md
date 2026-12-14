@@ -1,11 +1,11 @@
-# Graph Report - Autonomousangents  (2026-12-10)
+# Graph Report - Autonomousangents  (2026-12-14)
 
 ## Corpus Check
-- 44 files · ~0 words
+- 45 files · ~0 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 170 nodes · 322 edges · 20 communities (15 shown, 5 thin omitted)
+- 172 nodes · 324 edges · 20 communities (15 shown, 5 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 5 edges (avg confidence: 0.89)
 - Token cost: 0 input · 0 output
 
@@ -13,18 +13,18 @@
 - graphs.py
 - animated-icon.tsx
 - theme.ts
+- ref_framer_api
 - reset-project.js
 - explore.tsx
-- index.tsx
-- ref_framer_api
 - animated-icon.web.tsx
 - glammi-set-cover.mjs
+- index.tsx
 - ISSUE11 Expo app AGENTS.md
 - glammi-add-faq.mjs
 - glammi-add-post.mjs
 - i11-add-post.mjs
-- glammi-publish-one.mjs
 - app-tabs.web.tsx
+- glammi-publish-one.mjs
 - hint-row.tsx
 - web-badge.tsx
 - Framer scripts (tools/framer)
@@ -44,16 +44,16 @@
 10. `ISSUE11 Expo app AGENTS.md` - 6 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `TabTwoScreen()` --calls--> `ExternalLink()`  [EXTRACTED]
+  issue11/src/app/explore.tsx → issue11/src/components/external-link.tsx
 - `TabTwoScreen()` --calls--> `ThemedText()`  [EXTRACTED]
   issue11/src/app/explore.tsx → issue11/src/components/themed-text.tsx
 - `TabTwoScreen()` --calls--> `WebBadge()`  [EXTRACTED]
   issue11/src/app/explore.tsx → issue11/src/components/web-badge.tsx
+- `HomeScreen()` --calls--> `AnimatedIcon()`  [EXTRACTED]
+  issue11/src/app/index.tsx → issue11/src/components/animated-icon.tsx
 - `HomeScreen()` --calls--> `ThemedView()`  [EXTRACTED]
   issue11/src/app/index.tsx → issue11/src/components/themed-view.tsx
-- `TabButton()` --calls--> `ThemedText()`  [EXTRACTED]
-  issue11/src/components/app-tabs.web.tsx → issue11/src/components/themed-text.tsx
-- `TabButton()` --calls--> `ThemedView()`  [EXTRACTED]
-  issue11/src/components/app-tabs.web.tsx → issue11/src/components/themed-view.tsx
 
 ## Import Cycles
 - None detected.
@@ -69,36 +69,36 @@ Cohesion: 0.15
 Nodes (9): fp(), build(), diff(), files(), manifest(), rel(), sha(), status() (+1 more)
 
 ### Community 1 - "animated-icon.tsx"
-Cohesion: 0.15
-Nodes (8): TabLayout(), AnimatedSplashOverlay(), glowKeyframe, keyframe, logoKeyframe, styles, AppTabs(), Props
+Cohesion: 0.13
+Nodes (10): TabLayout(), AnimatedIcon(), AnimatedSplashOverlay(), glowKeyframe, keyframe, logoKeyframe, styles, AppTabs() (+2 more)
 
 ### Community 2 - "theme.ts"
-Cohesion: 0.22
-Nodes (7): styles, ThemedTextProps, ThemedViewProps, BottomTabInset, Colors, Fonts, ThemeColor
+Cohesion: 0.21
+Nodes (7): styles, ThemedTextProps, ThemedViewProps, BottomTabInset, Fonts, MaxContentWidth, ThemeColor
 
-### Community 3 - "reset-project.js"
+### Community 3 - "ref_framer_api"
+Cohesion: 0.18
+Nodes (4): [cmd,line], [slug,name], QA, [site]
+
+### Community 4 - "reset-project.js"
 Cohesion: 0.18
 Nodes (7): exampleDirPath, fs, oldDirs, path, readline, rl, root
 
-### Community 4 - "explore.tsx"
-Cohesion: 0.40
-Nodes (8): styles, TabTwoScreen(), CustomTabList(), ExternalLink(), ThemedView(), Collapsible(), styles, useTheme()
+### Community 5 - "explore.tsx"
+Cohesion: 0.42
+Nodes (6): styles, TabTwoScreen(), ThemedView(), Collapsible(), styles, useTheme()
 
-### Community 5 - "index.tsx"
-Cohesion: 0.38
-Nodes (7): getDevMenuHint(), HomeScreen(), styles, AnimatedIcon(), HintRow(), ThemedText(), WebBadge()
-
-### Community 6 - "ref_framer_api"
-Cohesion: 0.22
-Nodes (3): [cmd,line], [slug,name], [site]
-
-### Community 7 - "animated-icon.web.tsx"
+### Community 6 - "animated-icon.web.tsx"
 Cohesion: 0.22
 Nodes (4): glowKeyframe, keyframe, logoKeyframe, styles
 
-### Community 8 - "glammi-set-cover.mjs"
+### Community 7 - "glammi-set-cover.mjs"
 Cohesion: 0.25
 Nodes (4): map, [slug, file, alt], webp, [slug,file,alt]
+
+### Community 8 - "index.tsx"
+Cohesion: 0.50
+Nodes (6): getDevMenuHint(), HomeScreen(), styles, HintRow(), ThemedText(), WebBadge()
 
 ### Community 9 - "ISSUE11 Expo app AGENTS.md"
 Cohesion: 0.29
@@ -116,9 +116,9 @@ Nodes (6): body, faq, [html, slug, date], seoTitle, src, title
 Cohesion: 0.29
 Nodes (6): body, faq, [html,slug,date,img,alt], seoTitle, src, title
 
-### Community 14 - "app-tabs.web.tsx"
-Cohesion: 0.50
-Nodes (4): AppTabs(), styles, TabButton(), MaxContentWidth
+### Community 13 - "app-tabs.web.tsx"
+Cohesion: 0.53
+Nodes (5): AppTabs(), CustomTabList(), styles, TabButton(), ExternalLink()
 
 ### Community 15 - "hint-row.tsx"
 Cohesion: 0.50
@@ -126,7 +126,7 @@ Nodes (3): HintRowProps, styles, Spacing
 
 ## Knowledge Gaps
 - **8 isolated node(s):** `Expo Router file-based routes in src/app/`, `EAS build/submit/update`, `expo install / lint / tsc --noEmit before done`, `Continuous Native Generation (never edit ios/ android/)`, `ISSUE11 app CLAUDE.md` (+3 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 81 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 82 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **5 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
@@ -137,8 +137,8 @@ _Questions this graph is uniquely positioned to answer:_
 - **What connects `Expo Router file-based routes in src/app/`, `EAS build/submit/update`, `expo install / lint / tsc --noEmit before done` to the rest of the system?**
   _8 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `animated-icon.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.14619883040935672 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.12857142857142856 - nodes in this community are weakly interconnected._
 - **Why does `ThemedView()` connect `explore.tsx` to `theme.ts`, `index.tsx`, `app-tabs.web.tsx`, `hint-row.tsx`, `web-badge.tsx`?**
   _High betweenness centrality (0.007) - this node is a cross-community bridge._
-- **Why does `Glammi Framer site` connect `glammi-add-faq.mjs` to `glammi-set-cover.mjs`, `glammi-add-post.mjs`, `glammi-publish-one.mjs`, `ref_framer_api`?**
+- **Why does `Glammi Framer site` connect `glammi-add-faq.mjs` to `ref_framer_api`, `glammi-add-post.mjs`, `glammi-publish-one.mjs`, `glammi-set-cover.mjs`?**
   _High betweenness centrality (0.004) - this node is a cross-community bridge._

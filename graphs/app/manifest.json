@@ -41,6 +41,7 @@
 "tools/framer/i11-publish-one.mjs": "8ee75295d7a4d5189923356c0f0a6926303d3e8b",
 "tools/framer/i11-rawfield.mjs": "debd2f626e49b8d1a34067be20e37dbccd754116",
 "tools/framer/i11-set-cover.mjs": "e643da8088a7b724bc59ddea6b99da28d5bd97e9",
+"tools/framer/i11-vbfaq.mjs": "777c88bca480f250546060dc6e34c154db2f0c81",
 "tools/framer/related.mjs": "dda835feafd42c0ea900e4827f47860e250bd4b8",
 "tools/graphs/graphs.py": "11a29a62524ccc32589b321566388b8d8b7dfa6a"
 }

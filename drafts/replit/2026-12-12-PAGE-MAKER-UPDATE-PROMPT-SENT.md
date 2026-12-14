@@ -1,6 +1,6 @@
 # Page maker update · ONE Replit message · DRAFT for Megan (Dev Lead, Dec 12, 2026)
 
-> **DRAFT. NOT SENT.** Megan approves first (CLAUDE.md rule 12: logic, then screens, then ONE Replit update). Rename to `-SENT.md` only after Replit acknowledges it.
+> **SENT Dec 14, 2026 (round 1 of 3)** via update_app_using_prompt, after Megan: "wait i want to apply the changes". Acknowledged: Replit created `artifacts/issue11/docs/2026-12-12-page-maker.md` and logged "Part 1 · done". Sent text = THE MESSAGE below with an opening line ("Use the design files only as the references named below. Build exactly the parts in this message, nothing from round2_loop or round3_rewards."), file names `ISSUE11_page_maker_v2_1797208805872.html` and `uiux-pass_1797208803091.html`, and "she/her" in instructions changed to "the user".
 
 ## For Megan (one screen)
 

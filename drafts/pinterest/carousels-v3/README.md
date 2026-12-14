@@ -1,0 +1,8 @@
+# Carousels v3 (Dec 14) · replicas of the Dec 14 viral carousels · waiting for Megan's go
+Megan, Dec 14: "Let's follow these formats / Especially the 'how to make a 2027 vision board that actually works'".
+## VB · how to make a 2027 vision board that actually works (7 slides, vb.js)
+Format copied from @the.study.aesthetics (IG, 8.5K likes, Nov 23 2026): soft pink scrapbook, big title with an emoji in brackets + ★, handwritten intro line, bullets, photos in the corners. Our copy, our photos, Inter Tight + "Nothing You Could Do" for handwritten accents.
+Copy sources: journaling-prompts/copy.json (slide 1 prompts, word for word), vision-board-kit/copy.json (9 boxes, "go up in january, ignored by march", next steps), BANK.md (slide 5 lines, word for word). Last slide footer = Megan's line "bring your vision board to life with issue11.app".
+Link when posted: issue11.app/vision-board-kit (UTM campaign carousel-vb).
+v2 planned: swap in Megan's stickers + new images (Google Drive folder, coming).
+Next formats: 2 (50 tiny goals), 3 (25-day reset), 4 (five columns paper), 5 (bucket list notes card), 6 (vision board step photos), 8 (40 things magazine).

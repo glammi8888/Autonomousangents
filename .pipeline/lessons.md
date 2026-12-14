@@ -67,6 +67,8 @@ A lesson that appears twice gets promoted into that agent's file in `.claude/age
 
 - 2026-12-14 · RULE (Megan, carousel replicas): "maybe match the font to the original pin inspo". For carousels replicating a viral format, match the original's fonts and layout (Google Fonts look-alikes); the ISSUE11 logo + issue11.app stay. Exception to Inter Tight-only for these replicas.
 
+- 2026-12-14 · RULE (Megan, carousels): "the purpose of the carousel is to have people download our kits (all our lead magnets) or people to download issue11.app". Every carousel ends with one kit slide for the matching live kit (what's inside, from the kit's own copy, + the link). Teaching slides stay free of sales lines. Tested pin formats (pink card, white minimal, dark notes) are the default carousel look (Megan: "use our already tested formats").
+
 ## Suggestions" section to every check (what · why · effort, one recommended); design/copy/flow changes wait for her OK via Megan Today.
 - 2026-12-04 (Megan, word for word): "Keep dev agent working and looping" + "Without wasting too many replit credits please". RULE: Dev Lead loop checks with read-only Replit tools; at most ONE batched Replit message per round, never for tiny nits alone, no cap on sends while each one clearly moves the project forward (Megan: "no it can do more than 3 messages if it can bring the project forward"); stop an item that fails twice for the same reason and report.
 ## 📌 CURRENT FACTS (read first; OPS updates this box every Friday. Last: Dec 4, 2026)

@@ -24,6 +24,16 @@ Raw: 2026-12-14-viral-carousels.json
 
 Patterns: (a) big-number lists ("50 tiny goals", "30 things", "40 things"); (b) "explained" / step-by-step how-tos; (c) countdown resets before the new year; (d) the anti-hook ("none of them are 'lose weight'"). Saves beat likes on list carousels, the same as our Pinterest notes winners.
 Not copied: no creator photos or full text; only format + hook structure.
+Layouts (slides captured Dec 14, kept in the session scratchpad only, not committed):
+1. law of assumption: cosmic/psychedelic art photos with centred white text in paragraphs; cover = one-line hook. Off-brand look; replicate the copy structure only.
+2. 50 tiny goals: white minimal pages, small sans; cover = hook + one candid photo + "(pick 5. save this for january 1st)"; inner = section title (your mind/body/money/people/life) + 2 photos + 10 numbered items, each with a grey sub-line.
+3. 25-day reset: same white template; checkbox circles, "days 1–5: your phone" headers, 2 tasks a day.
+4. 2027 deserves more than resolutions: textured grey paper, serif type, no photos; "Design your 2027 with these five columns"; one column per slide (start/stop/learn/experience) with 10 bullets.
+5. 30 things bucket list: photo collage background + iPhone-notes checklist card overlaid; last slide = CTA "follow + comment".
+6. vision board sign: real-life photos of her making it (printer, table, candle) + white text card with numbered step "01. PREPARE YOUR MATERIALS".
+7. vision board that works: pink/cream scrapbook (stickers, CDs, candles), big serif title with emoji in brackets "figure out your (📝) vision first ★", handwritten bullets.
+8. 40 things: cream page, red italic serif section titles (Personal growth & mindset / Money & career / Health & wellness...), numbered items in bold+italic, 2 lifestyle photos per slide.
+Closest to ISSUE11: 2 + 3 (white minimal, like our winning pins), 4 (paper editorial), 8 (magazine layout).
 
 ## 2026-12-05 · 60 TikToks (11 slideshows) + 32 Instagram carousels (searches: how to make a vision board 2027, self discovery journal prompts, money mindset tips for women, winter reset routine · IG: #visionboard2027 #selfdiscovery #moneymindset #winterarc #journalingideas)
 

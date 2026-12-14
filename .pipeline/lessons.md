@@ -71,6 +71,8 @@ A lesson that appears twice gets promoted into that agent's file in `.claude/age
 
 - 2026-12-14 · RULE (Megan, scrapbook carousel): "ok i dont like the font of the first row" / "the cover is fine but not the rest". Inspo serif + handwriting fonts only on the cover; inside slides use Inter Tight.
 
+- 2026-12-14 · RULE (Megan, carousels): "I think all pieces of the carousel should keep the same format. not a notes random format within the pink carousel". One format per carousel: pink cover, white pages, pink kit slide. No phone-notes slide inside a carousel.
+
 ## Suggestions" section to every check (what · why · effort, one recommended); design/copy/flow changes wait for her OK via Megan Today.
 - 2026-12-04 (Megan, word for word): "Keep dev agent working and looping" + "Without wasting too many replit credits please". RULE: Dev Lead loop checks with read-only Replit tools; at most ONE batched Replit message per round, never for tiny nits alone, no cap on sends while each one clearly moves the project forward (Megan: "no it can do more than 3 messages if it can bring the project forward"); stop an item that fails twice for the same reason and report.
 ## 📌 CURRENT FACTS (read first; OPS updates this box every Friday. Last: Dec 4, 2026)

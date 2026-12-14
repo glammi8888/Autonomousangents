@@ -21,3 +21,12 @@ Megan, Dec 14: "how to create your dream life / How to become your own dream gir
 - DG how to become your own dream girl → /rebrand-kit. Belief 5; "same girl, bigger dreams" (lexicon); journal kit prompt "when do you feel most like yourself?"; self-efficacy line + notes items = rebrand kit prompts.json word for word.
 - VR how to turn your vision board into reality → /vision-board-kit. Beliefs 3+6; WOOP/mental contrasting line from rebrand kit; "you can be manifesting something long before you possess it." (Bible).
 Next: scrapbook version (pink inspo format) with clipart + stickers from Drive "ISSUE11 rewards"; a chrome version (Megan: "we can do a chrome one").
+
+## SCHEDULED (Megan Dec 14: "ok now let's schedule 2 carousels per day" / "or 1 per day at least") · 1 a day at 15:31 PT for now
+| Date | Carousel | Board | Link | Metricool id |
+|---|---|---|---|---|
+| Dec 15 | VB2 vision board that actually works | 943 | /vision-board-kit utm carousel-vb | 468438416 |
+| Dec 16 | DL dream life | 943 | /journal-prompts utm carousel-dl | 468442058 |
+| Dec 17 | DG dream girl | 941 | /rebrand-kit utm carousel-dg | 468443967 |
+| Dec 18 | VR vision board into reality | 943 | /vision-board-kit utm carousel-vr | 468444076 |
+All media md5-verified (raw GitHub = local) before scheduling. Next: scrapbook + chrome versions with stickers from Drive "ISSUE11 Rewards" (kept out of the public repo; local copies only) to reach 2 a day.

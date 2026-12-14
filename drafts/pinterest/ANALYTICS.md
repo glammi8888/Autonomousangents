@@ -1,6 +1,14 @@
 # Pinterest analytics (newest first)
 Numbers come only from Megan's screenshots or Pinterest/Metricool exports. Never estimate.
 
+## Dec 14, 2026 — 30-day read (Megan's Pinterest app screenshot, 11/14–12/14)
+| Impressions | Engagements | Outbound clicks | Saves | Total audience | Engaged audience |
+|---|---|---|---|---|---|
+| 80.7K | 3.8K | 28 | 1.2K | 49.6K | 2.0K |
+- Engagement rate 4.7% · save rate 1.5% · outbound rate 0.035% (28 / 80.7K), the same as in the Dec 12 click test.
+- Top pins by impressions: Project: Personal Rebrand 32.4K · Lucky girl syndrome 10.2K · Spoiled by the Universe 8.6K. The top 3 make up ~63% of all impressions.
+- Read: reach and saves are working; clicks are not. The next lever is still the landing page (Framer, Megan's go) plus more replicas of the top 3 formats.
+
 ## 2026-12-12 · Click test day-7 read (Metricool, account level)
 | Window | Impressions | Pin clicks | Outbound clicks | Outbound rate | Saves |
 |---|---|---|---|---|---|

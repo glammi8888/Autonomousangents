@@ -11,3 +11,13 @@ Next formats: 2 (50 tiny goals), 3 (25-day reset), 4 (five columns paper), 5 (bu
 Megan, Dec 14: "could you make it look more ISSUE11 like" / "or even use our already tested formats and adapt them in carousels" / "also the purpose of the carousel is to have people download our kits (all our lead magnets) or people to download issue11.app".
 Cover = pink card + emoji (Spoiled by the Universe) · slides 1–5 = white minimal (lucky girl syndrome) · slide 6 = dark phone notes checklist (Personal Rebrand) · slide 7 = pink card kit slide (kit cover lines from vision-board-kit/copy.json) → issue11.app/vision-board-kit.
 Template for the next carousels: teach on slides 1–6, one kit slide at the end for the matching live kit (/rebrand-kit, /journal-prompts, /vision-board-kit).
+
+## SCHEDULED: VB2 on Pinterest (Megan Dec 14: "ok amazing we can post that")
+Dec 15, 2026 15:31 PT · Metricool id 468438416 · uuid 2735754148607445735 · board 943 · 5 slides (Pinterest max): VB2-0, 2, 3, 6, 7 · link issue11.app/vision-board-kit?utm_campaign=carousel-vb&utm_content=vb2. Media md5-verified before scheduling.
+
+## DL · DG · VR (three.js, 5 slides each = Pinterest-ready) · waiting for Megan's go
+Megan, Dec 14: "how to create your dream life / How to become your own dream girl / How to turn your visionboard into reality. Use the data you already have (lexicon, psychology, marketing frameworks, etc..)".
+- DL how to create your dream life (without just waiting for it) → /journal-prompts. Beliefs 1+2; loop DESIRE→IMAGINE→ACT→EVOLVE; Megan's line "you can't control the outcome. you are in control of the process." (POSITIONING); journal kit prompt word for word; "1 to 3 actions a week" = product logic.
+- DG how to become your own dream girl → /rebrand-kit. Belief 5; "same girl, bigger dreams" (lexicon); journal kit prompt "when do you feel most like yourself?"; self-efficacy line + notes items = rebrand kit prompts.json word for word.
+- VR how to turn your vision board into reality → /vision-board-kit. Beliefs 3+6; WOOP/mental contrasting line from rebrand kit; "you can be manifesting something long before you possess it." (Bible).
+Next: scrapbook version (pink inspo format) with clipart + stickers from Drive "ISSUE11 rewards"; a chrome version (Megan: "we can do a chrome one").

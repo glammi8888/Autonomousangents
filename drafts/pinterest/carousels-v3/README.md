@@ -30,3 +30,9 @@ Next: scrapbook version (pink inspo format) with clipart + stickers from Drive "
 | Dec 17 | DG dream girl | 941 | /rebrand-kit utm carousel-dg | 468443967 |
 | Dec 18 | VR vision board into reality | 943 | /vision-board-kit utm carousel-vr | 468444076 |
 All media md5-verified (raw GitHub = local) before scheduling. Next: scrapbook + chrome versions with stickers from Drive "ISSUE11 Rewards" (kept out of the public repo; local copies only) to reach 2 a day.
+
+## SB scrapbook + CH chrome (sb-ch.js, 5 slides each) · waiting for Megan's look, then schedule as the 2nd daily carousel
+Megan, Dec 14: "we can do a scrapbooking vibe one too including the inspo format (pink)" · "ISSUE11 rewards folder is available in google drive, it has all the clipart, stickers" · "we can do a chrome one" · "Build both now".
+- SB tiny goals for 2027 (none of them are "lose weight"): hook format of @growing.diaries (TikTok, 38K saves); pink inspo look (Playfair + Patrick Hand, cream, flowers); stickers from Rewards packs Glitter, Delulu, Atelier, Dream Closet, Future Mrs, CEO Edit, Booked & Busy. Goals in our words + rebrand kit items. → /rebrand-kit.
+- CH how to glow up your money in 2027: silver gradient, Inter Tight 800; stickers Liquid Chrome + Booked & Busy (Chrome). Psychology lines = rebrand kit prompts.json word for word. → /rebrand-kit.
+Stickers: local copies in the session scratchpad only (repo is public); they appear only inside the finished slides.

@@ -36,3 +36,15 @@ Megan, Dec 14: "we can do a scrapbooking vibe one too including the inspo format
 - SB tiny goals for 2027 (none of them are "lose weight"): hook format of @growing.diaries (TikTok, 38K saves); pink inspo look (Playfair + Patrick Hand, cream, flowers); stickers from Rewards packs Glitter, Delulu, Atelier, Dream Closet, Future Mrs, CEO Edit, Booked & Busy. Goals in our words + rebrand kit items. → /rebrand-kit.
 - CH how to glow up your money in 2027: silver gradient, Inter Tight 800; stickers Liquid Chrome + Booked & Busy (Chrome). Psychology lines = rebrand kit prompts.json word for word. → /rebrand-kit.
 Stickers: local copies in the session scratchpad only (repo is public); they appear only inside the finished slides.
+
+## Dec 14 · Megan: "the font is still on the cover of the carousel, let's change that. new font is better" / "let's keep our formats that are tried and true and effective and let's add some carousels to them"
+- SB cover now Inter Tight. CH chrome stays a draft (not a tested format).
+- New in tested formats (more.js): LA law of assumption explained simply (hook from @blissfulmanifesting, 114K saves) · RS december reset before 2027 (@growing.diaries, 27K saves) · PL 2027 deserves a plan, not resolutions (@theoryforsuccess, 25K likes).
+## SCHEDULED, 2nd daily carousel at 10:41 PT (media md5-verified)
+| Date | Carousel | Board | Link | Metricool id |
+|---|---|---|---|---|
+| Dec 15 | RS december reset | 943 | /journal-prompts utm carousel-rs | 468515104 |
+| Dec 16 | LA law of assumption | 943 | /journal-prompts utm carousel-la | 468515624 |
+| Dec 17 | PL plan not resolutions | 941 | /rebrand-kit utm carousel-pl | 468517037 |
+| Dec 18 | SB tiny goals (scrapbook) | 941 | /rebrand-kit utm carousel-sb | 468517194 |
+Still scheduled and flagged to Megan: CV02 "4 more money prompts in the free pdf. click for the full kit" (Dec 16 15:37, id 456022703), the same salesy style as the deleted CV04.

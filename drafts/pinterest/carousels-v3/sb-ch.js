@@ -8,8 +8,8 @@ const HEAD=`<link rel="stylesheet" href="https://fonts.googleapis.com/css2?famil
 .logo{position:absolute;top:50px;left:50%;transform:translateX(-50%);height:46px;z-index:3}.url{position:absolute;left:0;right:0;bottom:46px;text-align:center;font-size:26px;font-weight:600;z-index:3}
 .sk{position:absolute;filter:drop-shadow(0 10px 18px rgba(60,20,40,.22));z-index:2}
 .fl{position:absolute;color:#F28DB2;z-index:1}
-.sbh{position:absolute;left:80px;right:80px;font-family:'Playfair Display',serif;font-size:104px;line-height:1.0;letter-spacing:-.055em;z-index:3}
-.hand{font-family:'Patrick Hand',cursive;font-size:44px;line-height:1.3}
+.sbh{position:absolute;left:80px;right:80px;font-family:'Inter Tight',sans-serif;font-weight:400;font-size:100px;line-height:1.02;letter-spacing:-.045em;z-index:3}
+.hand{font-family:'Inter Tight','Noto Color Emoji',sans-serif;font-size:42px;line-height:1.32;letter-spacing:-.015em}
 ul{list-style:none;padding:0}.hand li{margin:10px 0 10px 40px;padding-left:34px;position:relative}.hand li:before{content:'•';position:absolute;left:0}
 .chh{position:absolute;left:80px;right:80px;font-weight:800;font-size:110px;line-height:.98;letter-spacing:-.05em;z-index:3}
 .chb{font-size:46px;line-height:1.32;letter-spacing:-.015em;font-weight:500}
@@ -17,7 +17,7 @@ ul{list-style:none;padding:0}.hand li{margin:10px 0 10px 40px;padding-left:34px;
 const sk=(n,x,y,w,r=0)=>`<img class="sk" src="${ST(n)}" style="left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg)">`;
 const fl=a=>a.map(([x,y,s])=>`<div class="fl" style="left:${x}px;top:${y}px;font-size:${s}px">✿</div>`).join('');
 const CREAM='<div style="position:absolute;inset:0;background:#FCF7F3"></div>', PINKBG='<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#FDF1F5 0%,#F9E3EC 55%,#F3D6E2 100%)"></div>';
-const sbInner=(n,title,intro,items,stk)=>`${CREAM}<img class="logo" src="${LOGO}"><div style="position:absolute;top:120px;right:80px;font-family:'Playfair Display';font-size:28px;z-index:3">${n}</div>${stk}
+const sbInner=(n,title,intro,items,stk)=>`${CREAM}<img class="logo" src="${LOGO}"><div style="position:absolute;top:120px;right:80px;font-family:'Inter Tight';font-weight:700;font-size:26px;letter-spacing:.1em;z-index:3">${n}</div>${stk}
 <div class="sbh" style="top:300px">${title}</div><div style="position:absolute;left:80px;right:80px;top:540px;z-index:3"><p class="hand">${intro}</p><ul class="hand" style="margin-top:14px">${items.map(i=>`<li>${i}</li>`).join('')}</ul></div>${fl([[70,250,52],[880,560,44],[90,1250,40]])}<div class="url">issue11.app</div>`;
 const CHBG='<div style="position:absolute;inset:0;background:linear-gradient(160deg,#FAFAFA 0%,#D9DADF 38%,#F5F5F7 58%,#C4C6CC 100%)"></div>';
 const chInner=(n,title,lines,stk)=>`${CHBG}<img class="logo" src="${LOGO}"><div style="position:absolute;top:120px;right:80px;font-size:26px;font-weight:700;letter-spacing:.1em;z-index:3">${n}</div>${stk}
@@ -25,9 +25,9 @@ const chInner=(n,title,lines,stk)=>`${CHBG}<img class="logo" src="${LOGO}"><div 
 const kitLines=['💬 a chatgpt prompt for every part of your life','🧠 the psychology behind each one','📅 a 30-day future self challenge'];
 const S={
 'SB-0':`${PINKBG}<img class="logo" src="${LOGO}">${sk('tiara',60,150,300,-10)}${sk('envelope',650,170,290,8)}
-<div class="sbh" style="top:560px;text-align:center;font-size:112px">tiny goals<br>for 2027 ★</div>
-<p class="hand" style="position:absolute;left:0;right:0;top:820px;text-align:center;font-size:46px;z-index:3">(none of them are "lose weight")</p>
-<p class="hand" style="position:absolute;left:0;right:0;top:900px;text-align:center;font-size:36px;color:#8a6a76;z-index:3">pick 5. save this for january 1st</p>
+<div class="sbh" style="top:560px;text-align:center;font-size:112px;font-family:'Playfair Display',serif;letter-spacing:-.055em;line-height:1">tiny goals<br>for 2027 ★</div>
+<p class="hand" style="position:absolute;left:0;right:0;top:820px;text-align:center;font-size:46px;z-index:3;font-family:'Patrick Hand',cursive">(none of them are "lose weight")</p>
+<p class="hand" style="position:absolute;left:0;right:0;top:900px;text-align:center;font-size:36px;color:#8a6a76;z-index:3;font-family:'Patrick Hand',cursive">pick 5. save this for january 1st</p>
 ${sk('scissors',90,1060,170,-25)}${sk('disco',680,1050,250,0)}${fl([[460,250,50],[150,520,40],[840,500,46],[470,1160,44]])}<div class="url">issue11.app</div>`,
 'SB-1':sbInner('01','your (🧠) mind','tiny, so you actually do them:',['10 pages before bed','one slow morning a week','write down 3 wins every sunday','say no without a 3-paragraph apology','one phone-free evening a week'],sk('fortune',700,1070,230,6)+sk('laptop',60,1110,330,-6)),
 'SB-2':sbInner('02','your (💸) money','small, so they stick:',['a money date every sunday','know my numbers','a savings account just for me','pay myself first','a 2-day pause before i buy'],sk('agenda',90,1060,240,-8)+sk('stamp',690,1070,220,8)),

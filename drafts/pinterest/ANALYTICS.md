@@ -1,6 +1,16 @@
 # Pinterest analytics (newest first)
 Numbers come only from Megan's screenshots or Pinterest/Metricool exports. Never estimate.
 
+## Dec 14, 2026 — 30-day read (Megan's Pinterest app screenshot, 11/14–12/14)
+| Impressions | Engagements | Outbound clicks | Saves | Total audience | Engaged audience |
+|---|---|---|---|---|---|
+| 80.7K | 3.8K | 28 | 1.2K | 49.6K | 2.0K |
+- Engagement rate 4.7% · save rate 1.5% · outbound rate 0.035% (28 / 80.7K), the same as in the Dec 12 click test.
+- Top pins by impressions: Project: Personal Rebrand 32.4K · Lucky girl syndrome 10.2K · Spoiled by the Universe 8.6K. The top 3 make up ~63% of all impressions.
+- Full top 13 by impressions (30 days): Personal Rebrand notes 33,936 · Spoiled by the Universe 10,246 · Lucky girl syndrome 10,211 · ISSUE11 Manifestation Journal & Vision (pink photo) 5,577 · 8888 overflow 5,514 · Scripting example notes 5,163 · Angel numbers grid 111–999 2,847 · 2027 glow up notes 2,733 · ISSUE11 Journal & Vision (red lips photo) 2,035 · 369 method notes 1,582 · Rebranding at 11pm notes 1,202 · I am the prize 1,145 · 369 method pink 917.
+- By format: black notes lists ≈ 44.6K (5 pins) · one-phrase minimal ≈ 20.5K (2) · numbers ≈ 8.4K (2) · ISSUE11 photo pins ≈ 7.6K (2) · repeated line 1.1K · pink 369 0.9K. → Notes lists are the #1 format: make more of them first.
+- Read: reach and saves are working; clicks are not. The next lever is still the landing page (Framer, Megan's go) plus more replicas of the top 3 formats.
+
 ## 2026-12-12 · Click test day-7 read (Metricool, account level)
 | Window | Impressions | Pin clicks | Outbound clicks | Outbound rate | Saves |
 |---|---|---|---|---|---|

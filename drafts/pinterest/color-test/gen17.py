@@ -30,7 +30,7 @@ meme('CT151','b03','me fighting the urge to say "move bitch" to the slow walkers
 meme('CT152','b02',"Me when someone is better than me at the only thing I'm good at",pos='50% 30%')                       # disgusted side-eye
 meme('CT153','b05','Me when I say something with confidence but it was wrong',pos='50% 35%')                               # sulky pout, room on fire
 meme('CT154','b06',"YOU DON'T HAVE TO BE EVERYONE'S CUP OF TEA. BE GASOLINE. SET THAT SHIT ON FIRE.",pos='50% 35%',fs=48,band='#FFD7C2')  # glare + fire
-meme('CT155','b07','I am both dumber and smarter than you think. do not estimate me',pos='50% 15%',band='#F3E6DA')         # blank regal stare
+meme('CT155','b07','I am both dumber and smarter than you think. do not underestimate me',pos='50% 15%',band='#F3E6DA')         # blank regal stare
 quote('CT156','b08',['I am healthy','I am wealthy','I am rich','I am that bitch'],top=1060,fs=74)                           # tongue out, sparkles
 meme('CT157','b09','Me after saying "who would I even tell?" Knowing exactly who I\'m gonna tell',pos='50% 25%',fs=48)     # laughing with champagne
 quote('CT158','b10',['I love being me.','it pisses off all the right people'],top=1130,fs=66)                              # smug grin, pink glasses
@@ -49,7 +49,7 @@ quote('CT165','b03',['me fighting the urge to say "move bitch"','to the slow wal
 quote('CT166','b02',["Me when someone is better than me","at the only thing I'm good at"],top=1205,fs=50,pos='50% 35%')
 quote('CT167','b05',['Me when I say something with confidence','but it was wrong'],top=1205,fs=50,pos='55% 40%')
 quote('CT168','b06',["YOU DON'T HAVE TO BE EVERYONE'S CUP OF TEA.","BE GASOLINE. SET THAT SHIT ON FIRE."],top=1205,fs=50,pos='50% 40%')
-quote('CT169','b07',['I am both dumber and smarter than you think.','do not estimate me'],top=1110,fs=58,pos='50% 20%')
+quote('CT169','b07',['I am both dumber and smarter than you think.','do not underestimate me'],top=1110,fs=58,pos='50% 20%')
 quote('CT170','b09',['Me after saying "who would I even tell?"',"Knowing exactly who I'm gonna tell"],top=1100,fs=58,pos='50% 25%')
 quote('CT171','b15',['WHY BE MOODY','WHEN YOU CAN','SHAKE YO BOOTY'],top=1080,fs=80,pos='50% 20%')
 quote('CT172','b16',['"Are you free tomorrow?"','"No, I\'m expensive every day."'],top=1130,fs=62,pos='50% 20%')

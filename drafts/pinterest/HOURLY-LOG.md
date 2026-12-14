@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-14 04:2x UTC · HOLD: same as 00:2x (carousels-v2 waiting on Megan; Apify at cap).
 - 2026-12-14 00:2x UTC · HOLD: Apify at cap (resets Dec 24), viral watch skipped; carousels-v2 waiting on Megan.
 - 2026-12-13 20:2x UTC · HOLD: same as 08:2x (carousels-v2 with Megan; Apify at cap).
 - 2026-12-13 16:2x UTC · HOLD: same as 08:2x (carousels-v2 with Megan; Apify at cap).

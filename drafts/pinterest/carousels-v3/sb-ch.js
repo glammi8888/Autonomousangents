@@ -2,7 +2,7 @@
 // Stickers: Megan's Drive "ISSUE11 Rewards" packs (local copies only, not committed). Copy: rebrand kit prompts.json (psychology lines word for word), lexicon, BANK.md.
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
 const D=__dirname,R=path.resolve(D,'../../..'),LOGO='file://'+R+'/drafts/issue11-gift/rebrand-kit/logo-black.png';
-const ST=n=>'file:///tmp/claude-0/-home-user/6b57fdf0-2086-518b-b6d3-8931c0653270/scratchpad/stickers/'+n+'.png';
+const ST=n=>'file:///tmp/claude-0/s/219075174928/scratchpad/stickers/'+n+'.png';
 const HEAD=`<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&family=Playfair+Display:wght@400&family=Patrick+Hand&display=swap"><style>
 *{margin:0;box-sizing:border-box}body{width:1000px;height:1500px;overflow:hidden;position:relative;font-family:'Inter Tight','Noto Color Emoji',sans-serif;color:#0D0D0D}
 .logo{position:absolute;top:50px;left:50%;transform:translateX(-50%);height:46px;z-index:3}.url{position:absolute;left:0;right:0;bottom:46px;text-align:center;font-size:26px;font-weight:600;z-index:3}
@@ -25,9 +25,9 @@ const chInner=(n,title,lines,stk)=>`${CHBG}<img class="logo" src="${LOGO}"><div 
 const kitLines=['💬 a chatgpt prompt for every part of your life','🧠 the psychology behind each one','📅 a 30-day future self challenge'];
 const S={
 'SB-0':`${PINKBG}<img class="logo" src="${LOGO}">${sk('tiara',60,150,300,-10)}${sk('envelope',650,170,290,8)}
-<div class="sbh" style="top:560px;text-align:center;font-size:112px;font-family:'Playfair Display',serif;letter-spacing:-.055em;line-height:1">tiny goals<br>for 2027 ★</div>
-<p class="hand" style="position:absolute;left:0;right:0;top:820px;text-align:center;font-size:46px;z-index:3;font-family:'Patrick Hand',cursive">(none of them are "lose weight")</p>
-<p class="hand" style="position:absolute;left:0;right:0;top:900px;text-align:center;font-size:36px;color:#8a6a76;z-index:3;font-family:'Patrick Hand',cursive">pick 5. save this for january 1st</p>
+<div class="sbh" style="top:560px;text-align:center;font-size:112px;letter-spacing:-.045em;line-height:1.02">tiny goals<br>for 2027 ★</div>
+<p class="hand" style="position:absolute;left:0;right:0;top:820px;text-align:center;font-size:46px;z-index:3">(none of them are "lose weight")</p>
+<p class="hand" style="position:absolute;left:0;right:0;top:900px;text-align:center;font-size:36px;color:#8a6a76;z-index:3">pick 5. save this for january 1st</p>
 ${sk('scissors',90,1060,170,-25)}${sk('disco',680,1050,250,0)}${fl([[460,250,50],[150,520,40],[840,500,46],[470,1160,44]])}<div class="url">issue11.app</div>`,
 'SB-1':sbInner('01','your (🧠) mind','tiny, so you actually do them:',['10 pages before bed','one slow morning a week','write down 3 wins every sunday','say no without a 3-paragraph apology','one phone-free evening a week'],sk('fortune',700,1070,230,6)+sk('laptop',60,1110,330,-6)),
 'SB-2':sbInner('02','your (💸) money','small, so they stick:',['a money date every sunday','know my numbers','a savings account just for me','pay myself first','a 2-day pause before i buy'],sk('agenda',90,1060,240,-8)+sk('stamp',690,1070,220,8)),
@@ -44,5 +44,5 @@ ${sk('scissors',90,1060,170,-25)}${sk('disco',680,1050,250,0)}${fl([[460,250,50]
 <div class="chb" style="position:absolute;left:80px;right:80px;top:620px;z-index:3"><p>the free 2027 personal rebrand kit:</p><p style="margin-top:24px">${kitLines.join('<br>')}</p><p style="margin-top:50px;font-weight:800;letter-spacing:-.02em">issue11.app/rebrand-kit</p></div>${sk('eleven',640,1110,280,-6)}<div class="url">issue11.app</div>`,
 };
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1000,height:1500}});
-for(const [id,body] of Object.entries(S)){const fl=path.join(D,'t.html');fs.writeFileSync(fl,`<html><head>${HEAD}</head><body>${body}<script>document.fonts.ready.then(()=>document.body.dataset.r=1)</script></body></html>`);await p.goto('file://'+fl,{waitUntil:'networkidle'});await p.waitForSelector('body[data-r]');await p.waitForTimeout(400);await p.screenshot({path:path.join(D,id+'.png')})}
+const ONLY=process.argv.slice(2);for(const [id,body] of Object.entries(S)){if(ONLY.length&&!ONLY.includes(id))continue;const fl=path.join(D,'t.html');fs.writeFileSync(fl,`<html><head>${HEAD}</head><body>${body}<script>document.fonts.ready.then(()=>document.body.dataset.r=1)</script></body></html>`);await p.goto('file://'+fl,{waitUntil:'networkidle'});await p.waitForSelector('body[data-r]');await p.waitForTimeout(400);await p.screenshot({path:path.join(D,id+'.png')})}
 fs.unlinkSync(path.join(D,'t.html'));await b.close()})();

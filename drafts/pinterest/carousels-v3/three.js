@@ -33,7 +33,7 @@ const S={
 'DG-1':W(1,'start with who<br>you already are 🤍',['when do you feel most like yourself?','when did you last feel that way?','what did you love that you stopped doing?']),
 'DG-2':W(2,'start before you<br>feel ready 🫧',['pick one small thing you control: your outfit, your pace, your first sentence.','small, rehearsed actions build self-efficacy: the belief that you can do it.']),
 'DG-3':notes('Project: Dream Girl 🎀','December 14, 2026 at 23:21',[['Body',['a workout i actually like','my 5-minute glow up morning']],['Money',['what does "rich af" mean for me?','ask for more, no 3-paragraph apology']],['Style',['my three style words','dress for the life i want']],['Me',['say no, kindly','walk in like the cover star']]],'become your own dream girl · <b>issue11.app</b>'),
-'DG-4':kit('want the<br>prompts? 🎀','the free 2027 personal rebrand kit:',['💬 a chatgpt prompt for every part of your life','🧠 the psychology behind each one','🗓 a 30-day future self challenge'],'issue11.app/rebrand-kit'),
+'DG-4':kit('want the<br>prompts? 🎀','the free 2027 personal rebrand kit:',['💬 a chatgpt prompt for every part of your life','🧠 the psychology behind each one','📅 a 30-day future self challenge'],'issue11.app/rebrand-kit'),
 // VR · how to turn your vision board into reality → vision board kit. Beliefs 3+6, WOOP from the rebrand kit.
 'VR-0':pinkCover('how to turn<br>your vision<br>board into<br>reality 📌','most boards get forgotten. not yours →'),
 'VR-1':W(1,'give every picture<br>a next step ✅',['the dream closet → sell what i don\'t wear','the trip → open a savings account for it','the body → a workout i actually like']),

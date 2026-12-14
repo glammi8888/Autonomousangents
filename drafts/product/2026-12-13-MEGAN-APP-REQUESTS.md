@@ -3,7 +3,7 @@
 Your words are in quotes. Status: ✅ done · 📝 written into a Replit round, not sent yet · ⏳ waiting on you · 🔜 later version
 
 ## Paywall and access
-1. "People shouldn't access the app if they don't pay": hard paywall, no free preview ("I never accepted it"). ✅ Built 1.6
+1. "People shouldn't access the app if they don't pay": hard paywall, no free preview ("I never accepted it"). ✅ in build 6
 2. Keep the "$3.33/month" line on Yearly: "This is good actually we should Keep". ✅
 3. "It should be Apple Pay popping up not Apple account. Remember we said no accounts?" Checked: Apple shows the sign-in only in TestFlight test mode (an Apple test bug on iOS 27). Real buyers see the normal Apple payment sheet. ✅ no change needed
 4. "we def need to fix that for users" (the purchase loop). It's Apple's test-mode bug, not ours. We'll confirm on the real App Store build. ⏳ check at launch

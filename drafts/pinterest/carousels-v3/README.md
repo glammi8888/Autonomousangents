@@ -48,3 +48,13 @@ Stickers: local copies in the session scratchpad only (repo is public); they app
 | Dec 17 | PL plan not resolutions | 941 | /rebrand-kit utm carousel-pl | 468517037 |
 | Dec 18 | SB tiny goals (scrapbook) | 941 | /rebrand-kit utm carousel-sb | 468517194 |
 Still scheduled and flagged to Megan: CV02 "4 more money prompts in the free pdf. click for the full kit" (Dec 16 15:37, id 456022703), the same salesy style as the deleted CV04.
+
+## Next carousels by search demand (Dec 14 · Megan: "let's see also with the SEO agent and mangools results and what people are searching for")
+Mangools returned Bad Gateway twice (stopped, max 2 attempts), so this uses saved Mangools data (KEYWORD-PIN-MAP.md, Google US monthly, Nov 14).
+| Next carousel (keyword-first title) | Volume | Kit |
+|---|---|---|
+| vision board ideas for 2027 (one for every part of your life) | 43,400 | /vision-board-kit |
+| journal prompts for 2027 (5 per slide) | 38,200 | /journal-prompts |
+| 30-day self improvement plan for 2027 | 136K broad | /rebrand-kit |
+| how to glow up in 2027 | 9,300 | /rebrand-kit |
+Already covered: vision board how-to (VB2), dream life (3,100), law of assumption, new year reset.

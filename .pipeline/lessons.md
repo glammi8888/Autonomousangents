@@ -77,6 +77,8 @@ A lesson that appears twice gets promoted into that agent's file in `.claude/age
 
 - 2026-12-14 · LESSON (carousels): Metricool can NOT publish Pinterest carousels. Its help table lists Pinterest as "1 image, 1 video, carousel: No". Two real tests on Dec 14 (RS with new pin format, SB with standard format) both posted the cover only (Pinterest page: "carouselData":null). Before scheduling a new format, check the tool really publishes it. Carousels must be posted natively in Pinterest (Create Pin → carousel) or via the Pinterest API.
 
+- 2026-12-15 · DECISION (Megan): "I don't think the journal prompts pins are doing well unfortunately" / "Perfect let's not renew it lmao 🤣 and we can do the carousels instead." Data: journal prompt pins #1–#12 got 9–36 impressions each, 0 outbound clicks (Metricool, Dec 14). Series ended with #15 on Dec 15; do not make more journal-prompt pins. The daily 09:47 PT slot goes to carousels (posted by Megan natively, since Metricool can't publish carousels).
+
 ## Suggestions" section to every check (what · why · effort, one recommended); design/copy/flow changes wait for her OK via Megan Today.
 - 2026-12-04 (Megan, word for word): "Keep dev agent working and looping" + "Without wasting too many replit credits please". RULE: Dev Lead loop checks with read-only Replit tools; at most ONE batched Replit message per round, never for tiny nits alone, no cap on sends while each one clearly moves the project forward (Megan: "no it can do more than 3 messages if it can bring the project forward"); stop an item that fails twice for the same reason and report.
 ## 📌 CURRENT FACTS (read first; OPS updates this box every Friday. Last: Dec 4, 2026)

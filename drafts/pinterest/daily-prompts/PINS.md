@@ -1,4 +1,6 @@
 # Daily journal prompt pins (Nov 30, 2026)
+
+**Dec 15 · SERIES ENDED (Megan: "let's not renew it").** JP01–JP15 underperformed (9–36 impressions each, 0 outbound). No more journal prompt pins; the 09:47 slot goes to carousels.
 Megan, Nov 30: "Oh we could do daily journal prompts I think that is relevant" / "We should Write those and then offer a lead magnet for it".
 Format adapted from the viral "journal prompt #20" pins (viral/VIRAL-PINS-2026-11-30.md): one prompt per pin, big type, a numbered series that builds a habit of coming back. Type only on pink lined paper (Megan: "I like the original pin in pink"), title "journal prompt #N" in pink pen handwriting (Homemade Apple, her pick F), prompt in Inter Tight, CTA "loved this one? there are 30 more." + button "get the free 2027 journal prompts →", so the series can run daily without using photos. Generator: dp.js (add prompts to the list for #15 and up).
 Prompts: from our 2027 Journal Prompts kit (drafts/lead-magnets/journaling-prompts/copy.json), lowercased. Every pin says "from the free 2027 journal prompts", so the series feeds the lead magnet.

@@ -73,6 +73,8 @@ A lesson that appears twice gets promoted into that agent's file in `.claude/age
 
 - 2026-12-14 · RULE (Megan, carousels): "I think all pieces of the carousel should keep the same format. not a notes random format within the pink carousel". One format per carousel: pink cover, white pages, pink kit slide. No phone-notes slide inside a carousel.
 
+- 2026-12-14 · RULE (Megan, on the live CV06 pin): "Ok thèse pins we are not doing that" / "The yellow font with bad cta etc we don't do that" / "I deleted the one". Never again: yellow teaser lines, "N more in the free pdf", "click for the kit/pdf", big "Get it free at issue11.app →" footer bars. The kit is named once, quietly (caption, link, or a carousel's last kit slide). CV02 + CV03 moved to drafts; no CV pins left scheduled.
+
 ## Suggestions" section to every check (what · why · effort, one recommended); design/copy/flow changes wait for her OK via Megan Today.
 - 2026-12-04 (Megan, word for word): "Keep dev agent working and looping" + "Without wasting too many replit credits please". RULE: Dev Lead loop checks with read-only Replit tools; at most ONE batched Replit message per round, never for tiny nits alone, no cap on sends while each one clearly moves the project forward (Megan: "no it can do more than 3 messages if it can bring the project forward"); stop an item that fails twice for the same reason and report.
 ## 📌 CURRENT FACTS (read first; OPS updates this box every Friday. Last: Dec 4, 2026)

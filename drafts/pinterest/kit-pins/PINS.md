@@ -21,6 +21,6 @@ Spacing: 72h per kit page among the click-test pins, so Dec 13/15/17/18 stay emp
 | CV04 | Dec 10 | 2027 vision board ideas (free printable) 🎀 | 942 | scheduled Dec 10 · 456022658 |
 | CV05 | Dec 11 | 30 days of small glow up habits (free kit) 🤍 | 941 | scheduled Dec 11 · 456022671 |
 | CV01 | Dec 12 | end of year journal prompts for 2027 (free pdf) 🤍 | 943 | scheduled Dec 12 · 456022680 |
-| CV06 | Dec 14 | 2027 goals list (that aren't lose weight) 🤍 | 941 | scheduled Dec 14 · 456022691 |
-| CV02 | Dec 16 | money journal prompts for 2027 💸 (free pdf) | 942 | scheduled Dec 16 · 456022703 |
-| CV03 | Dec 19 | one journal prompt to answer before 2027 (free pdf) 🖊️ | 943 | scheduled Dec 19 · 456022716 |
+| CV06 | Dec 14 | 2027 goals list (that aren't lose weight) 🤍 | 941 | posted Dec 14, Megan deleted it |
+| CV02 | Dec 16 | money journal prompts for 2027 💸 (free pdf) | 942 | moved to DRAFT Dec 14 (Megan: "Ok thèse pins we are not doing that") · 468689192 |
+| CV03 | Dec 19 | one journal prompt to answer before 2027 (free pdf) 🖊️ | 943 | moved to DRAFT Dec 14 (Megan: "Ok thèse pins we are not doing that") · 468689256 |

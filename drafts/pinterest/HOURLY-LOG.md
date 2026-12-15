@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-15 16:19 UTC · hold: same as 12:19 (Apify over the routine's $15 run limit; carousel decisions open with Megan).
 - 2026-12-15 12:19 UTC · hold: same as 08:19 (Apify over the routine's $15 run limit; carousel decisions open with Megan).
 - 2026-12-15 08:19 UTC · hold: viral watch skipped (Apify $19.77, over the $15 run limit in this routine); carousel work has open feedback with Megan (Metricool posts covers only; 7 carousels moved to drafts, AD Dec 19 + ME Dec 20 still scheduled, solo-pin fill waiting).
 - 2026-12-15 00:19 UTC · hold: viral watch done Dec 14; carousels have open feedback with Megan in this session (job 4 skipped); everything else waits for her go.

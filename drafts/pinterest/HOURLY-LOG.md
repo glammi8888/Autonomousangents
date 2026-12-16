@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-16 00:19 UTC · hold: Apify over the routine's $15 run limit; carousels moved to Megan-publishes mode (Metricool push request, 09:47 PT): VB2 Dec 16, DL 17, DG 18, LA 19, PL 20, VR 21, RB 22 set; AD + ME still drafts (approval timed out).
 - 2026-12-15 16:19 UTC · hold: same as 12:19 (Apify over the routine's $15 run limit; carousel decisions open with Megan).
 - 2026-12-15 12:19 UTC · hold: same as 08:19 (Apify over the routine's $15 run limit; carousel decisions open with Megan).
 - 2026-12-15 08:19 UTC · hold: viral watch skipped (Apify $19.77, over the $15 run limit in this routine); carousel work has open feedback with Megan (Metricool posts covers only; 7 carousels moved to drafts, AD Dec 19 + ME Dec 20 still scheduled, solo-pin fill waiting).

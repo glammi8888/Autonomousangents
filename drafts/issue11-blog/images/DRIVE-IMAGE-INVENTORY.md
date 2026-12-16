@@ -63,3 +63,16 @@ All used as of Nov 19 except: thanksgiving turkey woman (saved for a Thanksgivin
 | 1KNkTFZbaQzAy3kHq4KdJjmwavyY3T9ev | "A gift", pink, zoomed out | USED Dec 6: cover christmas-magazine (no text in image) |
 | 1JjvRL90Yo5WAbI9dJD_HEO36jpZh8K2Q | Model prompted to resemble a real K-pop celebrity | DON'T USE (looks like a real person: trust/likeness risk) |
 | 1qlDnnB2VTJogLTEqgkThEW8eGd8MfJ4K | Same, variant 2 | DON'T USE (same reason) |
+
+## Reorganized by theme (Megan, Dec 16: "Everything has been reorganized by theme yes")
+Photos now live in theme subfolders of "ISSUE11 Images" (17VEpcesUnVJQSm5zFyeGaVXGx5naidoK): Beauty, Career & Business, Fashion, Fitness, Travel, Hair, ISSUE11 - Magazines & Branding, Home & Interiors, Gifts & Celebrations, Love & Weddings, Portraits & Muses, Manifestation & Vision Boards, Wealth, Journaling, Content Creation, Family, Friends & Lifestyle, Shopping & Luxury. Older photos moved here keep their old IDs, so check IDs above AND run cover-dupe-check.py (it caught the mirror photo already on winter-arc-glow-up).
+RULE (Megan, Dec 16, word for word): "Just don't use the Barbie ones" → never use folder "Pinterest Only - Barbie" (1JEBx6efQHwE5i3oNHJ7qoAPIuodyYZPn). "ISSUE11 Rewards" = app sticker packs, not covers.
+Search tip: `'17VEpces...' in ancestors and mimeType contains 'image/'` returns many pages; always follow nextPageToken.
+
+| id | folder | title (short) | status |
+|---|---|---|---|
+| 1_N8SER5o_IRusM0szQA9AM4VthOk3qti | ISSUE11 - Magazines & Branding | open self-published photo magazine 8264ba28_2 | USED Dec 16: canva-vision-board (LIVE) |
+| 1U9AV__IMhJvUO3uuIBvEK6c_YwZhzo_B | Manifestation & Vision Boards | gorgeous vision board collage 0558812f_1 | USED Dec 16: digital-vision-board (LIVE) |
+| 1x5_lkzYihxNkqXsr2XcRC-FiQPtsckjv | Home & Interiors | woman on balcony, morning coffee ac4fd6da_0 | USED Dec 16: best-affirmation-apps (draft) |
+| 11uwLyPllrso9DpB-FnlzpkmFSAKhEs3r | Love & Weddings | the love everyone dreams about 64086cda_0 | USED Dec 16: couples-bucket-list (draft) |
+| 1agCOZnyP8D_Ws_T9GGSp2s5MRD2mWy6S | Manifestation & Vision Boards | List of affirmations mirror d1cf2515_1 | ALREADY USED (winter-arc-glow-up), don't reuse |

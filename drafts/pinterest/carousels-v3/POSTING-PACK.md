@@ -40,3 +40,12 @@ Each: slides in order · title · description · link · board.
    Link: https://issue11.app/rebrand-kit?utm_source=pinterest&utm_medium=organic&utm_campaign=carousel-me&utm_content=me-prelaunch
 Re-post properly later (went out cover-only Dec 14): RS december reset, SB tiny goals.
 All Metricool copies of these are DRAFTS (do not un-draft: they'd post the cover only).
+
+## MA · how to manifest ANYTHING in 2027 (solo pin, Dec 16) · waiting for Megan's go
+Hook adapted from a viral pin Megan sent ("Bad style but good hook"); our pink + Inter Tight, no "in 3 days" promise. ANYTHING in caps is the one exception to lowercase (part of the hook).
+- Image: MA-0.png
+- Title: How to manifest anything in 2027 (the method that turns it into actions)
+- Description: How to manifest anything in 2027 without just waiting for it: write what you want, picture the process, then turn it into 1 to 3 small actions a week. Manifestation for beginners, vision board ideas and law of attraction tips that actually turn into a plan. Get the free 2027 vision board kit at issue11.app.
+- Link: https://issue11.app/vision-board-kit?utm_source=pinterest&utm_medium=organic&utm_campaign=hook-ma&utm_content=ma0
+- Board: Manifestation
+- Alt text: Pink pin with the words how to manifest ANYTHING in 2027, the method that turns it into actions, from ISSUE11. Free 2027 vision board kit at issue11.app.

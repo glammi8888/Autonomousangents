@@ -77,3 +77,6 @@ Search tip: `'17VEpces...' in ancestors and mimeType contains 'image/'` returns 
 | 11uwLyPllrso9DpB-FnlzpkmFSAKhEs3r | Love & Weddings | the love everyone dreams about 64086cda_0 | USED Dec 16: couples-bucket-list (draft) |
 | 1agCOZnyP8D_Ws_T9GGSp2s5MRD2mWy6S | Manifestation & Vision Boards | List of affirmations mirror d1cf2515_1 | ALREADY USED (winter-arc-glow-up), don't reuse |
 | 10VNOr7rIRiSoAhvDKX2XLPZMzUHRcMuX | Fitness | athletic woman lifting dumbbells 5b845b25_2 | USED Dec 16: winter-arc-workout (draft) |
+| 1pALpyEX_8NHIq8Iq-qTyodAas2CaouuP | Journaling | B&W hands writing in spiral notebook 73d5b5b9_2 | USED Dec 16: how-to-set-goals (draft) |
+| 1iZO4BAHjPb-5qU6tMruCQPFURhWrsXAh | Journaling | hand writing, white shirt, patent bag 254b72a2_0 | ALREADY USED (best-manifestation-apps), don't reuse |
+| 1Hvm1epD7u6Uu4V7J6tk-KNUuJrGDm7QB | Journaling | knit sweater, pen + book 1e8a241d_0 | ALREADY USED (does-manifestation-work), don't reuse |

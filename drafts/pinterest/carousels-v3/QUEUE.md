@@ -1,0 +1,18 @@
+# Carousel posting queue · Megan posts manually on Pinterest (Metricool can't post carousels)
+Megan, Dec 16: "you need to ping me / And send me the visuals and text and I will publish myself manually. I can do twice daily".
+Pings: 9:41 and 15:31 PT into Megan's chat session. Each ping = 5 slides (in order) + title + description + link + board. Mark [x] when sent.
+Covers end with a quiet kit line (Megan, Dec 16: "we could have added the cta in the bottom for our free kits").
+
+- [x] VB2 vision board (posted by Megan Dec 16)
+- [ ] DL dream life · DL-0, DL-1, DL-2, DL-3w, DL-4
+- [ ] DG dream girl · DG-0, DG-1, DG-2, DG-3w, DG-4
+- [ ] LA law of assumption · LA-0, LA-1, LA-2, LA-3w, LA-4
+- [ ] PL plan not resolutions · PL-0, PL-1, PL-2, PL-3w, PL-4
+- [ ] VR vision board into reality · VR-0..VR-4
+- [ ] RB rebrand your life · RB-0, RB-1, RB-2, RB-3w, RB-4
+- [ ] AD art director · AD-0, AD-1, AD-2, AD-3w, AD-4
+- [ ] ME the issue11 method · ME-0, ME-1, ME-2, ME-3w, ME-4
+- [ ] RS december reset (repost as real carousel) · RS-0, RS-1, RS-2, RS-3w, RS-4
+- [ ] SB tiny goals scrapbook (repost as real carousel) · SB-0..SB-4
+Copy (title/description/link/board) for each: POSTING-PACK.md. RS: title "December reset before 2027: tiny tasks for a new year reset", link …/journal-prompts?utm_campaign=carousel-rs. SB: title "Tiny goals for 2027 (none of them are lose weight)", link …/rebrand-kit?utm_campaign=carousel-sb, board rebrand.
+When the queue is empty: build the next carousels (vision board ideas 43,400/mo, journal prompts 38,200, self improvement plan, glow up) and ask Megan before adding them.

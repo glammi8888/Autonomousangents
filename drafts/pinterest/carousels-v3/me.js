@@ -26,19 +26,19 @@ const cta=(t,lines,url)=>`<div style="position:absolute;inset:0;background:#F6C6
 <div style="position:absolute;left:80px;right:80px;bottom:150px;font-size:46px;font-weight:700;letter-spacing:-.02em">${url}</div><div class="url">issue11.app</div>`;
 const S={
 // AD · how to be the art director of your life (MOFU → /rebrand-kit). Lexicon "art directing my life"; BANK line; rebrand kit psychology lines word for word.
-'AD-0':pinkCover('how to be<br>the art director<br>of your life 🎞️','same girl, bigger dreams →'),
+'AD-0':pinkCover('how to be<br>the art director<br>of your life 🎞️','free 2027 personal rebrand kit at issue11.app →'),
 'AD-1':W(1,'pick your look,<br>on purpose 🎨',['my three style words','dress for the life i want','what you wear can shift how you think and act.']),
 'AD-2':W(2,'direct your<br>days 🎬',['art direct your morning: one small habit attached to something you already do.','changing your surroundings works better than relying on willpower.']),
 'AD-3':notes('art directing my life 🎞️','December 14, 2026 at 23:30',[['The look',['my three style words','one signature scent']],['The days',['my 5-minute glow up morning','one slow morning a week']],['The cast',['keep the ones who clap for me','say no, kindly']],['The pages',['save the proof: photos of the life i\'m building']]],'I create it page by page · <b>issue11.app</b>'),
 'AD-4':kit('want the<br>prompts? 🎞️','the free 2027 personal rebrand kit:',['💬 a chatgpt prompt for every part of your life','🧠 the psychology behind each one','📅 a 30-day future self challenge'],'issue11.app/rebrand-kit'),
 // RB · how to rebrand your life (MOFU → /rebrand-kit). Sequel to the 33.9K "Project: Personal Rebrand" pin.
-'RB-0':pinkCover('how to rebrand<br>your life<br>in 2027 🎀','rebranding my entire life at 11pm →'),
+'RB-0':pinkCover('how to rebrand<br>your life<br>in 2027 🎀','free 2027 personal rebrand kit at issue11.app →'),
 'RB-1':W(1,'start with<br>6 chapters 📖',['body · money · love','style · beauty · finances','pick one to start. not all six.']),
 'RB-2':W(2,'one small thing<br>per chapter 🫧',['goals about how you want to feel last longer than goals about a number.','testing before committing takes away the pressure to get it perfect.']),
 'RB-3':notes('Project: Personal Rebrand 2.0 🎀','December 14, 2026 at 23:07',[['Physical',['a workout i actually like','my 5-minute glow up morning']],['Money',['what does "rich af" mean for me?','a money date every sunday']],['Love',['friends we actually make time for','say no, kindly']],['Style',['my three style words','shop my closet first']]],'become your own dream girl · <b>issue11.app</b>'),
 'RB-4':kit('want the<br>prompts? 🎀','the free 2027 personal rebrand kit:',['💬 a chatgpt prompt for every part of your life','🧠 the psychology behind each one','📅 a 30-day future self challenge'],'issue11.app/rebrand-kit'),
 // ME · the issue11 method, the new way of manifestation (BOFU → app). App logic: design/MANIFEST-ACTIONS-REWARDS-LOGIC-2026-12-12.md (up to 3 manifestations, Editor makes 3–5 actions from her answer, 1–3 a week, no guilt). Actions never become magazine pages.
-'ME-0':pinkCover('the issue11<br>method ✨<br>the new way of<br>manifestation','you don\'t have to see it to believe it. but you have to participate to create it.'),
+'ME-0':pinkCover('the issue11<br>method ✨<br>the new way of<br>manifestation','free 2027 personal rebrand kit at issue11.app →'),
 'ME-1':W(1,'pick what you\'re<br>manifesting 🎀',['up to 3 at a time: a glow up, making money, fix my skin, or your own.','save the pictures that feel like it. your magazine is your vision board.']),
 'ME-2':W(2,'break it into<br>small actions 👟',['what would make this happen? say it out loud.','the editor turns your answer into small actions.','1 to 3 a week, at your pace. no guilt.']),
 'ME-3':notes('the issue11 method ✨','December 14, 2026 at 23:11',[['Desire',['write what i\'m manifesting (max 3)']],['Imagine',['make my magazine my vision board']],['Act',['1 to 3 small actions a week','tick them, earn rewards']],['Become',['look back at my issue months later','see how far i came']]],'stay consistent. take part. <b>issue11.app</b>'),

@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-16 12:19 UTC · hold: same as 08:19.
 - 2026-12-16 08:19 UTC · hold: same as 04:19.
 - 2026-12-16 04:19 UTC · hold: same as 00:19 (Apify over the routine's $15 run limit; AD + ME publish requests wait for Megan).
 - 2026-12-16 00:19 UTC · hold: Apify over the routine's $15 run limit; carousels moved to Megan-publishes mode (Metricool push request, 09:47 PT): VB2 Dec 16, DL 17, DG 18, LA 19, PL 20, VR 21, RB 22 set; AD + ME still drafts (approval timed out).

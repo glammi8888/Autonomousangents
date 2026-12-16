@@ -4,7 +4,7 @@ Pings: 9:41 and 15:31 PT into Megan's chat session. Each ping = 5 slides (in ord
 Covers end with a quiet kit line (Megan, Dec 16: "we could have added the cta in the bottom for our free kits").
 
 - [x] VB2 vision board (posted by Megan Dec 16)
-- [ ] DL dream life · DL-0, DL-1, DL-2, DL-3w, DL-4
+- [x] DL dream life (sent Dec 16) · DL-0, DL-1, DL-2, DL-3w, DL-4
 - [ ] DG dream girl · DG-0, DG-1, DG-2, DG-3w, DG-4
 - [ ] LA law of assumption · LA-0, LA-1, LA-2, LA-3w, LA-4
 - [ ] PL plan not resolutions · PL-0, PL-1, PL-2, PL-3w, PL-4

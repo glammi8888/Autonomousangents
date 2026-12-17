@@ -22,18 +22,18 @@ const sbInner=(n,title,intro,items,stk)=>`${CREAM}<img class="logo" src="${LOGO}
 const CHBG='<div style="position:absolute;inset:0;background:linear-gradient(160deg,#FAFAFA 0%,#D9DADF 38%,#F5F5F7 58%,#C4C6CC 100%)"></div>';
 const chInner=(n,title,lines,stk)=>`${CHBG}<img class="logo" src="${LOGO}"><div style="position:absolute;top:120px;right:80px;font-size:26px;font-weight:700;letter-spacing:.1em;z-index:3">${n}</div>${stk}
 <div class="chh" style="top:300px">${title}</div><div class="chb" style="position:absolute;left:80px;right:110px;top:640px;z-index:3">${lines.map(l=>`<p style="margin:0 0 30px">${l}</p>`).join('')}</div><div class="url">issue11.app</div>`;
-const kitLines=['💬 a chatgpt prompt for every part of your life','🧠 the psychology behind each one','📅 a 30-day future self challenge'];
+const kitLines=['💬 a chatgpt prompt for every part of your life','🧠 why each one works (the psychology)','📅 a 30-day future self challenge'];
 const S={
 'SB-0':`${PINKBG}<img class="logo" src="${LOGO}">${sk('tiara',60,150,300,-10)}${sk('envelope',650,170,290,8)}
 <div class="sbh" style="top:560px;text-align:center;font-size:112px;letter-spacing:-.045em;line-height:1.02">tiny goals<br>for 2027 ★</div>
 <p class="hand" style="position:absolute;left:0;right:0;top:820px;text-align:center;font-size:46px;z-index:3">(none of them are "lose weight")</p>
-<p class="hand" style="position:absolute;left:0;right:0;top:900px;text-align:center;font-size:36px;color:#8a6a76;z-index:3">pick 5. save this for january 1st</p>
+<p class="hand" style="position:absolute;left:0;right:0;top:900px;text-align:center;font-size:36px;color:#8a6a76;z-index:3">pick the 5 that feel doable</p>
 ${sk('scissors',90,1060,170,-25)}${sk('disco',680,1050,250,0)}${fl([[460,250,50],[150,520,40],[840,500,46],[470,1160,44]])}<div class="url">issue11.app</div>`,
 'SB-1':sbInner('01','your (🧠) mind','tiny, so you actually do them:',['10 pages before bed','one slow morning a week','write down 3 wins every sunday','say no without a 3-paragraph apology','one phone-free evening a week'],sk('fortune',700,1070,230,6)+sk('laptop',60,1110,330,-6)),
-'SB-2':sbInner('02','your (💸) money','small, so they stick:',['a money date every sunday','know my numbers','a savings account just for me','pay myself first','a 2-day pause before i buy'],sk('agenda',90,1060,240,-8)+sk('stamp',690,1070,220,8)),
-'SB-3':sbInner('03','your (🎀) life','the fun ones count too:',['a workout i actually like','one signature scent','dress for the life i want','take myself on a date','one new city before summer'],sk('gown',70,1040,260,-4)+sk('mirror',720,1050,190,5)+sk('ring',430,1170,170,0)),
-'SB-4':`${PINKBG}<img class="logo" src="${LOGO}">${sk('cloud-chair',640,150,300,8)}<div class="sbh" style="top:300px">want the<br>prompts? ★</div>
-<div style="position:absolute;left:80px;right:80px;top:600px;z-index:3"><p class="hand">the free 2027 personal rebrand kit:</p><ul class="hand" style="margin-top:14px">${kitLines.map(i=>`<li style="margin-left:0;padding-left:0">${i}</li>`).join('')}</ul>
+'SB-2':sbInner('02','your (💸) money','small, so they stick:',['a money date every sunday','know what\'s actually in my account','a savings account just for me','pay myself first','a 2-day pause before i buy'],sk('agenda',90,1060,240,-8)+sk('stamp',690,1070,220,8)),
+'SB-3':sbInner('03','your (🎀) life','the fun ones count too:',['a workout i don\'t hate','one signature scent','dress for the life i want','take myself on a date','one new city before summer'],sk('gown',70,1040,260,-4)+sk('mirror',720,1050,190,5)+sk('ring',430,1170,170,0)),
+'SB-4':`${PINKBG}<img class="logo" src="${LOGO}">${sk('cloud-chair',640,150,300,8)}<div class="sbh" style="top:300px">want my<br>prompts? ★</div>
+<div style="position:absolute;left:80px;right:80px;top:600px;z-index:3"><p class="hand">they're all in the free 2027 personal rebrand kit:</p><ul class="hand" style="margin-top:14px">${kitLines.map(i=>`<li style="margin-left:0;padding-left:0">${i}</li>`).join('')}</ul>
 <p style="margin-top:50px;font-size:44px;font-weight:700;letter-spacing:-.02em">issue11.app/rebrand-kit</p></div>${sk('glue',90,1100,280,-12)}${sk('tape',650,1130,280,6)}${fl([[80,250,50],[880,620,40],[500,1250,44]])}<div class="url">issue11.app</div>`,
 'CH-0':`${CHBG}<img class="logo" src="${LOGO}">${sk('eleven',600,150,330,10)}${sk('jet',40,170,320,-8)}
 <div class="chh" style="top:560px;font-size:124px">how to<br>glow up<br>your money<br>in 2027 💸</div>${sk('dollar',700,1060,220,12)}${sk('coffee',90,1120,200,-8)}<div class="url">issue11.app</div>`,

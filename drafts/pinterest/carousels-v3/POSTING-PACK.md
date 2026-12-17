@@ -28,18 +28,31 @@ Each: slides in order · title · description · link · board.
    Alt text: Pink and white 5-slide guide: how i turn my vision board into real life, with a next step for every picture, a plan for the hard parts and noticing small wins. Free printable 2027 vision board kit at issue11.app.
    Link: https://issue11.app/vision-board-kit?utm_source=pinterest&utm_medium=organic&utm_campaign=carousel-vr&utm_content=vr
 7. RB rebrand your life · RB-0, RB-1, RB-2, RB-3w, RB-4 · rebrand
-   Title: How to rebrand yourself in 2027: Project Personal Rebrand 2.0
-   Description: how to rebrand your life in 2027 🎀 start with 6 chapters: body, money, love, style, beauty, finances. pick one, then one small thing per chapter. Project: Personal Rebrand 2.0. the free 2027 personal rebrand kit is at issue11.app
+   Title: How to rebrand yourself in 2027 (how i'm doing my personal rebrand 2.0)
+   Description: how i'm rebranding my whole life in 2027 🎀 i split it into 6 chapters: body, money, love, style, beauty, finances. then i pick one, not all six at once, and do one small thing per chapter. my prompts are all in the free 2027 personal rebrand kit at issue11.app
+   Alt text: Pink and white 5-slide guide: how i'm rebranding my whole life in 2027, with 6 chapters and one small thing per chapter. Free 2027 personal rebrand kit at issue11.app.
    Link: https://issue11.app/rebrand-kit?utm_source=pinterest&utm_medium=organic&utm_campaign=carousel-rb&utm_content=rb
 8. AD art director · AD-0, AD-1, AD-2, AD-3w, AD-4 · rebrand
-   Title: How to be the art director of your life (art directing my life in 2027)
-   Description: how to be the art director of your life 🎞️ pick your look on purpose, art direct your mornings, choose your cast. i create it page by page. the free 2027 personal rebrand kit is at issue11.app
+   Title: How to be the art director of your own life (what i'm doing in 2027)
+   Description: being the art director of my own life 🎞️ i pick my look on purpose, tie tiny habits to things i already do, and choose who stays in my cast. page by page. my prompts are all in the free 2027 personal rebrand kit at issue11.app
+   Alt text: Pink and white 5-slide guide: how to be the art director of your own life, picking your look, your days and your cast on purpose. Free 2027 personal rebrand kit at issue11.app.
    Link: https://issue11.app/rebrand-kit?utm_source=pinterest&utm_medium=organic&utm_campaign=carousel-ad&utm_content=ad
 9. ME the issue11 method · ME-0, ME-1, ME-2, ME-3w, ME-4 (pre-launch) · journal/manifestation
-   Title: The new way of manifestation: the ISSUE11 method (how to manifest in 2027)
-   Description: the issue11 method, the new way of manifestation ✨ pick what you're manifesting, make your magazine your vision board, break it into small actions, and look back months later at how far you came. start with the free 2027 personal rebrand kit at issue11.app
+   Title: The new way to manifest in 2027: the ISSUE11 method (manifesting, but with actions)
+   Description: the issue11 method, the new way to manifest ✨ pick up to 3 things you're manifesting, let your magazine become your vision board, break it into 1 to 3 small actions a week (zero guilt), then flip back months later and see how far you actually came. start with the free 2027 personal rebrand kit at issue11.app
+   Alt text: Pink and white 5-slide guide to the issue11 method: pick what you're manifesting, break it into small actions, and look back months later. Free 2027 personal rebrand kit at issue11.app.
    Link: https://issue11.app/rebrand-kit?utm_source=pinterest&utm_medium=organic&utm_campaign=carousel-me&utm_content=me-prelaunch
 Re-post properly later (went out cover-only Dec 14): RS december reset, SB tiny goals.
+10. RS december reset · RS-0, RS-1, RS-2, RS-3w, RS-4 · journal
+   Title: December reset before 2027 (my tiny new year reset list)
+   Description: my december reset before 2027 🫧 first my phone, then my space and money, then my last 5 days of 2026: pick my word, write my list (even the scary stuff), and a letter from future me. my prompts are all in the free 2027 journal prompts at issue11.app
+   Link: https://issue11.app/journal-prompts?utm_source=pinterest&utm_medium=organic&utm_campaign=carousel-rs&utm_content=rs
+   Alt text: Pink and white 5-slide checklist: my december reset before 2027, for my phone, my space and money, and my last 5 days of 2026. Free 2027 journal prompts at issue11.app.
+11. SB tiny goals scrapbook · SB-0..SB-4 · rebrand
+   Title: Tiny goals for 2027 (none of them are lose weight)
+   Description: tiny goals for 2027, and none of them are "lose weight" ★ pick the 5 that feel doable: for your mind, your money and your life. my prompts are all in the free 2027 personal rebrand kit at issue11.app
+   Link: https://issue11.app/rebrand-kit?utm_source=pinterest&utm_medium=organic&utm_campaign=carousel-sb&utm_content=sb
+   Alt text: Pink scrapbook 5-slide list of tiny goals for 2027 for your mind, money and life, with stickers. Free 2027 personal rebrand kit at issue11.app.
 All Metricool copies of these are DRAFTS (do not un-draft: they'd post the cover only).
 
 ## MA · how to manifest ANYTHING in 2027 (solo pin, Dec 16) · waiting for Megan's go

@@ -29,11 +29,11 @@ const S={
 'DL-3w':W(3,'my dream life<br>plan ✨',['desire: write what you want (even the scary one)','imagine: picture the process','act: 1 to 3 small actions a week','evolve: notice what changed in you']),
 'DG-3w':W(3,'project:<br>dream girl 🎀',['a workout i actually like','what does "rich af" mean for me?','my three style words','say no, kindly']),
 'LA-3w':W(3,'when it\'s<br>slow 🌙',['a setback is not a verdict.','it didn\'t manifest yet. and no, you didn\'t block it.','keep going, adjust or rest.']),
-'RS-3w':W(3,'your last 5 days<br>of 2026 🎀',['pick your word for 2027','write your 2027 list (even the scary one)','write a letter from future you','plan january 1st in 3 lines']),
+'RS-3w':W(3,'my last 5 days<br>of 2026 🎀',['pick my word for 2027','write my 2027 list (even the scary stuff)','write a letter from future me','plan january 1st in 3 lines']),
 'PL-3w':W(3,'learn +<br>experience ✈️',['cook 3 real dinners','know my numbers','one new city before summer','a solo date once a month']),
-'AD-3w':W(3,'choose your<br>cast + pages 🎞️',['keep the ones who clap for you','say no, kindly','save the proof: photos of the life you\'re building']),
-'RB-3w':W(3,'project: personal<br>rebrand 2.0 🎀',['physical: a workout i actually like','money: a money date every sunday','love: friends we actually make time for','style: shop my closet first']),
-'ME-3w':W(3,'look back<br>months later 📖',['tick your actions, earn rewards','look back at your issue months later','see how far you came. stay consistent. take part.']),
+'AD-3w':W(3,'i choose my<br>cast + pages 🎞️',['keeping the people who clap for me','saying no, nicely','saving the proof: photos of the life i\'m building']),
+'RB-3w':W(3,'my personal<br>rebrand 2.0 🎀',['body: a workout i don\'t hate','money: a money date every sunday','love: friends i actually make time for','style: shop my closet first']),
+'ME-3w':W(3,'look back<br>months later 📖',['tick off your actions, earn rewards','flip back through your issue','and see how far you actually came.']),
 };
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1000,height:1500}});
 for(const [id,body] of Object.entries(S)){const fl=path.join(D,'t.html');fs.writeFileSync(fl,`<html><head>${HEAD}</head><body>${body}<script>document.fonts.ready.then(()=>document.body.dataset.r=1)</script></body></html>`);await p.goto('file://'+fl,{waitUntil:'networkidle'});await p.waitForSelector('body[data-r]');await p.waitForTimeout(300);await p.screenshot({path:path.join(D,id+'.png')})}

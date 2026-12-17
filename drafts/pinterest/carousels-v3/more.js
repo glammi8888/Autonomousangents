@@ -29,11 +29,11 @@ const S={
 'LA-3':notes('law of assumption, my version 🌙','December 14, 2026 at 23:44',[['Assume',['write it in the present tense','read it every morning']],['Act',['1 small action that matches it','do it this week, not "someday"']],['When it\'s slow',['a setback is not a verdict','it didn\'t manifest yet. and no, you didn\'t block it']]],'same girl, bigger dreams · <b>issue11.app</b>'),
 'LA-4':kit('want the<br>prompts? 📝','the free 2027 journal prompts:',['📝 30 honest prompts for looking back and planning ahead','💌 a letter from future you, guided and printable','✏️ 10 minutes and a pen to start'],'issue11.app/journal-prompts'),
 // RS · the december reset before 2027 (viral hook @growing.diaries, 27K saves). → /journal-prompts
-'RS-0':pinkCover('the december<br>reset before<br>2027 🫧','free 2027 journal prompts at issue11.app →'),
-'RS-1':W(1,'reset your<br>phone 📱',['delete the apps you never open','unfollow what makes you feel bad','a new lock screen for 2027']),
-'RS-2':W(2,'reset your<br>space + money 🕯️',['sell what you don\'t wear','cancel every subscription you forgot about','check your bank app without panicking']),
+'RS-0':pinkCover('my december<br>reset before<br>2027 🫧','free 2027 journal prompts at issue11.app →'),
+'RS-1':W(1,'first, my<br>phone 📱',['deleting the apps i never open','unfollowing anything that makes me feel bad','a new lock screen for 2027']),
+'RS-2':W(2,'then my space<br>+ money 🕯️',['selling what i don\'t wear','cancelling every subscription i forgot about','opening my bank app without panicking']),
 'RS-3':notes('my last 5 days of 2026 🎀','December 14, 2026 at 22:58',[['Before the 31st',['pick my word for 2027','write my 2027 list (even the scary one)','write a letter from future me']],['January 1st',['plan the day in 3 lines','one small action, then rest']]],'same girl, bigger dreams · <b>issue11.app</b>'),
-'RS-4':kit('want the<br>prompts? 💌','the free 2027 journal prompts:',['📝 30 honest prompts for looking back and planning ahead','💌 a letter from future you, guided and printable','✏️ 10 minutes and a pen to start'],'issue11.app/journal-prompts'),
+'RS-4':kit('want my<br>prompts? 💌','they\'re all in the free 2027 journal prompts:',['📝 30 honest prompts for looking back and planning ahead','💌 a letter from future you, guided and printable','✏️ 10 minutes and a pen to start'],'issue11.app/journal-prompts'),
 // PL · 2027 deserves a plan, not resolutions (viral hook @theoryforsuccess, 25K likes). Belief 2+5. → /rebrand-kit
 'PL-0':pinkCover('2027 deserves<br>a plan, not<br>resolutions 📝','free 2027 personal rebrand kit at issue11.app →'),
 'PL-1':W(1,'what i want<br>to start 🌱',['one slow morning a week','a workout i actually like','taking myself on a date']),

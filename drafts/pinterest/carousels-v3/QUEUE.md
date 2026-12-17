@@ -8,7 +8,7 @@ Covers end with a quiet kit line (Megan, Dec 16: "we could have added the cta in
 - [x] DG dream girl (sent Dec 16 3:41pm PT) · DG-0, DG-1, DG-2, DG-3w, DG-4
 - [x] LA law of assumption (sent Dec 17 9:41am PT) · LA-0, LA-1, LA-2, LA-3w, LA-4
 - [x] PL plan not resolutions (sent Dec 17 in the viral paper format) · PLv-0..PLv-4
-- [ ] VR vision board into reality · VR-0..VR-4
+- [x] VR vision board into reality (sent Dec 17 3:41pm PT, humanized) · VR-0..VR-4
 - [ ] RB rebrand your life · RB-0, RB-1, RB-2, RB-3w, RB-4
 - [ ] AD art director · AD-0, AD-1, AD-2, AD-3w, AD-4
 - [ ] ME the issue11 method · ME-0, ME-1, ME-2, ME-3w, ME-4

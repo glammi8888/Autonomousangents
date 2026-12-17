@@ -19,12 +19,13 @@ Each: slides in order · title · description · link · board.
    Description: the law of assumption, explained simply 🌙 assume it's already yours, then take part in it. imagination starts it, taking part makes it real. save this for when your 3D hasn't changed. the free 2027 journal prompts are at issue11.app
    Link: https://issue11.app/journal-prompts?utm_source=pinterest&utm_medium=organic&utm_campaign=carousel-la&utm_content=la
 5. PL plan not resolutions · PL-0, PL-1, PL-2, PL-3w, PL-4 · rebrand
-   Title: New year resolutions 2027: make a plan instead (4 columns)
-   Description: 2027 deserves a plan, not resolutions 📝 design yours with 4 columns: start, stop, learn, experience. the free 2027 personal rebrand kit is at issue11.app
+   Title: New year resolutions 2027: what i'm doing instead (steal my lists)
+   Description: ok i'm not doing resolutions this year. i made 3 lists instead: what i'm starting, what i'm done with, and what i want to learn + live in 2027. steal mine 📝 if you want help filling yours in, the free 2027 personal rebrand kit is at issue11.app
    Link: https://issue11.app/rebrand-kit?utm_source=pinterest&utm_medium=organic&utm_campaign=carousel-pl&utm_content=pl
 6. VR vision board into reality · VR-0..VR-4 · journal/manifestation
-   Title: How to turn your vision board into reality (2027 vision board)
-   Description: how to turn your vision board into reality 📌 most boards get forgotten. give every picture a next step, picture the hard parts too, and count the proof, not just the result. the free printable 2027 vision board kit is at issue11.app
+   Title: How to turn your vision board into reality (what i do so mine doesn't just sit there)
+   Description: my vision board used to just sit on the wall 📌 now every picture gets a next step, i plan for the hard parts too, and i notice the small wins, not just the big one. the free printable 2027 vision board kit is at issue11.app
+   Alt text: Pink and white 5-slide guide: how i turn my vision board into real life, with a next step for every picture, a plan for the hard parts and noticing small wins. Free printable 2027 vision board kit at issue11.app.
    Link: https://issue11.app/vision-board-kit?utm_source=pinterest&utm_medium=organic&utm_campaign=carousel-vr&utm_content=vr
 7. RB rebrand your life · RB-0, RB-1, RB-2, RB-3w, RB-4 · rebrand
    Title: How to rebrand yourself in 2027: Project Personal Rebrand 2.0

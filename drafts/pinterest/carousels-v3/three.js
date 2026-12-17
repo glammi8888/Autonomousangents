@@ -35,11 +35,11 @@ const S={
 'DG-3':notes('Project: Dream Girl 🎀','December 14, 2026 at 23:21',[['Body',['a workout i actually like','my 5-minute glow up morning']],['Money',['what does "rich af" mean for me?','ask for more, no 3-paragraph apology']],['Style',['my three style words','dress for the life i want']],['Me',['say no, kindly','walk in like the cover star']]],'become your own dream girl · <b>issue11.app</b>'),
 'DG-4':kit('want the<br>prompts? 🎀','the free 2027 personal rebrand kit:',['💬 a chatgpt prompt for every part of your life','🧠 the psychology behind each one','📅 a 30-day future self challenge'],'issue11.app/rebrand-kit'),
 // VR · how to turn your vision board into reality → vision board kit. Beliefs 3+6, WOOP from the rebrand kit.
-'VR-0':pinkCover('how to turn<br>your vision<br>board into<br>reality 📌','free 2027 vision board kit at issue11.app →'),
-'VR-1':W(1,'give every picture<br>a next step ✅',['the dream closet → sell what i don\'t wear','the trip → open a savings account for it','the body → a workout i actually like']),
-'VR-2':W(2,'picture the<br>hard parts too 🧗‍♀️',['what could get in the way?','what will you do when it does?','dream, then plan for what gets in the way. it beats positive thinking alone.']),
-'VR-3':W(3,'count the proof,<br>not just the result 🧾',['you can be manifesting something long before you possess it.','every sunday: what changed this week that makes it more possible?']),
-'VR-4':kit('want the<br>printable<br>version? 📌','the free 2027 vision board kit:',['✂️ 2 boards to print','📸 the picture pack to cut out','✅ next steps for every picture'],'issue11.app/vision-board-kit'),
+'VR-0':pinkCover('how i turn my<br>vision board<br>into real life 📌','free 2027 vision board kit at issue11.app →'),
+'VR-1':W(1,'every picture<br>gets a next step ✅',['the dream closet → sell the stuff i never wear','the trip → a savings account just for it','the body → a workout i don\'t hate']),
+'VR-2':W(2,'plan for the<br>hard parts too 🧗‍♀️',['what\'s going to get in my way?','what will i do when it does?','dreaming + a plan for the hard parts works better than just hoping.']),
+'VR-3':W(3,'notice the small<br>wins, not just<br>the big one 🧾',['it can be on its way long before it\'s in your hands.','every sunday i ask: what got a little closer this week?']),
+'VR-4':kit('want the<br>printable<br>one? 📌','it\'s all in the free 2027 vision board kit:',['✂️ 2 boards to print','📸 the picture pack to cut out','✅ next steps for every picture'],'issue11.app/vision-board-kit'),
 };
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1000,height:1500}});
 for(const [id,body] of Object.entries(S)){const fl=path.join(D,'t.html');fs.writeFileSync(fl,`<html><head>${HEAD}</head><body>${body}<script>document.fonts.ready.then(()=>document.body.dataset.r=1)</script></body></html>`);await p.goto('file://'+fl,{waitUntil:'networkidle'});await p.waitForSelector('body[data-r]');await p.waitForTimeout(300);await p.screenshot({path:path.join(D,id+'.png')})}

@@ -1,0 +1,23 @@
+// PLv · PL rebuilt in viral format #4 (IG @theoryforsuccess, 25K likes): textured paper, serif, no photos, one column per slide.
+// Megan Dec 17: "formats wise for the carousels I'd like to "copy" the ones that went viral pls". Layout copied, words ours.
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
+const D=__dirname,R=path.resolve(D,'../../..'),LOGO='file://'+R+'/drafts/issue11-gift/rebrand-kit/logo-black.png';
+const NOISE=`url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .14 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")`;
+const HEAD=`<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap"><style>*{margin:0;box-sizing:border-box}body{width:1000px;height:1500px;overflow:hidden;position:relative;font-family:'EB Garamond','Noto Color Emoji',serif;color:#1d1b19;background:#e4e1dc ${NOISE}}
+.tl{position:absolute;left:50%;top:48px;height:70px;transform:translateX(-50%)}.url{position:absolute;left:0;right:0;bottom:52px;text-align:center;font-size:30px;letter-spacing:.04em}.pg{position:absolute;top:70px;right:70px;font-size:28px;color:#6f6a64}
+.h{position:absolute;left:90px;right:90px;top:200px;font-size:92px;line-height:1;letter-spacing:-.02em}.h i{font-style:italic}
+ul{padding:0;position:absolute;left:90px;right:90px;top:420px;list-style:none;font-size:44px;line-height:1.2}li{padding:14px 0;border-bottom:1.5px solid #b9b3ab}</style>`;
+const col=(n,h,items)=>`<img class="tl" src="${LOGO}"><div class="pg">${n}/3</div><div class="h">${h}</div><ul>${items.map(i=>`<li>${i}</li>`).join('')}</ul><div class="url">issue11.app</div>`;
+const S={
+'PLv-0':`<img class="tl" src="${LOGO}"><div style="position:absolute;left:90px;right:90px;top:300px;font-size:150px;line-height:.95;letter-spacing:-.03em">your 2027<br>deserves<br>a plan, <i>not</i><br>resolutions.</div>
+<div style="position:absolute;left:90px;right:90px;top:960px;font-size:52px;line-height:1.2;font-style:italic">design it with these four columns</div>
+<div style="position:absolute;left:90px;bottom:150px;font-size:36px">free 2027 personal rebrand kit at issue11.app →</div><div class="url">issue11.app</div>`,
+'PLv-1':col(1,'what i want<br>to <i>start</i>',['one slow morning a week','a workout i actually like','taking myself on a date','reading before my phone','a savings account with a name','saying yes to the trip','cooking for friends','one creative thing, just for me','asking for more at work','an early night on sundays']),
+'PLv-2':col(2,'what i want<br>to <i>stop</i>',['saying "i can\'t afford it"','explaining myself','3-paragraph apologies','scrolling in bed','waiting until monday','shrinking in meetings','buying things to feel better','replying in 2 minutes','starting over every january','calling it "too late"']),
+'PLv-3':col(3,'what i want to<br><i>learn</i> + <i>experience</i>',['cook 3 real dinners','know my numbers','one new language app streak','how to rest without guilt','how to say no, kindly','one new city before summer','a solo date once a month','a sunrise somewhere new','a class i\'m bad at','a night with no plans']),
+'PLv-4':`<img class="tl" src="${LOGO}"><div style="position:absolute;left:90px;right:90px;top:260px;font-size:120px;line-height:.98;letter-spacing:-.02em">want the<br><i>prompts?</i></div>
+<div style="position:absolute;left:90px;right:90px;top:620px;font-size:46px;line-height:1.35">the free 2027 personal rebrand kit:<ul style="position:static;margin-top:20px;font-size:44px"><li>a chatgpt prompt for every part of your life</li><li>the psychology behind each one</li><li>a 30-day future self challenge</li></ul></div>
+<div style="position:absolute;left:90px;bottom:150px;font-size:46px;font-style:italic">issue11.app/rebrand-kit</div><div class="url">issue11.app</div>`};
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1000,height:1500}});
+for(const [id,body] of Object.entries(S)){const fl=path.join(D,'t.html');fs.writeFileSync(fl,`<html><head>${HEAD}</head><body>${body}<script>document.fonts.ready.then(()=>document.body.dataset.r=1)</script></body></html>`);await p.goto('file://'+fl,{waitUntil:'networkidle'});await p.waitForSelector('body[data-r]');await p.waitForTimeout(300);await p.screenshot({path:path.join(D,id+'.png')})}
+fs.unlinkSync(path.join(D,'t.html'));await b.close()})();

@@ -1,5 +1,8 @@
 > ⛔ Send ONLY after the app is live on the App Store and the real link is pasted in (Megan, Dec 12: no launch-date discrepancies). Say "now on the App Store", never a future date.
 
+> **TO DO BEFORE SENDING (OPS, Dec 18):** these pitches were written before Megan's redesign. Refresh them against the live app and issue11.app first. New positioning, her words: "Set the goal, take action and get the reward" and "More of a goal setting + action + reward system" (not a habit tracker). Press angle she is open to, PRESS ONLY, never in user-facing copy: ISSUE11 gamifies manifestation (Megan, Dec 18: "Could be in press though not a bad idea"). Still sent only after the app is live.
+
+
 # ISSUE11 launch press release + 10 launch pitches · DRAFTS (Dec 12, 2026)
 💜 PR Lead for Megan. Skills: public-relations, copywriting, launch, graphify (map: graphs/marketing). Rules: drafts/pr/PITCHING-PLAYBOOK.md.
 Builds on: drafts/pr/press-release-launch.md (v3), drafts/pr/2026-12-01-launch-pitches.md, drafts/pr/MEDIA-LIST.md, the live issue11.app/press page (read Dec 12), CURRENT FACTS in .pipeline/lessons.md, drafts/marketing/2026-12-12-LAUNCH-FROM-ZERO-PLAN.md.

@@ -112,3 +112,6 @@ Why: AI answers for "best manifestation app" now cite this thread (AI monitor, N
 
 Draft reply:
 > Full disclosure, I'm building one, so take this with that in mind. What helped me most wasn't the app with the most features, it was the one that made me do one small thing a week instead of just looking at a board. For affirmations I like apps you'll actually open daily; for vision boards Pinterest is fine to collect, but it never told me what to do next. That's why I made ISSUE11: it turns your saves into a personal magazine with one small move a week. It's on the App Store from Dec 11 if anyone wants to try it, and I'm happy to hear what's missing.
+
+### Update 2026-12-18 (SEO daily run)
+AI answers now cite this exact thread for ISSUE11's app prompts (AI monitor, Dec 15 run: reddit.com is the #3 cited domain, 49 citations): https://www.reddit.com/r/lawofattraction/comments/1c9veay/what_are_some_good_free_manifesting_apps/ . Use the Thread 2 reply above there (disclosed, after checking the subreddit's self-promo rules and that the thread is still open). Megan posts, never the agent.

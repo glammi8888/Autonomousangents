@@ -84,3 +84,5 @@ Search tip: `'17VEpces...' in ancestors and mimeType contains 'image/'` returns 
 | 1JeK7xUstYFLAcsPPJcDkqqLym8LFaYic | Home & Interiors | new apartment keys, roses, city view f63190ea_0 | USED Dec 17: habit-tracker-ideas (draft) |
 | 1zAS7ZttL3qyl87uTWNl0CDt-wsKtXEmJ | Hands writing in journal, tweed jacket, rings (Journaling) | ALREADY USED: same photo as new-year-resolution-ideas cover (dupe check Dec 17) |
 | 1w_NTvSHXTsOvONRYdPd3HGr6U1HQSdAD (also 1VlVKeZm) | Three ISSUE11 water bottles on ice (Fitness) | USED Dec 17: cover how-to-build-good-habits |
+| 1qqtLxblzB2kJBpWMkE9xO8D_B26NtJJN | Pink glitter planner, candles (Journaling) | ALREADY USED: vision-board-party cover (dupe check Dec 18) |
+| 1Zf7_K37Ty9OrOfHnXztB-u-T6-JCSTYf | Model in white puff sleeves writing in a binder (Journaling) | USED Dec 18: cover monthly-goals |

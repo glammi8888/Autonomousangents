@@ -1,7 +1,7 @@
 # Click-first pins (Megan's Dec 18 brief) · formats A pink card + B phone notes (Megan, Dec 18: "Ok let's try option 1 and 2")
 Rejected Dec 18: tilted/fanned pages (E1–E3, "you know I don't like when the pages look like that"); flat kit-page layout F1–F3 ("Other format"). Kept for reference only.
 SCHEDULED Dec 17 (Megan: "Ok let's do all of them with link to our free kits page" + "Schedule them asap so like today or tomorrow"). Link for all = https://issue11.app/free-kits?utm_source=pinterest&utm_medium=pin&utm_campaign=<journal|rebrand|vision-board>&utm_content=<pin id> (the table's kit links are NOT what went live).
-Metricool (PT): B-rebrand-notes Dec 17 21:31 (473944373) · A-journal-pink Dec 17 22:19 (473944400) · B-vision-notes Dec 17 23:07 (473944453) · A-rebrand-pink Dec 18 10:41 (473944491) · B-journal-notes Dec 18 15:23 (473944548) · A-vision-pink Dec 18 22:11 (473944604).
+Metricool (PT): B-rebrand-notes Dec 17 21:31 (473944373) · A-journal-pink Dec 17 22:19 (473944400) · B-vision-notes Dec 17 23:07 (473944453) · A-rebrand-pink Dec 18 10:41 (473944491) · B-journal-notes Dec 18 15:23 (473944548) · A-vision-pink Dec 19 10:41 (473953926, moved from Dec 18 to keep 6/day).
 
 | Pin | Title | Description | Link | Board |
 |---|---|---|---|---|

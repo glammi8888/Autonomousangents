@@ -9,7 +9,7 @@ Covers end with a quiet kit line (Megan, Dec 16: "we could have added the cta in
 - [x] LA law of assumption (sent Dec 17 9:41am PT) · LA-0, LA-1, LA-2, LA-3w, LA-4
 - [x] PL plan not resolutions (sent Dec 17 in the viral paper format) · PLv-0..PLv-4
 - [x] VR vision board into reality (sent Dec 17 3:41pm PT, humanized) · VR-0..VR-4
-- [ ] GT glow up tips nobody tells you (SEO order, Megan OK Dec 18) · glow/GT-0..GT-4 · copy in SEO-PACK-2026-12-18.md
+- [x] GT glow up tips nobody tells you (sent Dec 18 9:41am PT, rebuilt with Drive photos matched per slide: glow/gen2.js) · glow/GT-0..GT-4
 - [ ] FC lethal face card (Dec 18, Megan's topic) · howto/FC-0..FC-4 · HOLD until rebuilt in the look Megan picks (she rejected this layout); copy in SEO-PACK
 - [ ] GG the only girl's guide before 2027 · guide/GG-0..GG-4 · must go out before Dec 31; copy in SEO-PACK
 - [ ] DS discipline is sexy (Dec 18) · HOLD until Megan picks version A, B or C (howto/DSv-*)

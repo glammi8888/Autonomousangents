@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-18 17:41 UTC · carousel ping: GT sent to Megan. Old slides failed Visual QA (money and car photos behind beauty tips), so rebuilt first with Drive photos matched per slide (glow/gen2.js). Not posted by me.
 - 2026-12-18 Megan session: SEO pack approved ("I approve all the pin carousel ideas you mentioned for SEO"). Queue reordered: GT first, GG before Dec 31; FC, DS, EV, DQ on hold until she picks the look.
 - 2026-12-18 16:19 UTC · hold: same as 08:19.
 - 2026-12-18 12:19 UTC · hold: same as 08:19.

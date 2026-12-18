@@ -63,3 +63,10 @@ Hook adapted from a viral pin Megan sent ("Bad style but good hook"); our pink +
 - Link: https://issue11.app/vision-board-kit?utm_source=pinterest&utm_medium=organic&utm_campaign=hook-ma&utm_content=ma0
 - Board: Manifestation
 - Alt text: Pink pin with the words how to manifest ANYTHING in 2027, the method that turns it into actions, from ISSUE11. Free 2027 vision board kit at issue11.app.
+
+## SK · skills that make you that girl (Dec 18) · format from @girlhood carousel Megan loved; copy remixed in our words
+   Title: Skills that make you that girl (3 skills to learn in 2027)
+   Description: skills that make you that girl ✨ making things look good, speaking with confidence, and understanding money. self improvement for 2027 that actually sticks. follow for part 2, and start with the free 2027 personal rebrand kit: 30 chatgpt prompts + a 30-day challenge at issue11.app
+   Link: https://issue11.app/free-kits?utm_source=pinterest&utm_medium=pin&utm_campaign=rebrand&utm_content=carousel-sk
+   Board: How to Rebrand Yourself
+   Alt text: 5-slide carousel: skills that make you that girl, making things look good, speaking with confidence and understanding money, with photo grids. Free 2027 personal rebrand kit at issue11.app.

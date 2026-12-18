@@ -11,7 +11,7 @@ Covers end with a quiet kit line (Megan, Dec 16: "we could have added the cta in
 - [x] VR vision board into reality (sent Dec 17 3:41pm PT, humanized) · VR-0..VR-4
 - [x] GT glow up tips nobody tells you (sent Dec 18 9:41am PT, rebuilt with Drive photos matched per slide: glow/gen2.js) · glow/GT-0..GT-4
 - [ ] FC lethal face card (Dec 18, Megan's topic) · howto/FC-0..FC-4 · HOLD until rebuilt in the look Megan picks (she rejected this layout); copy in SEO-PACK
-- [ ] GG the only girl's guide before 2027 · guide/GG-0..GG-4 · must go out before Dec 31; copy in SEO-PACK
+- [x] GG the only girl's guide before 2027 (sent Dec 18 3:41pm PT; last slide fixed: emoji no longer over text, button says get the free prompts) · guide/GG-0..GG-4
 - [ ] DS discipline is sexy (Dec 18) · HOLD until Megan picks version A, B or C (howto/DSv-*)
 - [ ] EV everything you want (Dec 18) · howto/EV-0..EV-4 · HOLD, same rebuild as FC
 - [ ] DQ your own dream girl (Dec 18) · howto/DQ-0..DQ-4 · HOLD, same rebuild as FC

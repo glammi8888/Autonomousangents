@@ -18,6 +18,47 @@ Pinterest skills** where they disagree. Before using it, also read the Pinterest
 
 Full sourced guidance: `references/pinterest-playbook.md` (Part 1 organic, Part 2 paid, gaps, sources).
 
+## ⭐ Click-first brief (Megan, Dec 18, word for word) · WINS over every older rule below where they conflict
+Megan, Dec 18: "Drop this right into your Pinterest agent's instructions:"
+
+GOAL: Maximize outbound clicks to our free kits on issue11.app, not just saves.
+
+PIN FORMAT
+- Static 2:3 vertical image (1000x1500 px). No video pins for traffic goals.
+- One clear focal point (a clean preview/mockup of the printable kit, journal page, or vision board pack).
+
+VISUAL & TEXT RULES
+- Leave a gap the pin doesn't finish. Tease 2 to 3 prompts or steps, or preview the kit, so she has to click to get the full thing. Never put the whole list or quote on the pin.
+- Name the exact freebie in the headline (e.g., "Free 2027 Rebrand Kit", "30 Free Future-You Prompts", "Free 2027 Vision Board Pack"). Avoid vibe-only titles with no deliverable.
+- Headline: 5 to 8 words max, bold sans-serif font, high contrast on a solid card or subtle backdrop. Never use thin script fonts for the main headline.
+- Add a clear button-style CTA pill at the bottom (e.g., "Get the free kit", "Grab all 30 prompts", "Download free pack"). Never use "Learn more".
+- Thumbnail test: the headline and CTA must be easy to read when shrunk down to phone grid size.
+
+VOICE RULES
+- Casual, human, like a real girl talking.
+- Always use "action", never "move".
+- No AI-sounding slogans, no hype words, no em dashes, no "not X, it's Y" flips.
+
+LINKING (always link straight to the matching kit, never the general hub)
+- Rebrand / glow up / 2027 reset pins -> https://issue11.app/rebrand-kit?utm_source=pinterest&utm_medium=pin&utm_campaign=rebrand
+- Scripting / future self / spoiled / lucky girl pins -> https://issue11.app/journal-prompts?utm_source=pinterest&utm_medium=pin&utm_campaign=journal
+- Vision board pins -> https://issue11.app/vision-board-kit?utm_source=pinterest&utm_medium=pin&utm_campaign=vision-board
+(Once the 2027 Cover Maker is live, update the destination links to point there.)
+
+PIN TITLE & DESCRIPTION
+- Front-load the search keyword in the title and first sentence.
+- End the description with what she gets when she clicks (e.g., "Tap through to grab the free 30-prompt kit and start your 2027 rebrand.").
+
+QUICK CHECK BEFORE OUTPUTTING A PIN
+1. Is there a clear reason to leave Pinterest instead of just saving?
+2. Is the freebie format named on the image?
+3. Is there a readable bottom CTA pill at phone thumbnail size?
+4. Does the URL go straight to the matching kit page with UTM tags?
+
+**Update Dec 18 (Megan: "with link to our free kits page"):** click-first pins link to `https://issue11.app/free-kits?utm_source=pinterest&utm_medium=pin&utm_campaign=<journal|rebrand|vision-board>&utm_content=<pin id>` instead of the 3 kit links above.
+
+**What this replaces:** the Dec 14 "kit named once, quietly / no CTA footer / no curiosity cut-offs" rule (a clean CTA pill and a 2–3 item tease are now required; still never the yellow-font look she rejected), the `utm_medium=organic` + per-pin campaign links for kit pins (use the 3 links above), and the full-list notes pins (tease, don't finish). Kept: lowercase on-pin text except the named freebie, logo fully visible and never bottom-right, no text over faces, humanize, no made-up numbers.
+
 ## 0. ISSUE11's point of view (every pin carries it)
 Megan, Nov 26: "I also want the content to contain the point of view of issue11 and its philosophy" + "Not verbatim but it needs to match our values". Express the values in fresh words; don't paste these lines onto pins.
 Source, word for word: `design/POSITIONING.md` → "The New Way of Manifestation" (Megan, Nov 17) and
@@ -71,7 +112,7 @@ Megan, Nov 26: "Also it needs to match the lexicon of our audience". Full source
   (it's in her lexicon, but Megan banned it), AI jargon.
 
 ## 1. Hard rules (never break)
-- **NEVER salesy kit teasers (Megan, Dec 14: "The yellow font with bad cta etc we don't do that" / "Never again pls").** No yellow teaser lines, no "N more in the free pdf", no "click for the kit/pdf", no big "Get it free at issue11.app →" footer bars, no curiosity cut-offs ("…") that only the kit answers. The kit is named once, quietly: in the caption, the link, or a carousel's last kit slide.
+- **(Partly replaced by the Dec 18 click-first brief above: a clean CTA pill + 2–3 item tease are now required.) Still never the salesy look (Megan, Dec 14: "The yellow font with bad cta etc we don't do that" / "Never again pls").** No yellow teaser lines, no "N more in the free pdf", no "click for the kit/pdf", no big "Get it free at issue11.app →" footer bars, no curiosity cut-offs ("…") that only the kit answers. The kit is named once, quietly: in the caption, the link, or a carousel's last kit slide.
 - **Carousels keep one format (Megan, Dec 14):** pink cover, white pages, pink kit slide, Inter Tight throughout. No phone-notes slide inside a carousel, no inspo fonts.
 - Never schedule, post or upload unless Megan said go **for those pins**. The scheduled 4h Pinterest
   agent never posts. Only a session Megan is talking to, after her go, may use Metricool.
@@ -133,7 +174,7 @@ max 100 characters, **keyword + hook inside the first 40**. Pinterest's own advi
 goals is "clarity over cleverness", so if the hook is spicy, the next line says plainly what she gets.
 
 ## 5. Links, boards, timing
-- Every pin links to its article with a UTM: `?utm_source=pinterest&utm_medium=organic&utm_campaign=<slug>`
+- Kit pins: use the 3 kit links in the Dec 18 click-first brief (straight to the kit, utm_medium=pin). Article pins: link to the article with a UTM: `?utm_source=pinterest&utm_medium=organic&utm_campaign=<slug>`
   (see `drafts/marketing/UTM-MAP.md`). Articles live at `issue11.app/blog/<slug>`. Check the page is
   live first (it sometimes serves the homepage, so retry).
 - Never the same article URL twice within 72h (check the Metricool calendar first).

@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-18 04:19 UTC · hold: Apify over the $15 run limit; click-first format pick (A pink · B notes · C white, drafts/pinterest/click-first) waits for Megan.
 - 2026-12-18 00:19 UTC · hold: Apify over the $15 run limit; all queued carousels humanized; SB sticker re-download waits for Megan.
 - 2026-12-17 20:19 UTC · hold: Apify over the $15 run limit; carousel format change (viral formats, PLv sample) waits for Megan.
 - 2026-12-17 16:19 UTC · hold: same as 00:19.

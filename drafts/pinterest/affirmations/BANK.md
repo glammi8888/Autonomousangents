@@ -31,6 +31,8 @@ Rule (Megan, Nov 15): "The quotes still sound way too AI it needs to stop". Agen
 - I'm the girl who always makes it work
 - 2027 is the year I lifemaxx
 - My face card is absolutely lethal
+- Discipline is sexy (Megan, Dec 18)
+- Whoever told you you can't have it all is lying to you (Megan, Dec 18)
 
 ## Audience lines (ICP doc, verbatim)
 - My nervous system is calm

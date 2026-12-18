@@ -9,6 +9,10 @@ Covers end with a quiet kit line (Megan, Dec 16: "we could have added the cta in
 - [x] LA law of assumption (sent Dec 17 9:41am PT) · LA-0, LA-1, LA-2, LA-3w, LA-4
 - [x] PL plan not resolutions (sent Dec 17 in the viral paper format) · PLv-0..PLv-4
 - [x] VR vision board into reality (sent Dec 17 3:41pm PT, humanized) · VR-0..VR-4
+- [ ] FC lethal face card (Dec 18, Megan's topic) · howto/FC-0..FC-4
+- [ ] DS discipline is sexy (Dec 18) · howto/DS-0..DS-4
+- [ ] EV everything you want (Dec 18) · howto/EV-0..EV-4
+- [ ] DQ your own dream girl (Dec 18) · howto/DQ-0..DQ-4
 - [ ] SK skills that make you that girl (NEW, Megan Dec 18: "Ok this is PERFECT CAROUSEL") · skills/SK-0..SK-4
 - [ ] RB rebrand your life · RB-0, RB-1, RB-2, RB-3w, RB-4
 - [ ] AD art director · AD-0, AD-1, AD-2, AD-3w, AD-4

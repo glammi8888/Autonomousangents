@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-18 08:19 UTC · hold: Apify over the $15 run limit; Megan has open feedback (carousel version A/B/C pick + SEO pack OK, carousels-v3/SEO-PACK-2026-12-18.md).
 - 2026-12-18 05:23 UTC · Megan session: PL (Dec 20), VR (Dec 21), RB (Dec 22) Metricool carousel alerts moved to draft (Megan: "No carousels in metricool as you already know"). Every carousel in Metricool is now a draft; carousels go only through the twice-daily manual ping.
 - 2026-12-18 05:21 UTC · Megan session: 6 click-first pins scheduled (free-kits); DG (Dec 18) + LA (Dec 19) Metricool publish requests moved to draft (Megan: "Sounds good"); A-vision-pink moved to Dec 19 10:41 → Dec 18 = 6 auto pins, Dec 19 = 5.
 - 2026-12-18 04:19 UTC · hold: Apify over the $15 run limit; click-first format pick (A pink · B notes · C white, drafts/pinterest/click-first) waits for Megan.

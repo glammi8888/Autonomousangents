@@ -9,15 +9,18 @@ Covers end with a quiet kit line (Megan, Dec 16: "we could have added the cta in
 - [x] LA law of assumption (sent Dec 17 9:41am PT) · LA-0, LA-1, LA-2, LA-3w, LA-4
 - [x] PL plan not resolutions (sent Dec 17 in the viral paper format) · PLv-0..PLv-4
 - [x] VR vision board into reality (sent Dec 17 3:41pm PT, humanized) · VR-0..VR-4
-- [ ] FC lethal face card (Dec 18, Megan's topic) · howto/FC-0..FC-4
-- [ ] DS discipline is sexy (Dec 18) · howto/DS-0..DS-4
-- [ ] EV everything you want (Dec 18) · howto/EV-0..EV-4
-- [ ] DQ your own dream girl (Dec 18) · howto/DQ-0..DQ-4
+- [ ] GT glow up tips nobody tells you (SEO order, Megan OK Dec 18) · glow/GT-0..GT-4 · copy in SEO-PACK-2026-12-18.md
+- [ ] FC lethal face card (Dec 18, Megan's topic) · howto/FC-0..FC-4 · HOLD until rebuilt in the look Megan picks (she rejected this layout); copy in SEO-PACK
+- [ ] GG the only girl's guide before 2027 · guide/GG-0..GG-4 · must go out before Dec 31; copy in SEO-PACK
+- [ ] DS discipline is sexy (Dec 18) · HOLD until Megan picks version A, B or C (howto/DSv-*)
+- [ ] EV everything you want (Dec 18) · howto/EV-0..EV-4 · HOLD, same rebuild as FC
+- [ ] DQ your own dream girl (Dec 18) · howto/DQ-0..DQ-4 · HOLD, same rebuild as FC
 - [ ] SK skills that make you that girl (NEW, Megan Dec 18: "Ok this is PERFECT CAROUSEL") · skills/SK-0..SK-4
 - [ ] RB rebrand your life · RB-0, RB-1, RB-2, RB-3w, RB-4
 - [ ] AD art director · AD-0, AD-1, AD-2, AD-3w, AD-4
 - [ ] ME the issue11 method · ME-0, ME-1, ME-2, ME-3w, ME-4
 - [ ] RS december reset (repost as real carousel) · RS-0, RS-1, RS-2, RS-3w, RS-4
 - [ ] SB tiny goals scrapbook (repost as real carousel) · SB-0..SB-4
-Copy (title/description/link/board) for each: POSTING-PACK.md. RS: title "December reset before 2027: tiny tasks for a new year reset", link …/journal-prompts?utm_campaign=carousel-rs. SB: title "Tiny goals for 2027 (none of them are lose weight)", link …/rebrand-kit?utm_campaign=carousel-sb, board rebrand.
+Megan, Dec 18: "I approve all the pin carousel ideas you mentioned for SEO" → use SEO-PACK-2026-12-18.md titles, descriptions, alt text and boards for GT, FC, SK, DS, DQ, EV, GG. Skip any item marked HOLD and send the next one.
+Copy (title/description/link/board) for the older ones: POSTING-PACK.md. RS: title "December reset before 2027: tiny tasks for a new year reset", link …/journal-prompts?utm_campaign=carousel-rs. SB: title "Tiny goals for 2027 (none of them are lose weight)", link …/rebrand-kit?utm_campaign=carousel-sb, board rebrand.
 When the queue is empty: build the next carousels (vision board ideas 43,400/mo, journal prompts 38,200, self improvement plan, glow up) and ask Megan before adding them.

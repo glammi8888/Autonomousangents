@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-18 Megan session: SEO pack approved ("I approve all the pin carousel ideas you mentioned for SEO"). Queue reordered: GT first, GG before Dec 31; FC, DS, EV, DQ on hold until she picks the look.
 - 2026-12-18 16:19 UTC · hold: same as 08:19.
 - 2026-12-18 12:19 UTC · hold: same as 08:19.
 - 2026-12-18 08:19 UTC · hold: Apify over the $15 run limit; Megan has open feedback (carousel version A/B/C pick + SEO pack OK, carousels-v3/SEO-PACK-2026-12-18.md).

@@ -55,6 +55,8 @@ QUICK CHECK BEFORE OUTPUTTING A PIN
 3. Is there a readable bottom CTA pill at phone thumbnail size?
 4. Does the URL go straight to the matching kit page with UTM tags?
 
+**Update Dec 18 (Megan: "with link to our free kits page"):** click-first pins link to `https://issue11.app/free-kits?utm_source=pinterest&utm_medium=pin&utm_campaign=<journal|rebrand|vision-board>&utm_content=<pin id>` instead of the 3 kit links above.
+
 **What this replaces:** the Dec 14 "kit named once, quietly / no CTA footer / no curiosity cut-offs" rule (a clean CTA pill and a 2–3 item tease are now required; still never the yellow-font look she rejected), the `utm_medium=organic` + per-pin campaign links for kit pins (use the 3 links above), and the full-list notes pins (tease, don't finish). Kept: lowercase on-pin text except the named freebie, logo fully visible and never bottom-right, no text over faces, humanize, no made-up numbers.
 
 ## 0. ISSUE11's point of view (every pin carries it)

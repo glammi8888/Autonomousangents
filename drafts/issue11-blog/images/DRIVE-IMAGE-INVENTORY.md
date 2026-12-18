@@ -86,3 +86,5 @@ Search tip: `'17VEpces...' in ancestors and mimeType contains 'image/'` returns 
 | 1w_NTvSHXTsOvONRYdPd3HGr6U1HQSdAD (also 1VlVKeZm) | Three ISSUE11 water bottles on ice (Fitness) | USED Dec 17: cover how-to-build-good-habits |
 | 1qqtLxblzB2kJBpWMkE9xO8D_B26NtJJN | Pink glitter planner, candles (Journaling) | ALREADY USED: vision-board-party cover (dupe check Dec 18) |
 | 1Zf7_K37Ty9OrOfHnXztB-u-T6-JCSTYf | Model in white puff sleeves writing in a binder (Journaling) | USED Dec 18: cover monthly-goals |
+| 1Wxm7PTEpbj14dUHb1YzAdH3KvWRgZIey | Hands writing on magazine printouts with pink roses (Manifestation & Vision Boards) | USED Dec 18: cover goal-setting-vision-board |
+| 160Q3lOaRJKv0DDQvrMMroy7qo2g6S_mN | Lips collage with readable 'CHE' text (Manifestation & Vision Boards) | SKIP: readable text + cut-off faces |

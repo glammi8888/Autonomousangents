@@ -113,6 +113,7 @@ Megan, Nov 26: "Also it needs to match the lexicon of our audience". Full source
 
 ## 1. Hard rules (never break)
 - **(Partly replaced by the Dec 18 click-first brief above: a clean CTA pill + 2–3 item tease are now required.) Still never the salesy look (Megan, Dec 14: "The yellow font with bad cta etc we don't do that" / "Never again pls").** No yellow teaser lines, no "N more in the free pdf", no "click for the kit/pdf", no big "Get it free at issue11.app →" footer bars, no curiosity cut-offs ("…") that only the kit answers. The kit is named once, quietly: in the caption, the link, or a carousel's last kit slide.
+- **Carousels never go into Metricool (Megan, Dec 18: "No carousels in metricool as you already know" / "No just message me when I need to post one").** Not as posts, drafts or publish requests. Message her the slides + copy (the twice-daily ping) and she posts by hand via Create Pin for ad.
 - **Carousels keep one format (Megan, Dec 14):** pink cover, white pages, pink kit slide, Inter Tight throughout. No phone-notes slide inside a carousel, no inspo fonts.
 - Never schedule, post or upload unless Megan said go **for those pins**. The scheduled 4h Pinterest
   agent never posts. Only a session Megan is talking to, after her go, may use Metricool.

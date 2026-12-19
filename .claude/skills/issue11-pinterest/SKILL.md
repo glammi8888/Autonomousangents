@@ -59,6 +59,8 @@ QUICK CHECK BEFORE OUTPUTTING A PIN
 
 **What this replaces:** the Dec 14 "kit named once, quietly / no CTA footer / no curiosity cut-offs" rule (a clean CTA pill and a 2–3 item tease are now required; still never the yellow-font look she rejected), the `utm_medium=organic` + per-pin campaign links for kit pins (use the 3 links above), and the full-list notes pins (tease, don't finish). Kept: lowercase on-pin text except the named freebie, logo fully visible and never bottom-right, no text over faces, humanize, no made-up numbers.
 
+**Funnel focus (Megan, Dec 19, word for word): "We should focus mostly on MOFU content right now".** MOFU = content for a girl who already knows what she wants and is looking for the how: how-to carousels, kit pins that tease what is inside, guides and checklists, each with a clear next step to the free kits. New work is mostly this. Pure reach content (quotes, affirmations, aesthetic pins) is only a small side dish and never the job of the day.
+
 **Stopped format (Megan, Dec 19):** "Pins like these we can stop doing them they don't perform very well" (a quote in pink type over a model photo, logo on top, issue11.app at the bottom). Do not make new quote-over-photo pins.
 
 ## 0. ISSUE11's point of view (every pin carries it)

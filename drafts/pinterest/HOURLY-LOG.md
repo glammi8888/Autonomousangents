@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-19 Megan session: she said yes to pulling the 3 daily affirmation pins (agent moving them to drafts). N1-N4 kit pins scheduled then pulled to drafts after her feedback (only the model one liked). Built model pins M1-M4 for the glow up kit, waiting for her go.
 - 2026-12-19 Megan session: quote-over-photo pins stopped (Megan: "Pins like these we can stop doing them they don't perform very well"). Rule added to skill and lessons. Scheduled ones untouched until she answers.
 - 2026-12-18 23:41 UTC · carousel ping: GG sent to Megan (FC skipped, on hold). Last slide fixed first: sparkle emoji sat over the text, button now reads "get the free prompts". Not posted by me.
 - 2026-12-18 20:19 UTC · hold: Apify over the $15 run limit; Megan is sending new carousel ideas and still has to pick the look for FC, DS, EV, DQ.

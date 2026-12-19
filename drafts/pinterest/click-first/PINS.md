@@ -11,3 +11,8 @@ Metricool (PT): B-rebrand-notes Dec 17 21:31 (473944373) · A-journal-pink Dec 1
 | B-rebrand-notes | How to rebrand yourself in 2027 (my free personal rebrand kit) | how to rebrand yourself in 2027, the prompts i'm starting with 🎀 tap through to grab the free kit: 30 chatgpt prompts + a 30-day future self challenge. | https://issue11.app/rebrand-kit?utm_source=pinterest&utm_medium=pin&utm_campaign=rebrand | How to Rebrand Yourself |
 | A-vision-pink | Free 2027 vision board kit (printable) | vision board ideas for 2027 you can print tonight ✂️ 2 boards + a picture pack to cut out. tap through to download the free kit, with a next step for every picture. | https://issue11.app/vision-board-kit?utm_source=pinterest&utm_medium=pin&utm_campaign=vision-board | Manifestation |
 | B-vision-notes | How to make a vision board for 2027 (free printable kit) | how to make a vision board for 2027 that doesn't just sit there ✂️ nine boxes or one big picture. tap through to download the free kit + a next step for every picture. | https://issue11.app/vision-board-kit?utm_source=pinterest&utm_medium=pin&utm_campaign=vision-board | Manifestation |
+
+
+## Dec 19 · new 5 formats (N1-N5) and model pins
+Megan: "none of these posts i like except the one with the model" → N1, N2, N3, N5 rejected. N1, N3, N2, N4 had been scheduled for a few minutes and are now Metricool DRAFTS (ids 475323742, 475323983, 475324096, 475324127); N5 was never scheduled.
+Model pins M1-M4 (model.js, sheet-model.png) built for the glow up / personal rebrand kit, waiting for Megan's go. Link: https://issue11.app/free-kits?utm_source=pinterest&utm_medium=pin&utm_campaign=rebrand&utm_content=<m1-hair-flip|m2-side-eye|m3-windblown|m4-unwrap>. Board: Glow Up Tips (…940).

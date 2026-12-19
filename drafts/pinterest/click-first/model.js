@@ -25,6 +25,7 @@ const S={
 'MG4-baddies':pin({src:P('a2'),pos:'50% 30%',dark:0,h:'magazine for the baddies',s:'start yours with the free kit',ww:520,b:250,pillc:'bottom:70px',urlc:'transparent'}),
 'MG4-baddies-only':pin({src:P('a2'),pos:'50% 30%',dark:0,h:'a personal magazine for baddies only',s:'start yours with the free kit',ww:520,b:250,pillc:'bottom:70px',urlc:'transparent'}),
 'MG4-me-myself-and-i':pin({src:P('a2'),pos:'50% 30%',dark:0,h:'a magazine about me, myself and i',s:'start yours with the free kit',ww:520,b:250,pillc:'bottom:70px',urlc:'transparent'}),
+'M7-baddify':pin({src:P('h4'),pos:'100% 0%',dark:0,h:'want to baddi-fy yourself in 2027?',s:'get the free 2027 glow up kit',ww:560,pw:560,b:250,pillc:'bottom:70px',urlc:'transparent'}),
 'M4-unwrap':pin({src:P('n1'),pos:'50% 30%',dark:0,h:'unwrap your 2027 glow up',s:'the free glow up kit is yours to open.',ww:540,pw:540,pillc:'bottom:70px',urlc:'transparent',b:250}),
 };
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1000,height:1500}});

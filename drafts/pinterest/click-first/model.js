@@ -19,7 +19,7 @@ const S={
 'M1-hair-flip':pin({src:f('drafts/lead-magnets/vision-board-kit/img/cover-d35.jpg'),pos:'45% 0%',dark:1,y:770,y2:965,h:'want to glow up this year?',s:'get the free 2027 glow up kit'}),
 'M2-side-eye':pin({src:P('h3'),pos:'50% 0%',dark:0,y:1000,y2:1135,h:'want to be a baddie?',s:'get the free 2027 glow up kit',ww:540,pw:540,pillc:'bottom:70px',urlc:'transparent',b:250}),
 'M3-windblown':pin({src:P('h2'),pos:'60% 0%',dark:0,y:900,y2:1095,h:'ready to become your own dream girl?',s:'get the free 2027 glow up kit',ww:540,pw:540}),
-'M4-unwrap':pin({src:P('n1'),pos:'50% 30%',dark:0,y:1000,y2:1135,h:'want to be a baddie?',s:'get the free 2027 glow up kit',ww:540,pw:540,pillc:'bottom:70px',urlc:'transparent',b:250}),
+'M4-unwrap':pin({src:P('n1'),pos:'50% 30%',dark:0,h:'unwrap your 2027 glow up',s:'the free glow up kit is yours to open.',ww:540,pw:540,pillc:'bottom:70px',urlc:'transparent',b:250}),
 };
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1000,height:1500}});
 for(const [id,body] of Object.entries(S)){const fl=path.join(D,'t.html');fs.writeFileSync(fl,`<html><head>${HEAD}</head><body>${body}<script>document.fonts.ready.then(()=>document.body.dataset.r=1)</script></body></html>`);await p.goto('file://'+fl,{waitUntil:'networkidle'});await p.waitForSelector('body[data-r]');await p.waitForTimeout(500);await p.screenshot({path:path.join(D,id+'.png')})}

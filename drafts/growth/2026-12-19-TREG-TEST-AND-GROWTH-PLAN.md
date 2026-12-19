@@ -40,6 +40,13 @@ treg itself is cheap (all 8 plays together cost under $2 a month). The real cost
 | 6 | **Be the answer in AI search.** "best vision board app", "app that turns my vision board into a magazine" | Steady downloads, but not viral | `treg.ai-search.chatgpt.scrape`, `treg.ai-search.gemini.scrape`, `perplexity.web.search.fast` | ~$0.06/week | 💚 SEO/AEO block + Backlink Outreach | After launch |
 | 7 | **SEO long-tail** for "vision board 2027 ..." pages | Slow and compounding, not viral | `treg.google.keywords.ideas`, `seranking.google.keywords.volume`, `treg.google.serp.organic` | ~$0.05 per 20 words | 💚 SEO block | After the Mangools vs treg test |
 
+### What is ISSUE11's "smoothie"?
+We copy the mechanism, not the person: an everyday thing that turns into an identity badge. It looks good, it's a little limited, you recognize it instantly in a feed, and it has an "if you know, you know" feel. Three candidates, best first:
+1. **The cover of YOU (the badge).** One signature look that's recognizable in a feed: the ISSUE11 masthead, the issue number ("Issue 01 · 2027") and your cover line. People post it to say "this is who I'm becoming". It costs nothing new, since the app already makes covers. We need a share-ready 9:16 export (logic-first to Megan).
+2. **A limited drop.** A "First Edition 2027" cover frame, only for people who start before a date (for example Jan 11, when the price goes up). The scarcity is real and it's tied to a real deadline. Nothing fake.
+3. **A creator collab issue.** A micro creator makes a "guest editor" cover template that her followers can use, disclosed as a paid or gifted collab. It's creator-adjacent, with no celebrity needed.
+treg's job: `treg.tiktok.search.videos` and `treg.instagram.hashtag.posts` to see which creators, formats and moments make "aesthetic object as identity" products spread (for example #thatgirl, "magazine cover" templates, "2027 era" posts), and `leewou.creators.search` for the guest editors. Never imply a celebrity uses ISSUE11, and never use a celebrity's name or face in our content without a real deal.
+
 **Timing matters more than anything:** the vision board wave peaks around Jan 1, and the app isn't on the App Store yet. Until it is, plays 1, 3 and 4 send people to the issue11.app waitlist. Play 2 waits for launch.
 
 ## Recommendation

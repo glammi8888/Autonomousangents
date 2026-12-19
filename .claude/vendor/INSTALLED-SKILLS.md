@@ -402,3 +402,11 @@ Megan, Dec 12: "look into skills online that help with app logic by applying som
 - design-critique + ux-copy: github.com/anthropics/knowledge-work-plugins @ ac1fedc, design/skills (Anthropic, first party). ONLY these 2 SKILL.md files copied. NOT installed: the plugin's .mcp.json (it would connect Slack, Figma, Linear, Asana, Atlassian, Notion and more) and its other skills.
 - Scan: every file read via greps + key files; no scripts, no install commands, no network calls, no reading of keys/.env, no allowed-tools lines, no hidden characters (machine check), no HTML comments, no instructions aimed at the agent. Only links: nngroup.com article + 2 Amazon book links (affiliate tag) in ux-heuristics, text only.
 - Sends online: nothing. Edit: CONNECTORS.md pointer replaced with an ISSUE11 note in both Anthropic skills.
+
+## treg.to (remote MCP connector), checked 2026-12-19 by OPS Manager
+- Megan, word for word: "I want to connect treg.to here" and "So ALL AGENTS can access".
+- What it is: one MCP server (https://treg.to/mcp) that relays agent calls to 150+ data providers (SEO, enrichment, ads, social, scraping). Pay per call at the provider's rate, 0% markup per its terms, prepaid balance, $1.00 free credit to start. Open source: github.com/superdesigndev/treg.
+- Sign-in: standard OAuth (scopes treg:catalog, treg:call, treg:read). Nothing is installed in the repo and no key is stored by us. Do NOT run its `curl | sh` CLI installer.
+- What it sends online: every query an agent makes through it (domains, names, search terms) goes to treg and on to the chosen provider. Treg keeps a call log and billing ledger; it says answers are not stored. Its privacy page lists Stripe, product analytics, and Google Ads / affiliate tracking for sign-ups.
+- Rules for agents: it spends Megan's money, so set a small team spend cap first; prefer tools Megan already pays for (Apify, Mangools, ASOMobile, Applyra) before paid treg calls; never send personal data of real people (emails, names of sign-ups) through it without Megan's OK.
+- Result: OK to connect as a claude.ai connector (Megan adds it). Status: waiting on Megan.

@@ -69,6 +69,8 @@ QUICK CHECK BEFORE OUTPUTTING A PIN
 
 **Who writes the copy (Megan, Dec 19, latest, wins over "I need to write my own hooks"):** "you can try to do the copy and i'll correct it if necessary. Always humanize the copy and use terms inside our lexicon". Write headline, title and description yourself (design/editorial/LEXICON.md words, humanized, lowercase, friend-to-friend), pair with a story-matched photo, and let her correct. Keep any line she gave word for word.
 
+**Viral inspo on every pin (Megan, Dec 19):** "also please take inspo from viral pins you scraped". Start each pin from a proven format or hook in `drafts/pinterest/viral/` (VIRAL-WATCH.md, 2026-11-30-viral-pins.json, ranked by reactions), then apply the story rule and the lexicon. Remake the format in our words and photos, never copy theirs.
+
 **Stopped format (Megan, Dec 19):** "Pins like these we can stop doing them they don't perform very well" (a quote in pink type over a model photo, logo on top, issue11.app at the bottom). Do not make new quote-over-photo pins.
 
 ## 0. ISSUE11's point of view (every pin carries it)

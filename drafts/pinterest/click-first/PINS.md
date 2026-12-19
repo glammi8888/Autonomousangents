@@ -53,3 +53,6 @@ SCHEDULED Dec 18 17:09 PT after Megan "Schedule mirror pin": S3-mirror-unrecogni
 - DROPPED S5 (keys in the new apartment): the woman in that Drive photo is smoking; not for a public pin.
 Both: board Glow Up Tips (…940), link free-kits utm_campaign=rebrand. Waiting for Megan's go. Not scheduled.
 Dec 19: L1-discipline crop fixed (Megan: "she is cropped in the face"), crop position 50% 0%.
+
+SCHEDULED Dec 18 17:24 PT after Megan "Schedule all six" (autoPublish, /free-kits, SEO titles from SEO-PACK-LEVELUP-2026-12-19.md): L4-whole-life Dec 22 12:53 (475368916) · L2-manifestation Dec 22 20:07 (475368953, board …943, campaign journal) · S6-level-up Dec 23 08:19 (475368982) · L3-looks Dec 23 12:53 (475369008) · L1-discipline Dec 23 20:07 (475369024, board …941) · S4-morning-routine Dec 24 08:19 (475369054, board …941).
+Also scheduled earlier from this session: M1 Dec 19 12:53 · M2 Dec 19 20:07 · M3 Dec 20 08:19 · M4 Dec 20 12:53 · MG4 baddies-only Dec 20 20:07 · S1 Dec 21 08:19 · S2 Dec 21 12:53 · S3 Dec 21 20:07. Next empty slot: Dec 24 12:53 PT.

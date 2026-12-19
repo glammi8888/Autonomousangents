@@ -21,6 +21,8 @@ const S={
 'M3-windblown':pin({src:P('h2'),pos:'60% 0%',dark:0,y:900,y2:1095,h:'ready to become your own dream girl?',s:'get the free 2027 glow up kit',ww:540,pw:540}),
 'M5-haters':pin({src:P('h5'),pos:'50% 0%',dark:0,h:"don't give your haters another year of being right",s:'get the free 2027 glow up kit',ww:620,b:250,pillc:'bottom:70px;background:#F6C6D9;color:#111',urlc:'transparent'}),
 'M6-your-issue':pin({src:f('drafts/lead-magnets/vision-board-kit/img/cover-d35.jpg'),pos:'45% 0%',dark:1,h:'a magazine all about you',s:'start yours with the free kit',ww:520,b:250}),
+'MG3-album-hand':pin({src:P('a1'),pos:'50% 30%',dark:0,h:'a magazine all about you',s:'start yours with the free kit',ww:520,b:250,pillc:'bottom:70px',urlc:'transparent'}),
+'MG4-album-peonies':pin({src:P('a2'),pos:'50% 30%',dark:0,h:'a magazine all about you',s:'start yours with the free kit',ww:520,b:250,pillc:'bottom:70px',urlc:'transparent'}),
 'M4-unwrap':pin({src:P('n1'),pos:'50% 30%',dark:0,h:'unwrap your 2027 glow up',s:'the free glow up kit is yours to open.',ww:540,pw:540,pillc:'bottom:70px',urlc:'transparent',b:250}),
 };
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1000,height:1500}});

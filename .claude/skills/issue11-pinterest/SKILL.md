@@ -65,6 +65,8 @@ QUICK CHECK BEFORE OUTPUTTING A PIN
 
 **Hooks (Megan, Dec 19):** "it needs to be outrageous and human sounding". Rejected as weak: "what did 2026 cost you that nobody saw?" and "what are you pretending you don't want?". Write what a girl would say out loud to a friend: specific, a little outrageous, funny. No polished therapy-style questions. **Never shame her** (Megan, Dec 19: "all of those are shameful we need to make it fun and controversial", about lines like "what did you actually do about it?"). Fun, on her side, a bit controversial: hot takes and unpopular opinions she secretly agrees with. Megan writes the hooks ("I think I need to write my own hooks lol"); offer directions, never schedule an invented hook.
 
+**Visual storytelling (Megan, Dec 19, standing rule for every pin and carousel):** "always sync the pin copy and images so they create a story. it's called visual storytelling. If you cannot find an image that you want in our google drive, give me a prompt and I will generate the image myself". Write the one-line story first, search her Drive by subject, and if nothing fits give her a ready-to-paste prompt (her library files are named `glammi_<Midjourney prompt>`). No near-miss photos behind unrelated words.
+
 **Stopped format (Megan, Dec 19):** "Pins like these we can stop doing them they don't perform very well" (a quote in pink type over a model photo, logo on top, issue11.app at the bottom). Do not make new quote-over-photo pins.
 
 ## 0. ISSUE11's point of view (every pin carries it)

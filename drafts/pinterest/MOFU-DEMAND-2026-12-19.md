@@ -51,3 +51,26 @@ Bigger but harder (KD 33 to 36): better myself 44,000 (KD 33, "how to better mys
 Skip or handle with care: shadow work journals 4,300 and healing / therapy journal prompts (therapy-adjacent claims), goal setting / SMART goals (workplace crowd, KD 35 to 62), self esteem and confidence terms (KD 44+).
 Low volume but near-zero competition (good for long-tail titles): glow up checklist 200 (KD 12), how to make a vision board on canva 320 (KD 14), self care journal prompts 310 (KD 14).
 Pinterest-native, no Google size: lock in motivation / wallpaper / quotes / aesthetic, 2027 vision board aesthetic / pictures, vision board manifestation, lucky aesthetic.
+
+## 7. App searches (Megan, Dec 19: "manifestation app keywords search, goal setting app"). Mangools US, Dec 19
+| Search | Google US/month | KD | Read |
+|---|---|---|---|
+| affirmation app | 13,000 | 28 | biggest easy one, the app has affirmations and audio |
+| habit tracker | 16,200 | 37 | "Pinterest meets a habit tracker" is our own line |
+| habit tracker app | 6,100 | 30 | same, app intent |
+| journal app | 8,300 | 49 | too hard now |
+| best journal app | 2,200 | 31 | "best of" listicle searches |
+| digital vision board | 2,700 | 36 | the app is a vision board that becomes a magazine |
+| self improvement app | 2,100 | 30 | |
+| vision board app | 1,800 (12m avg 1,200, rising) | 27 | closest match to ISSUE11, season boost now |
+| goal setting apps | 1,000 | 36 | |
+| personal growth app | 730 | 22 | easiest |
+| manifestation app | 630 | 27 | niche and ours |
+| manifestation apps | 590 | 32 | |
+| goal tracker app | 510 | 33 | |
+| goal setting app | 440 | 46 | hard for the size, skip |
+| goal planner app | 110 | 32 | too small |
+| vision board maker | 2,500 | 71 | too hard |
+| manifestation journal app | 20 | 17 | no demand |
+Best targets: affirmation app, vision board app, habit tracker app, personal growth app, manifestation app.
+Pre-launch note: these are app-intent searches (BOFU). The app is not live, so pins and pages for them send to the free kits or the guest list, not to a download. They belong on issue11.app landing pages and blog posts (Framer, needs Megan's go) more than on pins; a pin can still use them in the title with a kit as the offer.

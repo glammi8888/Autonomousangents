@@ -24,3 +24,12 @@ Covers end with a quiet kit line (Megan, Dec 16: "we could have added the cta in
 Megan, Dec 18: "I approve all the pin carousel ideas you mentioned for SEO" → use SEO-PACK-2026-12-18.md titles, descriptions, alt text and boards for GT, FC, SK, DS, DQ, EV, GG. Skip any item marked HOLD and send the next one.
 Copy (title/description/link/board) for the older ones: POSTING-PACK.md. RS: title "December reset before 2027: tiny tasks for a new year reset", link …/journal-prompts?utm_campaign=carousel-rs. SB: title "Tiny goals for 2027 (none of them are lose weight)", link …/rebrand-kit?utm_campaign=carousel-sb, board rebrand.
 When the queue is empty: build the next carousels (vision board ideas 43,400/mo, journal prompts 38,200, self improvement plan, glow up) and ask Megan before adding them.
+
+## Launch carousels (Megan, Dec 19: "The app formats can be created and scheduled for launch (let's say Christmas to be safe)")
+HOLD until Megan sends real app screenshots and confirms the app is live (or the exact date). Do not write "available on iOS" or an App Store link before it is live; before that, the last slide points to issue11.app/free-kits.
+- APP1 "4 apps that will get your life together" format: ISSUE11 as one slide plus the free kits. Needs app screenshots in a phone frame.
+- APP2 "how to start 2027 strong" format: five steps tied to the kits and the app. Seasonal, goes first (Dec 31 to Jan 7 peak).
+- APP3 one slide per app feature (vision board, magazine, Editor, actions and rewards) in the one-app-per-slide layout.
+Posting stays by hand (no carousels in Metricool); the ping tasks send her the slides.
+
+- [ ] 2027 strong carousel (built, c2027/, copy in SEO-2027-STRONG.md): send to Megan with posting steps; she posts by hand. Peak Dec 31 to Jan 7.

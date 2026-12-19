@@ -1,0 +1,15 @@
+# Landing page check (Megan, Dec 19: "Issue11 concept changed you need to check the landing page"). Read live from issue11.app and /free-kits.
+## The concept now (page wording)
+- Tag: "MANIFESTATION APP + MAGAZINE MAKER". H1: "Your vision board, with a plan and a reward." Sub: "Set the goal, take action and get the reward." "ISSUE11 is a visual journal that helps you set goals, build habits, and turn your progress into a magazine you can print."
+- Flow: 01 create your vision board (goal next to today's action on Home) · 02 actions and rewards ("I did it" taps, pick a reward, unlock a new magazine layout) · 03 your personal magazine (download or print) · 04 your goals (examples: Pilates, pottery mug, Instagram audience, 10,000 steps, $10,000 savings, date night) · 05 inside the app (Home, Explore, Journal, The Editor, Your Issue, Print, You) · 06 the magazine maker for friends ("a birthday issue", best friend's 30th on the cover) · 07 the print edition ("The Glow Up Issue", 40 pages, $29.99 per copy with standard US shipping) · 08 the guest list.
+- Lines to reuse: "Become your own dream girl." "Your dream life won't be a dream for much longer." "Imagine making your manifestations REAL and getting rewarded for it?!" "one small step at your own pace." "It's like Pinterest meets a habit tracker, except your progress becomes a personalized magazine."
+- CTA everywhere: "Get on the guest list" (we'll send the iPhone link at launch, free to join). The app is NOT live. Free kits page: "Printable kits to plan your 2027, made by ISSUE11. Pick one and start tonight." Footer guides: stop overthinking, affirmations for women, vision board examples, how to manifest, journal prompts, new year vision board.
+- Note: the page itself uses "manifestation" and "affirmations" (guide page) so the manifestation app keyword fits the site; affirmations are a guide, not the product.
+
+## What changes for Pinterest
+1. Message: lead with goal, one small action, reward, magazine. Not "glow up kit" as the product. Kits stay a free lead magnet, the app is the destination: "the vision board app that gives you a plan and a reward".
+2. CTA: two doors. Kit pins go to /free-kits. App-keyword pins and carousels (manifestation app, vision board app, habit tracker, goal) can go to issue11.app with "get on the guest list" (needs Megan's pick, see below).
+3. New angles from the page: the reward ("that matching set after 8 classes"), the goal examples (Pilates, pottery, steps, savings), "Pinterest meets a habit tracker", the friend birthday magazine (gift angle, searchable), "your magazine in print $29.99".
+4. Carousel "how to start 2027 strong": last slide should add the guest list line; slides 2 to 4 already match (one small action, vision, journal). Rebuild slide 5 after Megan's pick.
+5. "Rebrand" and "glow up" stay for the TOFU/kit pins; the app message uses "dream girl", "goal", "action", "reward".
+6. Never say the app is available, never put a price on pins before Megan OKs it ($29.99 is the print copy, fine to mention only on request).

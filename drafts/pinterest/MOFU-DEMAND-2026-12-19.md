@@ -27,3 +27,27 @@ journal prompts 39,500 Google (Jan bump to 60K) · journal prompts for self disc
 2. Each uses a real photo of a vision board or its pieces (needs images: see prompt in chat), our free kit named, story-matched.
 3. Lock in / glow up routine / how to be disciplined as MOFU how-to carousels.
 Not MOFU, do not scale: plain quote pins (lucky girl, spoiled) are reach; keep them as the side dish.
+
+## 6. High demand, low competition, fits the ISSUE11 app (Megan, Dec 19: "what other terms... high demand low competition" + "that align with issue11 app")
+Mangools US, Dec 19. KD = keyword difficulty (lower is easier, under 30 is good). Filter: 500+ searches a month, KD 30 or less, and it matches what the app does (reflect, manifest, small goals, personal magazine).
+| Search | Google US/month | KD | App fit |
+|---|---|---|---|
+| morning journaling | 13,400 | 16 | the daily "one small action" ritual |
+| goals in life | 5,800 | 14 | what she is manifesting |
+| goals for the new year | 5,800 | 17 | now through January |
+| self discovery journal | 3,700 | 18 | reflect step |
+| journaling manifestation | 3,100 | 16 | manifest + journal |
+| manifestation journal | 3,100 | 25 | same |
+| daily journal prompts | 2,500 | 22 | habit |
+| journal prompts for self discovery | 1,400 | 12 | easiest big one |
+| self reflection journal prompts | 1,300 | 15 | reflect step |
+| vision board party | 1,400 | 18 | magazine as the party favor |
+| morning journal prompts | 1,100 | 16 | habit |
+| scripting to manifest | 1,000 | 10 | easiest of all, a core method |
+| journal questions | 960 | 19 | |
+| manifest journal examples | 600 | 14 | |
+| self growth | 1,400 | 30 | |
+Bigger but harder (KD 33 to 36): better myself 44,000 (KD 33, "how to better myself" fits), journaling ideas 9,400 (KD 33), digital vision board 2,700 (KD 36), goals for personal development 2,800 (KD 36).
+Skip or handle with care: shadow work journals 4,300 and healing / therapy journal prompts (therapy-adjacent claims), goal setting / SMART goals (workplace crowd, KD 35 to 62), self esteem and confidence terms (KD 44+).
+Low volume but near-zero competition (good for long-tail titles): glow up checklist 200 (KD 12), how to make a vision board on canva 320 (KD 14), self care journal prompts 310 (KD 14).
+Pinterest-native, no Google size: lock in motivation / wallpaper / quotes / aesthetic, 2027 vision board aesthetic / pictures, vision board manifestation, lucky aesthetic.

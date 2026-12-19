@@ -1,3 +1,4 @@
+> REJECTED by Megan Dec 19 ("Ok I don't like the last pins"). Not scheduled. Keep the keyword mapping and copy; redo the look as carousel-style sticker collages (see carousels-v3/VIRAL-FORMAT-STICKER-COVERS.md).
 # SEO pack: six app-keyword pins (APP2 to APP7). Megan: "2 3 4 5 6 7"; affirmation app dropped ("Affirmations aren't really relevant tbh"). Status: built, NOT scheduled. Waits for her look and go.
 Look: soft pink gradient, condensed serif title, handwritten line, photo in an arch, her stickers (Dec 19 zip), logo top center. Link for all: https://issue11.app/free-kits?utm_source=pinterest&utm_medium=pin&utm_campaign=<campaign>&utm_content=<pin id>. No "available on iOS" claims.
 Board ids: 2533276164790869 + 40 glow up / 41 rebrand / 42 money / 43 journal-manifestation.

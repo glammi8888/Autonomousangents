@@ -147,3 +147,25 @@ Glammi note: very specific B2B long-tails ("how to get my business on chatgpt" 3
 ## Math (honest)
 - If 40 cluster pages each reach page 1 for a few thousand combined searches, at a 2% to 5% click rate that is roughly 2,000 to 8,000 visits a month across both sites. Ranges, not promises. Takes 2 to 6 months per page.
 - Next research round: journaling, morning routine, that girl, 2027 goals (ISSUE11); boutique marketing, med spa marketing ideas, ai search for ecommerce (Glammi).
+
+## MICRO keywords (Megan Dec 19: "micro searches? Like in the 100's? With low competition? So we can try to get page 1 for all these terms")
+Mangools US Dec 19. Rule: 100 to 900 searches, KD 25 or lower. NEW = no page yet (write one); FOLD = add an H2/FAQ to the page named (no new article, avoids competing with ourselves).
+| # | Keyword | Searches | KD | Action |
+|---|---|---|---|---|
+| M-1 | glow up app | 770 | 12 | NEW (waiting on Megan's yes) |
+| M-2 | christian vision board | 420 | 8 | NEW |
+| M-3 | family vision board | 410 | 18 | NEW |
+| M-4 | money vision board | 590 | 15 | NEW (only an FAQ on money-affirmations today) |
+| M-5 | business vision board (+ leadership 110 KD18) | 330 | 18 | NEW |
+| M-6 | vision board journal | 350 | 17 | NEW |
+| M-7 | affirmation board | 260 | 20 | FOLD into vision-board-quotes |
+| M-8 | things to manifest | 310 | 15 | NEW ("100 things to manifest", pairs with manifestation-examples) |
+| M-9 | manifestation list / manifest list example | 310 + 200 | 19 / 14 | DONE Dec 19: FOLD into manifestation-examples (list-with-goals section) |
+| M-10 | manifestation planner | 140 | 19 | FOLD into manifestation-journal |
+| M-11 | manifesting app | 630 | 16 | DONE Dec 19: FOLD into best-manifestation-apps |
+| M-12 | vision board kit for adults | 220 | 23 | FOLD into /vision-board-kit or new article (check what the kit page is first) |
+| M-13 | wealth vision board | 100 | 18 | FOLD into M-4 money vision board |
+| M-14 | create a vision board online free | 120 | 21 | FOLD into digital-vision-board |
+| M-15 | good mental habits | 330 | 23 | NEW later (mental-health care rules apply) |
+Already live and in this range: couples vision board 430 KD11, career vision board 820 KD15, vision board manifestation 370 KD15, goal setting vision board 1,200 KD16, monthly goals 890 KD16.
+Order: M-8, M-4, M-2, M-3, M-6, M-5 (one or two a day), FOLD rows in the work blocks.

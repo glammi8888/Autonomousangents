@@ -1,6 +1,14 @@
 # Pinterest analytics (newest first)
 Numbers come only from Megan's screenshots or Pinterest/Metricool exports. Never estimate.
 
+## Dec 19, 2026 — "all our analytics are going down" (Megan's Pinterest app screenshots, 11/19–12/19 + Metricool daily export)
+- Last 30 days (app): total audience 128K · engaged audience 4.9K · engagements 7.8K · saves 3K. Dec 14 read of the previous 30 days: audience 49.6K · engagements 3.8K · saves 1.2K. So the month is ~2.6x up.
+- Daily shape (both sources): rise from Dec 9, peak Dec 13–14 (Metricool impressions 27,403 on Dec 14, 562 pin clicks, 523 saves, 7 outbound), then Dec 15 25,831 · Dec 16 22,737 (about -17% from peak). Dec 17–18 are not in Metricool yet; the last 2 days in the app are hatched/dashed ("last updated 2d ago"), so the steepest part of the drop is incomplete data.
+- New pins are not the engine: pins published Dec 10–16 got only 16–48 impressions each in their first days (e.g. journal prompts #10–15, angel numbers, memes). The spike came from a few older pins (Personal Rebrand notes, Spoiled by the Universe, lucky girl syndrome, per the Dec 14 read). One duplicated "ISSUE11: Manifestation Journal & Vision Board Magazine App" pin (ids repeated ~25 times in the export) shows 2,214 and 560 impressions on Dec 18.
+- Read: a normal decay after a spike on a few pins, not a collapse. The affirmation pause (34 pins to drafts, Dec 19) is not the cause: those pins were getting ~25–50 impressions each and the drop started Dec 15.
+- To find the exact spiking pins we need Megan's "Top pins by impressions, Dec 10–16" screenshot from the Pinterest app (Metricool lists by publish date only).
+- Outbound clicks stay tiny (1–7 a day), the click-first and story pins are the test.
+
 ## Dec 14, 2026 — 30-day read (Megan's Pinterest app screenshot, 11/14–12/14)
 | Impressions | Engagements | Outbound clicks | Saves | Total audience | Engaged audience |
 |---|---|---|---|---|---|

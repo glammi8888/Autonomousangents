@@ -21,3 +21,4 @@ SCHEDULED Dec 18 16:32 PT after Megan's "Good" (autoPublish, board Glow Up Tips 
 M5-haters (Dec 19): Megan's line "Don't spend another year where your haters were right about you" on the curly-hair model photo, glow up kit. Waiting for her go.
 
 Dec 19 · MG3-album-hand and MG4-album-peonies (real open-album photos from Megan's Drive): Megan, "Yes, story works". Copy "a magazine all about you" is still my placeholder (she writes hooks). Link https://issue11.app/free-kits?utm_source=pinterest&utm_medium=pin&utm_campaign=rebrand&utm_content=<mg3-album-hand|mg4-album-peonies>, board Glow Up Tips (or Manifestation …943). NOT scheduled yet: waiting for her go and her pick between the two.
+SCHEDULED Dec 18 16:55 PT after Megan "yesss that works": MG4-album-peonies Dec 20 20:07 PT (475347693), board Manifestation …943, link /free-kits utm_campaign=rebrand utm_content=mg4-album-peonies.

@@ -20,3 +20,7 @@ Sources: design/editorial/LEXICON.md (Megan's doc, word for word) and the real c
 2. Level up works as "let go to level up" and "the old version of you no longer fits your future".
 3. Our pin small-print says "30-day future self challenge", fine; never "glow up challenge".
 4. Viral hooks that fit us: "ready to lock in for 2027?" · "let go to level up" · "ready for the old version of you to no longer fit your future?" (agent drafts, Megan corrects).
+
+## Fresh Pinterest scrape, Dec 19 (new terms; 195 pins, raw: viral/2026-12-19-viral-pins-newterms.json; cost about $0.11)
+Top by reactions: "spoiled by the universe" pink card 4,110 · "the best glow-ups are when you don't scream it to the world" 3,894 · "discipline is how you respect the life god trusts you with" 3,276 · "Discipline = success" 2,693 · "lucky girl syndrome" 2,313 · "How to Become Unrecognizable in Just 30 Days" 1,888 and "...in 1 Month" 1,709 · "locking in / we are locking tf in" 1,523 · "discipline is freedom" 1,042 · "oh, the universe loooves me" 1,031 · "disappear, glow up and come back unrecognisable" 872 · "discipline is the highest form of self-love" 893.
+Takeaways: (1) our plain pink "Spoiled by the Universe" format is also the top Pinterest result for that phrase; (2) discipline works as a one-line quote ("discipline is freedom", "discipline is self-love", never shaming); (3) "glow up quietly" and "come back unrecognizable" are live phrases; (4) "locking in" is a real aesthetic board term. Lines still need Megan's OK before use.

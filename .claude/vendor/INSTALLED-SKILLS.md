@@ -404,7 +404,7 @@ Megan, Dec 12: "look into skills online that help with app logic by applying som
 - Sends online: nothing. Edit: CONNECTORS.md pointer replaced with an ISSUE11 note in both Anthropic skills.
 
 ## treg.to (remote MCP connector), checked 2026-12-19 by OPS Manager
-- Megan, word for word: "I want to connect treg.to here" and "So ALL AGENTS can access".
+- Megan, word for word: "I want to connect treg.to here", "So ALL AGENTS can access" and "AEO seo ASO Pinterest / Literally all growth agents". Scope: every growth agent (AEO, SEO, ASO, Pinterest and the rest of GROWTH).
 - What it is: one MCP server (https://treg.to/mcp) that relays agent calls to 150+ data providers (SEO, enrichment, ads, social, scraping). Pay per call at the provider's rate, 0% markup per its terms, prepaid balance, $1.00 free credit to start. Open source: github.com/superdesigndev/treg.
 - Sign-in: standard OAuth (scopes treg:catalog, treg:call, treg:read). Nothing is installed in the repo and no key is stored by us. Do NOT run its `curl | sh` CLI installer.
 - What it sends online: every query an agent makes through it (domains, names, search terms) goes to treg and on to the chosen provider. Treg keeps a call log and billing ledger; it says answers are not stored. Its privacy page lists Stripe, product analytics, and Google Ads / affiliate tracking for sign-ups.

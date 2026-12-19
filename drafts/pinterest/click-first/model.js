@@ -12,7 +12,7 @@ const HEAD=`<link rel="stylesheet" href="https://fonts.googleapis.com/css2?famil
 .url{position:absolute;left:0;right:0;bottom:46px;text-align:center;font-weight:800;font-size:30px}</style>`;
 const pin=(o)=>`<img class="bg" src="${o.src}" style="object-position:${o.pos}">${o.dark?'':'<div style="position:absolute;left:0;top:0;width:400px;height:280px;background:#fff"></div>'}<img class="lg" src="${LOGO}" style="${o.dark?'filter:invert(1)':''}">
 <div class="tag" style="color:${o.dark?'#fff':'#111'}">THE 2027 ISSUE · <span style="color:${o.dark?'#F6C6D9':'#d6336c'}">FREE</span></div>
-<div style="position:absolute;left:50px;bottom:${o.b||300}px;width:${o.ww||540}px"><div class="w" style="position:static">${o.h}</div><div class="p" style="position:static">${o.s}<small>30 prompts + a 30-day challenge inside</small></div></div>
+<div style="position:absolute;left:50px;bottom:${o.b||300}px;width:${o.ww||540}px"><div class="w" style="position:static">${o.h}</div><div class="p" style="position:static">${o.s}<small>${o.small||'30 prompts + a 30-day challenge inside'}</small></div></div>
 <div class="pill" style="${o.pillc||''}">get the free kit →</div><div class="url" style="color:${o.urlc||'#111'}">issue11.app</div>`;
 const S={
 // Megan's hooks, Dec 19, word for word: "Ready to become your own dream girl?" / "Want to be a baddie?" / "Want to glow up this year?"
@@ -26,6 +26,8 @@ const S={
 'MG4-baddies-only':pin({src:P('a2'),pos:'50% 30%',dark:0,h:'a personal magazine for baddies only',s:'start yours with the free kit',ww:520,b:250,pillc:'bottom:70px',urlc:'transparent'}),
 'MG4-me-myself-and-i':pin({src:P('a2'),pos:'50% 30%',dark:0,h:'a magazine about me, myself and i',s:'start yours with the free kit',ww:520,b:250,pillc:'bottom:70px',urlc:'transparent'}),
 'M7-baddify':pin({src:P('h4'),pos:'100% 0%',dark:0,h:'want to baddi-fy yourself in 2027?',s:'get the free 2027 glow up kit',ww:560,pw:560,b:250,pillc:'bottom:70px',urlc:'transparent'}),
+'S1-dream-closet':pin({src:P('c1'),pos:'50% 50%',dark:0,h:'ready to become your own dream girl?',s:'get the free 2027 glow up kit',ww:560,pw:560,b:250,pillc:'bottom:70px',urlc:'transparent',small:'30 prompts + a 30-day future self challenge'}),
+'S2-baddie-wardrobe':pin({src:P('c2'),pos:'50% 50%',dark:0,h:'want to baddi-fy yourself in 2027?',s:'get the free 2027 glow up kit',ww:560,pw:560,b:250,pillc:'bottom:70px',urlc:'transparent',small:'30 prompts + a 30-day future self challenge'}),
 'M4-unwrap':pin({src:P('n1'),pos:'50% 30%',dark:0,h:'unwrap your 2027 glow up',s:'the free glow up kit is yours to open.',ww:540,pw:540,pillc:'bottom:70px',urlc:'transparent',b:250}),
 };
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1000,height:1500}});

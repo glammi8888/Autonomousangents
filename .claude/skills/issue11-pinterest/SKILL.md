@@ -67,6 +67,8 @@ QUICK CHECK BEFORE OUTPUTTING A PIN
 
 **Visual storytelling (Megan, Dec 19, standing rule for every pin and carousel):** "always sync the pin copy and images so they create a story. it's called visual storytelling. If you cannot find an image that you want in our google drive, give me a prompt and I will generate the image myself". Write the one-line story first, search her Drive by subject, and if nothing fits give her a ready-to-paste prompt (her library files are named `glammi_<Midjourney prompt>`). No near-miss photos behind unrelated words.
 
+**Who writes the copy (Megan, Dec 19, latest, wins over "I need to write my own hooks"):** "you can try to do the copy and i'll correct it if necessary. Always humanize the copy and use terms inside our lexicon". Write headline, title and description yourself (design/editorial/LEXICON.md words, humanized, lowercase, friend-to-friend), pair with a story-matched photo, and let her correct. Keep any line she gave word for word.
+
 **Stopped format (Megan, Dec 19):** "Pins like these we can stop doing them they don't perform very well" (a quote in pink type over a model photo, logo on top, issue11.app at the bottom). Do not make new quote-over-photo pins.
 
 ## 0. ISSUE11's point of view (every pin carries it)

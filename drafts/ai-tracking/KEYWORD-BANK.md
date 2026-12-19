@@ -152,14 +152,14 @@ Glammi note: very specific B2B long-tails ("how to get my business on chatgpt" 3
 Mangools US Dec 19. Rule: 100 to 900 searches, KD 25 or lower. NEW = no page yet (write one); FOLD = add an H2/FAQ to the page named (no new article, avoids competing with ourselves).
 | # | Keyword | Searches | KD | Action |
 |---|---|---|---|---|
-| M-1 | glow up app | 770 | 12 | NEW (waiting on Megan's yes) |
+| M-1 | glow up app | 770 | 12 | DONE Dec 19: draft glow-up-app (7-app listicle, App Store ratings Dec 19, ISSUE11 #1 as ours) |
 | M-2 | christian vision board | 420 | 8 | NEW |
 | M-3 | family vision board | 410 | 18 | NEW |
 | M-4 | money vision board | 590 | 15 | NEW (only an FAQ on money-affirmations today) |
 | M-5 | business vision board (+ leadership 110 KD18) | 330 | 18 | NEW |
 | M-6 | vision board journal | 350 | 17 | NEW |
 | M-7 | affirmation board | 260 | 20 | FOLD into vision-board-quotes |
-| M-8 | things to manifest | 310 | 15 | NEW ("100 things to manifest", pairs with manifestation-examples) |
+| M-8 | things to manifest | 310 | 15 | DONE Dec 19: draft things-to-manifest (100-item listicle) |
 | M-9 | manifestation list / manifest list example | 310 + 200 | 19 / 14 | DONE Dec 19: FOLD into manifestation-examples (list-with-goals section) |
 | M-10 | manifestation planner | 140 | 19 | FOLD into manifestation-journal |
 | M-11 | manifesting app | 630 | 16 | DONE Dec 19: FOLD into best-manifestation-apps |
@@ -168,4 +168,6 @@ Mangools US Dec 19. Rule: 100 to 900 searches, KD 25 or lower. NEW = no page yet
 | M-14 | create a vision board online free | 120 | 21 | FOLD into digital-vision-board |
 | M-15 | good mental habits | 330 | 23 | NEW later (mental-health care rules apply) |
 Already live and in this range: couples vision board 430 KD11, career vision board 820 KD15, vision board manifestation 370 KD15, goal setting vision board 1,200 KD16, monthly goals 890 KD16.
-Order: M-8, M-4, M-2, M-3, M-6, M-5 (one or two a day), FOLD rows in the work blocks.
+Order: M-8, M-4, M-2, M-3, M-6, M-5, M-1 (one or two a day), FOLD rows in the work blocks.
+DECISION (Megan Dec 19, word for word: "Yessss we should write articles for all of these"): write every NEW row above, incl. M-1 glow up app. Two new drafts a day, two published a day.
+DECISION (Megan Dec 19, word for word: "And listicles eventually" + "Also anything with the search \"app\" in it since it's high intent"): app keywords go first in the queue, listicle format where it fits. Next app rows: self care app 3,000 KD33, motivation app 2,500 KD31, reward app 1,700 KD35 (check SERP: may be cash-back apps), mood board app 590 KD37, bucket list app 390 KD30, law of attraction app 280 KD23 (FOLD done). See drafts/aso/2026-12-19-app-keywords.md.

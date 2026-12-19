@@ -15,7 +15,7 @@ Covers end with a quiet kit line (Megan, Dec 16: "we could have added the cta in
 - [ ] DS discipline is sexy (Dec 18) · HOLD until Megan picks version A, B or C (howto/DSv-*)
 - [ ] EV everything you want (Dec 18) · howto/EV-0..EV-4 · HOLD, same rebuild as FC
 - [ ] DQ your own dream girl (Dec 18) · howto/DQ-0..DQ-4 · HOLD, same rebuild as FC
-- [ ] SK skills that make you that girl (NEW, Megan Dec 18: "Ok this is PERFECT CAROUSEL") · skills/SK-0..SK-4
+- [x] SK skills that make you that girl (sent Dec 19 9:41am PT; Megan Dec 18: "Ok this is PERFECT CAROUSEL") · skills/SK-0..SK-4
 - [ ] RB rebrand your life · RB-0, RB-1, RB-2, RB-3w, RB-4
 - [ ] AD art director · AD-0, AD-1, AD-2, AD-3w, AD-4
 - [ ] ME the issue11 method · ME-0, ME-1, ME-2, ME-3w, ME-4

@@ -1,3 +1,5 @@
+> **OUTDATED (PR, Dec 18, 2026).** This file describes the press page as built Dec 1 to 2, before Megan's redesign. The live page was updated Dec 18: see `drafts/pr/2026-12-18-press-update.md`. The three PDFs in this folder still show the old app and the old "Pinterest meets a habit tracker" line; they are renamed `OUTDATED-do-not-send-…pdf`, are not linked on the live page, and must not be sent. To rebuild them: update `press-release-designed.html` and `press-kit-sheet.html` with the approved v4 text and the new app screens, then re-render.
+
 # issue11.app/press: draft on a Framer branch (NOT merged, NOT published live)
 
 Built Dec 1, 2026 for Megan ("yes do the /press page"). Home page untouched: the branch's only change is the new /press page.

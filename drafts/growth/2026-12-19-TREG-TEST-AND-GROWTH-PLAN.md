@@ -50,7 +50,7 @@ treg's job: `treg.tiktok.search.videos` and `treg.instagram.hashtag.posts` to se
 **Timing matters more than anything:** the vision board wave peaks around Jan 1, and the app isn't on the App Store yet. Until it is, plays 1, 3 and 4 send people to the issue11.app waitlist. Play 2 waits for launch.
 
 ## C. The score: paying subscribers (Megan, Dec 19)
-Megan, word for word: "we need 100 app subscribers at launch, then goal is 500 then 1000 then 2000 then hopefully 5000". Paying subscribers are the score. Sign-ups (6 so far) are the step before.
+Megan, word for word: "we need 100 app subscribers at launch, then goal is 500 then 1000 then 2000 then hopefully 5000", then "ok then goal is 10,000". Ladder: 100 at launch → 500 → 1,000 → 2,000 → 5,000 → **10,000**. Paying subscribers are the score. Sign-ups (6 so far) are the step before.
 
 ### Working backwards from 100 paying (all ESTIMATES)
 | Step | Assumption | Source / confidence |
@@ -68,17 +68,20 @@ So 100 paying ≈ **~1,000 downloads ≈ ~3,300 store page visits**. From the wa
 | 500 | ~5,000 | More creator rounds (paid micro creators once we know cost per download), play 3 trend radar, ASO (listing v16 + screenshots) |
 | 1,000 to 2,000 | ~10,000 to 20,000 | Paid ads (Apple Search Ads, then Meta/TikTok with the creator videos that worked), only once real trial-to-paid is known. Plus referrals (gift an Issue). Plus AI search and SEO compounding (plays 6, 7) |
 | 5,000 | ~50,000 | All of the above at scale, plus the limited drops and guest-editor issues repeating each season (New Year, birthday, summer "era") |
+| 10,000 | ~100,000 | A real paid engine (ads profitable on real payback numbers), an always-on creator program (dozens a month), the cover as a recognized format that people post without being asked, and press when a trend hits. Needs the paid funnel to pay back within the first year, which we can only judge after launch data comes in |
 
-### Money check (after Apple's 15%)
-Yearly $39.99 → ~$33.99/yr each. Monthly $9.99 → ~$8.49/mo each (~$101.88/yr).
-| Paying subs | If all Yearly | If 80% Yearly / 20% Monthly |
-|---|---|---|
-| 100 | ~$3.4K/yr | ~$4.8K/yr |
-| 500 | ~$17K/yr | ~$24K/yr |
-| 1,000 | ~$34K/yr | ~$47.6K/yr |
-| 2,000 | ~$68K/yr | ~$95.1K/yr |
-| 5,000 | ~$170K/yr | ~$237.8K/yr |
-Yearly goes up to $69.99 on Jan 11 (≈ $59.49/yr each after the fee), so subscribers who join later are worth more. That's also a real reason for the "First Edition" deadline in the smoothie section.
+### Money check (after Apple's 15%), both price options
+Megan wrote "app is 9.99 then 69.99". Still open: does the $39.99 founding Yearly stay until Jan 11, or is Yearly $69.99 from launch? **No prices are changed anywhere until she answers.** Per subscriber: Yearly $39.99 → ~$33.99/yr · Yearly $69.99 → ~$59.49/yr · Monthly $9.99 → ~$8.49/mo (~$101.88/yr).
+
+| Paying subs | All Yearly at $39.99 | All Yearly at $69.99 | 80/20 Yearly/Monthly at $39.99 | 80/20 Yearly/Monthly at $69.99 |
+|---|---|---|---|---|
+| 100 | ~$3.4K/yr | ~$5.9K/yr | ~$4.8K/yr | ~$6.8K/yr |
+| 500 | ~$17.0K | ~$29.7K | ~$23.8K | ~$34.0K |
+| 1,000 | ~$34.0K | ~$59.5K | ~$47.6K | ~$68.0K |
+| 2,000 | ~$68.0K | ~$119.0K | ~$95.1K | ~$135.9K |
+| 5,000 | ~$170.0K | ~$297.5K | ~$237.8K | ~$339.8K |
+| 10,000 | ~$339.9K | ~$594.9K | ~$475.7K | ~$679.7K |
+These are yearly run-rates if everyone stays. Real churn will lower them. The 80/20 split is a guess.
 
 **One date only Megan knows:** the target launch (submission) date. "100 at launch" needs the cover trend and the creators lined up for that week, so it decides when plays 1 and 2 start.
 

@@ -52,3 +52,4 @@ SCHEDULED Dec 18 17:09 PT after Megan "Schedule mirror pin": S3-mirror-unrecogni
 - S6-level-up (sparkly heels climbing a red carpet, Drive, no face): headline "want your whole life to level up?" · title "How to level up your whole life in 2027: free glow up kit" · description "want your whole life to level up? take it one step at a time. 30 prompts and a 30-day future self challenge in the free glow up kit, made for the girl who knows she's meant for more. tap through to grab it." · utm_content=s6-level-up.
 - DROPPED S5 (keys in the new apartment): the woman in that Drive photo is smoking; not for a public pin.
 Both: board Glow Up Tips (…940), link free-kits utm_campaign=rebrand. Waiting for Megan's go. Not scheduled.
+Dec 19: L1-discipline crop fixed (Megan: "she is cropped in the face"), crop position 50% 0%.

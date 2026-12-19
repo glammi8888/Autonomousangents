@@ -63,6 +63,8 @@ QUICK CHECK BEFORE OUTPUTTING A PIN
 
 **Kit pins are model pins (Megan, Dec 19):** "none of these posts i like except the one with the model" + "please consider storytelling between copywriting and images". One model photo from her Drive, the line on the pin is about what you see in the photo, and the kit matches the photo (hair or beauty photo → glow up / personal rebrand kit, not the vision board kit). No graphic-only kit pins. Hooks Megan gave for these (Dec 19, word for word): "Ready to become your own dream girl?" · "Want to be a baddie?" · "Want to glow up this year?" TOFU remakes may use the Apify viral scrapes ("you can also go off scraped viral content on apify"), inside the Apify budget.
 
+**Hooks (Megan, Dec 19):** "it needs to be outrageous and human sounding". Rejected as weak: "what did 2026 cost you that nobody saw?" and "what are you pretending you don't want?". Write what a girl would say out loud to a friend: specific, a little outrageous, funny. No polished therapy-style questions.
+
 **Stopped format (Megan, Dec 19):** "Pins like these we can stop doing them they don't perform very well" (a quote in pink type over a model photo, logo on top, issue11.app at the bottom). Do not make new quote-over-photo pins.
 
 ## 0. ISSUE11's point of view (every pin carries it)

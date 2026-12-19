@@ -31,7 +31,7 @@ ${foot('#fff','#111',0,'the free 2027 glow up kit → issue11.app')}`,
 ${foot('#111','#fff',1,'free 2027 journal prompts → issue11.app')}`,
 'V3-journal-prompt-1':`<img class="bg" src="${P('q1')}" style="object-position:50% 50%"><div style="position:absolute;inset:0;background:rgba(0,0,0,.18)"></div>
 <div style="position:absolute;left:60px;right:60px;top:330px;text-align:center;font-family:Montserrat;font-weight:800;font-size:84px;line-height:1.12;color:#fff;-webkit-text-stroke:3px #111;paint-order:stroke fill;letter-spacing:-.02em">journal prompt #1</div>
-<div style="position:absolute;left:60px;right:60px;top:520px;text-align:center;font-family:Montserrat;font-weight:800;font-size:76px;line-height:1.14;color:#fff;-webkit-text-stroke:3px #111;paint-order:stroke fill;letter-spacing:-.02em">what are you pretending you don't want?</div>
+<div style="position:absolute;left:60px;right:60px;top:500px;text-align:center;font-family:Montserrat;font-weight:800;font-size:72px;line-height:1.14;color:#fff;-webkit-text-stroke:3px #111;paint-order:stroke fill;letter-spacing:-.02em">what's the pettiest reason you want to glow up? name names.</div>
 ${foot('#fff','#111',0,'30 more in the free kit → issue11.app')}`,
 'V4-habits-before-2027':`<div style="position:absolute;inset:0;background:#111"></div><img src="${P('h2')}" style="position:absolute;left:0;top:0;width:1000px;height:760px;object-fit:cover;object-position:50% 14%"><div style="position:absolute;left:0;right:0;top:520px;height:250px;background:linear-gradient(rgba(17,17,17,0),#111)"></div>
 <div style="position:absolute;left:70px;right:70px;top:650px;color:#fff;font-weight:900;font-size:76px;line-height:1.02;letter-spacing:-.04em">11 habits to start before 2027</div>

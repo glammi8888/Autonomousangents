@@ -44,3 +44,11 @@ SCHEDULED Dec 18 17:06 PT after Megan "Schedule both" (autoPublish, board Glow U
 ### Dec 19 · S3-mirror-unrecognizable (agent hook, lexicon "becoming unrecognizable"; Megan picked "Penthouse and mirror")
 Headline "ready to be unrecognizable by next december?" + her pink-box line. Photo: gold mirror, from her Drive (mirror folder), kept in the scratchpad. Title "How to be unrecognizable by next december: free 2027 glow up kit" · description "the girl in the mirror next december won't look like you right now, and that's the plan. one small action a day, 30 prompts and a 30-day future self challenge in the free glow up kit. tap through to start." · link free-kits utm_campaign=rebrand utm_content=s3-mirror-unrecognizable · board Glow Up Tips (…940). Waiting for her go. Not scheduled.
 Penthouse hook: waiting for Megan's generated image (prompt sent Dec 19).
+
+SCHEDULED Dec 18 17:09 PT after Megan "Schedule mirror pin": S3-mirror-unrecognizable Dec 21 20:07 PT (475357425), board Glow Up Tips …940.
+
+### Dec 19 · S4, S6 (Megan: "ok the copy is good keep it up"; hook for S6 is hers: "want your whole life to level up?")
+- S4-morning-routine (breakfast table with skyline, Drive): headline "ready for the morning routine of your dreams?" · title "Morning routine of your dreams: how to build it in 2027 (free glow up kit)" · description "ready for the morning routine of your dreams? slow breakfast, big view, one small action before the day starts. if you know deep down you're meant for more, start here. the free glow up kit has 30 prompts + a 30-day future self challenge. tap through to grab it." · utm_content=s4-morning-routine.
+- S6-level-up (sparkly heels climbing a red carpet, Drive, no face): headline "want your whole life to level up?" · title "How to level up your whole life in 2027: free glow up kit" · description "want your whole life to level up? take it one step at a time. 30 prompts and a 30-day future self challenge in the free glow up kit, made for the girl who knows she's meant for more. tap through to grab it." · utm_content=s6-level-up.
+- DROPPED S5 (keys in the new apartment): the woman in that Drive photo is smoking; not for a public pin.
+Both: board Glow Up Tips (…940), link free-kits utm_campaign=rebrand. Waiting for Megan's go. Not scheduled.

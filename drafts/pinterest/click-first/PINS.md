@@ -22,3 +22,5 @@ M5-haters (Dec 19): Megan's line "Don't spend another year where your haters wer
 
 Dec 19 · MG3-album-hand and MG4-album-peonies (real open-album photos from Megan's Drive): Megan, "Yes, story works". Copy "a magazine all about you" is still my placeholder (she writes hooks). Link https://issue11.app/free-kits?utm_source=pinterest&utm_medium=pin&utm_campaign=rebrand&utm_content=<mg3-album-hand|mg4-album-peonies>, board Glow Up Tips (or Manifestation …943). NOT scheduled yet: waiting for her go and her pick between the two.
 SCHEDULED Dec 18 16:55 PT after Megan "yesss that works": MG4-album-peonies Dec 20 20:07 PT (475347693), board Manifestation …943, link /free-kits utm_campaign=rebrand utm_content=mg4-album-peonies.
+
+Dec 19 · MG4 headline options, all Megan's own lines (rendered on the same peonies album photo, sheet-mg4.png): "a magazine about you" · "a magazine about me, myself and i" · "magazine for the baddies" · "a personal magazine for baddies only". The Dec 20 20:07 PT scheduled post (475347693) still carries the old image and "a magazine all about you" text until she picks one; then update it (new image URL + text).

@@ -1,6 +1,16 @@
 # Pinterest analytics (newest first)
 Numbers come only from Megan's screenshots or Pinterest/Metricool exports. Never estimate.
 
+## Dec 19, 2026 · Pinterest Trends (free actor yumitori~pinterest-trends-scraper, mode keyword, US; raw: 2026-12-19-trends-keyword.json; index 0-100 relative to each term's own 52-week peak, not comparable across terms)
+Megan, Dec 19: "We need to get the trend tool again because that is what worked for us".
+- Vision board is at its yearly peak NOW and still rising: "2027 vision board" 100 (weekly 13, 21, 29, 41, 74, 100) · "vision board 2027" 100 (4, 5, 8, 23, 43, 100) · "vision board manifestation" 39 (+77% wk) · "visionboard aesthetic" 22 (+120%) · "vision board photos" 7 (+250%). Last year's curve topped out Dec 31 to Jan 7 and fell to 37 by Jan 14. So the window is now through about Jan 10.
+- "lock in" is live: lock in motivation 88 · lock in wallpaper 80 · lock in quotes 54 · lock in aesthetic 50 · locked in aesthetic 38 (rising).
+- Glow up: glow up routine 74 (rising) · how to glow up 68 (flat) · glow up tips 63 (flat).
+- Lucky girl syndrome: related terms lucky aesthetic 57 (rising) · lucky wallpaper 55 · affirmations 42 (below its peak of 70). Angel numbers still strong: "444 angel number meaning" 88.
+- Discipline: "discipline" 20 (rising, peak still ahead) · discipline aesthetic 7 (falling).
+- New year reset / resolutions terms show 0 on Pinterest right now (the interest is vision boards, not resolutions).
+Cost: about $0.18 of Apify. Usage $20.34 of $30.
+
 ## Dec 19, 2026 — "all our analytics are going down" (Megan's Pinterest app screenshots, 11/19–12/19 + Metricool daily export)
 - Last 30 days (app): total audience 128K · engaged audience 4.9K · engagements 7.8K · saves 3K. Dec 14 read of the previous 30 days: audience 49.6K · engagements 3.8K · saves 1.2K. So the month is ~2.6x up.
 - Daily shape (both sources): rise from Dec 9, peak Dec 13–14 (Metricool impressions 27,403 on Dec 14, 562 pin clicks, 523 saves, 7 outbound), then Dec 15 25,831 · Dec 16 22,737 (about -17% from peak). Dec 17–18 are not in Metricool yet; the last 2 days in the app are hatched/dashed ("last updated 2d ago"), so the steepest part of the drop is incomplete data.

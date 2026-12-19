@@ -5,3 +5,5 @@ Remake of the proven "personalized magazine, everything inside is made about HER
 Headline is a placeholder remake of the viral line; Megan writes the hooks. Status: waiting for her go. Not scheduled.
 Link: https://issue11.app/free-kits?utm_source=pinterest&utm_medium=pin&utm_campaign=rebrand&utm_content=<mg1-about-you|mg2-about-you-pink>
 Open question for Megan: the photos inside those layouts are the sample photos from her canvas (the manifest says never ship them in the app); confirm they are OK on pins.
+
+REJECTED by Megan Dec 19: "the font, the background, the fake magazine pictures". MG1/MG2 are dead. Replaced by drafts/pinterest/click-first/M6-your-issue.png (full-bleed real model photo in the liked style).

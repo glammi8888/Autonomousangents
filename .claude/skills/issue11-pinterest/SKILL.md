@@ -71,6 +71,8 @@ QUICK CHECK BEFORE OUTPUTTING A PIN
 
 **Viral inspo on every pin (Megan, Dec 19):** "also please take inspo from viral pins you scraped". Start each pin from a proven format or hook in `drafts/pinterest/viral/` (VIRAL-WATCH.md, 2026-11-30-viral-pins.json, ranked by reactions), then apply the story rule and the lexicon. Remake the format in our words and photos, never copy theirs.
 
+**Copy process (Megan, Dec 19):** "Scrape and find viral hooks, terms, etc and put them on pins". Copy comes from the newest viral scrape + LEXICON.md, not from invention. Plain text pins in our two winning looks (flat baby pink + emoji; white lowercase), top3/gen.js and gen2.js, are the genre of our top 3 pins (Spoiled by the Universe, lucky girl syndrome). Photo pins follow the story rule.
+
 **Stopped format (Megan, Dec 19):** "Pins like these we can stop doing them they don't perform very well" (a quote in pink type over a model photo, logo on top, issue11.app at the bottom). Do not make new quote-over-photo pins.
 
 ## 0. ISSUE11's point of view (every pin carries it)

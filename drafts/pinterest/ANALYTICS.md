@@ -8,6 +8,7 @@ Numbers come only from Megan's screenshots or Pinterest/Metricool exports. Never
 - Read: a normal decay after a spike on a few pins, not a collapse. The affirmation pause (34 pins to drafts, Dec 19) is not the cause: those pins were getting ~25–50 impressions each and the drop started Dec 15.
 - To find the exact spiking pins we need Megan's "Top pins by impressions, Dec 10–16" screenshot from the Pinterest app (Metricool lists by publish date only).
 - Outbound clicks stay tiny (1–7 a day), the click-first and story pins are the test.
+- SEO angle (Megan, Dec 19: "I don't know because it's SEO not like content"): Mangools US monthly searches (history 2022 to 2026) show the demand is still climbing. "vision board": Nov 90.5K, Dec 301K, Jan 450K to 550K (Jan 2026), Feb 110K. "vision board ideas": Nov 22K, Dec 110K to 135K, Jan 165K to 201K, Feb 33K. "new year resolutions": Nov 18K, Dec 201K to 246K, Jan 246K, Feb 9.9K. "how to glow up" is flat all year (8K to 12K), "journal prompts" 33K to 60K with a January bump. So the peak window is Dec 26 to about Jan 15 and it collapses in February. The Dec 15–16 dip is a spike on a few pins fading plus incomplete data (and likely a holiday-week dip, daily search data not available), not falling demand. Pins published now index in 1 to 2 weeks, so vision board and new year pins must go out now to rank in January.
 
 ## Dec 14, 2026 — 30-day read (Megan's Pinterest app screenshot, 11/14–12/14)
 | Impressions | Engagements | Outbound clicks | Saves | Total audience | Engaged audience |

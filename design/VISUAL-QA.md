@@ -12,6 +12,13 @@ Set by Megan on Nov 15, 2026, word for word. This applies to every agent doing v
 > 7. Compare against what you asked for, or against the reference you shared.
 > 8. Re-check after publishing: what looks right in the editor can differ on the live site.
 
+**9. Images match the copy and tell a story (Megan, Dec 19, 2026, word for word: "Images should match the copy and should tell a story and from now on it should always be the case").** Applies to every page, deck, kit, pin set, ad set and press item. Before placing images:
+- Write the story first: one line per section saying what the copy says there and which image shows it (e.g. desire → vision board, action → "I did it", reward → the magazine).
+- Each image shows what the text right next to it says. A generic nice image next to unrelated copy fails.
+- Read top to bottom, the images follow one thread in order (ideally one woman's journey), not a random mix.
+- Use only real assets (Megan's app screens, her photos, approved visuals). Never fake a photo to fill a story slot; leave the slot empty and ask Megan for the shot.
+- In the report, list each image slot: the copy beside it, the image used, and why it fits.
+
 Megan: "always ask it to self-improve and self-correct if things seem odd, cropped, or not relevant (example of non relevant content: A money picture for a beauty prompt)".
 
 How to run it:

@@ -3,3 +3,10 @@ Seen: "spilling my most used websites" (cream striped bg, green sticker collage,
 What they share: one color mood per pin; one huge title; 8 to 20 stickers around the edges (objects, food, stars, bows), a cut-out person or phone in the middle; app icons with handwritten labels and arrows for app lists; the same sticker pack repeated across the carousel; topical hooks in the title (doom scroll, brain rot, adulting, level up in 2026).
 Ideas that fit us: "apps/tools that kill your doom scroll" (we sell the opposite: one small action), "must have apps to level up in 2027", "apps that keep me sane" with the free kits as the tools. Our stickers (pink objects, star charms, tumbler, phone, laptop) match the pink pins best.
 Next look upgrade: more stickers around the edges (8+), cut-out model instead of arch photo (needs background removal, ask Megan for transparent model cut-outs or use a remove-background tool), hand-drawn arrows.
+
+---
+# TOFU references, Dec 19 (Megan: "This content style is tofu"). Format notes only; photos and lines belong to other creators and are never reused.
+- Aura pins: radial pink gradient, white serif line, white sparkles, tiny handle (built as drafts/pinterest/aura/A1 to A6, our own lines).
+- Relatable meme pins: a glam or reaction photo with 2 to 3 black label boxes in serif ("the universe" / "my manifestations" / "me"; "blessings from the universe" / "ME"). 1.9K and 753 likes. Format = setup labels + punchline "me".
+- Quote on a glam photo: pink or white serif over a full-bleed model ("never let a loser make you question your worth", "may all evil people stay out of my pink princess life", "finally back to my prime where i manifest in days..."). 548 / 312 / 978 likes. Note: Megan stopped our own quote-over-photo pins earlier (Dec 19, "don't perform very well"); these viral ones are TOFU references only, so test with a small batch.
+- Ours must use her own Drive photos, no text over faces, lowercase, no swearing, no celebrity or lookalike photos, no income claims.

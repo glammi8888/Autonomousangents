@@ -131,3 +131,4 @@ See ANGEL-NUMBERS.md (✅ approved by Megan Nov 16: "Ok this is excellent". Use 
 - Unlimited shopping budget for meeee babyyyy
 - I deserve luxury
 - When manifesting later = never so act now (Megan, Nov 17; her first version was "Later = Never so act now")
+- Don't spend another year where your haters were right about you (Megan, Dec 19; she typed "about your", read as "about you")

@@ -52,6 +52,18 @@ treg's job: `treg.tiktok.search.videos` and `treg.instagram.hashtag.posts` to se
 ## C. The score: paying subscribers (Megan, Dec 19)
 Megan, word for word: "we need 100 app subscribers at launch, then goal is 500 then 1000 then 2000 then hopefully 5000", then "ok then goal is 10,000". Ladder: 100 at launch → 500 → 1,000 → 2,000 → 5,000 → **10,000**. Paying subscribers are the score. Sign-ups (6 so far) are the step before.
 
+### Current goal: $20K MRR (10,000 paying is the bigger goal)
+Megan, Dec 19, word for word: "I mean current goal is 20k MRR but 10,000 users i really like that idea". Reuse the existing Notion page "ISSUE11 Growth Plan: $20K MRR, No Ad Spend". It says **no ad spend**, so the paid-ads steps further down are a later option for Megan to decide, not part of the $20K plan.
+
+Take-home per month after Apple's 15%: founding Yearly ~$2.83 · regular Yearly ($69.99) ~$4.96 · Monthly ~$8.49.
+| Mix | Paying subscribers needed for $20K MRR |
+|---|---|
+| All founding Yearly | ~7,060 |
+| All regular Yearly | ~4,035 |
+| All Monthly | ~2,356 |
+| **Realistic: first 100 founding, then 80% Yearly / 20% Monthly at regular price** | **~3,560** |
+So $20K MRR sits between the 2,000 and 5,000 rungs of the ladder (~3,560 paying, roughly 36,000 downloads at ~10%). 10,000 paying clears it in any mix. The 80/20 split is a guess; real numbers come from RevenueCat after launch.
+
 ### Working backwards from 100 paying (all ESTIMATES)
 | Step | Assumption | Source / confidence |
 |---|---|---|

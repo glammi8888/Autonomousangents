@@ -23,3 +23,17 @@ Source: Pinterest agent's list (affirmation app, vision board app, habit tracker
 
 ## Recommendation for the App Store listing (needs Megan's OK, listing copy is hers)
 Title/subtitle should carry "vision board" and "manifestation" (on-topic, winnable); "affirmations" and "habit tracker" go in the 100-character keyword field. Skip "personal growth" in the App Store.
+
+## Wider "app" list (Megan Dec 19: "goal setting app, reward system app, manifesting app, magazine maker app, etc"), Google US
+| Keyword | Searches | KD | Read |
+|---|---|---|---|
+| glow up app | 770 | 12 | EASIEST. No page yet. Best next article. |
+| manifesting app / manifest app | 630 | 16 | Easy. best-manifestation-apps should target it (now #43 to #62). |
+| law of attraction app | 280 | 23 | Easy, fold into best-manifestation-apps. |
+| motivation app | 2,500 | 31 | Medium-easy, possible article. |
+| self care app | 3,000 | 33 | Medium-easy, possible article. |
+| reward app | 1,700 | 35 | Likely cash-back/points apps (guess, check SERP before writing). |
+| goal setting app / best goal setting app | 440 / 180 | 46 | Harder; fold into best-habit-tracker-apps. |
+| magazine maker / creator | 900 | 44 to 55 | Hard (design tools rank); "magazine maker app" only 10. |
+| journal app | 8,300 | 49 | Hard. |
+| reward system app, magazine maker app, vision board maker app, make your own magazine app | 10 to 20 each | n/a | Too small to target alone; use as phrases inside pages. |

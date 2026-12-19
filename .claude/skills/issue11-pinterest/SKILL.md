@@ -59,6 +59,8 @@ QUICK CHECK BEFORE OUTPUTTING A PIN
 
 **What this replaces:** the Dec 14 "kit named once, quietly / no CTA footer / no curiosity cut-offs" rule (a clean CTA pill and a 2–3 item tease are now required; still never the yellow-font look she rejected), the `utm_medium=organic` + per-pin campaign links for kit pins (use the 3 links above), and the full-list notes pins (tease, don't finish). Kept: lowercase on-pin text except the named freebie, logo fully visible and never bottom-right, no text over faces, humanize, no made-up numbers.
 
+**Stopped format (Megan, Dec 19):** "Pins like these we can stop doing them they don't perform very well" (a quote in pink type over a model photo, logo on top, issue11.app at the bottom). Do not make new quote-over-photo pins.
+
 ## 0. ISSUE11's point of view (every pin carries it)
 Megan, Nov 26: "I also want the content to contain the point of view of issue11 and its philosophy" + "Not verbatim but it needs to match our values". Express the values in fresh words; don't paste these lines onto pins.
 Source, word for word: `design/POSITIONING.md` → "The New Way of Manifestation" (Megan, Nov 17) and

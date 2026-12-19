@@ -1,5 +1,6 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-19 Megan session: quote-over-photo pins stopped (Megan: "Pins like these we can stop doing them they don't perform very well"). Rule added to skill and lessons. Scheduled ones untouched until she answers.
 - 2026-12-18 23:41 UTC · carousel ping: GG sent to Megan (FC skipped, on hold). Last slide fixed first: sparkle emoji sat over the text, button now reads "get the free prompts". Not posted by me.
 - 2026-12-18 20:19 UTC · hold: Apify over the $15 run limit; Megan is sending new carousel ideas and still has to pick the look for FC, DS, EV, DQ.
 - 2026-12-18 17:41 UTC · carousel ping: GT sent to Megan. Old slides failed Visual QA (money and car photos behind beauty tips), so rebuilt first with Drive photos matched per slide (glow/gen2.js). Not posted by me.

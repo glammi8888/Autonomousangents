@@ -25,3 +25,11 @@ SCHEDULED Dec 18 16:55 PT after Megan "yesss that works": MG4-album-peonies Dec 
 
 Dec 19 · MG4 headline options, all Megan's own lines (rendered on the same peonies album photo, sheet-mg4.png): "a magazine about you" · "a magazine about me, myself and i" · "magazine for the baddies" · "a personal magazine for baddies only". The Dec 20 20:07 PT scheduled post (475347693) still carries the old image and "a magazine all about you" text until she picks one; then update it (new image URL + text).
 Dec 19: Megan picked "a personal magazine for baddies only is my fave". Scheduled post Dec 20 20:07 PT updated to MG4-baddies-only (new id 475352073, same uuid 5865210448477244623). M7-baddify ("want to baddi-fy yourself in 2027?", her line) built, NOT scheduled; the model photo cuts the lips at the right edge, needs her OK or another photo.
+
+## Dec 19 · story pins S1, S2 (copy by the agent, lexicon words; Megan corrects)
+Story rule: dream closet photo = "dream girl" line; leather and fur wardrobe photo = "baddi-fy" line. Photos from Megan's Drive ("huge closet of my dreams with leather jackets and coat"), kept in the scratchpad.
+| Pin | Title | Description | Link | Board |
+|---|---|---|---|---|
+| S1-dream-closet | How to build your dream life in 2027: the free glow up kit | ok but imagine opening this closet every morning. your 2027 rebrand starts with one small action a day, and you stay you, just on purpose. tap through to grab the free glow up kit: 30 prompts + a 30-day future self challenge. | free-kits?utm_source=pinterest&utm_medium=pin&utm_campaign=rebrand&utm_content=s1-dream-closet | Glow Up Tips (…940) |
+| S2-baddie-wardrobe | 2027 rebrand for baddies: dress like the life you want (free kit) | main character era, but with a plan. dress like it first, then take one small action a day toward the life you want. tap through to grab the free glow up kit: 30 prompts + a 30-day future self challenge. | free-kits?utm_source=pinterest&utm_medium=pin&utm_campaign=rebrand&utm_content=s2-baddie-wardrobe | Glow Up Tips (…940) |
+Waiting for Megan's go. Not scheduled.

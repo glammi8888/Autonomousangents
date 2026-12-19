@@ -49,6 +49,39 @@ treg's job: `treg.tiktok.search.videos` and `treg.instagram.hashtag.posts` to se
 
 **Timing matters more than anything:** the vision board wave peaks around Jan 1, and the app isn't on the App Store yet. Until it is, plays 1, 3 and 4 send people to the issue11.app waitlist. Play 2 waits for launch.
 
+## C. The score: paying subscribers (Megan, Dec 19)
+Megan, word for word: "we need 100 app subscribers at launch, then goal is 500 then 1000 then 2000 then hopefully 5000". Paying subscribers are the score. Sign-ups (6 so far) are the step before.
+
+### Working backwards from 100 paying (all ESTIMATES)
+| Step | Assumption | Source / confidence |
+|---|---|---|
+| Download → paying (hard paywall, 7-day free trial on Yearly) | ~10% | RevenueCat "State of Subscription Apps" reports hard-paywall apps converting several times better than freemium, with a median around 10%+ of downloads paying by about day 35. From memory: **verify the current edition before relying on it** |
+| Store page visit → download | ~30% | A typical App Store product page range. Estimate. Applyra/App Store Connect will give our real number after launch |
+| Waitlist sign-up → download in launch week | ~30% | Our guess for a warm list that gets a launch email. No data of our own yet |
+
+So 100 paying ≈ **~1,000 downloads ≈ ~3,300 store page visits**. From the waitlist alone it would take **~3,300 sign-ups** (30% × 10% = 3%). We have 6. **The waitlist can't carry the launch by itself.** Launch week has to bring ~1,000 downloads from social reach (plays 1 to 3) plus the waitlist.
+
+### Which plays get which milestone
+| Milestone | Downloads needed (at ~10%) | Plays that carry it |
+|---|---|---|
+| 100 at launch | ~1,000 | Play 1 (cover trend timed to New Year and launch), play 2 (30 seeded creators posting in launch week), waitlist launch email, play 4 Pinterest to the waitlist until launch |
+| 500 | ~5,000 | More creator rounds (paid micro creators once we know cost per download), play 3 trend radar, ASO (listing v16 + screenshots) |
+| 1,000 to 2,000 | ~10,000 to 20,000 | Paid ads (Apple Search Ads, then Meta/TikTok with the creator videos that worked), only once real trial-to-paid is known. Plus referrals (gift an Issue). Plus AI search and SEO compounding (plays 6, 7) |
+| 5,000 | ~50,000 | All of the above at scale, plus the limited drops and guest-editor issues repeating each season (New Year, birthday, summer "era") |
+
+### Money check (after Apple's 15%)
+Yearly $39.99 → ~$33.99/yr each. Monthly $9.99 → ~$8.49/mo each (~$101.88/yr).
+| Paying subs | If all Yearly | If 80% Yearly / 20% Monthly |
+|---|---|---|
+| 100 | ~$3.4K/yr | ~$4.8K/yr |
+| 500 | ~$17K/yr | ~$24K/yr |
+| 1,000 | ~$34K/yr | ~$47.6K/yr |
+| 2,000 | ~$68K/yr | ~$95.1K/yr |
+| 5,000 | ~$170K/yr | ~$237.8K/yr |
+Yearly goes up to $69.99 on Jan 11 (≈ $59.49/yr each after the fee), so subscribers who join later are worth more. That's also a real reason for the "First Edition" deadline in the smoothie section.
+
+**One date only Megan knows:** the target launch (submission) date. "100 at launch" needs the cover trend and the creators lined up for that week, so it decides when plays 1 and 2 start.
+
 ## Recommendation
 Fix the treg connector permission (2 min). Then, in one lean run, I do the $0.10 test plus the play 1 scan, and bring you a "My 2027 Issue" cover trend kit before New Year's. Separately, pause the ASOMobile renewal on Dec 26.
 

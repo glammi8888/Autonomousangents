@@ -70,18 +70,19 @@ So 100 paying ≈ **~1,000 downloads ≈ ~3,300 store page visits**. From the wa
 | 5,000 | ~50,000 | All of the above at scale, plus the limited drops and guest-editor issues repeating each season (New Year, birthday, summer "era") |
 | 10,000 | ~100,000 | A real paid engine (ads profitable on real payback numbers), an always-on creator program (dozens a month), the cover as a recognized format that people post without being asked, and press when a trend hits. Needs the paid funnel to pay back within the first year, which we can only judge after launch data comes in |
 
-### Money check (after Apple's 15%), both price options
-Megan wrote "app is 9.99 then 69.99". Still open: does the $39.99 founding Yearly stay until Jan 11, or is Yearly $69.99 from launch? **No prices are changed anywhere until she answers.** Per subscriber: Yearly $39.99 → ~$33.99/yr · Yearly $69.99 → ~$59.49/yr · Monthly $9.99 → ~$8.49/mo (~$101.88/yr).
+### Money check (after Apple's 15%)
+Prices (Megan, Dec 19, word for word: "Keep founding price"): Monthly $9.99, no trial (~$8.49/mo, ~$101.88/yr). Yearly $39.99 with a 1-week free trial for founding members who subscribe before Jan 11, 2027 (~$33.99/yr). After that, $69.99 for new members (~$59.49/yr). Nothing changes in the app, site or press page.
 
-| Paying subs | All Yearly at $39.99 | All Yearly at $69.99 | 80/20 Yearly/Monthly at $39.99 | 80/20 Yearly/Monthly at $69.99 |
-|---|---|---|---|---|
-| 100 | ~$3.4K/yr | ~$5.9K/yr | ~$4.8K/yr | ~$6.8K/yr |
-| 500 | ~$17.0K | ~$29.7K | ~$23.8K | ~$34.0K |
-| 1,000 | ~$34.0K | ~$59.5K | ~$47.6K | ~$68.0K |
-| 2,000 | ~$68.0K | ~$119.0K | ~$95.1K | ~$135.9K |
-| 5,000 | ~$170.0K | ~$297.5K | ~$237.8K | ~$339.8K |
-| 10,000 | ~$339.9K | ~$594.9K | ~$475.7K | ~$679.7K |
-These are yearly run-rates if everyone stays. Real churn will lower them. The 80/20 split is a guess.
+The table assumes the first 100 are founding members and everyone after pays the new price.
+| Paying subs | All Yearly | 80% Yearly / 20% Monthly |
+|---|---|---|
+| 100 (founding) | ~$3.4K/yr | ~$4.8K/yr |
+| 500 | ~$27.2K | ~$31.9K |
+| 1,000 | ~$56.9K | ~$65.9K |
+| 2,000 | ~$116.4K | ~$133.9K |
+| 5,000 | ~$294.9K | ~$337.8K |
+| 10,000 | ~$592.4K | ~$677.6K |
+These are yearly run-rates if everyone stays. Real churn will lower them. The 80/20 split is a guess. **Flag:** if submission slips past Jan 11, no one can get the founding price at launch, and the "First Edition" deadline in the smoothie section has to move with it. That's one more reason the launch date matters.
 
 **One date only Megan knows:** the target launch (submission) date. "100 at launch" needs the cover trend and the creators lined up for that week, so it decides when plays 1 and 2 start.
 

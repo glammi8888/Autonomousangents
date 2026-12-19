@@ -1,5 +1,13 @@
 # Pinterest agent: hourly log (newest first)
 
+- 2026-12-19 Megan session: six lucky girl and spoiled pins scheduled (475440756 Dec 19 08:19, 475440780 Dec 19 14:43, 475441042 Dec 20 14:43, 475441161 Dec 21 14:43, 475441187 Dec 22 14:43, 475441211 Dec 23 14:43). MOFU demand data saved in MOFU-DEMAND-2026-12-19.md. Apify $20.5 of $30.
+- 2026-12-19 Megan session: seven plain text pins scheduled Dec 24 12:53 to Dec 26 12:53 PT (ids 475437604, 475437638, 475437663, 475437687, 475437712, 475437750, 475437767). Copy process rule saved (scrape viral hooks and terms, put them on pins). Next empty slot Dec 26 20:07.
+- 2026-12-19 Apify: monthly usage $20.05 of $30; fresh scrapes paused above the $15 run limit.
+- 2026-12-19 Megan session: six level-up pins scheduled Dec 22 12:53 to Dec 24 08:19 PT (ids 475368916, 475368953, 475368982, 475369008, 475369024, 475369054). Rules saved: viral inspo on every pin. Next empty slot Dec 24 12:53.
+- 2026-12-19 Megan session: story pins S1 (Dec 21 08:19, 475355674) and S2 (Dec 21 12:53, 475355705) scheduled after her go. Megan asked for hook and image-prompt ideas next. Empty slots: Dec 21 20:07 onward.
+- 2026-12-19 Megan session: Dec 20 20:07 album pin now says "a personal magazine for baddies only" (her pick; id 475352073). M7 baddi-fy pin built, waiting.
+- 2026-12-19 Megan session: MG4 album magazine pin scheduled Dec 20 20:07 PT (475347693) after her go. Slots still empty from Dec 21.
+- 2026-12-19 Megan session: hooks feedback (she writes hooks; fun and controversial, never shaming). Built magazine-as-hero pins MG1, MG2 from the real app layouts (magazine-pins/), waiting for her go. Haters pin M5 and viral remakes V1-V4 also waiting.
 - 2026-12-19 Megan session: 4 viral remakes built from the Nov 30 scrape (viral-remakes/V1-V4, README there), waiting for her go. Megan will send carousels next.
 - 2026-12-19 Megan session: model pins M1-M4 scheduled in Metricool after her "Good" (Dec 19 12:53 and 20:07, Dec 20 08:19 and 12:53 PT; ids 475331544, 475331736, 475331944, 475332053). Slots still empty from Dec 20 20:07 on.
 - 2026-12-19 Megan session: 34 daily affirmation pins (Dec 18 20:07 to Dec 30 12:53 PT, slots 08:19, 12:53, 20:07) moved to Metricool drafts after her "Yes"; verified by re-fetch. Still scheduled: Dec 30 08:19 "I deserve luxury" (the change was declined at the permission prompt, left for Megan) and Dec 22 08:19 "1111 angel number" (angel numbers stay). Free slots from Dec 19.

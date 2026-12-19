@@ -19,3 +19,40 @@ Model pins M1-M4 (model.js, sheet-model.png) built for the glow up / personal re
 Dec 19 update: Megan gave the hooks, word for word: "Ready to become your own dream girl?" / "Want to be a baddie?" / "Want to glow up this year?" → M1 glow up (hair flip), M2 baddie (side-eye), M3 dream girl (windblown), M4 keeps "unwrap your 2027 glow up" (Megan: "The unwrap one is fine"). Under each: "get the free 2027 glow up kit · 30 prompts + a 30-day challenge inside". Waiting for her go to schedule.
 SCHEDULED Dec 18 16:32 PT after Megan's "Good" (autoPublish, board Glow Up Tips …940, link /free-kits utm_campaign=rebrand): M1 Dec 19 12:53 (475331544) · M2 Dec 19 20:07 (475331736) · M3 Dec 20 08:19 (475331944) · M4 Dec 20 12:53 (475332053).
 M5-haters (Dec 19): Megan's line "Don't spend another year where your haters were right about you" on the curly-hair model photo, glow up kit. Waiting for her go.
+
+Dec 19 · MG3-album-hand and MG4-album-peonies (real open-album photos from Megan's Drive): Megan, "Yes, story works". Copy "a magazine all about you" is still my placeholder (she writes hooks). Link https://issue11.app/free-kits?utm_source=pinterest&utm_medium=pin&utm_campaign=rebrand&utm_content=<mg3-album-hand|mg4-album-peonies>, board Glow Up Tips (or Manifestation …943). NOT scheduled yet: waiting for her go and her pick between the two.
+SCHEDULED Dec 18 16:55 PT after Megan "yesss that works": MG4-album-peonies Dec 20 20:07 PT (475347693), board Manifestation …943, link /free-kits utm_campaign=rebrand utm_content=mg4-album-peonies.
+
+Dec 19 · MG4 headline options, all Megan's own lines (rendered on the same peonies album photo, sheet-mg4.png): "a magazine about you" · "a magazine about me, myself and i" · "magazine for the baddies" · "a personal magazine for baddies only". The Dec 20 20:07 PT scheduled post (475347693) still carries the old image and "a magazine all about you" text until she picks one; then update it (new image URL + text).
+Dec 19: Megan picked "a personal magazine for baddies only is my fave". Scheduled post Dec 20 20:07 PT updated to MG4-baddies-only (new id 475352073, same uuid 5865210448477244623). M7-baddify ("want to baddi-fy yourself in 2027?", her line) built, NOT scheduled; the model photo cuts the lips at the right edge, needs her OK or another photo.
+
+## Dec 19 · story pins S1, S2 (copy by the agent, lexicon words; Megan corrects)
+Story rule: dream closet photo = "dream girl" line; leather and fur wardrobe photo = "baddi-fy" line. Photos from Megan's Drive ("huge closet of my dreams with leather jackets and coat"), kept in the scratchpad.
+| Pin | Title | Description | Link | Board |
+|---|---|---|---|---|
+| S1-dream-closet | How to build your dream life in 2027: the free glow up kit | ok but imagine opening this closet every morning. your 2027 rebrand starts with one small action a day, and you stay you, just on purpose. tap through to grab the free glow up kit: 30 prompts + a 30-day future self challenge. | free-kits?utm_source=pinterest&utm_medium=pin&utm_campaign=rebrand&utm_content=s1-dream-closet | Glow Up Tips (…940) |
+| S2-baddie-wardrobe | 2027 rebrand for baddies: dress like the life you want (free kit) | main character era, but with a plan. dress like it first, then take one small action a day toward the life you want. tap through to grab the free glow up kit: 30 prompts + a 30-day future self challenge. | free-kits?utm_source=pinterest&utm_medium=pin&utm_campaign=rebrand&utm_content=s2-baddie-wardrobe | Glow Up Tips (…940) |
+Waiting for Megan's go. Not scheduled.
+
+### Dec 19 update · Megan's exact copy for S1/S2 (word for word; lowercased on the pin per the on-pin rule, "visionboard" written as "vision board")
+- S1-dream-closet: "Ready for your dream closet and everything else on your visionboard?" + pink box "Click here if you know deep down that you're meant for more".
+- S2-baddie-wardrobe: "Ready to get the life of your dreams?" + the same pink box line. (Her third line, "Ready to become your own dream girl?"-style, stays for the model pins.)
+- Titles/descriptions (agent, lexicon): S1 "Dream closet 2027: how to get everything on your vision board (free kit)" / "ready for your dream closet and everything else on your vision board? if you know deep down you're meant for more, start here. one small action a day, 30 prompts and a 30-day future self challenge in the free glow up kit. tap through to grab it." · S2 "How to get the life of your dreams in 2027: free glow up kit" / "ready to get the life of your dreams? if you know deep down you're meant for more, this is your sign. the free glow up kit has 30 prompts + a 30-day future self challenge, one small action at a time. tap through to grab it."
+Waiting for her go. Not scheduled.
+SCHEDULED Dec 18 17:06 PT after Megan "Schedule both" (autoPublish, board Glow Up Tips …940, /free-kits utm_campaign=rebrand): S1-dream-closet Dec 21 08:19 PT (475355674) · S2-baddie-wardrobe Dec 21 12:53 PT (475355705).
+
+### Dec 19 · S3-mirror-unrecognizable (agent hook, lexicon "becoming unrecognizable"; Megan picked "Penthouse and mirror")
+Headline "ready to be unrecognizable by next december?" + her pink-box line. Photo: gold mirror, from her Drive (mirror folder), kept in the scratchpad. Title "How to be unrecognizable by next december: free 2027 glow up kit" · description "the girl in the mirror next december won't look like you right now, and that's the plan. one small action a day, 30 prompts and a 30-day future self challenge in the free glow up kit. tap through to start." · link free-kits utm_campaign=rebrand utm_content=s3-mirror-unrecognizable · board Glow Up Tips (…940). Waiting for her go. Not scheduled.
+Penthouse hook: waiting for Megan's generated image (prompt sent Dec 19).
+
+SCHEDULED Dec 18 17:09 PT after Megan "Schedule mirror pin": S3-mirror-unrecognizable Dec 21 20:07 PT (475357425), board Glow Up Tips …940.
+
+### Dec 19 · S4, S6 (Megan: "ok the copy is good keep it up"; hook for S6 is hers: "want your whole life to level up?")
+- S4-morning-routine (breakfast table with skyline, Drive): headline "ready for the morning routine of your dreams?" · title "Morning routine of your dreams: how to build it in 2027 (free glow up kit)" · description "ready for the morning routine of your dreams? slow breakfast, big view, one small action before the day starts. if you know deep down you're meant for more, start here. the free glow up kit has 30 prompts + a 30-day future self challenge. tap through to grab it." · utm_content=s4-morning-routine.
+- S6-level-up (sparkly heels climbing a red carpet, Drive, no face): headline "want your whole life to level up?" · title "How to level up your whole life in 2027: free glow up kit" · description "want your whole life to level up? take it one step at a time. 30 prompts and a 30-day future self challenge in the free glow up kit, made for the girl who knows she's meant for more. tap through to grab it." · utm_content=s6-level-up.
+- DROPPED S5 (keys in the new apartment): the woman in that Drive photo is smoking; not for a public pin.
+Both: board Glow Up Tips (…940), link free-kits utm_campaign=rebrand. Waiting for Megan's go. Not scheduled.
+Dec 19: L1-discipline crop fixed (Megan: "she is cropped in the face"), crop position 50% 0%.
+
+SCHEDULED Dec 18 17:24 PT after Megan "Schedule all six" (autoPublish, /free-kits, SEO titles from SEO-PACK-LEVELUP-2026-12-19.md): L4-whole-life Dec 22 12:53 (475368916) · L2-manifestation Dec 22 20:07 (475368953, board …943, campaign journal) · S6-level-up Dec 23 08:19 (475368982) · L3-looks Dec 23 12:53 (475369008) · L1-discipline Dec 23 20:07 (475369024, board …941) · S4-morning-routine Dec 24 08:19 (475369054, board …941).
+Also scheduled earlier from this session: M1 Dec 19 12:53 · M2 Dec 19 20:07 · M3 Dec 20 08:19 · M4 Dec 20 12:53 · MG4 baddies-only Dec 20 20:07 · S1 Dec 21 08:19 · S2 Dec 21 12:53 · S3 Dec 21 20:07. Next empty slot: Dec 24 12:53 PT.

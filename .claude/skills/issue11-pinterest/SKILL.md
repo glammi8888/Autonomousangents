@@ -65,6 +65,14 @@ QUICK CHECK BEFORE OUTPUTTING A PIN
 
 **Hooks (Megan, Dec 19):** "it needs to be outrageous and human sounding". Rejected as weak: "what did 2026 cost you that nobody saw?" and "what are you pretending you don't want?". Write what a girl would say out loud to a friend: specific, a little outrageous, funny. No polished therapy-style questions. **Never shame her** (Megan, Dec 19: "all of those are shameful we need to make it fun and controversial", about lines like "what did you actually do about it?"). Fun, on her side, a bit controversial: hot takes and unpopular opinions she secretly agrees with. Megan writes the hooks ("I think I need to write my own hooks lol"); offer directions, never schedule an invented hook.
 
+**Visual storytelling (Megan, Dec 19, standing rule for every pin and carousel):** "always sync the pin copy and images so they create a story. it's called visual storytelling. If you cannot find an image that you want in our google drive, give me a prompt and I will generate the image myself". Write the one-line story first, search her Drive by subject, and if nothing fits give her a ready-to-paste prompt (her library files are named `glammi_<Midjourney prompt>`). No near-miss photos behind unrelated words.
+
+**Who writes the copy (Megan, Dec 19, latest, wins over "I need to write my own hooks"):** "you can try to do the copy and i'll correct it if necessary. Always humanize the copy and use terms inside our lexicon". Write headline, title and description yourself (design/editorial/LEXICON.md words, humanized, lowercase, friend-to-friend), pair with a story-matched photo, and let her correct. Keep any line she gave word for word.
+
+**Viral inspo on every pin (Megan, Dec 19):** "also please take inspo from viral pins you scraped". Start each pin from a proven format or hook in `drafts/pinterest/viral/` (VIRAL-WATCH.md, 2026-11-30-viral-pins.json, ranked by reactions), then apply the story rule and the lexicon. Remake the format in our words and photos, never copy theirs.
+
+**Copy process (Megan, Dec 19):** "Scrape and find viral hooks, terms, etc and put them on pins". Copy comes from the newest viral scrape + LEXICON.md, not from invention. Plain text pins in our two winning looks (flat baby pink + emoji; white lowercase), top3/gen.js and gen2.js, are the genre of our top 3 pins (Spoiled by the Universe, lucky girl syndrome). Photo pins follow the story rule.
+
 **Stopped format (Megan, Dec 19):** "Pins like these we can stop doing them they don't perform very well" (a quote in pink type over a model photo, logo on top, issue11.app at the bottom). Do not make new quote-over-photo pins.
 
 ## 0. ISSUE11's point of view (every pin carries it)

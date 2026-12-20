@@ -15,3 +15,7 @@ Alt text: pink aura gradient with white sparkles and the line on the pin, ISSUE1
   Kit line per pin: A1 vision board, A2 A3 A4 journal prompts, A5 A6 glow up (rebrand-kit); F1 glow up (rebrand-kit), F2 F6 vision board, F3 F4 F5 journal prompts.
 - Pace per the report: 3 fresh pins a day, spaced out (8:19, 12:53, 20:07 PT), never a burst.
 - Proposed slots after Megan's go: Dec 20 A4, F3, A1 · Dec 21 F2, A2, F5 · Dec 22 A5, F1, A3 · Dec 23 F6, A6, F4.
+
+## Photo affirmation pins P1 to P6 (Megan Dec 20: "Make them look the same" as her inspo screenshots). Built from her Drive photos, no faces under the text, one small free-kit line, logo bottom center. NOT scheduled.
+Kit line and link per pin (report format, matching kit page, utm_medium=social&utm_campaign=free_kit&utm_content=<pin id>): P1 P2 P6 vision board (/vision-board-kit), P3 glow up (/rebrand-kit), P4 P5 journal prompts (/journal-prompts).
+Titles: P1 "My vision board is my to-do list now: vision board affirmation", P2 "My dream life has a weekly plan: vision board ideas 2027", P3 "Keep promises to yourself: habit and reward affirmation", P4 "Everything I want wants me back: manifestation affirmation", P5 "Write it down, then take one small action: manifestation journal", P6 "Bed rotting isn't on the vision board: 2027 motivation".

@@ -12,7 +12,8 @@ Each publish changed only Home and /press (plus the shared Header component for 
 | `72d6c267b` | Section 01 photo restored; The mood made gallery card 1. |
 | `dbbfac7c9` | Lifestyle "The mood" (Megan's second file) on gallery card 1; "Press" link in the nav; still chrome logo (removed in the next publish). |
 | `1401c90db` | Still chrome logo removed ("it's supposed to be moving"). |
-| `16ca0c896` | **Current.** Animated chrome logo (original file) in the press kit, on /press and on Home. |
+| `16ca0c896` | Animated chrome logo (original file) in the press kit, on /press and on Home. |
+| `0e52df770` | **Current.** Chrome logo made large (Megan: "I kind of did picture a large issue11 logo somewhere"): centered, 640 × 512 desktop, 480 × 384 tablet, 320 × 256 phone, above the founder quote (Home) and above "Set the goal…" (/press). Live: still 108 frames, animates. Previews `drafts/landing/previews/2026-12-20-chrome-logo-large-home-desktop.png` / `-home-phone.png`, `drafts/pr/previews/2026-12-20-chrome-logo-large-press-desktop.png` / `-press-phone.png`. |
 
 ## Story, top to bottom (rule 9)
 Home: magazine maker (her moodboard issue first, then the friends pages, then the moments she keeps) → her issue in print, open at "Body of work · The Pilates issue".

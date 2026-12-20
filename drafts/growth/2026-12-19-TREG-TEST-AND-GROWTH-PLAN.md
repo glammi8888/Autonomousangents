@@ -64,6 +64,17 @@ Take-home per month after Apple's 15%: founding Yearly ~$2.83 · regular Yearly 
 | **Realistic: first 100 founding, then 80% Yearly / 20% Monthly at regular price** | **~3,560** |
 So $20K MRR sits between the 2,000 and 5,000 rungs of the ladder (~3,560 paying, roughly 36,000 downloads at ~10%). 10,000 paying clears it in any mix. The 80/20 split is a guess; real numbers come from RevenueCat after launch.
 
+### How long will it take? (Megan, Dec 20: "how long will it take") All ESTIMATES
+The clock starts on launch day (still not set). Speed depends on one number: **downloads per month**. With ~10% of downloads paying, before churn:
+| Downloads per month | New paying per month | Time to ~3,560 paying ($20K MRR) |
+|---|---|---|
+| 1,000 | ~100 | ~3 years. Churn may stop it short |
+| 3,000 | ~300 | ~12 months |
+| 6,000 | ~600 | ~6 months |
+| 10,000+ (a trend hits) | ~1,000+ | ~3 to 4 months |
+Today's reach is ~40 Pinterest clicks a month, so the plays exist to lift that roughly 75x, to ~3,000 downloads a month.
+Plan case (plays working, ~3,000/mo by month 3): 100 in launch month · 500 by month 2 to 3 · 1,000 by month 4 to 6 · 2,000 by month 6 to 9 · **$20K MRR at month 9 to 15** · 10,000 in about 2 to 3 years. Re-check after 30 days of real launch data and replace these guesses.
+
 ### Working backwards from 100 paying (all ESTIMATES)
 | Step | Assumption | Source / confidence |
 |---|---|---|

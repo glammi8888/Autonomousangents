@@ -170,7 +170,7 @@ Mangools US Dec 19. Rule: 100 to 900 searches, KD 25 or lower. NEW = no page yet
 Already live and in this range: couples vision board 430 KD11, career vision board 820 KD15, vision board manifestation 370 KD15, goal setting vision board 1,200 KD16, monthly goals 890 KD16.
 Order: M-8, M-4, M-2, M-3, M-6, M-5, M-1 (one or two a day), FOLD rows in the work blocks.
 DECISION (Megan Dec 19, word for word: "Yessss we should write articles for all of these"): write every NEW row above, incl. M-1 glow up app. Two new drafts a day, two published a day.
-DECISION (Megan Dec 19, word for word: "And listicles eventually" + "Also anything with the search \"app\" in it since it's high intent"): app keywords go first in the queue, listicle format where it fits. Next app rows: self care app 3,000 KD33, motivation app 2,500 KD31, reward app 1,700 KD35 (check SERP: may be cash-back apps), mood board app 590 KD37, bucket list app 390 KD30, law of attraction app 280 KD23 (FOLD done). See drafts/aso/2026-12-19-app-keywords.md.
+DECISION (Megan Dec 19, word for word: "And listicles eventually" + "Also anything with the search \"app\" in it since it's high intent"): app keywords go first in the queue, listicle format where it fits. Next app rows: self care app 3,000 KD33 (DONE Dec 20: draft self-care-app), motivation app 2,500 KD31, reward app 1,700 KD35 (check SERP: may be cash-back apps), mood board app 590 KD37, bucket list app 390 KD30, law of attraction app 280 KD23 (FOLD done). See drafts/aso/2026-12-19-app-keywords.md.
 
 ### MICRO batch 2 (Megan Dec 20: "what other terms"), Mangools US Dec 20, no live page yet
 | # | Keyword (+ folded terms) | Searches | KD | Action |
@@ -188,3 +188,50 @@ DECISION (Megan Dec 19, word for word: "And listicles eventually" + "Also anythi
 | M-26 | manifesting positive energy | 150 | 19 | FOLD into manifestation-methods |
 Skipped: manifestation coach 480 KD13 (people want to hire a coach), manifesting weight loss 160 (health claims), manifesting the lottery 530 (can't promise outcomes).
 Order after the app rows: M-16, M-18, M-17 with M-2, M-19, M-21, M-20.
+
+### APP keywords, full list (Megan Dec 20: "micro terms or high intent terms with the word app"), Mangools US Dec 20
+App rows come FIRST in the queue (Megan Dec 19). Listicle format, real App Store ratings pulled the day of writing, ISSUE11 #1 marked "ours", no rating claimed for ISSUE11.
+| # | Keyword (+ folded terms) | Searches | KD | Action |
+|---|---|---|---|---|
+| A-1 | apps like pinterest (+ inspiration board app 50, pinterest alternative app) | 4,800 | 33 | NEW. Best fit of all: ISSUE11 IS "Pinterest meets a habit tracker" |
+| A-2 | mood tracker app | 2,700 | 20 | NEW |
+| A-3 | mindset app (+ confidence app 100) | 2,100 | 26 | NEW |
+| A-4 | motivation app | 2,500 | 31 | NEW |
+| A-5 | scripting app | 1,200 | n/a | NEW (link scripting-manifestation) |
+| A-6 | personal growth app (+ self love app 130) | 730 | 22 | NEW (Google only; ~0 App Store searches) |
+| A-7 | digital scrapbook app (+ scrapbook app 240, make a magazine app 80) | 450 | 34 | NEW (magazine angle) |
+| A-8 | bucket list app | 390 | 30 | NEW (link bucket-list-ideas) |
+| A-9 | visualization app | 1,600 | 35 | NEW later (medium) |
+| A-10 | gratitude app (+ gratitude journal app free 170) | 900 | 35 | NEW later (medium) |
+| A-11 | free habit tracker app (+ goal tracker app free 230) | 1,300 | 23 | FOLD into best-habit-tracker-apps |
+| A-12 | daily affirmation app (+ free affirmation app 280, affirmation app free 130) | 1,300 | 27 | FOLD into best-affirmation-apps |
+| A-13 | vision board app free / free vision board app | 360 + 360 | 25 to 28 | FOLD into best-vision-board-apps |
+| A-14 | free manifestation app | 120 | n/a | FOLD into best-manifestation-apps |
+Order: A-1, A-2, A-3, A-5, A-6, A-4, A-7, A-8, then the M rows. FOLD rows in work blocks.
+
+### Megan's 4 app terms (Dec 20, word for word: "visionboard app / Goal setting app / Magazine app / Journaling app") → TOP of the queue, ahead of A-1
+| # | Keyword (+ folded terms) | Searches | KD | Action |
+|---|---|---|---|---|
+| A-15 | journaling apps (+ journaling app 8,300 KD43, best journal app 2,200 KD31, best journaling app 2,200 KD41, free journaling app 1,300, journaling app for iphone 1,200 KD40) | 10,200 | 34 | NEW listicle "best journaling apps" (biggest app opportunity we have) |
+| A-16 | goal setting apps (+ goal setting app 440 KD46, best goal setting app 180) | 1,000 | 36 | NEW listicle; link how-to-set-goals, goal-setting-vision-board, best-habit-tracker-apps |
+| A-13+ | vision board app / visionboard app / vision board apps | 1,800 | 27 to 30 | REFRESH best-vision-board-apps (live, #57): title/meta with "vision board app", free section, fresh App Store ratings, more internal links |
+| A-17 | magazine apps / magazine app (+ make your own magazine app 10, personal magazine app 10) | 660 + 330 | 41 to 42 | Check SERP first: mostly reading apps (news/magazine subscriptions). Only write it as "apps to make your own magazine" if Google shows that intent |
+New order: A-13+ refresh (next work block), A-15, A-16, A-7 (Megan Dec 20: "digital scrapbook is good"), A-18, A-1, A-2, A-3, A-5, A-6, A-4, A-8, A-17 if the SERP fits.
+| A-18 | self improvement app (+ accountability app 1,300 KD29, discipline app 130, self discipline app 30 KD35; Megan Dec 20: "self discipline app") | 2,100 | 30 | NEW listicle "best self improvement apps" with an H2 for self discipline and accountability. Goes after A-7. |
+
+### App terms in the 100s (Megan Dec 20, word for word: "amazing... even in the 100's")
+Rule: a distinct topic gets its own article; a "free X app" / "X app for iphone" variant goes into the matching app page (no near-duplicate pages, Google spam policy).
+| # | Keyword | Searches | Action |
+|---|---|---|---|
+| A-19 | mood board app | 590 (KD37) | NEW article |
+| A-8 | bucket list app | 390 (KD30) | NEW article (already listed) |
+| A-20 | morning routine app (+ routine app 820 KD35) | 270 (KD41) | NEW article |
+| A-21 | self love app + confidence app | 130 + 100 | NEW article (one page for both) |
+| FOLD | law of attraction app 280 | | DONE in best-manifestation-apps |
+| FOLD | free affirmation app 280, affirmation app free 130 | | best-affirmation-apps |
+| FOLD | scrapbook app 240 | | A-7 digital scrapbook app |
+| FOLD | goal tracker app free 230, goal setting app free 60 | | A-16 goal setting apps |
+| FOLD | gratitude journal app free 170 | | A-15 journaling apps |
+| FOLD | discipline app 130 | | A-18 self improvement apps |
+| FOLD | free manifestation app 120 | | best-manifestation-apps |
+Order after A-18: A-1, A-2, A-3, A-5, A-6, A-4, A-19, A-8, A-20, A-21, A-17 if the SERP fits.

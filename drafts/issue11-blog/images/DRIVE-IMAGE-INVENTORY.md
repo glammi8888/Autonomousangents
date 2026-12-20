@@ -90,3 +90,6 @@ Search tip: `'17VEpces...' in ancestors and mimeType contains 'image/'` returns 
 | 160Q3lOaRJKv0DDQvrMMroy7qo2g6S_mN | Lips collage with readable 'CHE' text (Manifestation & Vision Boards) | SKIP: readable text + cut-off faces |
 | 1CXM9xwFoUpevpWbmqtNmPzaRtkWpNch6 | Polaroids on a black wall (Manifestation & Vision Boards) | USED Dec 19: cover things-to-manifest |
 | 1vqUVTqSArdZrCLu4Mb00mj_by-RNZuaN | Hands with rings and nails holding a blue phone (Beauty) | USED Dec 19: cover glow-up-app |
+| 1leLiVingqz7dRc_tL0iDLTkqHz8ttmJx | Wet-hair woman drinking from silver tumbler, pink towel (Fitness) | USED Dec 20: cover self-care-app |
+| 1thykvTk9jl8WE6E3GHJT4SbajH6ZVZQ_ | Candlelit journaling, red backdrop (Journaling) | ALREADY USED: shadow-work-journaling cover (dupe check Dec 20) |
+| 1YwRE6MDkzO4rQmyte00Lfn3QpxnW2vli | Extreme close-up pink makeup (Beauty) | SKIP for landscape covers (crop cuts the face) |

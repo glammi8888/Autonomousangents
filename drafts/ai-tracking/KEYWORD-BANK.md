@@ -212,7 +212,7 @@ Order: A-1, A-2, A-3, A-5, A-6, A-4, A-7, A-8, then the M rows. FOLD rows in wor
 ### Megan's 4 app terms (Dec 20, word for word: "visionboard app / Goal setting app / Magazine app / Journaling app") → TOP of the queue, ahead of A-1
 | # | Keyword (+ folded terms) | Searches | KD | Action |
 |---|---|---|---|---|
-| A-15 | journaling apps (+ journaling app 8,300 KD43, best journal app 2,200 KD31, best journaling app 2,200 KD41, free journaling app 1,300, journaling app for iphone 1,200 KD40) | 10,200 | 34 | NEW listicle "best journaling apps" (biggest app opportunity we have) |
+| A-15 | journaling apps (+ journaling app 8,300 KD43, best journal app 2,200 KD31, best journaling app 2,200 KD41, free journaling app 1,300, journaling app for iphone 1,200 KD40) | 10,200 | 34 | DONE Dec 20: draft best-journaling-apps |
 | A-16 | goal setting apps (+ goal setting app 440 KD46, best goal setting app 180) | 1,000 | 36 | NEW listicle; link how-to-set-goals, goal-setting-vision-board, best-habit-tracker-apps |
 | A-13+ | vision board app / visionboard app / vision board apps | 1,800 | 27 to 30 | REFRESH best-vision-board-apps (live, #57): title/meta with "vision board app", free section, fresh App Store ratings, more internal links |
 | A-17 | magazine apps / magazine app (+ make your own magazine app 10, personal magazine app 10) | 660 + 330 | 41 to 42 | Check SERP first: mostly reading apps (news/magazine subscriptions). Only write it as "apps to make your own magazine" if Google shows that intent |

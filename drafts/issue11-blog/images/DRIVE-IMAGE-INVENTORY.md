@@ -93,3 +93,4 @@ Search tip: `'17VEpces...' in ancestors and mimeType contains 'image/'` returns 
 | 1leLiVingqz7dRc_tL0iDLTkqHz8ttmJx | Wet-hair woman drinking from silver tumbler, pink towel (Fitness) | USED Dec 20: cover self-care-app |
 | 1thykvTk9jl8WE6E3GHJT4SbajH6ZVZQ_ | Candlelit journaling, red backdrop (Journaling) | ALREADY USED: shadow-work-journaling cover (dupe check Dec 20) |
 | 1YwRE6MDkzO4rQmyte00Lfn3QpxnW2vli | Extreme close-up pink makeup (Beauty) | SKIP for landscape covers (crop cuts the face) |
+| 1onrS2oTygrIBhe8Kj_0-sxVOUgcSIAcb | Hands with black nails and gold rings writing, leopard sleeves (Journaling) | USED Dec 20: cover best-journaling-apps |

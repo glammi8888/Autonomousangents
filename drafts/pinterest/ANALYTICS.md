@@ -180,3 +180,11 @@ Too early to pick winners (needs ~2–3 weeks). The 3rd icon's label isn't reada
 | 11 | How to lifemaxx 2027 | phone notes | 41 |
 | 12 | rebranding my entire life at 11pm | phone notes | 38 |
 Takeaway: phone notes = 6 of the top 12, and #1 by 10x. Rebrand / glow up / 2027 topics lead.
+
+## Dec 20: Pinterest drop analysis (PDF Megan uploaded, "brief for the Pinterest agent"; Metricool data Nov 15 to Dec 17, 187 pins)
+- Peak Dec 14 at 27,403 impressions, down to 22,284 on Dec 17 (-19%). Saves 523 to 357, pin clicks 562 to 380. Metricool still has no daily totals for Dec 18 to 20 (re-checked Dec 20: impressions null, pins published Dec 18 = 32, Dec 19 = 1).
+- Root cause: pins published Dec 5 to 17 (48 pins) averaged 47 impressions, none passed 300; pins before Dec 5 (106) averaged 1,668 and 18 passed 1,000. Top 3 older pins (Spoiled by the Universe, Project: Personal Rebrand notes, Lucky girl syndrome) hold 58% of impressions. Posting pace was not the cause.
+- Keep: notes-style list pins (15 of 41 outbound clicks), big-type affirmation pins with new phrases (reach and saves), ISSUE11 magazine spread and app pins (best outbound rate with real reach), angel number grids and 2027 vision board idea pins, 3 to 5 fresh pins a day spaced out, a fresh visual every time.
+- Stop: close copies and reused images, video pins (0 outbound), pink lined numbered journal prompts #1 to #15, busy kit mockups with site screenshots, bursts of 20 to 30 pins in a day (Dec 18: 32 pins, 23 app pins all at 5:08 AM PT).
+- Voice rules in the PDF match ours (human, "action" never "move", no em dashes, no "not X, it's Y").
+- Conflicts with Megan's own latest words, to settle with her: the PDF says notes-style lists (Megan Dec 18: "Im tired of the notes app one"), link to /rebrand-kit, /journal-prompts, /vision-board-kit with utm_medium=social and utm_campaign=free_kit (our scheduled pins use /free-kits with utm_medium=pin), and keep kit-CTA on winning formats. Kit pages convert 4 signups from 40 clicks (10%).

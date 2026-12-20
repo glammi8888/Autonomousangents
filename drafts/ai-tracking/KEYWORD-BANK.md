@@ -218,3 +218,20 @@ Order: A-1, A-2, A-3, A-5, A-6, A-4, A-7, A-8, then the M rows. FOLD rows in wor
 | A-17 | magazine apps / magazine app (+ make your own magazine app 10, personal magazine app 10) | 660 + 330 | 41 to 42 | Check SERP first: mostly reading apps (news/magazine subscriptions). Only write it as "apps to make your own magazine" if Google shows that intent |
 New order: A-13+ refresh (next work block), A-15, A-16, A-7 (Megan Dec 20: "digital scrapbook is good"), A-18, A-1, A-2, A-3, A-5, A-6, A-4, A-8, A-17 if the SERP fits.
 | A-18 | self improvement app (+ accountability app 1,300 KD29, discipline app 130, self discipline app 30 KD35; Megan Dec 20: "self discipline app") | 2,100 | 30 | NEW listicle "best self improvement apps" with an H2 for self discipline and accountability. Goes after A-7. |
+
+### App terms in the 100s (Megan Dec 20, word for word: "amazing... even in the 100's")
+Rule: a distinct topic gets its own article; a "free X app" / "X app for iphone" variant goes into the matching app page (no near-duplicate pages, Google spam policy).
+| # | Keyword | Searches | Action |
+|---|---|---|---|
+| A-19 | mood board app | 590 (KD37) | NEW article |
+| A-8 | bucket list app | 390 (KD30) | NEW article (already listed) |
+| A-20 | morning routine app (+ routine app 820 KD35) | 270 (KD41) | NEW article |
+| A-21 | self love app + confidence app | 130 + 100 | NEW article (one page for both) |
+| FOLD | law of attraction app 280 | | DONE in best-manifestation-apps |
+| FOLD | free affirmation app 280, affirmation app free 130 | | best-affirmation-apps |
+| FOLD | scrapbook app 240 | | A-7 digital scrapbook app |
+| FOLD | goal tracker app free 230, goal setting app free 60 | | A-16 goal setting apps |
+| FOLD | gratitude journal app free 170 | | A-15 journaling apps |
+| FOLD | discipline app 130 | | A-18 self improvement apps |
+| FOLD | free manifestation app 120 | | best-manifestation-apps |
+Order after A-18: A-1, A-2, A-3, A-5, A-6, A-4, A-19, A-8, A-20, A-21, A-17 if the SERP fits.

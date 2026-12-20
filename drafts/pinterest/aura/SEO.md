@@ -8,3 +8,10 @@
 | A5 | Dream life manifestation: small pretty actions | Your dream life is made of small, pretty actions. Dream life manifestation for 2027. #dreamlife #manifestation | …941 |
 | A6 | Keep promises to yourself: manifestation and rewards | Keep your promises to yourself, then collect the reward. Habit and manifestation reminder for 2027. #habits #manifestation | …943 |
 Alt text: pink aura gradient with white sparkles and the line on the pin, ISSUE11 logo at the bottom.
+
+## Dec 20 update (Megan: "Follow the guidelines of the report", drop analysis PDF)
+- All 12 pins (A1 to A6 aura, F1 to F6 flat) now carry one small line naming the free kit, as the report says (big-type pin + one small line, keep the image clean).
+- Links per the report (kit page, never the homepage): rebrand and glow up pins to https://issue11.app/rebrand-kit, journal and manifestation pins to https://issue11.app/journal-prompts, vision board pins to https://issue11.app/vision-board-kit, each with ?utm_source=pinterest&utm_medium=social&utm_campaign=free_kit&utm_content=<pin id>.
+  Kit line per pin: A1 vision board, A2 A3 A4 journal prompts, A5 A6 glow up (rebrand-kit); F1 glow up (rebrand-kit), F2 F6 vision board, F3 F4 F5 journal prompts.
+- Pace per the report: 3 fresh pins a day, spaced out (8:19, 12:53, 20:07 PT), never a burst.
+- Proposed slots after Megan's go: Dec 20 A4, F3, A1 · Dec 21 F2, A2, F5 · Dec 22 A5, F1, A3 · Dec 23 F6, A6, F4.

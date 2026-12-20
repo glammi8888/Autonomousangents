@@ -171,3 +171,20 @@ Already live and in this range: couples vision board 430 KD11, career vision boa
 Order: M-8, M-4, M-2, M-3, M-6, M-5, M-1 (one or two a day), FOLD rows in the work blocks.
 DECISION (Megan Dec 19, word for word: "Yessss we should write articles for all of these"): write every NEW row above, incl. M-1 glow up app. Two new drafts a day, two published a day.
 DECISION (Megan Dec 19, word for word: "And listicles eventually" + "Also anything with the search \"app\" in it since it's high intent"): app keywords go first in the queue, listicle format where it fits. Next app rows: self care app 3,000 KD33, motivation app 2,500 KD31, reward app 1,700 KD35 (check SERP: may be cash-back apps), mood board app 590 KD37, bucket list app 390 KD30, law of attraction app 280 KD23 (FOLD done). See drafts/aso/2026-12-19-app-keywords.md.
+
+### MICRO batch 2 (Megan Dec 20: "what other terms"), Mangools US Dec 20, no live page yet
+| # | Keyword (+ folded terms) | Searches | KD | Action |
+|---|---|---|---|---|
+| M-16 | manifesting money (+ wealth manifestation 390 KD20, law of attraction money 140) | 2,200 | 25 | NEW |
+| M-17 | manifestation in the bible (+ meaning of manifestation in the bible 50) | 1,200 | 17 | NEW (pairs with M-2 christian vision board; respectful, no theology claims) |
+| M-18 | manifesting love (+ soulmate manifestation 110 KD17, manifestation for love 110) | 1,000 | 18 | NEW (link how-to-manifest-someone + love-affirmations) |
+| M-19 | affirmations for abundance (+ manifesting abundance 690 KD19, attract abundance 120) | 1,000 | 18 | NEW |
+| M-20 | manifestation affirmations (+ daily manifestation affirmations 80) | 1,500 | 23 | NEW or FOLD into list-of-affirmations (check overlap first) |
+| M-21 | quantum manifestation (+ quantum physics manifestation 390 KD23) | 690 | 16 | NEW (honest: no physics claims) |
+| M-22 | morning manifestation | 200 | 21 | FOLD into morning-journal-prompts |
+| M-23 | instant manifestation | 190 | 22 | FOLD into how-to-manifest (FAQ) |
+| M-24 | manifesting for beginners (+ manifesting 101 70 KD13) | 120 | 25 | FOLD into how-to-manifest |
+| M-25 | manifestation tools (+ manifestation box 90 KD8) | 140 | 18 | FOLD into best-manifestation-apps |
+| M-26 | manifesting positive energy | 150 | 19 | FOLD into manifestation-methods |
+Skipped: manifestation coach 480 KD13 (people want to hire a coach), manifesting weight loss 160 (health claims), manifesting the lottery 530 (can't promise outcomes).
+Order after the app rows: M-16, M-18, M-17 with M-2, M-19, M-21, M-20.

@@ -188,3 +188,23 @@ DECISION (Megan Dec 19, word for word: "And listicles eventually" + "Also anythi
 | M-26 | manifesting positive energy | 150 | 19 | FOLD into manifestation-methods |
 Skipped: manifestation coach 480 KD13 (people want to hire a coach), manifesting weight loss 160 (health claims), manifesting the lottery 530 (can't promise outcomes).
 Order after the app rows: M-16, M-18, M-17 with M-2, M-19, M-21, M-20.
+
+### APP keywords, full list (Megan Dec 20: "micro terms or high intent terms with the word app"), Mangools US Dec 20
+App rows come FIRST in the queue (Megan Dec 19). Listicle format, real App Store ratings pulled the day of writing, ISSUE11 #1 marked "ours", no rating claimed for ISSUE11.
+| # | Keyword (+ folded terms) | Searches | KD | Action |
+|---|---|---|---|---|
+| A-1 | apps like pinterest (+ inspiration board app 50, pinterest alternative app) | 4,800 | 33 | NEW. Best fit of all: ISSUE11 IS "Pinterest meets a habit tracker" |
+| A-2 | mood tracker app | 2,700 | 20 | NEW |
+| A-3 | mindset app (+ confidence app 100) | 2,100 | 26 | NEW |
+| A-4 | motivation app | 2,500 | 31 | NEW |
+| A-5 | scripting app | 1,200 | n/a | NEW (link scripting-manifestation) |
+| A-6 | personal growth app (+ self love app 130) | 730 | 22 | NEW (Google only; ~0 App Store searches) |
+| A-7 | digital scrapbook app (+ scrapbook app 240, make a magazine app 80) | 450 | 34 | NEW (magazine angle) |
+| A-8 | bucket list app | 390 | 30 | NEW (link bucket-list-ideas) |
+| A-9 | visualization app | 1,600 | 35 | NEW later (medium) |
+| A-10 | gratitude app (+ gratitude journal app free 170) | 900 | 35 | NEW later (medium) |
+| A-11 | free habit tracker app (+ goal tracker app free 230) | 1,300 | 23 | FOLD into best-habit-tracker-apps |
+| A-12 | daily affirmation app (+ free affirmation app 280, affirmation app free 130) | 1,300 | 27 | FOLD into best-affirmation-apps |
+| A-13 | vision board app free / free vision board app | 360 + 360 | 25 to 28 | FOLD into best-vision-board-apps |
+| A-14 | free manifestation app | 120 | n/a | FOLD into best-manifestation-apps |
+Order: A-1, A-2, A-3, A-5, A-6, A-4, A-7, A-8, then the M rows. FOLD rows in work blocks.

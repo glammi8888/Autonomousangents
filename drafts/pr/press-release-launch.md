@@ -112,6 +112,18 @@ Megan to confirm (not in the code, so I could not check):
 6. The AI helper's name. New screens say "Lucky Star"; older files say "The Editor". The release says "the AI features".
 7. A personalized cover with your own photo: in the old release, not re-checked in the new code, so left out.
 
+### Visuals (Dec 20: Megan's magazine spreads, same as the live /press page)
+Megan, Dec 20, word for word: "these should be the magazine pictures inside the landing page AND press release" + "same with the press release pls". Release text above unchanged.
+Shareable PDF with the spreads inside: `drafts/pr/press-kit/ISSUE11-press-release-2026-12-20.pdf` (4 pages, US Letter; source `drafts/pr/press-kit/press-release-2026-12-20.html`). Yellow boxes = the [BRACKETS] above, still to fill. Not sent.
+| Where in the release | Spread (repo path) | Why it fits |
+|---|---|---|
+| Headline + first News paragraph ("your progress becomes a personal magazine you can print") | `design/moodboards/2026-12-20-chrome-pink-y2k/spread-05.webp` (friends on the floor flipping through a magazine) | A printed magazine being read. Same image as the /press hero and the link preview. |
+| "Pilates Princess" paragraph (weekly action, reward after eight classes) | `design/moodboards/2026-12-20-chrome-pink-y2k/spread-12.webp` (workout on a pink exercise ball) | The action: a workout. Same as /press closing block (left). |
+| Birthday / friendships paragraph | `design/moodboards/2026-12-20-chrome-pink-y2k/spread-02.webp` (three friends looking down into the camera) | Friends, for the birthday and friendship issues. |
+| "Choose your reward" in How it works | `design/moodboards/2026-12-20-chrome-pink-y2k/spread-08.webp` (pink jeweled nails, rings, watch) | The treat she picks. Same as /press closing block (right). |
+Press kit downloads on /press, "Magazine pages": Magazine spread 1 = spread-05, 2 = spread-12, 3 = spread-08 (WebP, 1232 × 928).
+No captions say these pages were made in ISSUE11; they are Megan's magazine spreads. The coffee-table paragraph has no image on purpose (no real photo of Megan's original printed magazine yet).
+
 ### Press kit
 - Live page: https://issue11.app/press (updated and published Dec 18; details in drafts/pr/2026-12-18-press-update.md).
 - The designed PDFs in drafts/pr/press-kit/ still show the old app and the old quote. They are renamed "OUTDATED-do-not-send-…" and are not linked on the live page.

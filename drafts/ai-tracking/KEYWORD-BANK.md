@@ -203,10 +203,10 @@ App rows come FIRST in the queue (Megan Dec 19). Listicle format, real App Store
 | A-8 | bucket list app | 390 | 30 | NEW (link bucket-list-ideas) |
 | A-9 | visualization app | 1,600 | 35 | NEW later (medium) |
 | A-10 | gratitude app (+ gratitude journal app free 170) | 900 | 35 | NEW later (medium) |
-| A-11 | free habit tracker app (+ goal tracker app free 230) | 1,300 | 23 | FOLD into best-habit-tracker-apps |
-| A-12 | daily affirmation app (+ free affirmation app 280, affirmation app free 130) | 1,300 | 27 | FOLD into best-affirmation-apps |
+| A-11 | free habit tracker app (+ goal tracker app free 230) | 1,300 | 23 | DONE Dec 20: title + existing free FAQ |
+| A-12 | daily affirmation app (+ free affirmation app 280, affirmation app free 130) | 1,300 | 27 | DONE Dec 20: title + FAQ |
 | A-13 | vision board app free / free vision board app | 360 + 360 | 25 to 28 | FOLD into best-vision-board-apps |
-| A-14 | free manifestation app | 120 | n/a | FOLD into best-manifestation-apps |
+| A-14 | free manifestation app | 120 | n/a | DONE (FAQ already live) |
 Order: A-1, A-2, A-3, A-5, A-6, A-4, A-7, A-8, then the M rows. FOLD rows in work blocks.
 
 ### Megan's 4 app terms (Dec 20, word for word: "visionboard app / Goal setting app / Magazine app / Journaling app") → TOP of the queue, ahead of A-1

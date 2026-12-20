@@ -18,7 +18,7 @@ Covers end with a quiet kit line (Megan, Dec 16: "we could have added the cta in
 - [x] SK skills that make you that girl (sent Dec 19 9:41am PT; Megan Dec 18: "Ok this is PERFECT CAROUSEL") · skills/SK-0..SK-4
 - [x] RB rebrand your life (sent Dec 19 3:41pm PT) · RB-0, RB-1, RB-2, RB-3w, RB-4
 - [x] AD art director (sent Dec 20 9:41am PT) · AD-0, AD-1, AD-2, AD-3w, AD-4
-- [ ] ME the issue11 method · ME-0, ME-1, ME-2, ME-3w, ME-4
+- [x] ME the issue11 method (sent Dec 20 3:41pm PT, pre-launch slide 5) · ME-0, ME-1, ME-2, ME-3w, ME-4
 - [ ] RS december reset (repost as real carousel) · RS-0, RS-1, RS-2, RS-3w, RS-4
 - [ ] SB tiny goals scrapbook (repost as real carousel) · SB-0..SB-4
 Megan, Dec 18: "I approve all the pin carousel ideas you mentioned for SEO" → use SEO-PACK-2026-12-18.md titles, descriptions, alt text and boards for GT, FC, SK, DS, DQ, EV, GG. Skip any item marked HOLD and send the next one.

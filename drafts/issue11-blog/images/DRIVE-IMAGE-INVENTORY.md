@@ -102,3 +102,6 @@ Search tip: `'17VEpces...' in ancestors and mimeType contains 'image/'` returns 
 | 1rMDdowJaigcfQm9F9_PD2JEloCosGOOg | Two models in red leather, faces cropped (Manifestation & Vision Boards) | SKIP: faces cut off |
 | 1jVvnha_r9exdt9zMQ1HE31SPmuUwHu-S | Abstract white swirls on black (Manifestation & Vision Boards) | SKIP for magazine topics; maybe a dream-life topic |
 | 1IIFUd5xuonHF-7umrW2WsUV158_PjPiC | Woman on phone among pink parcels with a laptop (Career & Business) | SKIP: Apple logo + readable shipping labels |
+| 1tjyG8_LzyspsejuaFNzjJHwAqWKWVe_A | Woman in white slip dress, sunlit studio, tall curtains (Career & Business) | USED Dec 21: cover how-to-fold-a-zine (black logo) |
+| 1Dz8Q7ofNcPxVOUKs0geWllC7J1EcXl8Z | Studio desk, knitwear rack, photo wall (Career & Business) | SKIP: Apple logo on laptop |
+| 1p3ef4hakDUpuve4QBOHYhSK7jsv40gsu | Close-up glitch face, pink eyes (Manifestation & Vision Boards) | SKIP for craft topics; maybe beauty/glow up |

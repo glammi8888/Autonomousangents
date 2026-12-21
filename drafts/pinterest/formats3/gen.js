@@ -1,3 +1,4 @@
+> REJECTED by Megan Dec 21 ("I dont like the pins you created"). Not scheduled.
 // Batch of 6 pins in 3 formats (Megan Dec 20): iPhone Notes lists, big-type graphics, magazine cover and spread.
 // No lifestyle-photo quote overlays, no tiny footer stamp. Each pin has its own palette, layout and readable kit line.
 const {chromium}=require('playwright');const path=require('path'),fs=require('fs');

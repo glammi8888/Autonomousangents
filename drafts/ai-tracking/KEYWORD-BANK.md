@@ -199,7 +199,7 @@ App rows come FIRST in the queue (Megan Dec 19). Listicle format, real App Store
 | A-4 | motivation app | 2,500 | 31 | NEW |
 | A-5 | scripting app | 1,200 | n/a | NEW (link scripting-manifestation) |
 | A-6 | personal growth app (+ self love app 130) | 730 | 22 | NEW (Google only; ~0 App Store searches) |
-| A-7 | digital scrapbook app (+ scrapbook app 240, make a magazine app 80) | 450 | 34 | NEW (magazine angle) |
+| A-7 | digital scrapbook app (+ scrapbook app 240, make a magazine app 80) | 450 | 34 | DONE Dec 21: draft digital-scrapbook-app |
 | A-8 | bucket list app | 390 | 30 | NEW (link bucket-list-ideas) |
 | A-9 | visualization app | 1,600 | 35 | NEW later (medium) |
 | A-10 | gratitude app (+ gratitude journal app free 170) | 900 | 35 | NEW later (medium) |
@@ -217,7 +217,7 @@ Order: A-1, A-2, A-3, A-5, A-6, A-4, A-7, A-8, then the M rows. FOLD rows in wor
 | A-13+ | vision board app / visionboard app / vision board apps | 1,800 | 27 to 30 | REFRESH best-vision-board-apps (live, #57): title/meta with "vision board app", free section, fresh App Store ratings, more internal links |
 | A-17 | magazine apps / magazine app (+ make your own magazine app 10, personal magazine app 10) | 660 + 330 | 41 to 42 | Check SERP first: mostly reading apps (news/magazine subscriptions). Only write it as "apps to make your own magazine" if Google shows that intent |
 New order: A-13+ refresh (next work block), A-15, A-16, A-7 (Megan Dec 20: "digital scrapbook is good"), A-18, A-1, A-2, A-3, A-5, A-6, A-4, A-8, A-17 if the SERP fits.
-| A-18 | self improvement app (+ accountability app 1,300 KD29, discipline app 130, self discipline app 30 KD35; Megan Dec 20: "self discipline app") | 2,100 | 30 | NEW listicle "best self improvement apps" with an H2 for self discipline and accountability. Goes after A-7. |
+| A-18 | self improvement app (+ accountability app 1,300 KD29, discipline app 130, self discipline app 30 KD35; Megan Dec 20: "self discipline app") | 2,100 | 30 | DONE Dec 21: draft self-improvement-apps (H2s for self discipline + accountability). NEXT: A-1 apps like pinterest |
 
 ### App terms in the 100s (Megan Dec 20, word for word: "amazing... even in the 100's")
 Rule: a distinct topic gets its own article; a "free X app" / "X app for iphone" variant goes into the matching app page (no near-duplicate pages, Google spam policy).

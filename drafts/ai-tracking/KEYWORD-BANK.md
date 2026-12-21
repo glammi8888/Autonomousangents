@@ -235,3 +235,13 @@ Rule: a distinct topic gets its own article; a "free X app" / "X app for iphone"
 | FOLD | discipline app 130 | | A-18 self improvement apps |
 | FOLD | free manifestation app 120 | | best-manifestation-apps |
 Order after A-18: A-1, A-2, A-3, A-5, A-6, A-4, A-19, A-8, A-20, A-21, A-17 if the SERP fits.
+
+### AI / magazine maker cluster (Megan Dec 21, word for word: "AI magazine" "AI magazine maker" maybe? + "Search around that"), Mangools US Dec 21
+| # | Keyword (+ folded terms) | Searches | KD | Action |
+|---|---|---|---|---|
+| A-22 | magazine generator (+ magazine maker 900 KD55, magazine creator 900 KD44, ai magazine generator 50, ai magazine maker 20, magazine maker free 120 KD40, free online magazine maker 120 KD41, digital magazine creator 210 KD51, magazine maker app 10) | 3,400 | n/a | NEW listicle "Best Magazine Makers 2027 (Free + AI Magazine Generators)". SERP Dec 21: #1 magazinemaker.org DA 14 (AI tool), #6 bookletai DA 27, #10 flowith DA 30; rest Adobe, Canva, template.net, FlipHTML5, Flipsnack, Venngage, Marq. Needs Megan's answer on AI wording first (see below). |
+| FOLD | ai journal app 590 KD28 (+ ai journal 1,600 KD38) | | | add H2/FAQ "best AI journal app" to best-journaling-apps (Rosebud is the AI pick) before it publishes |
+| FOLD | personalized magazine cover 320 KD35 (+ create your own magazine cover 90) | | | how-to-make-a-magazine-cover |
+| SKIP | ai magazine 850 KD42 | | | mixed intent (AI news magazines), not makers |
+| SMALL | ai vision board generator 100, ai magazine cover generator 60 | | | phrases inside A-22 / best-vision-board-apps |
+QUESTION for Megan (CLAUDE.md: "Keep the AI invisible until it is useful"): may public articles say ISSUE11 uses AI to build your magazine? Until she says yes, describe it as "turns your saves into a personal magazine" with no AI claim.

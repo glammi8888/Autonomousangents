@@ -2,7 +2,9 @@
 
 > **Launch note (Megan, Dec 1, 2026):** v1 launches WITHOUT Audio ("I think we need to remove audio sessions from our first launch" → "Do it"). Audio stays in the architecture and returns in v1.1. Hide it in the app, briefs, screenshots and store text until then.
 
-> **Rename (Megan, Oct 21, 2026): "The Editor is good".** Lucky Star is now called **the Editor** everywhere in the app and copy. Older text below keeps the old name. Onboarding screen 34 ("Meet Lucky Star") still waits for Megan's OK (onboarding is locked).
+> **Name restored (Dec 21, 2026, Megan, Dec 21, word for word: "Back to lucky star. No more editor"):** the AI layer is called **Lucky Star** again everywhere in the app and copy. The Oct 21 rename below is undone. (The 🎨 DESIGN "The Editor" agent is a separate art-direction agent and keeps its name.)
+>
+> ~~**Rename (Megan, Oct 21, 2026): "The Editor is good".** Lucky Star is now called **the Editor** everywhere in the app and copy. Older text below keeps the old name. Onboarding screen 34 ("Meet Lucky Star") still waits for Megan's OK (onboarding is locked).
 
 
 > **🏷 In-app name (Megan, Oct 16, 2026): "yes let's replace My world with my saves".** The function is still "Your World" in this doc (her words below are kept as written), but in the app the chip, labels and copy say **"My saves"** (e.g. "From your saves", "Everything you save can become a page in your Issue.").

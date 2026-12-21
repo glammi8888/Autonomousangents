@@ -98,3 +98,7 @@ Search tip: `'17VEpces...' in ancestors and mimeType contains 'image/'` returns 
 | 1GcUuGakyqaFszqhaa9NjhPxvdiHz_Kxm | Woman in white on a white sofa, art studio, abstract paintings (Career & Business) | USED Dec 21: cover digital-scrapbook-app (mirrored, black logo) |
 | 1XbKxMcxdRVwxtu8c_AV0BzweHgtKii_o | Pilates girl in beige by a reformer tower (Fitness) | USED Dec 21: cover self-improvement-apps |
 | 1QMhv4FURA-zXkgFykTVu49TDROsBEPyx | B&W repeated distorted portraits, contact sheet (Manifestation & Vision Boards) | SKIP for app listicles (dark, glitchy); maybe overthinking/identity topics |
+| 1Bi1z5UmkQenfTjNyZ9IYURWwtp_LiRQ1 | Sunlit creative loft, gallery wall, brick, big windows (Career & Business) | USED Dec 21: cover magazine-maker (cropped, mirrored, black logo) |
+| 1rMDdowJaigcfQm9F9_PD2JEloCosGOOg | Two models in red leather, faces cropped (Manifestation & Vision Boards) | SKIP: faces cut off |
+| 1jVvnha_r9exdt9zMQ1HE31SPmuUwHu-S | Abstract white swirls on black (Manifestation & Vision Boards) | SKIP for magazine topics; maybe a dream-life topic |
+| 1IIFUd5xuonHF-7umrW2WsUV158_PjPiC | Woman on phone among pink parcels with a laptop (Career & Business) | SKIP: Apple logo + readable shipping labels |

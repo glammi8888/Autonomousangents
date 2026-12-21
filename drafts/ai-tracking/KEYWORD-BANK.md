@@ -245,3 +245,15 @@ Order after A-18: A-1, A-2, A-3, A-5, A-6, A-4, A-19, A-8, A-20, A-21, A-17 if t
 | SKIP | ai magazine 850 KD42 | | | mixed intent (AI news magazines), not makers |
 | SMALL | ai vision board generator 100, ai magazine cover generator 60 | | | phrases inside A-22 / best-vision-board-apps |
 DECISION (Megan, Dec 21, word for word: "Yes say AI"): articles may say ISSUE11 uses AI to build your magazine. Stay within design/PRODUCT-ARCHITECTURE.md ("AI turns the user's World + Scribe content into their personal magazine. The user can modify the magazine through prompting."); no other AI promises.
+
+### Zine + magazine-making cluster (Megan Dec 21: "can you find keywords in that niche but low competiton?"), Mangools US Dec 21
+Zines are small homemade magazines: same reader as ISSUE11 (makes things from her saves), much easier than "magazine maker" (KD 55).
+| # | Keyword (+ folded terms) | Searches | KD | Action |
+|---|---|---|---|---|
+| Z-1 | zine ideas (+ personal zine 60 KD28, magazine ideas 880, magazine page ideas 120) | 2,900 | 21 | NEW listicle "50 Zine Ideas" incl. a personal/about-you zine section. NEXT after the current queue. |
+| Z-2 | zine template (+ 8 page zine 390, free zine 210 KD15, free printable zines 100) | 5,300 | 22 | NEW how-to with a free printable 8-page zine template. Needs a real PDF (Editor agent can design it) before it is worth writing. |
+| Z-3 | how to make a zine (+ diy zine 1,600, designing a zine 510, creating a zine 280, zine maker 840, digital zine 1,100 KD33, zine magazine 440 KD26) | 7,300 | 36 | NEW step-by-step guide; links to Z-1 and Z-2. |
+| FOLD | magazine collage ideas 310 | | | add H2 to live magazine-collage |
+| FOLD | mini magazine 460, scrapbook magazine 430 | | | H2s inside Z-3 / how-to-make-a-magazine |
+| SKIP | self magazine 2,400 KD46 (the Self brand), photo magazine 860 KD41, family magazine 540 KD37 | | | brand or mixed intent / harder |
+| SKIP (too small) | magazine about yourself, all about me magazine, custom/personalized magazine gift, year in review magazine | 10 to 50 | | phrases inside articles only |

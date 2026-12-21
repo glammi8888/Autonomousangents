@@ -37,13 +37,14 @@ Audit: .claude/skills/addictive-apps (6-question framework, Tim/ZipZap progressi
 2. **Level-up ceremony, in the You tab:** her level lives in **You** (Megan's pick). Level up → 2 s build-up → the new level revealed, numbers counting up, vibration → a shareable level card ("Level 4 · Main character era").
 3. **No dead end:** when a list is done, the Editor asks "What's the next step?" → a new list from her answer. There's always a next move.
 4. **Day 1:** her first manifestation and first list happen in the first session, on the first Home visit right after onboarding (onboarding stays locked).
-- **Streaks, decided (Megan, Dec 12, word for word: "Yes we can do streaks when it only goes up"):** a streak counter that only ever goes up: every week with at least one action adds 1, a quiet week adds nothing and never removes anything. No resets, no "you lost your streak", no guilt.
+- **Streaks, UPDATED Dec 21 (Megan, Dec 21, word for word: "Let's delete those rules" + "We are making the app addictive"):** the "only goes up / no resets / no guilt" rule below is deleted. Daily streaks that reset (like the "10-day streak" in her Dec 21 screens) are allowed.
+- ~~**Streaks, decided (Megan, Dec 12, word for word: "Yes we can do streaks when it only goes up"):** a streak counter that only ever goes up: every week with at least one action adds 1, a quiet week adds nothing and never removes anything. No resets, no "you lost your streak", no guilt.~~ (replaced Dec 21)
 
 ## 5. Not magazine content
 Actions themselves never become pages (no "Book yourself a facial" pages). Her magazine = her world (saves, photos, journal, proof photos she chooses) + the rewards that decorate it.
 
 ## 6. Guardrails (her brand, research-backed)
-No streaks that reset · no punishments · no notifications that guilt ("You missed...") · celebration only on her action · she can pause any manifestation · "Delete all my data" covers it all.
+Deleted Dec 21 (Megan: "Let's delete those rules"): no streaks that reset · no punishments · no guilt notifications. Still in place: celebration only on her action · she can pause any manifestation · "Delete all my data" covers it all.
 
 ## 7. Timing (OPS recommendation)
 - **Round 1 (ready, waiting on the 2 files):** page maker, audit fixes, Home, animation. Plus small change: actions stop being a page source; "I did it" → "You did it!" with no auto page.

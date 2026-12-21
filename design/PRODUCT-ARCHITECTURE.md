@@ -50,7 +50,7 @@ This is a hard product rule. It overrides earlier Design Room proposals wherever
 >
 > Lucky Star also remembers what the user wants and can suggest **one simple "Next Move" per week** to help them embody the person they want to become.
 >
-> ISSUE11 is a low-pressure habit tracker for one small action at a time, and your progress shows up as pages of your own magazine. Do NOT turn it into a productivity, task-management or chatbot app: no giant task lists, no counts that reset, no guilt. **Updated Dec 12 (Megan: "Yes let's remove that rule"):** manifestations → actions → rewards and levels is now the core loop (design/MANIFEST-ACTIONS-REWARDS-LOGIC-2026-12-12.md); levels and streaks only go up. (Megan, Dec 10: "Yes let's make the app addictive and irresistible")
+> ISSUE11 is a low-pressure habit tracker for one small action at a time, and your progress shows up as pages of your own magazine. Do NOT turn it into a productivity, task-management or chatbot app: no giant task lists. **Updated Dec 21 (Megan, Dec 21, word for word: "Let's delete those rules" + "We are making the app addictive"):** the "no counts that reset / no guilt" rule is deleted; daily streaks that reset are allowed. **Updated Dec 12 (Megan: "Yes let's remove that rule"):** manifestations → actions → rewards and levels is now the core loop (design/MANIFEST-ACTIONS-REWARDS-LOGIC-2026-12-12.md); levels and streaks only go up. (Megan, Dec 10: "Yes let's make the app addictive and irresistible")
 >
 > ### PRODUCT PHILOSOPHY
 >

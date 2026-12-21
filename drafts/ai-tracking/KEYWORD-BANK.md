@@ -250,7 +250,7 @@ DECISION (Megan, Dec 21, word for word: "Yes say AI"): articles may say ISSUE11 
 Zines are small homemade magazines: same reader as ISSUE11 (makes things from her saves), much easier than "magazine maker" (KD 55).
 | # | Keyword (+ folded terms) | Searches | KD | Action |
 |---|---|---|---|---|
-| Z-1 | zine ideas (+ personal zine 60 KD28, magazine ideas 880, magazine page ideas 120) | 2,900 | 21 | NEW listicle "50 Zine Ideas" incl. a personal/about-you zine section. NEXT after the current queue. |
+| Z-1 | zine ideas (+ personal zine 60 KD28, magazine ideas 880, magazine page ideas 120) | 2,900 | 21 | DONE Dec 21: draft zine-ideas (Megan: "Write zine ideas"). NEXT: Z-3 how to make a zine (Z-2 needs a printable PDF first). |
 | Z-2 | zine template (+ 8 page zine 390, free zine 210 KD15, free printable zines 100) | 5,300 | 22 | NEW how-to with a free printable 8-page zine template. Needs a real PDF (Editor agent can design it) before it is worth writing. |
 | Z-3 | how to make a zine (+ diy zine 1,600, designing a zine 510, creating a zine 280, zine maker 840, digital zine 1,100 KD33, zine magazine 440 KD26) | 7,300 | 36 | NEW step-by-step guide; links to Z-1 and Z-2. |
 | FOLD | magazine collage ideas 310 | | | add H2 to live magazine-collage |

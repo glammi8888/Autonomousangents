@@ -131,6 +131,8 @@ Allowed: better ways of working. Never allowed: weakening tests, the App Store c
 
 ## Lessons
 
+- 2026-12-22 Megan (word for word): "the notes one please follow the format of the one that went viral for us", "project isn't necessary", "also please use the verbiage of the pins i sent you". Notes pins = black iPhone Notes, plain title (no 'Project:'), 3 sections x 3 dash items in casual lowercase ("or just walk lol", "water. actually"), white footer bar with logo + free kit line + "Get it free at issue11.app →". Use audience words: lock in, tiny habits, let go to level up, new chapter energy, same girl bigger dreams, unrecognizable (see AUDIENCE-VERBIAGE-LEVELUP-2026-12-19.md). Generator: carousels-v3/gen-notes-v2.js.
+
 - 2026-12-22 Megan (word for word): "make it similar (the writing) to the original content fonts and style" and "keep the notes app format too since it worked so well". On-pin writing: soft lowercase serif italic (Playfair / DM Serif) on photos, Caveat handwriting loops, plain lowercase sans, big serif caps; already-happened lines in the inspo-megan voice ("it all worked out", "spoiled by the universe", "babe, you're a big deal. act like it."). Keep iPhone Notes pins in every batch.
 
 - 2026-12-22 Megan (word for word): "Ok the copy needs to be outcome focused" and the viral-pin voice: short first-person lines. Her outcome labels for 'me' + labels pins: "Reaching full potential, Being my own dream girl, Hot & sexy, Disciplined, Smart, Success, Having it all". Write on-pin copy as the result the viewer gets (no guarantees, no income promises), keep logo and issue11.app on every pin.

@@ -39,7 +39,7 @@ Megan, Dec 22, word for word: "Also the dopamine menu could have some icons that
 | matcha latte, tea, espresso, candle, headphones, cat | bath, robe, mat, reformer, racket, camera | luggage, perfume, handbag, chateau, convertible, soft-serve |
 
 - **Keep 12 to 18, not all of them.** The rest stay a reason to open the app.
-- **Check before build:** (1) each sticker is in the current app build; (2) Megan confirms where the art came from and that it may be used on the website and inside a free download. The source of the Dec 14 packs isn't written down, and many marketplace licences ban this use (drafts/rewards/2026-12-12-STICKER-SOURCING.md).
+- **Check before build:** (1) each sticker is in the current app build; (2) source ANSWERED: Megan, Dec 22, word for word: "We made it with ChatGPT". So no marketplace licence applies. Still look at each chosen sticker for brand logos or lookalikes of real products before it goes public.
 - Sticker files stay out of the public repo (Dec 19 rule). Small web-size copies on the page, not the full-size originals.
 
 ## Pieces
@@ -49,4 +49,3 @@ Megan, Dec 22, word for word: "Also the dopamine menu could have some icons that
 
 ## Questions for Megan
 1. Email before download, or free download? Recommended: free download, then an optional "email me my menu". More people finish it and share it, and AI answers can recommend it as free.
-2. Where did the sticker art come from (made by you with AI, or bought)? Needed before it goes in a public download.

@@ -77,3 +77,7 @@ Dec 25: 14:40 T7-diva 479657107
 Dec 26: 14:40 T4-plan 479656992
 Dec 27: 12:00 T6-secret 479657008
 Dec 22 to 26 now carry the 6 regular pins plus these extras. Dec 27 onward still has no regular 6/day: need about 42 new pins a week.
+
+## Dec 22 Notes pins (Megan: "you can schedule 2 note pins today"). Images in drafts/pinterest/batch4-pins/ (26 built, verified live). AI flags off for Notes (no people).
+Dec 22: 11:50 NV01-full-potential 480834174 (vision-board-kit, board 941) · 20:25 NV02-locked-in 480834222 (rebrand-kit, board 940)
+Waiting for Megan's pace: remaining 24 (8 Notes, 16 other: big type, photo lines, labels, memes) in batch4-pins/. She said "2 per day"; unclear if all pins or Notes only.

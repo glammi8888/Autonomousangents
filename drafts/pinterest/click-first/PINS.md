@@ -91,3 +91,12 @@ Dec 22 to 26 also carry the regular 6 a day plus the 7 TOFU memes (see above). D
 Film: 03-vision 480871073 · 02-reset 480871133 · 05-glowup 480871208 · 09-journal 480871260 · 06-habits 480871306 · 10-money 480871972 · 12-selfcare 480872034 · 13-rewards 480872102 · 08-streak 480872140
 TOFU: T2-shower 480872207 · T3-pilates 480872825 · T4-plan 480872893 · T5-affirm 480872965 · T6-secret 480873012 · T7-diva 480873063
 Not changed: T1-grapes (Dec 22 08:50, likely already published) and film pins that already show the logo in the card header (01, 04, 07, 11, 14). Dec 24 19:10 A5/F5 etc and angel-number/aura pins from earlier batches have their own logo rules and were left alone.
+
+## Dec 22 batch 9: 31 text-only pins scheduled (Megan: "Schedule and repoint"). Images drafts/pinterest/batch9-pins/. All link to https://issue11.app/rebrand-kit (glow up kit only, Megan: "promote glow up kit only from now on"). utm_content = b9-<id>. Logo top, issue11.app bottom as plain text.
+Dec 31: 07:10 R1-fur 481320383 · 10:20 H1 481320747 · 13:10 R2 481320772 · 16:20 S1 481321074 · 19:10 G1 481321094 · 21:40 S10 481321237
+Jan 1: 07:10 R3 481321494 · 10:20 H2 481321521 · 13:10 S3 481321548 · 16:20 S13 481321816 · 19:10 G2 481321840 · 21:40 S5 481321871
+Jan 2: 07:10 R4 481322130 · 10:20 H3 481322184 · 13:10 S14 481322231 · 16:20 S2 481322509 · 19:10 G3 481322549 · 21:40 S8 481322592
+Jan 3: 07:10 R5 481322896 · 10:20 S4 481322936 · 13:10 S6 481322969 · 16:20 S11 481323213 · 19:10 R6 481323247 · 21:40 S9 481323267
+Jan 4: 07:10 S7 481324060 · 10:20 H4 481324094 · 13:10 R7 481324132 · 16:20 S12 481324405 · 19:10 S15 481324441 · 21:40 S16 481324476
+Jan 5: 07:10 S17 (see Metricool)
+Not scheduled: batch 5 (Notes NV19 to NV26 and 16 others) for Dec 31 to Jan 3, and the two black and white cards (Megan removed them).

@@ -45,6 +45,7 @@
 "tools/framer/i11-firstmention.mjs": "e487e54e5483063db2674847161365374fcf3c02",
 "tools/framer/i11-head.mjs": "b3cdc8dd3a4ce8559560e9a09d2e6d20fb4b3c9a",
 "tools/framer/i11-inexact.mjs": "a94c46a546eaa69951d79e31343b594c1cf7958b",
+"tools/framer/i11-inshort.mjs": "7fb068b9aa58f521d69dd9603b81372d225fd065",
 "tools/framer/i11-list.mjs": "5bef71e8b9ad0243b6863a36d237fd98c16bb9e6",
 "tools/framer/i11-mpfaq.mjs": "132cf800ae124159dafc07d155b9552b48b8763e",
 "tools/framer/i11-notscan.mjs": "ed3b108aa7b9120cdd65cbd5d5d81e090688dc1b",
@@ -54,6 +55,9 @@
 "tools/framer/i11-rawfield.mjs": "debd2f626e49b8d1a34067be20e37dbccd754116",
 "tools/framer/i11-replace.mjs": "8bd70bbd74641a0e16a0ed47869e4c7f6182da30",
 "tools/framer/i11-set-cover.mjs": "e643da8088a7b724bc59ddea6b99da28d5bd97e9",
+"tools/framer/i11-strayfix.mjs": "513dc8d2cf3180fba93598a5f2d4a463b21a430f",
+"tools/framer/i11-strayscan.mjs": "1216af30ddf3678048d99dfdc166bb167f6c6910",
+"tools/framer/i11-upimg.mjs": "1a569c1b5cafce82b0a992fd01a221b2eac36d1d",
 "tools/framer/i11-vbfaq.mjs": "777c88bca480f250546060dc6e34c154db2f0c81",
 "tools/framer/related.mjs": "dda835feafd42c0ea900e4827f47860e250bd4b8",
 "tools/graphs/graphs.py": "11a29a62524ccc32589b321566388b8d8b7dfa6a"

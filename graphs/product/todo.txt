@@ -1,7 +1,3 @@
 /home/user/Autonomousangents/design/MANIFEST-ACTIONS-REWARDS-LOGIC-2026-12-12.md
 /home/user/Autonomousangents/design/PRODUCT-ARCHITECTURE.md
-/home/user/Autonomousangents/design/SHIP-BAR.md
-/home/user/Autonomousangents/design/V1.2-VISION-BOARD-LOGIC.md
-/home/user/Autonomousangents/design/magazine/PAGE-MAKER-LOGIC-2026-12-12.md
-/home/user/Autonomousangents/design/magazine/REWARDS-ADDONS-LOGIC-2026-12-12.md
-/home/user/Autonomousangents/design/magazine/inspo/2026-12-12-mazing/README.md
+/home/user/Autonomousangents/design/VISUAL-QA.md

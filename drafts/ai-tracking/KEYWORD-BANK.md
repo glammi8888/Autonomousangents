@@ -272,3 +272,16 @@ Zines are small homemade magazines: same reader as ISSUE11 (makes things from he
 | 6 | Aesthetic quiz | what is my aesthetic quiz 1,100 KD32 (+ aesthetic quiz 3,300 KD45) | 1,100 | 32 |
 | - | Vision board kit page (live): target these | vision board printables 1,100 KD31, free vision board template 880 KD36, vision board template 8,500 KD41, vision board pictures 16,600 KD35 | | |
 | Skip | too hard or too small | vision board maker 2,500 KD71, mood board maker 2,100 KD55, manifestation journal pdf 60, 369 method template 10 | | |
+
+**Goals + rewards + manifestation lead magnets (Megan Dec 22: "Around goal setting" · "Reward system goal setting" · "Manifestation" · "Making manifestation work")**, Mangools US Dec 22
+| Pick | Lead magnet | Keyword | Searches | KD |
+|---|---|---|---|---|
+| TOP | Dopamine menu maker / template (reward menu for adults) | dopamine menu 6,000 KD15 · dopamine menu ideas 730 KD25 · dopamine menu template 430 KD17 | ~7,200 | 15 |
+| 2 | Goal kit: worksheet + tracker + resolutions page | goal setting worksheet 2,100 KD31 · goal tracker 2,300 KD22 · goal setting template 1,300 KD33 · new year goals template 250 KD21 | | |
+| 3 | Goal-to-steps generator | smart goal generator | 500 | 19 |
+| 4 | Manifestation starter guide + workbook ("making manifestation work") | manifestation guide 350 KD13 · inspired action 160 KD15 · manifestation exercises 100 KD14 · manifestation journal printable 110 KD20 · manifestation workbook 90 KD10 | ~800 | 10 to 20 |
+| 5 | Check from the universe (printable, personalised) | check from the universe 430 KD19 · universe check 190 · manifestation check 180 KD18 · abundance check 110 KD17 | ~900 | 17 to 19 |
+- TRAP: "manifestation generator" 2,900 KD13 is NOT a tool search. SERP Dec 22 = Human Design "Manifesting Generator" personality type. Skip.
+- dopamine menu SERP Dec 22: ADDitude, Mayo Clinic, UBC, but DA 21 (#4) and DA 35 (#7) rank and no interactive tool is in the top 10. Rooted in ADHD content: no clinical claims.
+- Avoid the name "12 Week Year" (book brand). Reward phrases for goals (reward system for goals/yourself, habit reward system) have ~0 searches: use inside pages only.
+- SERPs for goal tracker, smart goal generator, zine template, affirmation generator NOT checked yet; check intent before building.

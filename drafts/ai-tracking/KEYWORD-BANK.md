@@ -260,3 +260,15 @@ Zines are small homemade magazines: same reader as ISSUE11 (makes things from he
 | FOLD | mini magazine 460, scrapbook magazine 430 | | | H2s inside Z-3 / how-to-make-a-magazine |
 | SKIP | self magazine 2,400 KD46 (the Self brand), photo magazine 860 KD41, family magazine 540 KD37 | | | brand or mixed intent / harder |
 | SKIP (too small) | magazine about yourself, all about me magazine, custom/personalized magazine gift, year in review magazine | 10 to 50 | | phrases inside articles only |
+
+### Lead magnet demand (Megan Dec 22: "What other lead magnets could we create from an AEO SEO perspective" + "Where is there demand and low competition"), Mangools US Dec 22
+| Rank | Lead magnet | Keyword | Searches | KD |
+|---|---|---|---|---|
+| 1 | One-sheet zine template (print, cut, fold) | zine template (+ mini zine template 320, free zine 210 KD15) | 5,300 | 22 |
+| 2 | 2027 calendar (PDF done, needs page) | 2027 calendar printable | 16,800 | 32 |
+| 3 | Wheel of life worksheet | wheel of life template | 1,000 | 18 |
+| 4 | Affirmation generator (free tool) | affirmation generator (+ daily affirmation generator 130 KD8, affirmation cards printable 330 KD14) | 320 | 10 |
+| 5 | Savings challenge (PDF done, needs page) | savings challenge printable | 730 | 28 |
+| 6 | Aesthetic quiz | what is my aesthetic quiz 1,100 KD32 (+ aesthetic quiz 3,300 KD45) | 1,100 | 32 |
+| - | Vision board kit page (live): target these | vision board printables 1,100 KD31, free vision board template 880 KD36, vision board template 8,500 KD41, vision board pictures 16,600 KD35 | | |
+| Skip | too hard or too small | vision board maker 2,500 KD71, mood board maker 2,100 KD55, manifestation journal pdf 60, 369 method template 10 | | |

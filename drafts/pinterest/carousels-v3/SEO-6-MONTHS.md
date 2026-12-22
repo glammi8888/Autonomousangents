@@ -7,3 +7,6 @@ Link: https://issue11.app/free-kits?utm_source=pinterest&utm_medium=carousel&utm
 Board: …941 rebrand. "same text and URL for each card", no paid partnership label, AI-Modified off.
 Alt text: Photo collage cover "6 months to become your own dream girl" and notes-style cards for month 1 define your dream girl, month 2 build the plan, month 3 to 5 start the habits, month 6 make it your normal.
 Keywords: goal setting, habit tracker, 6 month glow up plan, 2027 goals.
+
+
+Dec 22 update (Megan: last slide should be CTA to ISSUE11): film-photo version, 5 slides max for Pinterest: cover, month 1, month 2, month 3 to 6 (merged), CTA slide 'ready to start?' with guest list button and issue11.app. Photos are Megan's generated film images (scratchpad only). Generator: gen-6months-film.js.

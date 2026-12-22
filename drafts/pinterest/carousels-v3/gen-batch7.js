@@ -58,7 +58,7 @@ const PINS={
 'S12-pink':pb('pinkhair','i always win','50% 30%','#fff','#d81b7a'),
 'S13-rollsun':ps('rollsun','ready for the year i planned','50% 30%'),
 'S14-curtain':ps('curtain',"i'll have it all:<br>the career, the love, the life",'50% 20%'),
-'S15-dog1':ps('dog1','slow mornings. big goals.','50% 40%'),
+'S15-dog1':pb('dog1','slow mornings. big goals.','50% 40%','#111','#fff'),
 'S16-dog2':pb('dog2','soft life, hard goals','50% 30%','#ffe3ee','#111'),
 'S17-dog3':ps('dog3','a calm year is a planned year','50% 40%'),
 };

@@ -68,3 +68,12 @@ Dec 24: 19:10 03-vision 479652686 · 21:40 01-goals 479652716
 Dec 25: 07:10 02-reset 479652733 · 10:20 05-glowup 479652995 · 13:10 09-journal 479653011 · 16:20 06-habits 479653027 · 19:10 04-morning 479653045 · 21:40 10-money 479653265
 Dec 26: 07:10 14-checklist 479653278 · 10:20 12-selfcare 479653308 · 13:10 07-questions 479653328 · 16:20 11-monthly 479653518 · 19:10 13-rewards 479653560 · 21:40 08-streak 479653607
 Dec 24 now has 6 pins. Batch 2 covers (L1-L12) not scheduled yet.
+
+## Dec 22 TOFU manifestation meme pins scheduled (Megan: "you can schedule them today and for the next few days", "6 pins per day +"). Images in drafts/pinterest/tofu-pins/. AI flags ON. Extra pins on top of the 6/day.
+Dec 22: 08:50 T1-grapes 479656711 · 17:40 T5-affirm 479656728
+Dec 23: 11:40 T2-shower 479656750
+Dec 24: 14:40 T3-pilates 479656779
+Dec 25: 14:40 T7-diva 479657107
+Dec 26: 14:40 T4-plan 479656992
+Dec 27: 12:00 T6-secret 479657008
+Dec 22 to 26 now carry the 6 regular pins plus these extras. Dec 27 onward still has no regular 6/day: need about 42 new pins a week.

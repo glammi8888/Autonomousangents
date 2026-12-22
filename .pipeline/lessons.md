@@ -957,3 +957,4 @@ Format: `- YYYY-MM-DD · <agent> · <what> · why · cost`
 - 2026-12-22 · OPS Manager · Sign-ups now 9: 1 new Rebrand Kit download (Dec 21, 7:46 PM) added to Resend "General". Megan said 2 new; only 1 forwarded notification reached megansagents@ so far.
 - 2026-12-22 · OPS Manager · Sign-ups now 10: the 2nd new Rebrand Kit download came in a screenshot (Gmail had grouped 2 Framer notifications in one conversation, so forwarding sent only one). Added to Resend "General". LESSON: when Megan says N new but fewer arrive, ask for a screenshot of the grouped conversation; copy the address exactly from it.
 - 2026-12-22 · OPS Manager · Sign-ups now 11: 1 new from the home-page waitlist form (Dec 21, 9:57 PM), added to Resend "General". 5 new this week (goal was 5+).
+- 2026-12-22 · OPS Manager · Sign-ups now 12: 1 new Vision Board Kit download (Dec 22, 12:58 PM), added to Resend "General". 6 new this week.

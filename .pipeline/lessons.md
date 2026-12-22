@@ -131,6 +131,8 @@ Allowed: better ways of working. Never allowed: weakening tests, the App Store c
 
 ## Lessons
 
+- 2026-12-22 Megan (word for word): "Ok the copy needs to be outcome focused" and the viral-pin voice: short first-person lines. Her outcome labels for 'me' + labels pins: "Reaching full potential, Being my own dream girl, Hot & sexy, Disciplined, Smart, Success, Having it all". Write on-pin copy as the result the viewer gets (no guarantees, no income promises), keep logo and issue11.app on every pin.
+
 - 2026-12-22 Megan's film photos are AI-generated people: schedule those pins with isAiGenerated and isAiGeneratedPerson true (Pinterest label). Earlier rule 'AI-Modified off' was for her real photos. Megan (word for word): "remember to cta towards website (or put website on each pin at least) and/or cta towards our lead magnets": every pin carries issue11.app in the footer and links to a free kit.
 
 - 2026-12-22 Megan (word for word): "it's only title and link for pinterest carousels not sure why". Carousel posting packs = title + link only (no description, no alt text field). Put the main keyword in the title.

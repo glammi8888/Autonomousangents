@@ -131,6 +131,8 @@ Allowed: better ways of working. Never allowed: weakening tests, the App Store c
 
 ## Lessons
 
+- 2026-12-22 Megan's film photos are AI-generated people: schedule those pins with isAiGenerated and isAiGeneratedPerson true (Pinterest label). Earlier rule 'AI-Modified off' was for her real photos. Megan (word for word): "remember to cta towards website (or put website on each pin at least) and/or cta towards our lead magnets": every pin carries issue11.app in the footer and links to a free kit.
+
 - 2026-12-22 Megan (word for word): "it's only title and link for pinterest carousels not sure why". Carousel posting packs = title + link only (no description, no alt text field). Put the main keyword in the title.
 - 2026-12-22 Megan, word for word: "I still think we should post 6 pins per day". Latest wins over the drop report's 3 to 5 a day (the report only bans bursts of 20 to 30). Rule: 6 fresh pins a day, spaced out across the day (about every 3 hours, never batched), each a different format and palette. Needs about 42 fresh pins a week, so batches of 12 or more are needed.
 - 2026-12-21 Megan: "different fonts please but i like it" (cover composition kept), then "no" to "Do the new fonts work, and should I schedule these three?" for DM Serif Display + Caveat. Fonts tried on covers so far: Playfair Display + Gaegu, DM Serif Display + Caveat. Do not guess a third pair: ask for a font reference.

@@ -62,3 +62,9 @@ Dec 22: 07:10 K1 vision board cover · 10:20 A1 plan-action-reward (pink aura) �
 Dec 23: 07:10 K3 glow up cover (rose pink) · 10:20 A3 on its way · 13:10 F3 things work out · 16:20 K4 manifest cover · 19:10 A4 spoiled · 21:40 F4 luck shows up
 Dec 24: 07:10 A5 small pretty · 10:20 F5 wants me back · 13:10 A6 promises · 16:20 F6 bed rotting (only 4: 2 more pins needed to hit 6)
 Ids: K1 479572970, F1 479573827, K2 479574043, F2 479574097, K3 479574141, F3 479574176, K4 479574224, F4 479574260, F5 479574293, F6 479574337, A1 479574658, A2 479582229, A3 479582618, A4 479582675, A5 479583046, A6 479583100.
+
+## Dec 22 film-photo pins scheduled (Megan: "we can test these"). Pins in drafts/pinterest/film-pins/, SEO in SEO-FILM-PINS-2026-12-22.md. AI flags ON (AI-generated people).
+Dec 24: 19:10 03-vision 479652686 · 21:40 01-goals 479652716
+Dec 25: 07:10 02-reset 479652733 · 10:20 05-glowup 479652995 · 13:10 09-journal 479653011 · 16:20 06-habits 479653027 · 19:10 04-morning 479653045 · 21:40 10-money 479653265
+Dec 26: 07:10 14-checklist 479653278 · 10:20 12-selfcare 479653308 · 13:10 07-questions 479653328 · 16:20 11-monthly 479653518 · 19:10 13-rewards 479653560 · 21:40 08-streak 479653607
+Dec 24 now has 6 pins. Batch 2 covers (L1-L12) not scheduled yet.

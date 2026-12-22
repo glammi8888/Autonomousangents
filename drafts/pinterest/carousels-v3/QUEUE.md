@@ -32,4 +32,4 @@ HOLD until Megan sends real app screenshots and confirms the app is live (or the
 - APP3 one slide per app feature (vision board, magazine, Editor, actions and rewards) in the one-app-per-slide layout.
 Posting stays by hand (no carousels in Metricool); the ping tasks send her the slides.
 
-- [ ] 2027 strong carousel (built, c2027/, copy in SEO-2027-STRONG.md): send to Megan with posting steps; she posts by hand. Peak Dec 31 to Jan 7.
+- [x] 2027 strong carousel (sent Dec 22 9:41am PT; title + link only, since Pinterest's carousel form has no description) · c2027/1-cover, 2-look-back, 3-one-small-action, 4-see-it-daily, 5-cta. Peak Dec 31 to Jan 7.

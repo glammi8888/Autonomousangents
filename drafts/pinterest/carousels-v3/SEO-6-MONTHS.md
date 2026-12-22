@@ -10,3 +10,8 @@ Keywords: goal setting, habit tracker, 6 month glow up plan, 2027 goals.
 
 
 Dec 22 update (Megan: last slide should be CTA to ISSUE11): film-photo version, 5 slides max for Pinterest: cover, month 1, month 2, month 3 to 6 (merged), CTA slide 'ready to start?' with guest list button and issue11.app. Photos are Megan's generated film images (scratchpad only). Generator: gen-6months-film.js.
+
+Dec 22 posting pack (film-photo version, CTA slide = guest list):
+Title: 6 month plan to become your own dream girl: goals, habits and a routine
+Link: https://issue11.app/?utm_source=pinterest&utm_medium=social&utm_campaign=guest_list&utm_content=6-months-film
+Board: rebrand / self love (…941). Order: cover, month 1, month 2, month 3 to 6, CTA.

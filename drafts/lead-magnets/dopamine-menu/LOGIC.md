@@ -27,6 +27,21 @@ Megan, Dec 22, word for word: "I think we should offer the dopamine menu / And t
 - Credit the idea: popularised in 2020 by Jessica McCabe (How to ADHD); some sources also credit Eric Tivers.
 - No food guilt: treats are never "earned" food or tied to weight.
 
+## App stickers on the menu
+Megan, Dec 22, word for word: "Also the dopamine menu could have some icons that are present in the app"
+
+- **What she does:** every idea comes with its sticker. She taps the idea and the sticker lands on her menu. Typing her own idea lets her pick any sticker from the set.
+- **Why it helps:** she uses the app's stickers before she has the app. Line at the App Store step (draft): "Love the stickers? In ISSUE11, every 5 completed actions earns you a sticker pack for your pages." (5 actions = the app's own copy in the Dec 14 build check; re-check against the live app before launch.)
+- **First set (names from Megan's Drive sticker packs, uploaded Dec 14):**
+
+| Starters (5 min) | Mains (about an hour) | Desserts (the big ones) |
+|---|---|---|
+| matcha latte, tea, espresso, candle, headphones, cat | bath, robe, mat, reformer, racket, camera | luggage, perfume, handbag, chateau, convertible, soft-serve |
+
+- **Keep 12 to 18, not all of them.** The rest stay a reason to open the app.
+- **Check before build:** (1) each sticker is in the current app build; (2) Megan confirms where the art came from and that it may be used on the website and inside a free download. The source of the Dec 14 packs isn't written down, and many marketplace licences ban this use (drafts/rewards/2026-12-12-STICKER-SOURCING.md).
+- Sticker files stay out of the public repo (Dec 19 rule). Small web-size copies on the page, not the full-size originals.
+
 ## Pieces
 1. Page + tool (Framer code component, same approach as the cover maker).
 2. Article "Dopamine Menu Ideas" (730/mo + template 430). Can publish BEFORE the app launches with the waitlist link, so Google has time to rank it; swap to the App Store badge at launch.
@@ -34,3 +49,4 @@ Megan, Dec 22, word for word: "I think we should offer the dopamine menu / And t
 
 ## Questions for Megan
 1. Email before download, or free download? Recommended: free download, then an optional "email me my menu". More people finish it and share it, and AI answers can recommend it as free.
+2. Where did the sticker art come from (made by you with AI, or bought)? Needed before it goes in a public download.

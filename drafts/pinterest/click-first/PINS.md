@@ -56,3 +56,9 @@ Dec 19: L1-discipline crop fixed (Megan: "she is cropped in the face"), crop pos
 
 SCHEDULED Dec 18 17:24 PT after Megan "Schedule all six" (autoPublish, /free-kits, SEO titles from SEO-PACK-LEVELUP-2026-12-19.md): L4-whole-life Dec 22 12:53 (475368916) · L2-manifestation Dec 22 20:07 (475368953, board …943, campaign journal) · S6-level-up Dec 23 08:19 (475368982) · L3-looks Dec 23 12:53 (475369008) · L1-discipline Dec 23 20:07 (475369024, board …941) · S4-morning-routine Dec 24 08:19 (475369054, board …941).
 Also scheduled earlier from this session: M1 Dec 19 12:53 · M2 Dec 19 20:07 · M3 Dec 20 08:19 · M4 Dec 20 12:53 · MG4 baddies-only Dec 20 20:07 · S1 Dec 21 08:19 · S2 Dec 21 12:53 · S3 Dec 21 20:07. Next empty slot: Dec 24 12:53 PT.
+
+## Scheduled Dec 21 (Megan: "Pink is right, post" / "schedule baby!"): 16 pins, 6 a day, all autoPublish, kit-page links with utm_medium=social&utm_campaign=free_kit
+Dec 22: 07:10 K1 vision board cover · 10:20 A1 plan-action-reward (pink aura) · 13:10 F1 small action first · 16:20 K2 journal cover · 19:10 A2 universe halfway · 21:40 F2 vision to-do
+Dec 23: 07:10 K3 glow up cover (rose pink) · 10:20 A3 on its way · 13:10 F3 things work out · 16:20 K4 manifest cover · 19:10 A4 spoiled · 21:40 F4 luck shows up
+Dec 24: 07:10 A5 small pretty · 10:20 F5 wants me back · 13:10 A6 promises · 16:20 F6 bed rotting (only 4: 2 more pins needed to hit 6)
+Ids: K1 479572970, F1 479573827, K2 479574043, F2 479574097, K3 479574141, F3 479574176, K4 479574224, F4 479574260, F5 479574293, F6 479574337, A1 479574658, A2 479582229, A3 479582618, A4 479582675, A5 479583046, A6 479583100.

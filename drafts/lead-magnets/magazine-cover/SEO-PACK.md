@@ -23,7 +23,7 @@ Put yourself on the cover. Add a photo, give your magazine a name and write the 
 
 ## Copy below the tool
 ### Cover line ideas you can copy
-- "The Year She Chose Herself" → use "The Year I Chose Me" (our voice never says she/her for the reader)
+- "The Year I Chose Me"
 - "27 Things I Learned Before 27"
 - "Protecting My Peace: A Field Guide"
 - "One Small Action a Week (and What Happened)"

@@ -11,13 +11,14 @@
 ".claude/agents/the-editor.md": "d362c94965a3905ab7650f056f325d6243078303",
 ".claude/commands/decision-brief.md": "28dfac169b07aa464536c0bd1de44c229fa1fcaf",
 ".claude/commands/pipeline.md": "be0d5c8091e81b1a401e32a2589fbc5b94d3baa4",
-".claude/vendor/INSTALLED-SKILLS.md": "8870e15ea71c2559983890b24d402b41cc33af4d",
+".claude/vendor/INSTALLED-SKILLS.md": "925e386c0fde4d7345cb3665b1ac1f40ed7f0aa7",
 ".pipeline/ANTI-SLOP.md": "c5081e91888cbd112285e89c5a38ad849988af26",
 ".pipeline/README.md": "81a64e0172f26deaddca38446c40cd11cf91ce17",
 ".pipeline/acceptance-criteria.md": "d8968e966e5d796c52c48e6f5d32102fa2bb8e0c",
 ".pipeline/app-store-checklist.md": "46a1a3b363458423584f4a79790c10b9fafe7d3c",
-".pipeline/lessons.md": "e1d95978f92e0f33a324c7f9e9efea7f31584b3c",
+".pipeline/lessons-archive.md": "864677e413856cce49e8a35875c9c1bb5d1fe011",
+".pipeline/lessons.md": "3426483211caa483a069d727c18b0e1230cb6882",
 ".pipeline/request.md": "f42af7ca63439d061a657830b7f4788f7e30bd91",
 ".pipeline/spec.md": "578790698bbeea7fb0bf806f059c22eeeb483cfc",
-"CLAUDE.md": "fdc19fd05f4ba9eb6ac593763cb195a255c5838f"
+"CLAUDE.md": "792ae3eb5be759d1fb04d66e21ff78586a6e1dac"
 }

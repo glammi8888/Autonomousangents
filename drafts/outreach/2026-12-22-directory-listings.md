@@ -27,7 +27,7 @@ Rules: free listings only (skip anything that asks to pay, or check with Megan f
 - **Tagline (60 chars):** Turn your Pinterest saves into your own personal magazine
 - **Short description (160 chars):** ISSUE11 is an iPhone app that turns your saves, photos and journal lines into a personal magazine about the life you're building. Pinterest meets a habit tracker.
 - **Long description:**
-  You've saved enough. ISSUE11 turns your Pinterest saves, your camera roll and a few honest lines about the life you want into your own personal magazine. Its AI lays out the pages; you change them by asking. Pick up to three things you want, take one to three small actions a week, and your magazine grows with every one. Think Pinterest meets a habit tracker, with a magazine as the reward. For anyone with a vision board in their camera roll and a Pinterest board called "My Beautiful Life".
+  You've saved enough. ISSUE11 turns your Pinterest saves, your camera roll and a few honest lines about the life you want into your own personal magazine. Its AI lays out the pages; you change them by asking. Pick up to three things you want, take one to three small actions a week, and each one earns rewards for your magazine. Think Pinterest meets a habit tracker, with a magazine as the reward. For anyone with a vision board in their camera roll and a Pinterest board called "My Beautiful Life".
 - **Tags:** AI magazine maker, vision board app, manifestation app, journaling app, personal magazine, Pinterest, habit tracker
 - **Pricing:** say only what the live site says (waitlist); no prices.
 - **Logo / screenshot:** ISSUE11 logo (logo-black.png) and one App Store screenshot.

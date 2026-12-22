@@ -31,7 +31,7 @@ Put yourself on the cover. Add a photo, give your magazine a name and write the 
 - "Future Me, Explained"
 
 ### Want the whole magazine, not just the cover?
-ISSUE11 is our app: you bring your Pinterest saves, photos and a few honest lines about the life you want, and its AI turns them into your own personal magazine that grows with every small action you take. Join the waitlist at issue11.app.
+ISSUE11 is our app: you bring your Pinterest saves, photos and a few honest lines about the life you want, and its AI turns them into your own personal magazine, and your small weekly actions earn rewards for it. Join the waitlist at issue11.app.
 
 ## FAQ (+ FAQPage JSON-LD)
 1. **Can I make a magazine cover of myself for free?** Yes. Upload your photo, name your magazine, write your cover lines and download the cover free.

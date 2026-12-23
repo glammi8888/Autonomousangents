@@ -6,6 +6,8 @@ Megan, Dec 22, word for word: "I think we should offer the dopamine menu / And t
 **Why:** dopamine menu 6,000 searches/mo KD15 · dopamine menu ideas 730 KD25 · dopamine menu template 430 KD17 (Mangools US, Dec 22). No interactive tool seen in Google's top 10.
 **Launch gate:** ISSUE11 not found in the US App Store on Dec 22. The page goes live only when the real App Store link works.
 
+**Wow bar (Megan, Dec 23):** see ../WOW-BAR.md. Proposed wow moment: stickers land on a menu that opens like a real restaurant menu, with her name as the house.
+
 ## The page, top to bottom (issue11.app/dopamine-menu)
 | Step | She sees | She does | Where it goes | Underneath |
 |---|---|---|---|---|

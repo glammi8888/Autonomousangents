@@ -316,3 +316,18 @@ Never promise printed delivery by a date until print is confirmed (Dec 3 rule).
 | O-8 | Going away + new job | going away gifts for friends 1,600 KD31 · new job gift 1,300 KD28 | the friendship so far |
 | O-9 | Family yearbook | family yearbook 190 KD11 | small, easy, fits the product |
 | Skip | too broad | housewarming gift ideas 24,900 KD45 · bridal shower gift ideas 16,900 KD42 | |
+
+### CONTENT FOCUS (Megan Dec 23, word for word: "I mean I think we should play the magazine gift during holidays / Then self improvement and manifestation / We are solving the problem of people saying that "manifestation is not working"")
+- **Core, all year:** manifestation + self-improvement. The problem we solve: "manifestation is not working".
+- **Holidays only:** the magazine as a gift (H rows). Year-round occasions (O rows) are PARKED unless Megan says so.
+- Mangools US Dec 23. Few people type the complaint; they type the doubt.
+
+| Row | Keywords | Action |
+|---|---|---|
+| N-1 | is manifestation real 3,800 KD40 · is manifesting real 3,000 KD36 · does manifestation work 2,700 KD38 · does manifesting work 2,200 KD39 · does manifestation actually work 420 | REFRESH live does-manifestation-work (barely shown on Google yet): add "Is Manifestation Real?" + "Why Is My Manifestation Not Working?" H2s, In short box, links |
+| N-2 | why is my manifestation not working 30 KD12 · manifestation not working 30 KD23 · why manifestation doesn't work 60 KD33 · law of attraction not working 10 · manifestation mistakes 10 | NEW article, small volume but it's our exact problem and what people ask AI. Also track 2 to 3 AI prompts |
+| N-3 | limiting beliefs 1,500 KD9 | NEW article, easiest win in the cluster |
+| N-4 | inspired action 160 KD15 · how to take inspired action 10 | NEW article or H2 in N-2; our answer to the problem |
+| N-5 | signs your manifestation is coming 130 KD22 · how long does manifestation take 40 KD19 | later |
+
+Tone: never mock belief or blame the reader ("We don't shame people when manifestation doesn't work", design/POSITIONING.md). Never promise results.

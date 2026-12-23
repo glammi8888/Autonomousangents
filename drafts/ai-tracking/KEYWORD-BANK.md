@@ -285,3 +285,20 @@ Zines are small homemade magazines: same reader as ISSUE11 (makes things from he
 - dopamine menu SERP Dec 22: ADDitude, Mayo Clinic, UBC, but DA 21 (#4) and DA 35 (#7) rank and no interactive tool is in the top 10. Rooted in ADHD content: no clinical claims.
 - Avoid the name "12 Week Year" (book brand). Reward phrases for goals (reward system for goals/yourself, habit reward system) have ~0 searches: use inside pages only.
 - SERPs for goal tracker, smart goal generator, zine template, affirmation generator NOT checked yet; check intent before building.
+
+### Holiday / gift calendar 2027 (Megan Dec 23, word for word: "We should also work on holiday events? Like Valentine's Day for a magazine gift / Any other holidays to think of ?"), Mangools US Dec 23
+Volumes are monthly averages over a year, so the holiday month itself is higher. SERPs NOT checked yet: check intent before writing (personalized gift searches are probably shops). "[holiday] magazine" searches are tiny (10 to 40), so the magazine is the idea INSIDE a bigger article.
+
+| Row | Write by | Holiday | Keywords | Magazine angle |
+|---|---|---|---|---|
+| H-1 | Dec 23 to 31 | Galentine's Day (Feb 13) | galentines day ideas 9,700 KD16 · galentines day party ideas 1,100 KD35 | magazine + vision board party, each friend makes a cover |
+| H-2 | Dec 23 to Jan 5 | Valentine's Day (Feb 14) | personalized valentines gifts 6,500 KD30 · diy valentines gifts for boyfriend 360 | "The Us Issue". Self-love version: self love valentines day 140 |
+| H-3 | early Feb | Mother's Day (May 9) | personalized mothers day gifts 77,500 KD35 (diy 5,700 KD52) | "The Mom Issue" |
+| H-4 | March | Father's Day (Jun 20) | personalized fathers day gifts 33,400 KD30 | "The Dad Issue" |
+| H-5 | February | Graduation (May to Jun) | personalized graduation gifts 3,800 KD38 · graduation magazine 100 + cover 90 (replaces P4's April date) | their cover |
+| H-6 | March | Summer | summer bucket list 16,400 KD19 · summer vision board 470 | links bucket-list-ideas |
+| H-7 | June | Fall | fall bucket list 3,200 KD17 | |
+| H-8 | anytime | Anniversary | personalized anniversary gifts 3,500 KD38 · one year anniversary gifts for boyfriend 1,300 KD31 · diy anniversary gifts 790 KD28 | "Volume 1" of the couple |
+| H-9 | January | Spring | spring bucket list 590 KD13 · spring reset 140 KD9 | |
+
+Never promise printed delivery by a date until print is confirmed (Dec 3 rule).

@@ -50,3 +50,16 @@ how-to-make-a-magazine-cover (anchor: "free magazine cover maker") · magazine-m
 4. Add "magazine cover maker" + "personalized magazine cover" to rank tracking (swap out sub-100 keywords if at the cap).
 5. Add the tool to drafts/outreach/2026-12-22-directory-listings.md (free tools are what AI-tool directories list).
 6. Never use real magazine names or logos as templates (trademarks; guideline also in the cover article).
+
+## Preview review: "ISSUE11 Cover Studio" (Megan's screen recording, Dec 22; 32 seconds, no sound)
+Seen: 3D chrome logo intro with Skip · "YOU'RE ON THE COVER." · Upload your photo / Surprise me · 5 looks · editor tabs Photo, Text, Stickers, Logo, Layout · 3D view · Download · sticker sets Birthday, Graduation, Friendship, Love, Originals. Built in ChatGPT, private preview. NOT seen: upload, Text tab, download, email step.
+
+Before launch:
+1. **Public page on issue11.app.** The shared preview asks visitors to sign in to ChatGPT, so nobody else (Google included) can use it there.
+2. **Shorter intro.** About 6 seconds before the tool appears. Aim for 2, once per visitor.
+3. **iPhone check still open** (ChatGPT's own note: mobile browser check was blocked). Test upload, drag, download in Safari.
+4. **Small cover text gets lost** on busy photos ("FLASHPOINT" on the silver photo). Add a soft shadow or auto light/dark.
+5. **Default cover shows the name MEGAN + "The Founder Issue".** Standing rule: no Megan's name in visible ISSUE11 copy. Her call to keep or swap.
+6. **Words for Google:** keep the H1, add "Free magazine cover maker" as real text right under it, plus the copy + FAQ above, in the page itself.
+7. **"Your photo stays on this device"** must stay true through download and the email step.
+8. Idea: a cover line from "What are you manifesting?" and a Galentine's / Valentine's set for February.

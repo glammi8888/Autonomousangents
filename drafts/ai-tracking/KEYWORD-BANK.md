@@ -334,3 +334,5 @@ Tone: never mock belief or blame the reader ("We don't shame people when manifes
 
 ### J-1 "X apps we are jealous of" (Megan Dec 23, word for word: "I also want to write an article of "X apps we are jealous of" lol")
 A share + backlink piece, not a search piece (volume not checked). Publish once ISSUE11 is on the App Store, then send it to each app we praise. Needs Megan's own picks and reasons: never invent them. Candidates to offer: Finch, Duolingo, Letterboxd, Co-Star, Spotify (Wrapped), Pinterest. Verify every fact before publishing. Warm, no digs.
+
+| C-1 | magazine cover lines (+ cover line ideas, magazine headline ideas) | 120 | n/a (page one has DA 14, DA 5 and DA 15 sites, Dec 23) | NEXT to write: "Magazine Cover Lines" ideas article that sends readers to issue11.app/cover-studio (Megan Dec 23: "now let's create ways to bring traffic to it"). Plan: drafts/lead-magnets/magazine-cover/TRAFFIC-PLAN.md. All "cover maker" keywords belong to /cover-studio itself |

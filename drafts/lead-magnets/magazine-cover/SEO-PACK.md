@@ -1,6 +1,6 @@
 # SEO pack: free magazine cover maker page (Dec 22, 2026)
 
-Megan Dec 22: "we're working on a magazine cover maker free right now on our website" / "amazing !!!" (on this plan). Page URL assumed: issue11.app/magazine-cover-maker (Nov 29 PLAN.md). Change the links below if the URL differs.
+Megan Dec 22: "we're working on a magazine cover maker free right now on our website" / "amazing !!!" (on this plan). LIVE Dec 23 at https://issue11.app/cover-studio (named Cover Studio). See TRAFFIC-PLAN.md.
 Voice: .claude/skills/issue11-article (warm, honest, her words). Not the locked landing page.
 
 ## Keywords (Mangools US)

@@ -302,3 +302,17 @@ Volumes are monthly averages over a year, so the holiday month itself is higher.
 | H-9 | January | Spring | spring bucket list 590 KD13 · spring reset 140 KD9 | |
 
 Never promise printed delivery by a date until print is confirmed (Dec 3 rule).
+
+### Year-round occasions (Megan Dec 23, word for word: "Also any other occasions ?!"), Mangools US Dec 23. SERPs NOT checked yet.
+| Row | Occasion | Keywords | Magazine angle |
+|---|---|---|---|
+| O-1 | 40th birthday | 40th birthday ideas 12,200 KD18 · 40th birthday gift ideas for her 520 KD33 | "The 40 Issue"; link birthday-magazine |
+| O-2 | 30th birthday | 30th birthday ideas 9,100 KD34 · 30th birthday gift ideas for her 960 KD37 | "The 30 Issue"; fits ICP age 30 to 38 |
+| O-3 | Engagement | engagement gift ideas 10,200 KD28 | their story so far |
+| O-4 | Pregnancy + new mom | pregnancy journal 4,700 KD21 · new mom gifts 4,700 KD26 | "The Before You Issue" (no medical advice) |
+| O-5 | Bachelorette | bachelorette party ideas 11,100 KD31 | bride on the cover |
+| O-6 | New chapter | divorce party ideas 1,200 KD20 · breakup glow up 200 KD26 · how to start over after divorce 190 KD25 | closest to the ICP ("become herself again"); link how-to-start-over. Kind tone, no jokes about pain |
+| O-7 | Retirement | personalized retirement gifts 3,000 KD25 | career in pages |
+| O-8 | Going away + new job | going away gifts for friends 1,600 KD31 · new job gift 1,300 KD28 | the friendship so far |
+| O-9 | Family yearbook | family yearbook 190 KD11 | small, easy, fits the product |
+| Skip | too broad | housewarming gift ideas 24,900 KD45 · bridal shower gift ideas 16,900 KD42 | |

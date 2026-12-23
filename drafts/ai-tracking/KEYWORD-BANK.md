@@ -331,3 +331,6 @@ Never promise printed delivery by a date until print is confirmed (Dec 3 rule).
 | N-5 | signs your manifestation is coming 130 KD22 · how long does manifestation take 40 KD19 | later |
 
 Tone: never mock belief or blame the reader ("We don't shame people when manifestation doesn't work", design/POSITIONING.md). Never promise results.
+
+### J-1 "X apps we are jealous of" (Megan Dec 23, word for word: "I also want to write an article of "X apps we are jealous of" lol")
+A share + backlink piece, not a search piece (volume not checked). Publish once ISSUE11 is on the App Store, then send it to each app we praise. Needs Megan's own picks and reasons: never invent them. Candidates to offer: Finch, Duolingo, Letterboxd, Co-Star, Spotify (Wrapped), Pinterest. Verify every fact before publishing. Warm, no digs.

@@ -260,3 +260,79 @@ Zines are small homemade magazines: same reader as ISSUE11 (makes things from he
 | FOLD | mini magazine 460, scrapbook magazine 430 | | | H2s inside Z-3 / how-to-make-a-magazine |
 | SKIP | self magazine 2,400 KD46 (the Self brand), photo magazine 860 KD41, family magazine 540 KD37 | | | brand or mixed intent / harder |
 | SKIP (too small) | magazine about yourself, all about me magazine, custom/personalized magazine gift, year in review magazine | 10 to 50 | | phrases inside articles only |
+
+### Lead magnet demand (Megan Dec 22: "What other lead magnets could we create from an AEO SEO perspective" + "Where is there demand and low competition"), Mangools US Dec 22
+| Rank | Lead magnet | Keyword | Searches | KD |
+|---|---|---|---|---|
+| 1 | One-sheet zine template (print, cut, fold) | zine template (+ mini zine template 320, free zine 210 KD15) | 5,300 | 22 |
+| 2 | 2027 calendar (PDF done, needs page) | 2027 calendar printable | 16,800 | 32 |
+| 3 | Wheel of life worksheet | wheel of life template | 1,000 | 18 |
+| 4 | Affirmation generator (free tool) | affirmation generator (+ daily affirmation generator 130 KD8, affirmation cards printable 330 KD14) | 320 | 10 |
+| 5 | Savings challenge (PDF done, needs page) | savings challenge printable | 730 | 28 |
+| 6 | Aesthetic quiz | what is my aesthetic quiz 1,100 KD32 (+ aesthetic quiz 3,300 KD45) | 1,100 | 32 |
+| - | Vision board kit page (live): target these | vision board printables 1,100 KD31, free vision board template 880 KD36, vision board template 8,500 KD41, vision board pictures 16,600 KD35 | | |
+| Skip | too hard or too small | vision board maker 2,500 KD71, mood board maker 2,100 KD55, manifestation journal pdf 60, 369 method template 10 | | |
+
+**Goals + rewards + manifestation lead magnets (Megan Dec 22: "Around goal setting" · "Reward system goal setting" · "Manifestation" · "Making manifestation work")**, Mangools US Dec 22
+| Pick | Lead magnet | Keyword | Searches | KD |
+|---|---|---|---|---|
+| TOP | Dopamine menu maker / template (reward menu for adults) | dopamine menu 6,000 KD15 · dopamine menu ideas 730 KD25 · dopamine menu template 430 KD17 | ~7,200 | 15 |
+| 2 | Goal kit: worksheet + tracker + resolutions page | goal setting worksheet 2,100 KD31 · goal tracker 2,300 KD22 · goal setting template 1,300 KD33 · new year goals template 250 KD21 | | |
+| 3 | Goal-to-steps generator | smart goal generator | 500 | 19 |
+| 4 | Manifestation starter guide + workbook ("making manifestation work") | manifestation guide 350 KD13 · inspired action 160 KD15 · manifestation exercises 100 KD14 · manifestation journal printable 110 KD20 · manifestation workbook 90 KD10 | ~800 | 10 to 20 |
+| 5 | Check from the universe (printable, personalised) | check from the universe 430 KD19 · universe check 190 · manifestation check 180 KD18 · abundance check 110 KD17 | ~900 | 17 to 19 |
+- TRAP: "manifestation generator" 2,900 KD13 is NOT a tool search. SERP Dec 22 = Human Design "Manifesting Generator" personality type. Skip.
+- dopamine menu SERP Dec 22: ADDitude, Mayo Clinic, UBC, but DA 21 (#4) and DA 35 (#7) rank and no interactive tool is in the top 10. Rooted in ADHD content: no clinical claims.
+- Avoid the name "12 Week Year" (book brand). Reward phrases for goals (reward system for goals/yourself, habit reward system) have ~0 searches: use inside pages only.
+- SERPs for goal tracker, smart goal generator, zine template, affirmation generator NOT checked yet; check intent before building.
+
+### Holiday / gift calendar 2027 (Megan Dec 23, word for word: "We should also work on holiday events? Like Valentine's Day for a magazine gift / Any other holidays to think of ?"), Mangools US Dec 23
+Volumes are monthly averages over a year, so the holiday month itself is higher. SERPs NOT checked yet: check intent before writing (personalized gift searches are probably shops). "[holiday] magazine" searches are tiny (10 to 40), so the magazine is the idea INSIDE a bigger article.
+
+| Row | Write by | Holiday | Keywords | Magazine angle |
+|---|---|---|---|---|
+| H-1 | Dec 23 to 31 | Galentine's Day (Feb 13) | galentines day ideas 9,700 KD16 · galentines day party ideas 1,100 KD35 | magazine + vision board party, each friend makes a cover |
+| H-2 | Dec 23 to Jan 5 | Valentine's Day (Feb 14) | personalized valentines gifts 6,500 KD30 · diy valentines gifts for boyfriend 360 | "The Us Issue". Self-love version: self love valentines day 140 |
+| H-3 | early Feb | Mother's Day (May 9) | personalized mothers day gifts 77,500 KD35 (diy 5,700 KD52) | "The Mom Issue" |
+| H-4 | March | Father's Day (Jun 20) | personalized fathers day gifts 33,400 KD30 | "The Dad Issue" |
+| H-5 | February | Graduation (May to Jun) | personalized graduation gifts 3,800 KD38 · graduation magazine 100 + cover 90 (replaces P4's April date) | their cover |
+| H-6 | March | Summer | summer bucket list 16,400 KD19 · summer vision board 470 | links bucket-list-ideas |
+| H-7 | June | Fall | fall bucket list 3,200 KD17 | |
+| H-8 | anytime | Anniversary | personalized anniversary gifts 3,500 KD38 · one year anniversary gifts for boyfriend 1,300 KD31 · diy anniversary gifts 790 KD28 | "Volume 1" of the couple |
+| H-9 | January | Spring | spring bucket list 590 KD13 · spring reset 140 KD9 | |
+
+Never promise printed delivery by a date until print is confirmed (Dec 3 rule).
+
+### Year-round occasions (Megan Dec 23, word for word: "Also any other occasions ?!"), Mangools US Dec 23. SERPs NOT checked yet.
+| Row | Occasion | Keywords | Magazine angle |
+|---|---|---|---|
+| O-1 | 40th birthday | 40th birthday ideas 12,200 KD18 · 40th birthday gift ideas for her 520 KD33 | "The 40 Issue"; link birthday-magazine |
+| O-2 | 30th birthday | 30th birthday ideas 9,100 KD34 · 30th birthday gift ideas for her 960 KD37 | "The 30 Issue"; fits ICP age 30 to 38 |
+| O-3 | Engagement | engagement gift ideas 10,200 KD28 | their story so far |
+| O-4 | Pregnancy + new mom | pregnancy journal 4,700 KD21 · new mom gifts 4,700 KD26 | "The Before You Issue" (no medical advice) |
+| O-5 | Bachelorette | bachelorette party ideas 11,100 KD31 | bride on the cover |
+| O-6 | New chapter | divorce party ideas 1,200 KD20 · breakup glow up 200 KD26 · how to start over after divorce 190 KD25 | closest to the ICP ("become herself again"); link how-to-start-over. Kind tone, no jokes about pain |
+| O-7 | Retirement | personalized retirement gifts 3,000 KD25 | career in pages |
+| O-8 | Going away + new job | going away gifts for friends 1,600 KD31 · new job gift 1,300 KD28 | the friendship so far |
+| O-9 | Family yearbook | family yearbook 190 KD11 | small, easy, fits the product |
+| Skip | too broad | housewarming gift ideas 24,900 KD45 · bridal shower gift ideas 16,900 KD42 | |
+
+### CONTENT FOCUS (Megan Dec 23, word for word: "I mean I think we should play the magazine gift during holidays / Then self improvement and manifestation / We are solving the problem of people saying that "manifestation is not working"")
+- **Core, all year:** manifestation + self-improvement. The problem we solve: "manifestation is not working".
+- **Holidays only:** the magazine as a gift (H rows). Year-round occasions (O rows) are PARKED unless Megan says so.
+- Mangools US Dec 23. Few people type the complaint; they type the doubt.
+
+| Row | Keywords | Action |
+|---|---|---|
+| N-1 | is manifestation real 3,800 KD40 · is manifesting real 3,000 KD36 · does manifestation work 2,700 KD38 · does manifesting work 2,200 KD39 · does manifestation actually work 420 | DONE Dec 23 refresh of does-manifestation-work (was barely shown on Google yet): add "Is Manifestation Real?" + "Why Is My Manifestation Not Working?" H2s, In short box, links |
+| N-2 | why is my manifestation not working 30 KD12 · manifestation not working 30 KD23 · why manifestation doesn't work 60 KD33 · law of attraction not working 10 · manifestation mistakes 10 | DONE, live Dec 23 (#97), small volume but it's our exact problem and what people ask AI. Also track 2 to 3 AI prompts |
+| N-3 | limiting beliefs 1,500 KD9 | NEW article, easiest win in the cluster |
+| N-4 | inspired action 160 KD15 · how to take inspired action 10 | NEW article or H2 in N-2; our answer to the problem |
+| N-5 | signs your manifestation is coming 130 KD22 · how long does manifestation take 40 KD19 | later |
+
+Tone: never mock belief or blame the reader ("We don't shame people when manifestation doesn't work", design/POSITIONING.md). Never promise results.
+
+### J-1 "X apps we are jealous of" (Megan Dec 23, word for word: "I also want to write an article of "X apps we are jealous of" lol")
+A share + backlink piece, not a search piece (volume not checked). Publish once ISSUE11 is on the App Store, then send it to each app we praise. Needs Megan's own picks and reasons: never invent them. Candidates to offer: Finch, Duolingo, Letterboxd, Co-Star, Spotify (Wrapped), Pinterest. Verify every fact before publishing. Warm, no digs.
+
+| C-1 | magazine cover lines (+ cover line ideas, magazine headline ideas) | 120 | n/a (page one has DA 14, DA 5 and DA 15 sites, Dec 23) | NEXT to write: "Magazine Cover Lines" ideas article that sends readers to issue11.app/cover-studio (Megan Dec 23: "now let's create ways to bring traffic to it"). Plan: drafts/lead-magnets/magazine-cover/TRAFFIC-PLAN.md. All "cover maker" keywords belong to /cover-studio itself |

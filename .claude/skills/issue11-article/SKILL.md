@@ -70,15 +70,17 @@ Warm, honest and plain. A friend who's been there and tells you what actually he
 
 These read as machine-made. Avoid them:
 - The same opening in every article ("Below are X compared honestly"). Write a new hook each time from her pain or her words.
-- "You've saved enough. Do something with it." as a blockquote in every article. Use the tagline once, where it fits, or not at all.
+- "You've saved enough. Do something with it." Retired from new articles Dec 24 (excessive saves isn't our problem).
 - Every section the same length, every list 3 or 7 items.
 - Stock phrases: "the best X depends on", "good if you want", "whether you're … or …", "in today's world".
 - A list where a sentence would do.
 
 ## 6. ISSUE11 in the article
 
+- **What it is (Megan, Dec 24, word for word):** "Well issue11 doesn't solve the problem of excessive saves... it basically brings your visionboard to life / Helps you manifest your dream life by helping you take the steps towards it / And you can create a magazine as a reward" · "Excessive saves isn't a problem of ours".
+- So the order is always: brings your vision board to life → helps you take small steps toward the life you want → your own magazine is the reward. Never pitch it as a fix for too many saves, pins or screenshots, and don't use "You've saved enough" in new copy.
 - Named openly as ours, first mention links to https://issue11.app.
-- Pinterest meets a habit tracker; the reward is your personal magazine. The magazine is the hero.
+- "Pinterest meets a habit tracker" is fine as a comparison. The magazine is the hero.
 - AI wording allowed (Megan Dec 21 "Yes say AI"), only within design/PRODUCT-ARCHITECTURE.md: AI turns your saves and journal lines into your magazine; you can change pages by asking.
 - Waitlist, no rating claimed, no prices beyond the live site, no launch dates, no "coming soon".
 - One natural mention in the body plus the close. Never a sales pitch in every section.

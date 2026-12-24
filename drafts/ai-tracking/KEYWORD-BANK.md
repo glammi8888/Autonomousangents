@@ -356,3 +356,15 @@ Angle for both: goals you can see and enjoy. ISSUE11 = pick what you want, take 
 - US, Dec 24: ai vision board generator 100 · ai vision board 80 KD41 · ai vision board generator free 60 · vision board ai 50 · ai magazine generator 50 · ai magazine cover generator 60 · ai magazine cover 50 · ai magazine maker 20. Head words: magazine generator 3,400 KD29 (covered by live magazine-maker) · vision board generator / maker / creator 2,500 (one shared number).
 - Page one for "vision board generator" is all working tools (Venngage, Canva, Adobe, Kittl), but ai-visionboard.com (DA 7) and storyflow.so (DA 19) are on it: a real free tool can rank, an article can't. IDEA for after launch, needs Megan's OK and logic first: a free vision board maker page in the Cover Studio style.
 - DONE live Dec 24 (Megan: "add the AI vision board generators section now"): best-vision-board-apps has "AI Vision Board Generators: 4 to Try" (Adobe Firefly Boards, Genspark, Venngage, AI VisionBoard; facts from each tool's page or Adobe search results, Dec 24), a prompt to copy, 2 FAQs, In short, new search title. Position before: ~55.
+
+### 🔥 "Alternative to X" pages (Megan, Dec 24, shared a screenshot suggesting Canva vision board / Perfectly Happy / Stoic app alternatives). Mangools US, Dec 24
+The three suggested phrases have no measured searches. These do:
+
+| Row | Page | Keywords | Page one | Status |
+|---|---|---|---|---|
+| ALT-1 | Apps Like Pinterest: honest alternatives by what you use it for (slug apps-like-pinterest) | apps like pinterest 4,800 KD33 · pinterest alternative 4,400 KD30 · pinterest alternatives 4,000 KD28 (overlapping searchers, don't add up) | jodu.app DA 9 at #2, save.design DA 11 at #10; alternatives: DA 26 at #2, DA 15 at #6 | TOP. Same page covers cosmos app 3,500, shuffles, Landing, Polyvore mentions. ISSUE11 = what to do with your saves; it works WITH Pinterest, so never attack Pinterest |
+| ALT-2 | Apps Like Finch (slug apps-like-finch) | apps like finch 410 | 6 of 8 are small app blogs, DA 6 to 23 | After ALT-1. Rewards for small actions is our honest angle |
+| ALT-3 | Apps like Polyvore | polyvore alternative 240 KD34 · apps like polyvore 110 KD29 | not checked | Later; collage and fashion fit |
+| SKIP | Notion alternative 2,400, Goodnotes, Habitica, Canva alternative 720 KD35 | | | Wrong fit: productivity or design tools |
+
+Rules: try or fact-check every app the same day, name ISSUE11 as ours, say who should pick the other app, no competitor logos.

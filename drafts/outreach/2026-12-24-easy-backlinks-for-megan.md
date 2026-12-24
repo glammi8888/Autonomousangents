@@ -24,8 +24,8 @@ Cover Studio is free and live now. List it as its own tool with https://issue11.
 | # | Site | Submit | Kind | Checked how |
 |---|---|---|---|---|
 | 9 | Fazier | fazier.com/submit | **Ranking** | Home page listings seen Dec 24: clean links. May ask for a badge on the free plan |
-| 10 | MicroLaunch | microlaunch.net | **Ranking** | Same check, Dec 24 |
-| 11 | TinyLaunch | tinylaunch.com | **Ranking** | Same check, Dec 24 |
+| 10 | MicroLaunch | microlaunch.net | Unproven | CORRECTED Dec 24: the clean links seen were mostly sponsors, not free listings |
+| 11 | TinyLaunch | tinylaunch.com | Unproven | CORRECTED Dec 24: same, mostly sponsor links |
 | 12 | Peerlist Launchpad | peerlist.io/launchpad | Probably ranking | Partial check, Dec 24 |
 | 13 | Launching Next | launchingnext.com/submit | Unknown | Free per a June 2026 check |
 | 14 | Uneed | uneed.best/submit-a-tool | Visibility | HackerNoon test: nofollow |
@@ -59,6 +59,9 @@ The first line is a suggestion. Change it if it isn't true for you.
 
 ## One-line bio for every profile
 ISSUE11 turns your photos, saves and notes into your own personal magazine. Free cover maker: issue11.app/cover-studio
+
+## Megan's fit check (Dec 24, word for word)
+"are you sure those are on brand #3 ?" (Fazier, MicroLaunch, TinyLaunch) · "Substack? Why? I don't plan on using it at all". They're founder and tech launch sites, off brand for ISSUE11: skip. Design galleries fit better (One Page Love links to featured sites with clean links).
 
 ## After each one
 Send me the link to the page. I'll check whether it's a real ranking link and log it here.

@@ -351,3 +351,8 @@ Mangools US, Dec 24. The exact phrases are tiny (fun ways to set goals 10, creat
 Day-one links: goal-ideas from monthly-goals, how-to-set-goals, bucket-list-ideas, new-year-resolution-ideas · fun-ways-to-set-goals from goal-setting-vision-board, how-to-set-goals, goal-setting-apps, habit-tracker-ideas · reward-ideas-for-adults from habit-tracker-ideas, how-to-build-good-habits, goal-ideas, fun-ways-to-set-goals.
 
 Angle for both: goals you can see and enjoy. ISSUE11 = pick what you want, take a small weekly action, earn rewards for your magazine. No result promises.
+
+### AI vision board (Megan, Dec 24: "Are there searches for al visionboard and ai magazine maker")
+- US, Dec 24: ai vision board generator 100 · ai vision board 80 KD41 · ai vision board generator free 60 · vision board ai 50 · ai magazine generator 50 · ai magazine cover generator 60 · ai magazine cover 50 · ai magazine maker 20. Head words: magazine generator 3,400 KD29 (covered by live magazine-maker) · vision board generator / maker / creator 2,500 (one shared number).
+- Page one for "vision board generator" is all working tools (Venngage, Canva, Adobe, Kittl), but ai-visionboard.com (DA 7) and storyflow.so (DA 19) are on it: a real free tool can rank, an article can't. IDEA for after launch, needs Megan's OK and logic first: a free vision board maker page in the Cover Studio style.
+- NEXT LIVE PAGE: best-vision-board-apps (position ~55), add an honest "AI vision board generators" section + FAQ.

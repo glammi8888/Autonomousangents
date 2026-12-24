@@ -20,7 +20,7 @@ Upload, text tab and download reveal worked, no page errors. The photo did not l
 | Skip | y2k magazine cover 320 (people want old magazines) · magazine cover ideas 1,000 (Pinterest, Canva, Adobe) · vogue cover template (trademark) | | |
 
 ## Levers, in order
-1. **Words on the page** (Megan, Dec 24: "Add the page text" + "Keep it discreet"). First version LIVE Dec 24 (Framer c5269100c); the quiet version is saved in Framer (CoverStudioText.tsx) but NOT published: a Framer check was declined, waiting for Megan's OK. Original note: intro line, how it works, cover line ideas, FAQ + schema under the tool. Copy ready in SEO-PACK.md.
+1. **Words on the page** (Megan, Dec 24: "Add the page text" + "Keep it discreet"). Megan then chose the bolder first version: "Actually never mind I like it as is". LIVE Dec 24 (Framer c5269100c), Framer code restored to match. Opening animation tested after publishing: plays on a first visit and on a logo tap, by design once per browser tab. Original note: intro line, how it works, cover line ideas, FAQ + schema under the tool. Copy ready in SEO-PACK.md.
 2. **Links from our articles:** DONE. 12 live articles link to it (4 by OPS, 8 added Dec 23 near the top).
 3. **Article "Magazine Cover Lines"**: next draft. Links to the tool.
 4. **Free tool directories** (Megan or OPS signs up): no need to wait for the app. Targets in drafts/outreach/2026-12-22-directory-listings.md.

@@ -47,31 +47,31 @@ const schema = JSON.stringify({
     ],
 })
 
-// Discreet on purpose (Megan, Dec 24: "Keep it discreet"): small, quiet type so the tool stays the hero. Visible, never hidden.
 const css = `
-.i11cs{box-sizing:border-box;width:100%;background:#fffefa;color:#5f5955;font-family:"Tight","Inter Tight","Inter",system-ui,sans-serif;font-size:14px;line-height:1.55;padding:48px 24px 56px}
+.i11cs{box-sizing:border-box;width:100%;background:#fffefa;color:#101010;font-family:"Tight","Inter Tight","Inter",system-ui,sans-serif;font-size:17px;line-height:1.55;padding:88px 24px 96px;border-top:1px solid #10101014}
 .i11cs *{box-sizing:border-box}
-.i11cs .in{max-width:880px;margin:0 auto;padding-top:28px;border-top:1px solid #10101014;display:grid;grid-template-columns:1fr 1fr;gap:28px 56px}
-.i11cs h2{font-size:14px;line-height:1.4;letter-spacing:-.01em;font-weight:600;color:#2b2725;margin:0 0 6px}
-.i11cs h3{display:inline;font-size:14px;letter-spacing:-.005em;font-weight:500;color:#2b2725;margin:0}
-.i11cs p{margin:0 0 6px}
-.i11cs a{color:inherit;text-decoration:underline;text-decoration-color:#5f595566;text-underline-offset:3px}
-.i11cs a:hover{color:#101010}
-.i11cs a:focus-visible,.i11cs summary:focus-visible{outline:2px solid #101010;outline-offset:3px;border-radius:3px}
-.i11cs ol{margin:0;padding:0 0 0 18px}
-.i11cs li{margin:0 0 4px}
-.i11cs details{border-bottom:1px solid #1010100f}
-.i11cs summary{cursor:pointer;list-style:none;padding:9px 0;display:flex;justify-content:space-between;gap:16px}
-.i11cs summary::-webkit-details-marker{display:none}
-.i11cs summary:after{content:"+";color:#8a837e}
-.i11cs details[open] summary:after{content:"\\2212"}
-.i11cs details p{padding:0 0 10px}
-.i11cs .wide{grid-column:1/-1}
+.i11cs .in{max-width:1040px;margin:0 auto}
+.i11cs h2{font-size:clamp(28px,4.2vw,44px);line-height:1.08;letter-spacing:-.04em;font-weight:700;margin:0 0 16px}
+.i11cs h3{font-size:18px;line-height:1.35;letter-spacing:-.015em;font-weight:650;margin:0 0 8px}
+.i11cs p{margin:0;max-width:640px;color:#3b3734}
+.i11cs section{margin-top:72px}
+.i11cs a{color:#101010;text-decoration:underline;text-underline-offset:3px}
+.i11cs a:focus-visible{outline:2px solid #101010;outline-offset:3px}
+.i11cs ol,.i11cs ul{list-style:none;margin:0;padding:0}
+.i11cs .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:28px}
+.i11cs .steps li{border-top:2px solid #101010;padding-top:16px}
+.i11cs .lines{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:28px}
+.i11cs .lines>div{background:#ffe3ed;border-radius:18px;padding:24px}
+.i11cs .lines li{padding:7px 0;color:#2a2522}
+.i11cs .faq{display:grid;grid-template-columns:repeat(2,1fr);gap:32px 40px;margin-top:28px}
+.i11cs .faq p{font-size:16px}
 @media (max-width:760px){
-.i11cs{padding:36px 20px 48px}
-.i11cs .in{grid-template-columns:1fr;gap:24px}
-.i11cs summary{min-height:44px;align-items:center}
+.i11cs{padding:64px 20px 80px;font-size:16px}
+.i11cs section{margin-top:56px}
+.i11cs .steps,.i11cs .lines,.i11cs .faq{grid-template-columns:1fr;gap:20px}
+.i11cs .faq{gap:28px}
 }`
+
 /**
  * @framerSupportedLayoutWidth any-prefer-fixed
  * @framerSupportedLayoutHeight auto
@@ -94,19 +94,18 @@ export default function CoverStudioText(props: { style?: React.CSSProperties }) 
             <style dangerouslySetInnerHTML={{ __html: css }} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: schema }} />
             <div className="in">
-                <section>
-                    <h2>Free Magazine Cover Maker</h2>
-                    <p>
-                        Put yourself on the cover. Turn your photo into a personalized magazine cover in a few minutes, then print it, post it or give it to someone who'll keep it on the fridge for years.
-                    </p>
-                </section>
+                <h2>Free Magazine Cover Maker</h2>
+                <p>
+                    Put yourself on the cover. Turn your photo into a personalized magazine cover in a few minutes, then print it, post it or give it to someone who'll keep it on the fridge for years.
+                </p>
 
                 <section>
                     <h2>How to Make a Magazine Cover of Yourself</h2>
-                    <ol>
+                    <ol className="steps">
                         {steps.map(([t, d]) => (
                             <li key={t}>
-                                <h3>{t}</h3> {d}
+                                <h3>{t}</h3>
+                                <p>{d}</p>
                             </li>
                         ))}
                     </ol>
@@ -114,33 +113,41 @@ export default function CoverStudioText(props: { style?: React.CSSProperties }) 
 
                 <section>
                     <h2>Cover Lines You Can Copy</h2>
-                    {lines.map(([t, l]) => (
-                        <p key={t}>
-                            <strong style={{ fontWeight: 500, color: "#2b2725" }}>{t}:</strong> {l.map((x) => `“${x}”`).join(" · ")}
-                        </p>
-                    ))}
+                    <p>The best headlines sound like you. Take one of these, or steal a line from your own group chat.</p>
+                    <div className="lines">
+                        {lines.map(([t, l]) => (
+                            <div key={t}>
+                                <h3>{t}</h3>
+                                <ul>
+                                    {l.map((x) => (
+                                        <li key={x}>“{x}”</li>
+                                    ))}
+                                </ul>
+                            </div>
+                        ))}
+                    </div>
                 </section>
 
                 <section>
                     <h2>Want the Whole Magazine?</h2>
                     <p>
-                        <a href="https://issue11.app">ISSUE11</a> is our iPhone app for the rest of it: you set the goal, take one small action at a time and get a reward you picked yourself. The photos and little notes you save along the way become your own personal magazine.
+                        A cover is a good start. <a href="https://issue11.app">ISSUE11</a> is our iPhone app for the rest of it: you set the goal, take one small action at a time and get a reward you picked yourself. The photos and little notes you save along the way become your own personal magazine.
                     </p>
-                    <p>
+                    <p style={{ marginTop: 16 }}>
                         Making one by hand? Read <a href="https://issue11.app/blog/how-to-make-a-magazine-cover">how to make a magazine cover</a> or <a href="https://issue11.app/blog/birthday-magazine">how to make a birthday magazine</a>.
                     </p>
                 </section>
 
-                <section className="wide">
+                <section>
                     <h2>Questions, Answered</h2>
-                    {faqs.map(([q, a]) => (
-                        <details key={q}>
-                            <summary>
+                    <div className="faq">
+                        {faqs.map(([q, a]) => (
+                            <div key={q}>
                                 <h3>{q}</h3>
-                            </summary>
-                            <p>{a}</p>
-                        </details>
-                    ))}
+                                <p>{a}</p>
+                            </div>
+                        ))}
+                    </div>
                 </section>
             </div>
         </div>

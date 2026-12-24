@@ -65,5 +65,6 @@ Send me the link to the page. I'll check whether it's a real ranking link and lo
 
 | Date | Site | Page | Link type |
 |---|---|---|---|
+| 2026-12-24 | LinkedIn | Founder profile: short explanation + link to issue11.app (Megan told us; page not checked) | Visibility, likely nofollow |
 
 Sources: HackerNoon "I checked the rel attribute on 20 platforms" (tests Sept 17 to 18, 2026) · dev.to "I manually checked 100+ startup launch directories" (June 2026) · our own page checks Dec 24 · Mangools backlink data Dec 24.

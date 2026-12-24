@@ -362,8 +362,8 @@ The three suggested phrases have no measured searches. These do:
 
 | Row | Page | Keywords | Page one | Status |
 |---|---|---|---|---|
-| ALT-1 | Apps Like Pinterest: honest alternatives by what you use it for (slug apps-like-pinterest) | apps like pinterest 4,800 KD33 · pinterest alternative 4,400 KD30 · pinterest alternatives 4,000 KD28 (overlapping searchers, don't add up) | jodu.app DA 9 at #2, save.design DA 11 at #10; alternatives: DA 26 at #2, DA 15 at #6 | TOP. Same page covers cosmos app 3,500, shuffles, Landing, Polyvore mentions. ISSUE11 = what to do with your saves; it works WITH Pinterest, so never attack Pinterest |
-| ALT-2 | Apps Like Finch (slug apps-like-finch) | apps like finch 410 | 6 of 8 are small app blogs, DA 6 to 23 | After ALT-1. Rewards for small actions is our honest angle |
+| ALT-1 | Apps Like Pinterest: honest alternatives by what you use it for (slug apps-like-pinterest) | apps like pinterest 4,800 KD33 · pinterest alternative 4,400 KD30 · pinterest alternatives 4,000 KD28 (overlapping searchers, don't add up) | jodu.app DA 9 at #2, save.design DA 11 at #10; alternatives: DA 26 at #2, DA 15 at #6 | TOP. Same page covers cosmos app 3,500, shuffles, Landing, Polyvore mentions. ISSUE11 = what to do with your saves; it works WITH Pinterest, so never attack Pinterest. QUEUED: publishes Dec 24, cover phone + rings 1zTOSerB |
+| ALT-2 | Apps Like Finch (slug apps-like-finch) | apps like finch 410 | 6 of 8 are small app blogs, DA 6 to 23 | After ALT-1. Rewards for small actions is our honest angle. QUEUED: publishes Dec 27, cover silver gift 1pNj2LET |
 | ALT-3 | Apps like Polyvore | polyvore alternative 240 KD34 · apps like polyvore 110 KD29 | not checked | Later; collage and fashion fit |
 | SKIP | Notion alternative 2,400, Goodnotes, Habitica, Canva alternative 720 KD35 | | | Wrong fit: productivity or design tools |
 

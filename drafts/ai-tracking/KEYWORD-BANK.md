@@ -336,3 +336,15 @@ Tone: never mock belief or blame the reader ("We don't shame people when manifes
 A share + backlink piece, not a search piece (volume not checked). Publish once ISSUE11 is on the App Store, then send it to each app we praise. Needs Megan's own picks and reasons: never invent them. Candidates to offer: Finch, Duolingo, Letterboxd, Co-Star, Spotify (Wrapped), Pinterest. Verify every fact before publishing. Warm, no digs.
 
 | C-1 | magazine cover lines (+ cover line ideas, magazine headline ideas) | 120 | n/a (page one has DA 14, DA 5 and DA 15 sites, Dec 23) | QUEUED Dec 24 as magazine-cover-ideas (PUBLISH FIRST, Dec 24 daily run; day-one links from how-to-make-a-magazine-cover, birthday-magazine, magazine-maker, personal-magazine). Was: "Magazine Cover Lines" ideas article that sends readers to issue11.app/cover-studio (Megan Dec 23: "now let's create ways to bring traffic to it"). Plan: drafts/lead-magnets/magazine-cover/TRAFFIC-PLAN.md. All "cover maker" keywords belong to /cover-studio itself |
+
+## 🎯 Fun and creative goal setting (Megan, Dec 24, word for word: "We should also look for "creative way to do goal setting" "fun way to set goals" or keywords like that too")
+Mangools US, Dec 24. The exact phrases are tiny (fun ways to set goals 10, creative goal setting 10 KD6, make goal setting fun 10), but nobody on page one for "fun ways to set goals" is actually about fun, and it is our exact angle. Bigger family around them below. **Write both before any other new article; January is goal season.**
+
+| Row | Article | Keywords | Page one | Status |
+|---|---|---|---|---|
+| F-1 | Goal Ideas: 100 fun and personal ones (slug goal-ideas) | goal ideas 1,800 KD22 · personal goals ideas 410 KD19 · fun goals 160 | #1 and #2 both DA 18, #8 DA 4 | NEXT |
+| F-2 | Fun Ways to Set Goals: 15 creative ideas (slug fun-ways-to-set-goals) | goal setting activities 170 KD16 · goal mapping 1,000 KD20 + goal map 490 KD26 (check what searchers mean first) · goal bingo 170 · goal setting ideas 110 KD26 · goal jar 90 · goal setting games 70 · fun ways to set goals 10 · creative goal setting 10 | DA 4, 16, 18 and 20 sites on page one | NEXT after F-1 |
+| F-3 | Live page goal-setting-vision-board: add "goals board" + goal board ideas | goals board 2,000 · goal board 1,200 KD34 · goal board ideas 320 KD33 | mixed; DA 9, 16 and 20 sites on page one | Live refresh |
+| F-4 | Goal bingo card, free printable | new year bingo card 1,300 (seasonal) · new year resolution bingo 200 · goal bingo 170 | DA 14, 22 and 35 sites on page one | Too late to rank for this New Year: use as one idea inside F-2, build for December 2027 |
+
+Angle for both: goals you can see and enjoy. ISSUE11 = pick what you want, take a small weekly action, earn rewards for your magazine. No result promises.

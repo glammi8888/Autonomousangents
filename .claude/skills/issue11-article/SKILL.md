@@ -78,6 +78,7 @@ These read as machine-made. Avoid them:
 ## 6. ISSUE11 in the article
 
 - **What it is (Megan, Dec 24, word for word):** "Well issue11 doesn't solve the problem of excessive saves... it basically brings your visionboard to life / Helps you manifest your dream life by helping you take the steps towards it / And you can create a magazine as a reward" · "Excessive saves isn't a problem of ours".
+- **Outcome first, features last (Megan, Dec 24, word for word):** "Apps Like Pinterest [...] now says ISSUE11 is for people whose Pinterest board is really a vision board and who want to take steps toward that life. / THIS!!!! EXACTLY / LESS FEATURE FOCUSED - MORE OUTCOME FOCUSED". Open with who it's for and the life they step into, with one concrete picture (the sunny kitchen, the slow mornings, saying no without a speech). Say how it works in one short line at most. Avoid lists like "pick up to three, take one to three actions a week, AI lays out". Still never promise a result.
 - So the order is always: brings your vision board to life → helps you take small steps toward the life you want → your own magazine is the reward. Never pitch it as a fix for too many saves, pins or screenshots, and don't use "You've saved enough" in new copy.
 - Named openly as ours, first mention links to https://issue11.app.
 - "Pinterest meets a habit tracker" is fine as a comparison. The magazine is the hero.

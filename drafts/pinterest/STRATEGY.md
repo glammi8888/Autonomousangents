@@ -1,3 +1,18 @@
+# ISSUE11 Pinterest strategy v2 (Dec 24, 2026). Megan: "Ok let's repeat that", then "Same plan, glow up kit links". The v1 below (Nov 15) is the base.
+What changes from v1:
+- Every pin links to the free glow up kit only: https://issue11.app/rebrand-kit?utm_source=pinterest&utm_medium=social&utm_campaign=free_kit&utm_content=<pin id>. Copy says "free glow up kit". (v1 sent pins to articles; articles are not the destination now.)
+- Pin looks follow Megan's references: iPhone Notes lists, photo + one reference line in the reference fonts, serif heart cards, pink glow cards, "me" + labels, memes. Caption must fit the photo. Logo top, issue11.app bottom, no boxes.
+- Volume: 6 a day, about 3 hours apart, each a different format and palette, never batched.
+- Carousels: title and link only, Megan posts by hand.
+What stays from v1:
+1. Search first: keyword-first title, keyword in the first line of the description, one keyword board per topic, alt text.
+2. 3 to 5 genuinely different pins per topic, at least 72 hours apart for the same topic.
+3. Seasonal first: New Year wave (vision board, 2027 goals, affirmations, journal prompts, glow up, rebrand), then money, self love, manifestation, lucky girl.
+4. Weekly loop: Monday pull outbound clicks and saves per pin (Metricool + Megan's app screenshots), make more of the winners, retire the rest.
+5. Weekly batch: about 42 pins, Megan reviews once, then we schedule.
+First weekly cycle (Dec 24 to Dec 30): keyword list from drafts/pinterest/keywords + 2026-12-19 trends, one topic per day: Dec 24 how to rebrand yourself, Dec 25 glow up checklist, Dec 26 2027 vision board, Dec 27 new year affirmations, Dec 28 journal prompts for 2027, Dec 29 habits and routines, Dec 30 money goals 2027.
+
+---- v1 (Nov 15) below ----
 # ISSUE11 Pinterest strategy v1 (Nov 15, 2026, draft for Megan's OK)
 Goal (Megan): "100k in traffic per month to our website" with Pinterest as the main engine, plus SEO/AEO.
 Sources: the installed skills pinterest-growth, pinterest-seo, pinterest-pin-design and pinterest-growth-manager; issue11.app/sitemap.xml (27 live articles, Nov 15).

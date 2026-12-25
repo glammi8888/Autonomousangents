@@ -1,76 +1,71 @@
-# Graph Report - Autonomousangents  (2026-12-22)
+# Graph Report - Autonomousangents  (2026-12-25)
 
 ## Corpus Check
-- 109 files · ~0 words
+- 114 files · ~0 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 910 nodes · 1264 edges · 67 communities (61 shown, 6 thin omitted)
-- Extraction: 86% EXTRACTED · 14% INFERRED · 0% AMBIGUOUS · INFERRED: 180 edges (avg confidence: 0.85)
+- 961 nodes · 1332 edges · 62 communities (55 shown, 7 thin omitted)
+- Extraction: 86% EXTRACTED · 14% INFERRED · 0% AMBIGUOUS · INFERRED: 193 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
+- AI Manifest Angle (content angle draft)
 - Waitlist page review (Nov 17)
 - The irresistible app playbook for ISSUE1
+- Pinterest analytics log
 - Pinterest lead magnets plan
-- ISSUE11 Paid Ads Launch Plan (Nov 6)
 - 100K+ PLAN: issue11.app visits per month
-- 2027 Calendar copy v1
+- ISSUE11 Paid Ads Launch Plan (Nov 6)
+- OPS Manager Handoff Dec 19 2026
+- Pinterest agent hourly log
 - Customer Panel report: homepage + concep
-- ISSUE11 Launch From Zero Plan (Dec 12 dr
+- 2027 Calendar copy v1
 - Hooks from the Positioning Strategy (Nov
 - Informative carousel series (logic only)
-- App keywords into pins (draft)
 - Glammi Studio paid ads plan (Nov 6 draft
+- ISSUE11 Launch From Zero Plan (Dec 12 dr
 - 10 to 100 visitors a day plan
-- Pinterest agent hourly log
-- Article pins Metricool schedule Dec 1-13
-- OPS Manager Handoff Dec 19 2026
 - App Store launch date (Dec 11, then Dec 
-- Pinterest analytics log
+- SEO pack: free magazine cover maker page
+- Article pins Metricool schedule Dec 1-13
+- Hooks reframed in the audience's words (
 - ISSUE11 content data + trends (Nov 30)
 - ISSUE11 Content Guidelines (Oct 13)
-- AI Manifest Angle (content angle draft)
-- 10 copy-paste ChatGPT prompts mapped to 
-- Pinterest carousels index
 - The Dream Life Gap Test v2 build sheet
 - ISSUE11 Viral Formats Library
-- Growth Lead (runs the Marketing Room)
+- Cross-channel loop (one article, many do
 - Competitor ads on Meta, US, Nov 16 (base
+- Dopamine menu logic (for Megan OK)
 - Paperclip security scan (Dec 4)
-- Hooks reframed in the audience's words (
 - Competitor ad watch Nov 23 2026
 - Competitor ad watch Nov 30 2026
+- Growth Lead (runs the Marketing Room)
 - Kit repoint of favourites pins Dec 1-24 
 - Competitor ads: Stella and other manifes
 - ISSUE11 Canva master templates plan (Oct
 - ISSUE11 Content Pillars x Formats v2/v3 
 - ISSUE11 Pinterest keyword list v1 (Apify
+- ISSUE11 Pinterest strategy (v2 Dec 24, v
 - Keyword to pin map
 - Week at a glance: 4 Reels + 3 carousels,
-- Carousel framework references (11 diagra
 - Slideshows Dec 8 posting guide
 - Hook A: Manifestation doesn't work (foll
 - ISSUE11 Meta Ads Launch Kit (draft)
 - Lead magnet photo claims log
-- Cross-channel loop (one article, many do
+- Pinterest image prompts copying viral re
 - ISSUE11 Funnel Map (Oct 13)
 - LinkedIn article test (1/week per brand)
-- North star: at least 100,000 visits a mo
-- Landing page check Dec 19
-- Film-style image prompts (Dec 22)
-- 14 film-photo single pins (Dec 22)
+- Wow bar for lead magnets
 - Pinterest reschedule to 3 pins a day (De
 - UTM link map
 - Removing becoming her fix log
-- ISSUE11 Pinterest strategy v1
-- Reframe method: Lexicon phrases verbatim
 - Open decisions (tagline, launch date, qu
-- Marketing Room shared board (ROOM.md)
-- All image prompts for Megan (Dec 22)
+- SEO/AEO workers (daily article routine)
 - ISSUE11 organic social Week 1 plan (draf
-- Pinterest board kit (15 boards by 4 pill
 - 2027 Savings Challenge review draft
+- Launch-day link switch (App Store campai
+- growth-media-buyer agent
 - Pin image requests to Megan
 - issue11-pinterest skill playbook
 - Hourly Pinterest session ran with no git
@@ -92,14 +87,14 @@
 ## Surprising Connections (you probably didn't know these)
 - `Voice Guide` --semantically_similar_to--> `Voice: Witty · Sharp · Human + 4 ISSUE11 rules`  [INFERRED] [semantically similar]
   drafts/social/HOOKS-REFRAMED.md → drafts/marketing/content-guidelines.md
-- `Hook 8: Manifestation is (Desire-Imagine-Act-Evolve)` --semantically_similar_to--> `Diagram 1: The manifestation loop (Desire-Imagine-Act-Evolve)`  [INFERRED] [semantically similar]
-  drafts/social/HOOKS-MOFU.md → drafts/social/CAROUSEL-FRAMEWORK-REFS.md
 - `Free 2027 Glow Up Kit pins (rebrand-kit)` --semantically_similar_to--> `issue11.app/rebrand-kit (Free 2027 Glow Up Kit)`  [INFERRED] [semantically similar]
   drafts/pinterest/KEYWORD-PIN-MAP.md → drafts/marketing/UTM-MAP.md
 - `CAR16 manifestation loop (DESIRE IMAGINE EMBODY BECOME)` --semantically_similar_to--> `Cross-channel loop (one article, many doors, sign-ups)`  [INFERRED] [semantically similar]
   drafts/pinterest/carousels/README.md → drafts/marketing/ROOM.md
-- `4 content pillars approved by Megan` --semantically_similar_to--> `'New Way of Manifestation' positioning rule`  [INFERRED] [semantically similar]
-  drafts/pinterest/BOARDS.md → drafts/marketing/ROOM.md
+- `P1 Reel: Hundreds of pins. Zero pages.` --semantically_similar_to--> `Hook A: Manifestation doesn't work (follow-through angle)`  [INFERRED] [semantically similar]
+  drafts/social/2026-11-week1-issue11.md → drafts/ads/2026-11-11-issue11-meta-launch-kit.md
+- `P3 Reel: What would the cover of your life say?` --semantically_similar_to--> `Hook B: Your vision board is a museum of a life you're not living (magazine angle)`  [INFERRED] [semantically similar]
+  drafts/social/2026-11-week1-issue11.md → drafts/ads/2026-11-11-issue11-meta-launch-kit.md
 
 ## Import Cycles
 - None detected.
@@ -116,6 +111,7 @@
 - **Recommended first 3 hooks** — drafts_social_hooks_positioning_hook_p1, drafts_social_hooks_positioning_hook_p6, drafts_social_hooks_positioning_hook_p3 [EXTRACTED 1.00]
 - **ISSUE11 core loop: see it, do it, get the page, pick the next one** — drafts_research_2026_12_10_irresistible_app_playbook_rec3_i_did_it_event, drafts_research_2026_12_10_irresistible_app_playbook_rec4_action_cover_line, drafts_research_2026_12_10_irresistible_app_playbook_rec5_next_action_ask [EXTRACTED 1.00]
 - **Launch acquisition levers (founder video, deal sites, creators, Search Ads, challenge)** — drafts_marketing_2026_12_12_launch_from_zero_plan_one_bet, drafts_marketing_2026_12_12_launch_from_zero_plan_deal_sites, drafts_marketing_2026_12_12_launch_from_zero_plan_creator_rev_share, drafts_marketing_2026_12_12_launch_from_zero_plan_apple_search_ads, drafts_marketing_2026_12_12_launch_from_zero_plan_my2027issue [EXTRACTED 1.00]
+- **Lead magnet portfolio judged by the wow bar** — drafts_lead_magnets_wow_bar_five_criteria_bar, drafts_lead_magnets_wow_bar_magazine_cover_maker_wow, drafts_lead_magnets_wow_bar_dopamine_menu_wow, drafts_lead_magnets_wow_bar_zine_template, drafts_lead_magnets_wow_bar_goal_kit, drafts_lead_magnets_wow_bar_check_from_universe [EXTRACTED 1.00]
 - **Meta hook A/B test setup** — drafts_ads_2026_11_11_issue11_meta_launch_kit_hook_a_manifestation_doesnt_work, drafts_ads_2026_11_11_issue11_meta_launch_kit_hook_b_vision_board_museum, drafts_ads_2026_11_11_issue11_meta_launch_kit_ab_test_stop_rules, drafts_ads_2026_11_11_issue11_meta_launch_kit_campaign_settings [EXTRACTED 1.00]
 - **Recommended first 5 MOFU hooks** — drafts_social_hooks_reframed_r3_stuck_between_vision_and_todo, drafts_social_hooks_reframed_r5_manifestation_giving_full_time_job, drafts_social_hooks_reframed_k6_visualize_hard_parts, drafts_social_hooks_reframed_r4_burnt_out_regulated_nervous_system, drafts_social_hooks_reframed_r13_five_questions_not_worked_yet [EXTRACTED 1.00]
 - **Offer-code tracking per source** — drafts_marketing_2026_12_12_launch_from_zero_plan_issue100, drafts_marketing_2026_12_12_launch_from_zero_plan_offer_limit, drafts_marketing_2026_12_12_launch_from_zero_plan_revenuecat_offer_tracking, drafts_marketing_2026_12_12_launch_from_zero_plan_creator_rev_share [EXTRACTED 1.00]
@@ -124,6 +120,8 @@
 - **Free kit lead magnets fed by pins** — drafts_lead_magnets_photo_claims_vision_board_kit, drafts_lead_magnets_photo_claims_journal_prompts_2027, drafts_lead_magnets_photo_claims_rebrand_kit_v3, drafts_pinterest_reschedule_3_a_day_2026_12_04_group_d_favourites_retimed [INFERRED 0.75]
 - **Image prompt safety rules for Megan** — drafts_pinterest_image_prompts_film_style_safety_rules, drafts_pinterest_image_prompts_for_megan_shared_rules, drafts_pinterest_image_prompts_film_style_style_block [INFERRED 0.75]
 - **Mental contrasting / obstacle-planning content** — drafts_marketing_ai_manifest_angle_obstacle_check_prompt, drafts_social_hooks_mofu_hook_wishful_thinking_woop, drafts_social_hooks_mofu_meghans_loved_formats [INFERRED 0.75]
+- **Pinterest pin production pipeline** — drafts_pinterest_strategy_v2_glow_up_kit_links, drafts_pinterest_image_prompts_viral_copy_2026_12_22_photo_one_line, drafts_pinterest_image_prompts_viral_copy_2026_12_22_me_labels, drafts_pinterest_image_prompts_viral_copy_2026_12_22_self_built_cards, drafts_pinterest_strategy_weekly_loop [INFERRED 0.75]
+- **Cover Studio SEO and traffic system** — drafts_lead_magnets_magazine_cover_seo_pack_cover_studio, drafts_lead_magnets_magazine_cover_seo_pack_keywords, drafts_lead_magnets_magazine_cover_seo_pack_internal_links, drafts_lead_magnets_magazine_cover_traffic_plan_levers, drafts_lead_magnets_magazine_cover_traffic_plan_rank_for_all, drafts_lead_magnets_magazine_cover_traffic_plan_magazine_cover_lines_article [INFERRED 0.85]
 - **Dec 11 Launch Readiness Path** — drafts_ads_2026_11_06_issue11_launch_plan_dec11_app_store_launch, drafts_ops_2026_11_21_weekend_phone_todo_paid_apps_agreement, drafts_ops_2026_11_21_weekend_phone_todo_small_business_program, drafts_ops_2026_11_21_weekend_phone_todo_testflight_submit_dates, drafts_marketing_660_subscribers_plan_launch_week_plan, drafts_marketing_660_subscribers_plan_apple_featuring_nomination [INFERRED 0.85]
 - **Hooks teaching the experimental approach** — drafts_social_hooks_positioning_hook_p2, drafts_social_hooks_positioning_hook_p3, drafts_social_hooks_positioning_hook_p5, drafts_social_hooks_positioning_hook_p6 [INFERRED 0.85]
 - **Demand evidence behind lead magnet ranking** — drafts_lead_magnets_demand_check_2026_11_29_google_volumes, drafts_lead_magnets_demand_check_2026_11_29_pinterest_suggestions, drafts_lead_magnets_etsy_etsy_bestsellers_2026_11_29_etsy_takeaways, drafts_lead_magnets_trends_2026_11_29_vision_board_peak [INFERRED 0.85]
@@ -136,131 +134,131 @@
 - **Review finding to live fix (button, thank-you, offer line, 375 fit)** — drafts_research_panel_2026_11_17_waitlist_page_review_before_after_table, drafts_research_panel_2026_11_16_homepage_fixes_changes_nov_17_waitlist_page_fixes, drafts_research_panel_2026_11_16_homepage_fixes_changes_request_my_invite_button, drafts_research_panel_2026_11_16_homepage_fixes_changes_thank_you_copy_waves, drafts_research_panel_2026_11_16_homepage_fixes_changes_sharebutton_component, drafts_research_panel_2026_11_16_homepage_fixes_changes_offer_line, drafts_research_panel_2026_11_16_homepage_fixes_changes_phone_hero_375_fit [INFERRED 0.95]
 - **Waitlist page A/B synthetic panel variants** — drafts_research_panel_2026_11_17_waitlist_page_review_crowd_hero_a_current, drafts_research_panel_2026_11_17_waitlist_page_review_crowd_hero_b1_button, drafts_research_panel_2026_11_17_waitlist_page_review_crowd_hero_b2_offer, drafts_research_panel_2026_11_17_waitlist_page_review_crowd_hero_b3_offer_free, drafts_research_panel_2026_11_17_waitlist_page_review_crowd_thankyou_a_current, drafts_research_panel_2026_11_17_waitlist_page_review_crowd_thankyou_b_next_step_share, drafts_research_panel_2026_11_17_waitlist_page_review_synthetic_crowd_panel [INFERRED 0.95]
 
-## Communities (67 total, 6 thin omitted)
+## Communities (62 total, 7 thin omitted)
 
-### Community 0 - "Waitlist page review (Nov 17)"
+### Community 0 - "AI Manifest Angle (content angle draft)"
+Cohesion: 0.05
+Nodes (44): AI Manifest Angle (content angle draft), Editorial vision board photo prompt (prompt 6), Format A: prompt pin text card, Format B: prompt + the image it made, Format C: '5 prompts to...' carousel, Format D: TikTok photo mode story, Search demand data (Mangools US + Apify Pinterest scrape), LIVE (Embody to Become) (+36 more)
+
+### Community 1 - "Waitlist page review (Nov 17)"
 Cohesion: 0.06
 Nodes (50): issue11.app homepage fixes (Nov 16-17), Homepage copy edits (fixes 1-8, softened 'actually works' claims), Fix 9: 'Cancel anytime in your iPhone settings' line, Founding rate $39.99 first year then $69.99/yr, 7-day trial, Phone layout fixes (stacked steps, hero mockup, founder quote), Nov 17 waitlist-page fixes (live, version 1f9201075), Offer Line: 'Free to join, no card needed. Founding rate $39.99...', Open questions: what 'approved' means, trial on founding year (+42 more)
 
-### Community 1 - "The irresistible app playbook for ISSUE1"
+### Community 2 - "The irresistible app playbook for ISSUE1"
 Cohesion: 0.11
 Nodes (36): App Store guideline lines 4.5.4, 3.1.2, 5.6, 5.6.1, 5.6.3, BeReal (push pressure, comparison cost), The irresistible app playbook for ISSUE11 (Dec 10, 2026), Duolingo (streak data and criticism), Endowed progress (Nunes and Dreze 2006), Evidence tags [A] experiment / [B] product data / [C] expert opinion, Finch (widget, attachment, one progress bar), Fogg: prompt + ability + motivation; tiny habits; celebration "Shine" (+28 more)
 
-### Community 2 - "Pinterest lead magnets plan"
+### Community 3 - "Pinterest analytics log"
+Cohesion: 0.07
+Nodes (33): Sign-ups (6 by Dec 18) from Pinterest clicks, Dec 19 'analytics going down' read: normal decay after spike, Click test day-7 read Dec 12, Conflict: PDF notes-style vs Megan 'tired of notes app', Pinterest analytics log, Dec 20 Pinterest drop analysis (new pins avg 47 impressions), Metricool running record (brand 7995906), Notes list pins = #1 format (+25 more)
+
+### Community 4 - "Pinterest lead magnets plan"
 Cohesion: 0.07
 Nodes (32): 2027 Bucket List review draft, Bucket list photos to ask Megan for, Lead magnet demand check #2 (Nov 29), Ranked recommendation: calendar, vision board kit, journal prompts, Google US volumes (Mangools, Nov 29), Hidden "source" field on forms and tagged pin links, Etsy bestsellers check, Etsy takeaways: bundles, A6 trackers, Sunday/Monday choice (+24 more)
 
-### Community 3 - "ISSUE11 Paid Ads Launch Plan (Nov 6)"
+### Community 5 - "100K+ PLAN: issue11.app visits per month"
+Cohesion: 0.06
+Nodes (31): Google US monthly searches (Mangools): vision board ideas 43,400, journal prompts 38,200, how to glow up 9,300, Lead magnet demand check (Nov 14), Pinterest Trends: wallpapers dominate (validates wallpaper maker), 100K+ PLAN: issue11.app visits per month, Goal 2 funnel built backwards, Goal 1: at least 100,000 visits/month, Goal 2: 500 new paying subscribers/month after launch, Move 1: tracking + indexing (Search Console, Pinterest claim) (+23 more)
+
+### Community 6 - "ISSUE11 Paid Ads Launch Plan (Nov 6)"
 Cohesion: 0.09
 Nodes (35): Vendor Benchmarks (RevenueCat, Adapty, AppTweak, SplitMetrics), Break-even Money Math ($34 / $51 per paying customer), Option B: $300/mo Instagram Test, Ad Concept 1: Your Saves, Printed, Ad Concept 2: Your Cover Story, Ad Concept 3: The Tuesday Problem, Ad Concept 4: Your Feed vs Your Issue, Ad Concept 5: The Founder's Magazine (+27 more)
 
-### Community 4 - "100K+ PLAN: issue11.app visits per month"
+### Community 7 - "OPS Manager Handoff Dec 19 2026"
 Cohesion: 0.07
-Nodes (29): Google US monthly searches (Mangools): vision board ideas 43,400, journal prompts 38,200, how to glow up 9,300, Lead magnet demand check (Nov 14), Pinterest Trends: wallpapers dominate (validates wallpaper maker), 100K+ PLAN: issue11.app visits per month, Goal 2 funnel built backwards, Goal 1: at least 100,000 visits/month, Goal 2: 500 new paying subscribers/month after launch, Move 1: tracking + indexing (Search Console, Pinterest claim) (+21 more)
+Nodes (28): ISSUE11 app status (not submitted, redesigned), ASO listing v16 draft, OPS Manager Handoff Dec 19 2026, Task B: explosive-growth plan with treg, Open items waiting on Megan, Pinterest click lift idea (80.7K impressions to 40 clicks), /press Pilates Princess story page, App pricing: yearly $39.99 7-day trial, monthly $9.99, print $29.99 (+20 more)
 
-### Community 5 - "2027 Calendar copy v1"
-Cohesion: 0.07
-Nodes (27): 2027 Calendar copy v1, Keyword: 2027 calendar printable (16.8k/mo), issue11.app/2027-calendar landing page copy, 12 months: one line, one question, one action, 2027 Calendar printable lead magnet, Calendar after-download flow (pin -> landing -> email -> app), 2027 Calendar logic, Calendar build files (gen_cal.py, copy.json, PDF) (+19 more)
+### Community 8 - "Pinterest agent hourly log"
+Cohesion: 0.08
+Nodes (25): Pinterest search-bar suggestions and trend lists, Friday retro approvals (lessons split, Pinterest room paused, new Manager room), Audience verbiage: leveling up, discipline, glow up, Glow up as 'rebrand' / 'becoming unrecognizable', 'Let go to level up' phrasing, design/editorial/LEXICON.md (Megan's lexicon), 'Lock in' discipline vocabulary, 'Spoiled by the Universe' pink card format (+17 more)
 
-### Community 6 - "Customer Panel report: homepage + concep"
+### Community 9 - "Customer Panel report: homepage + concep"
 Cohesion: 0.12
 Nodes (28): Desire bank for list pins, Notes-style list pins (My 2027:), Persona Jess, curious newcomer (phone), Persona Dana, daily journaler believer (phone), Persona Rachel, burned skeptic (desktop), Persona Mia, glow-up Pinterest girl (phone), Live desktop capture of issue11.app (1440x900), Live phone capture of issue11.app (390x844) (+20 more)
 
-### Community 7 - "ISSUE11 Launch From Zero Plan (Dec 12 dr"
-Cohesion: 0.08
-Nodes (27): Apify TikTok scraper, Apple Search Ads $10/day, $150 cap, Launch + New Year content calendar (Dec 26-Jan 5), App Store campaign link ct= per source, Competitors exact ad group (vizzy, perfectly happy, myla...), Creator DM template (Megan sends), Creator revenue share (one Apple offer per creator, 30% first-year net), Deal and launch sites with Apple offer codes (+19 more)
+### Community 10 - "2027 Calendar copy v1"
+Cohesion: 0.07
+Nodes (27): 2027 Calendar copy v1, Keyword: 2027 calendar printable (16.8k/mo), issue11.app/2027-calendar landing page copy, 12 months: one line, one question, one action, 2027 Calendar printable lead magnet, Calendar after-download flow (pin -> landing -> email -> app), 2027 Calendar logic, Calendar build files (gen_cal.py, copy.json, PDF) (+19 more)
 
-### Community 8 - "Hooks from the Positioning Strategy (Nov"
+### Community 11 - "Hooks from the Positioning Strategy (Nov"
 Cohesion: 0.12
 Nodes (20): POSITIONING-STRATEGY-2026-11, Experienced but disillusioned manifestor, Hook P1 (starred): what if we've been manifesting wrong this entire time, Hook P10: your vision board is a year old and your life looks the same, Hook P11: art direct your life: a beginner's guide, Hook P12: trust the universe. also, trust yourself to send the email, Hook P13: Pinterest is free. here's why I still turned my dream life into a magazine, Hook P2 (starred): YOUR VISION CAN REMAIN THE SAME. YOUR APPROACH DOESN'T HAVE TO. (+12 more)
 
-### Community 9 - "Informative carousel series (logic only)"
+### Community 12 - "Informative carousel series (logic only)"
 Cohesion: 0.10
 Nodes (25): DESIRE, IMAGINE, EMBODY, BECOME philosophy, Reel 2: Blind ranking words of the year, Reel 1: Every picture gets a chore, 3 New Year Reels/TikToks to articles, Reel 3: Three prompts before 2027 (GRWM), C1 Your vision board needs a Tuesday, C2 Affirmations that don't feel fake, C3 It didn't manifest. Now what? (v1-v4) (+17 more)
 
-### Community 10 - "App keywords into pins (draft)"
-Cohesion: 0.09
-Nodes (24): Pinterest Trends read Dec 19 (vision board at yearly peak), Affirmation app pin (13,000/mo KD 28), Carousel APP1: 4 apps that will get your life together, Carousel APP2: how to start 2027 strong, Pin description template (keyword first line), App keywords into pins (draft), Habit tracker app carousel, Digital vision board / vision board app pin (+16 more)
-
-### Community 11 - "Glammi Studio paid ads plan (Nov 6 draft"
+### Community 13 - "Glammi Studio paid ads plan (Nov 6 draft"
 Cohesion: 0.12
 Nodes (19): Unverified vendor benchmarks (WordStream, adwave, ZenABM), Tracking: Booked call conversion, Pixel + Google tag, privacy policy, Three budget options A $0 / B ~$150 / C ~$900, What a Glammi client is worth ($499 placeholder, 60% margin), Ad concept 2: Ask it yourself, Ad concept 5: Can AI read your website?, Ad concept 4: The ring question (jewelers), Ad concept 1: The short list (+11 more)
 
-### Community 12 - "10 to 100 visitors a day plan"
-Cohesion: 0.13
+### Community 14 - "ISSUE11 Launch From Zero Plan (Dec 12 dr"
+Cohesion: 0.11
+Nodes (22): Apify TikTok scraper, Apple Search Ads $10/day, $150 cap, Launch + New Year content calendar (Dec 26-Jan 5), Competitors exact ad group (vizzy, perfectly happy, myla...), Creator DM template (Megan sends), Creator revenue share (one Apple offer per creator, 30% first-year net), Deal and launch sites with Apple offer codes, Creator disclosure (#ad, paid partnership) (+14 more)
+
+### Community 15 - "10 to 100 visitors a day plan"
+Cohesion: 0.12
 Nodes (20): Cover-star gift sellers (Magazine Of You etc.), Competitor ad watch Dec 7 2026, I am competitor app ads, Meta Ad Library via ads_library_search, Mindvalley competitor ads, My 2027 issue selfie reel ad idea, Richfest competitor ads, Stella (Manifest Anything) competitor (+12 more)
 
-### Community 13 - "Pinterest agent hourly log"
+### Community 16 - "App Store launch date (Dec 11, then Dec "
 Cohesion: 0.11
-Nodes (17): Pinterest search-bar suggestions and trend lists, Friday retro approvals (lessons split, Pinterest room paused, new Manager room), 34 daily affirmation pins moved to drafts, Article pins in phone-notes format ('ready for Framer'), Colour test pins CT01-CT77, Pinterest agent hourly log, Magazine-as-hero pins MG1-MG4, Metricool draft clean-up paused at 13 of 28 (+9 more)
+Nodes (19): 10-TO-100-A-DAY.md plan, 660-SUBSCRIBERS-PLAN.md, App Store launch date (Dec 11, then Dec 14, then none), ASO Scout, Apple featuring nomination, Goal 2: 660 new paying app subscribers a month, growth-apple skill, growth-marketer-bh skill (+11 more)
 
-### Community 14 - "Article pins Metricool schedule Dec 1-13"
+### Community 17 - "SEO pack: free magazine cover maker page"
+Cohesion: 0.13
+Nodes (18): SEO pack: free magazine cover maker page, ISSUE11 Cover Studio (issue11.app/cover-studio), Cover Studio preview review (ChatGPT-built, before-launch fixes), drafts/outreach/2026-12-22-directory-listings.md, Cover maker FAQ + FAQPage JSON-LD, Launch-day internal links from live articles, issue11-article skill voice, Magazine cover keywords (Mangools US) (+10 more)
+
+### Community 18 - "Article pins Metricool schedule Dec 1-13"
 Cohesion: 0.14
 Nodes (15): 2/day at 11:31am and 5:23pm PT, seasonal first, article-pins/INDEX.md, Article pins Metricool schedule Dec 1-13 (25 pins), Framer project image uploads (framerusercontent.com), Phone-notes (iPhone Notes) pin format, CT186-190 Dior/Chanel logo pins pulled to drafts, Lines repeated on different images (CT120/178, CT67/114, CT107/209), favourites-plan.json (+7 more)
 
-### Community 15 - "OPS Manager Handoff Dec 19 2026"
-Cohesion: 0.17
-Nodes (14): ISSUE11 app status (not submitted, redesigned), ASO listing v16 draft, OPS Manager Handoff Dec 19 2026, Task B: explosive-growth plan with treg, Open items waiting on Megan, Pinterest click lift idea (80.7K impressions to 40 clicks), /press Pilates Princess story page, App pricing: yearly $39.99 7-day trial, monthly $9.99, print $29.99 (+6 more)
-
-### Community 16 - "App Store launch date (Dec 11, then Dec "
-Cohesion: 0.16
-Nodes (15): 660-SUBSCRIBERS-PLAN.md, App Store launch date (Dec 11, then Dec 14, then none), ASO Scout, Apple featuring nomination, Goal 2: 660 new paying app subscribers a month, growth-apple skill, growth-marketer-bh skill, v1 hard paywall (+7 more)
-
-### Community 17 - "Pinterest analytics log"
+### Community 19 - "Hooks reframed in the audience's words ("
 Cohesion: 0.20
-Nodes (13): Sign-ups (6 by Dec 18) from Pinterest clicks, Dec 19 'analytics going down' read: normal decay after spike, Click test day-7 read Dec 12, Conflict: PDF notes-style vs Megan 'tired of notes app', Pinterest analytics log, Dec 20 Pinterest drop analysis (new pins avg 47 impressions), Metricool running record (brand 7995906), Notes list pins = #1 format (+5 more)
+Nodes (12): AI giveaways (contrast turns, lists of three, 'you don't need X, you need Y'), Hooks reframed in the audience's words (Nov 17), ISSUE11 Editorial Hooks & Visual Philosophy (Megan's 27-page ChatGPT doc), K6 what if we started visualizing the hard parts, too, Keep-as-is hooks K1-K10, Recommended first 5 for MOFU: R3, R5, K6, R4, R13, R13 5 questions for when it has not worked yet, R3 STUCK BETWEEN MY VISION AND MY TO-DO LIST (+4 more)
 
-### Community 18 - "ISSUE11 content data + trends (Nov 30)"
+### Community 20 - "ISSUE11 content data + trends (Nov 30)"
 Cohesion: 0.19
 Nodes (14): CAR5 editorial carousels, ISSUE11 content data + trends (Nov 30), "Plan 2027 with fear-setting" slideshow (12.9% saves), Viral Instagram carousels (top 20), Journal prompt #N daily series, Life Glow Up Kit lead magnet, Phone-notes list pin format, On-pin copy rules (lowercase, no AI lines) (+6 more)
 
-### Community 19 - "ISSUE11 Content Guidelines (Oct 13)"
+### Community 21 - "ISSUE11 Content Guidelines (Oct 13)"
 Cohesion: 0.18
 Nodes (5): ISSUE11 Content Guidelines (Oct 13), ISSUE11: process-focused manifestation app that turns dreams into a personal magazine, Pre-publish check (8 questions), Voice: Witty · Sharp · Human + 4 ISSUE11 rules, Weekly rhythm: 4 reels + 3 carousels, funnel jobs
 
-### Community 20 - "AI Manifest Angle (content angle draft)"
-Cohesion: 0.21
-Nodes (11): AI Manifest Angle (content angle draft), Format A: prompt pin text card, Format B: prompt + the image it made, Format D: TikTok photo mode story, Search demand data (Mangools US + Apify Pinterest scrape), LIVE (Embody to Become), Open questions for Megan (ChatGPT name, images, CTA), AI helps you see it, Issue and small moves help you live it (+3 more)
-
-### Community 21 - "10 copy-paste ChatGPT prompts mapped to "
-Cohesion: 0.21
-Nodes (12): Editorial vision board photo prompt (prompt 6), Obstacle check prompt (mental contrasting), POINT-OF-VIEW 7 beliefs, 10 copy-paste ChatGPT prompts mapped to 7 beliefs, MOFU carousel hooks (informative + fun), Hook 11: Some dreams are yours (goal ownership), Hook 8: Manifestation is (Desire-Imagine-Act-Evolve), Hook 6: How to not fall for wishful thinking (mental contrasting/WOOP) (+4 more)
-
-### Community 22 - "Pinterest carousels index"
-Cohesion: 0.19
-Nodes (11): Format C: '5 prompts to...' carousel, CAR16 manifestation loop (DESIRE IMAGINE EMBODY BECOME), CAR17 old way vs ISSUE11 way, CAR1 vision board as magazine (rejected), CAR5 approved carousel template, CAR6 phone notes 369 method (approved), Pinterest carousel spec (2-5 slides, 2:3), Framework graphs G01-G11 (+3 more)
-
-### Community 23 - "The Dream Life Gap Test v2 build sheet"
+### Community 22 - "The Dream Life Gap Test v2 build sheet"
 Cohesion: 0.23
 Nodes (11): The Blurry Dreamer, The Dream Life Gap Test v2 build sheet, First-week reset email (Kit), Scoring: Gap % (Q2+Q3) + profile rules, The Pinterest Collector, The Progress Doubter, Hooks to test, The Serial Reinventor (+3 more)
 
-### Community 24 - "ISSUE11 Viral Formats Library"
+### Community 23 - "ISSUE11 Viral Formats Library"
 Cohesion: 0.19
 Nodes (11): Content Room handoff (Oct 14), Next actions (screen-record short, chaotic stories, FormatFinder test), Carousels C1-C3 (vision boards forgotten, Bad/Okay/Great, Gap teaser), 5 format types; Megan picks Skits, Wait for It, Storytelling, FormatFinder (paid format tool, 7-day guarantee), Harmless "rage bait" details (open), Logic-flip scripts v1-v3 (Megan picks #5 "Dreams are for kids"), Parody: marketing bros / get-rich-quick gurus (+3 more)
 
-### Community 25 - "Growth Lead (runs the Marketing Room)"
-Cohesion: 0.19
-Nodes (10): 100K-PLAN.md, Growth Backlink Outreach agent, Growth Lead (runs the Marketing Room), Personal and gift magazine keyword cluster, marketingskills pack mapped per agent, Search Console indexing and IndexNow, SEO/AEO workers (daily article routine), 'vision board magazine' keyword (#27, best-ranked page) (+2 more)
+### Community 24 - "Cross-channel loop (one article, many do"
+Cohesion: 0.21
+Nodes (10): 89 favourite pins scheduled Nov 25 to Dec 24, First lead-magnet sign-up from Pinterest (Nov 29), Free kits (Rebrand Kit, Vision Board Kit, Journal Prompts), growth-pinterest-seo agent (main traffic engine), drafts/pinterest/QUEUE.md (pin briefs and 'Pins made' go-list), the-editor agent (visuals and lead magnets), Viral Content Formats agent (Reels and TikTok), Pinterest board kit (15 boards by 4 pillars) (+2 more)
 
-### Community 26 - "Competitor ads on Meta, US, Nov 16 (base"
+### Community 25 - "Competitor ads on Meta, US, Nov 16 (base"
 Cohesion: 0.18
 Nodes (12): I am - Daily Affirmations (Monkey Taps), Competitor ads on Meta, US, Nov 16 (baseline), Free trials are common in competitor ads, I am: 30+ ads burst, moody nature Reels, Mindvalley (talking-head masterclass ads), Weekly competitor watch log, Done Nov 16 (homepage fixes, Customer Panel, competitor ads), Open items waiting on Megan (pins 76-102, hook test, ASO) (+4 more)
+
+### Community 26 - "Dopamine menu logic (for Megan OK)"
+Cohesion: 0.18
+Nodes (9): Dopamine menu logic (for Megan OK), App stickers on the dopamine menu (12-18 from Megan sticker packs), Article "Dopamine Menu Ideas", Question: email before download vs free download (recommended free), Framer code component build approach, Gollwitzer & Sheeran 2006 implementation intentions meta-analysis, Dopamine menu keyword demand (6,000/mo KD15, Mangools US), Dopamine menu page flow (menu, pairing, download, why it works, App Store) (+1 more)
 
 ### Community 27 - "Paperclip security scan (Dec 4)"
 Cohesion: 0.20
 Nodes (9): Adapters claude_local / codex_local / grok_local, Budgets cap API-key spend only, not subscription, Easiest-path install plan (after Dec 6), graphify 0.9.111 code-only map of Paperclip (83,354 nodes), Paperclip (multi-agent dashboard, MIT), Paperclip Cloud (hosted, paid, not recommended), Paperclip security scan (Dec 4), Telemetry on by default (telemetry.paperclip.ing) (+1 more)
 
-### Community 28 - "Hooks reframed in the audience's words ("
-Cohesion: 0.27
-Nodes (10): Hooks reframed in the audience's words (Nov 17), ISSUE11 Editorial Hooks & Visual Philosophy (Megan's 27-page ChatGPT doc), K6 what if we started visualizing the hard parts, too, Keep-as-is hooks K1-K10, Recommended first 5 for MOFU: R3, R5, K6, R4, R13, R13 5 questions for when it has not worked yet, R3 STUCK BETWEEN MY VISION AND MY TO-DO LIST, R4 burnt out from maintaining a regulated nervous system for manifestation (+2 more)
-
-### Community 29 - "Competitor ad watch Nov 23 2026"
+### Community 28 - "Competitor ad watch Nov 23 2026"
 Cohesion: 0.22
 Nodes (8): Competitor ad watch Nov 23 2026, I am app competitor (30+ ad weekly burst), Magazine Of You (personalized gift magazines), Meta Ad Library API (ads_library_search), Mindvalley 60% off Black Friday ads, Myfrqncy (UK manifestation app ads), Print-on-demand magazine cover gift shops, Richfest Daily Rituals (actually works claim, ads stopped)
 
-### Community 30 - "Competitor ad watch Nov 30 2026"
+### Community 29 - "Competitor ad watch Nov 30 2026"
 Cohesion: 0.27
 Nodes (8): Competitor ad watch Nov 30 2026, Founding member $39.99 (never % off), I am app ads, Magazine Of You birthday magazine ads, Meta Ad Library (ads_library_search), Mindvalley free masterclass ads, Prints10 cover star ads, Richfest: Daily Rituals ads
+
+### Community 30 - "Growth Lead (runs the Marketing Room)"
+Cohesion: 0.22
+Nodes (8): 100K-PLAN.md, Audience: Gen Z and millennial women, North star: at least 100,000 visits a month to issue11.app, Growth Lead (runs the Marketing Room), Marketing Room shared board (ROOM.md), marketingskills pack mapped per agent, Search Console indexing and IndexNow, This week's numbers table
 
 ### Community 31 - "Kit repoint of favourites pins Dec 1-24 "
 Cohesion: 0.18
@@ -282,17 +280,17 @@ Nodes (9): The magazine reveal (signature format), Carousels = MOFU + BOFU hybri
 Cohesion: 0.20
 Nodes (9): Future self keywords (core ISSUE11 language), Personal rebrand keywords, ISSUE11 Pinterest keyword list v1 (Apify suggestions), Suggested first boards (keyword-first names), Timely 2027 vision board keywords (peak Dec-Jan), First batch plan: 10 pins, 5 winning pin formats (type card, handwritten page, Notes screenshot, printable, collage), Patterns: 2:3 tall, no videos, content beats followers (+1 more)
 
-### Community 36 - "Keyword to pin map"
+### Community 36 - "ISSUE11 Pinterest strategy (v2 Dec 24, v"
+Cohesion: 0.24
+Nodes (8): Format B: "me" + labels (strongest format), ISSUE11 Pinterest strategy (v2 Dec 24, v1 Nov 15), Pinterest keyword boards list, First weekly cycle Dec 24-30 topics, Metricool scheduling, pinterest-growth, pinterest-seo, pinterest-pin-design, pinterest-growth-manager skills, Goal: 100k monthly website traffic, Pinterest as main engine, Weekly loop: pull clicks/saves, make more winners
+
+### Community 37 - "Keyword to pin map"
 Cohesion: 0.36
 Nodes (8): Keyword to pin map, Free 2027 Glow Up Kit pins (rebrand-kit), 2027 Journal Prompts (38,200/mo), Lifemaxxing keywords (incl. 'lifemaxxing magazine'), Mangools Google US volumes as demand proxy, 2027 Vision Board Kit (vision board ideas 43,400/mo), Free 2027 wallpaper maker, Winter arc pins WA1-WA6 (11,800/mo, post by early Dec)
 
-### Community 37 - "Week at a glance: 4 Reels + 3 carousels,"
+### Community 38 - "Week at a glance: 4 Reels + 3 carousels,"
 Cohesion: 0.20
 Nodes (8): Founding rate $39.99/yr kept until Jan 11, P1 Reel: Hundreds of pins. Zero pages., P2 Carousel: The Tuesday problem, P4 Carousel: Your 2027 vision board as a magazine, P5 Reel: The Editor's Desk (Megan to camera), P6 Carousel: How to get in (Convert post), P7 Reel: Other people's dream lives, Week at a glance: 4 Reels + 3 carousels, P1 to P7
-
-### Community 38 - "Carousel framework references (11 diagra"
-Cohesion: 0.22
-Nodes (8): Diagram 6: Create-Test-Learn-Evolve adaptive loop, Carousel framework references (11 diagrams), Diagram 3: From desire to reality staircase, Diagram 1: The manifestation loop (Desire-Imagine-Act-Evolve), Diagram 11: The new way of manifestation (Imagine-Participate-Adapt-Evolve), Diagram 2: The old way vs. the ISSUE11 way, Diagrams 5,7-10 (versions of you, reality triangle, expansion cycle, self-concept, reality upgrade), Diagram 4: Reality creation map (Belief, Identity, Action)
 
 ### Community 39 - "Slideshows Dec 8 posting guide"
 Cohesion: 0.31
@@ -310,9 +308,9 @@ Nodes (9): ISSUE11 Meta Ads Launch Kit (draft), Campaign settings (Leads, US wom
 Cohesion: 0.25
 Nodes (8): 2027 Bucket List, 2027 Calendar, 2027 Journaling Prompts kit, Lead magnet photo claims log, Pinterest editorial pin ED05 (pov), Rebrand Kit v3 (live), 2027 Savings Challenge, Vision Board Kit
 
-### Community 43 - "Cross-channel loop (one article, many do"
-Cohesion: 0.33
-Nodes (7): 89 favourite pins scheduled Nov 25 to Dec 24, First lead-magnet sign-up from Pinterest (Nov 29), Free kits (Rebrand Kit, Vision Board Kit, Journal Prompts), growth-pinterest-seo agent (main traffic engine), drafts/pinterest/QUEUE.md (pin briefs and 'Pins made' go-list), the-editor agent (visuals and lead magnets), Viral Content Formats agent (Reels and TikTok)
+### Community 43 - "Pinterest image prompts copying viral re"
+Cohesion: 0.25
+Nodes (7): design/VISUAL-QA.md, Pinterest image prompts copying viral reference pin formats, AUDIENCE-VERBIAGE-LEVELUP-2026-12-19.md, Format A: photo + one line (14 prompts), Format D: self-built text cards (call screen, bank-balance joke), Candid film photo style block, Format C: text card backgrounds (lace, rhinestone paper)
 
 ### Community 44 - "ISSUE11 Funnel Map (Oct 13)"
 Cohesion: 0.25
@@ -322,85 +320,61 @@ Nodes (6): Cover Story Kit lead magnet (superseded), Email sequence on Kit (depo
 Cohesion: 0.25
 Nodes (7): Companion feed posts, How Do Med Spas Show Up in ChatGPT? (Glammi), LinkedIn article test (1/week per brand), anthropic-skills:linkedin-posts, LinkedIn profile check, 5 things a med spa can fix (GBP, reviews, treatment pages, FAQ schema, NAP), Weeks 2 to 4 exact phrases
 
-### Community 46 - "North star: at least 100,000 visits a mo"
-Cohesion: 0.29
-Nodes (5): 10-TO-100-A-DAY.md plan, North star: at least 100,000 visits a month to issue11.app, Master media list (drafts/pr/MEDIA-LIST.md), /press page and press kit, 3 ready-to-post carousels (slideshows-2026-12-08)
+### Community 46 - "Wow bar for lead magnets"
+Cohesion: 0.52
+Nodes (6): Wow bar for lead magnets, Check from the universe lead magnet, Dopamine menu wow moment (sticker restaurant menu with her name), Goal kit lead magnet (year as magazine contents page), Magazine cover maker wow moment (she sees herself on her own cover), Zine template lead magnet (8-page folded zine)
 
-### Community 47 - "Landing page check Dec 19"
-Cohesion: 0.33
-Nodes (5): Concept: vision board with a plan and a reward, Landing page check Dec 19, CTA 'Get on the guest list', Landing page flow 01-08 (vision board, actions/rewards, magazine, print), Reusable lines ('Become your own dream girl', 'Pinterest meets a habit tracker')
-
-### Community 48 - "Film-style image prompts (Dec 22)"
-Cohesion: 0.33
-Nodes (4): Film-style image prompts (Dec 22), 6-months carousel photo grid, 35mm disposable film style block, 12 film scenes
-
-### Community 49 - "14 film-photo single pins (Dec 22)"
-Cohesion: 0.29
-Nodes (4): Pinterest boards 940-943, 14 film-photo single pins (Dec 22), carousels-v3/gen-pins-film.js generator, Kits: vision-board-kit, journal-prompts, rebrand-kit
-
-### Community 50 - "Pinterest reschedule to 3 pins a day (De"
+### Community 47 - "Pinterest reschedule to 3 pins a day (De"
 Cohesion: 0.38
 Nodes (6): Group A: journal prompt pins (12, untouched), Group B: 'Project:' notes pins (6, untouched), Group C: 19 article pins set to draft, Group D: 62 favourites re-timed through Dec 30, Metricool brand ISSUE11 (blogId 7995906), Pinterest reschedule to 3 pins a day (Dec 4)
 
-### Community 51 - "UTM link map"
+### Community 48 - "UTM link map"
 Cohesion: 0.60
 Nodes (6): UTM link map, Reels/TikTok bio link UTM (utm_campaign=bio), Pinterest organic tagged links (28 pages), issue11.app/rebrand-kit (Free 2027 Glow Up Kit), Reddit organic tagged links, UTM format: utm_source / utm_medium / utm_campaign=page-slug
 
-### Community 52 - "Removing becoming her fix log"
+### Community 49 - "Removing becoming her fix log"
 Cohesion: 0.53
 Nodes (5): ArticlePinBH rejected, Live article /blog/becoming-her (options A retitle, B unpublish), Dec 7 Metricool live check: 0 occurrences visible, Removing becoming her fix log, Metricool scheduled pins copy fixes (CT104, CT90, CT138, CT204, CT186)
 
-### Community 53 - "ISSUE11 Pinterest strategy v1"
-Cohesion: 0.40
-Nodes (4): AEO article to pins to sign-ups loop, Keyword boards (about 12 topic shelves), ISSUE11 Pinterest strategy v1, 100k monthly website traffic goal
-
-### Community 54 - "Reframe method: Lexicon phrases verbatim"
-Cohesion: 0.33
-Nodes (4): D: Their words (Lexicon) as the cover, AI giveaways (contrast turns, lists of three, 'you don't need X, you need Y'), Audience Lexicon (their exact phrases), Voice Guide
-
-### Community 55 - "Open decisions (tagline, launch date, qu"
+### Community 50 - "Open decisions (tagline, launch date, qu"
 Cohesion: 0.40
 Nodes (5): Launch date mismatch fix (Dec 11), Brand kit check vs Brand Guide v1 (colors, Archivo, IBM Plex Mono), Tagline: "See it. Write it. Become it." vs "Dream it. Live it. Become it.", Proposed 5th pillar: THE MINI FILM, Open decisions (tagline, launch date, quiz names, money rule, mini film...)
 
-### Community 56 - "Marketing Room shared board (ROOM.md)"
-Cohesion: 0.40
-Nodes (4): Communities (r/Manifestation, r/lawofattraction, r/Journaling rules), Audience: Gen Z and millennial women, growth-reddit-specialist agent, Marketing Room shared board (ROOM.md)
+### Community 51 - "SEO/AEO workers (daily article routine)"
+Cohesion: 0.50
+Nodes (5): Growth Backlink Outreach agent, Personal and gift magazine keyword cluster, SEO/AEO workers (daily article routine), 'vision board magazine' keyword (#27, best-ranked page), Is There an App That Turns Your Vision Board Into a Magazine? (ISSUE11)
 
-### Community 57 - "All image prompts for Megan (Dec 22)"
-Cohesion: 0.40
-Nodes (5): Affirmation photo pins, All image prompts for Megan (Dec 22), 'me' with labels pin, Meme pins (universe / my manifestations / me), Tweet-style affirmation card
-
-### Community 58 - "ISSUE11 organic social Week 1 plan (draf"
+### Community 52 - "ISSUE11 organic social Week 1 plan (draf"
 Cohesion: 0.50
 Nodes (4): Meta Pixel 2228324218041215 and UTM links, ISSUE11 organic social Week 1 plan (draft), Pinterest pins A to E with aesthetic check, One UTM link per platform
 
-### Community 59 - "Pinterest board kit (15 boards by 4 pill"
-Cohesion: 0.50
-Nodes (3): Pinterest board kit (15 boards by 4 pillars), 4 content pillars approved by Megan, Metricool board IDs in use
-
-### Community 60 - "2027 Savings Challenge review draft"
+### Community 53 - "2027 Savings Challenge review draft"
 Cohesion: 0.67
 Nodes (3): Savings canvas empty (asset upload blocked), 2027 Savings Challenge review draft, Savings totals checked in Python ($500, $265/$530/$1,060, $2,027)
 
+### Community 55 - "growth-media-buyer agent"
+Cohesion: 0.67
+Nodes (3): growth-media-buyer agent, Meta / Instagram waitlist ad test, 3 routines paused to save usage (Dec 14)
+
 ## Knowledge Gaps
-- **249 isolated node(s):** `$499/mo AEO Essentials placeholder price (unconfirmed)`, `Ad concept 1: The short list`, `Ad concept 4: The ring question (jewelers)`, `Ad concept 5: Can AI read your website?`, `Glammi stop rules ($150 Meta / $500 Google)` (+244 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 306 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **6 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **272 isolated node(s):** `$499/mo AEO Essentials placeholder price (unconfirmed)`, `Ad concept 1: The short list`, `Ad concept 4: The ring question (jewelers)`, `Ad concept 5: Can AI read your website?`, `Glammi stop rules ($150 Meta / $500 Google)` (+267 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 328 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **7 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Cross-channel loop (one article, many doors, sign-ups)` connect `Cross-channel loop (one article, many do` to `ISSUE11 Launch From Zero Plan (Dec 12 dr`, `North star: at least 100,000 visits a mo`, `Pinterest carousels index`, `Marketing Room shared board (ROOM.md)`, `Growth Lead (runs the Marketing Room)`?**
-  _High betweenness centrality (0.219) - this node is a cross-community bridge._
+- **Why does `Cross-channel loop (one article, many doors, sign-ups)` connect `Cross-channel loop (one article, many do` to `AI Manifest Angle (content angle draft)`, `100K+ PLAN: issue11.app visits per month`, `SEO/AEO workers (daily article routine)`, `growth-media-buyer agent`, `Growth Lead (runs the Marketing Room)`?**
+  _High betweenness centrality (0.197) - this node is a cross-community bridge._
 - **What connects `$499/mo AEO Essentials placeholder price (unconfirmed)`, `Ad concept 1: The short list`, `Ad concept 4: The ring question (jewelers)` to the rest of the system?**
-  _249 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _272 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `AI Manifest Angle (content angle draft)` be split into smaller, more focused modules?**
+  _Cohesion score 0.05176470588235294 - nodes in this community are weakly interconnected._
+- **Why does `ISSUE11 Authority & Mentions target list` connect `100K+ PLAN: issue11.app visits per month` to `Open decisions (tagline, launch date, qu`, `ISSUE11 Viral Formats Library`?**
+  _High betweenness centrality (0.156) - this node is a cross-community bridge._
 - **Should `Waitlist page review (Nov 17)` be split into smaller, more focused modules?**
   _Cohesion score 0.0611764705882353 - nodes in this community are weakly interconnected._
-- **Why does `ISSUE11 Authority & Mentions target list` connect `100K+ PLAN: issue11.app visits per month` to `Marketing Room shared board (ROOM.md)`, `ISSUE11 Viral Formats Library`, `Open decisions (tagline, launch date, qu`?**
-  _High betweenness centrality (0.174) - this node is a cross-community bridge._
+- **Why does `growth-reddit-specialist agent` connect `100K+ PLAN: issue11.app visits per month` to `Cross-channel loop (one article, many do`?**
+  _High betweenness centrality (0.146) - this node is a cross-community bridge._
 - **Should `The irresistible app playbook for ISSUE1` be split into smaller, more focused modules?**
   _Cohesion score 0.11463414634146342 - nodes in this community are weakly interconnected._
-- **Why does `growth-reddit-specialist agent` connect `Marketing Room shared board (ROOM.md)` to `Cross-channel loop (one article, many do`?**
-  _High betweenness centrality (0.163) - this node is a cross-community bridge._
-- **Should `Pinterest lead magnets plan` be split into smaller, more focused modules?**
-  _Cohesion score 0.07112375533428165 - nodes in this community are weakly interconnected._

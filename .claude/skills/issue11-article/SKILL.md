@@ -35,6 +35,8 @@ Skip Gen Z slang in our voice (delulu, main character energy, it's giving, that 
 
 When the search keyword and her words differ, put the keyword in the title, H1 and first line. Write the body in her words.
 
+**Words on images too** (Megan, Dec 25, word for word: "please keep the copy on the images on. brand with our audience's way of speaking. humanize"). Write them in first person, the way she'd text a friend: "Soft life, with a mortgage", "For closing my laptop at 6", "I'm allowed to start now". No ad-style labels like "The picture" or "The small step".
+
 ## 3. Voice
 
 Warm, honest and plain. A friend who's been there and tells you what actually helped. Not a comedian, not a coach, not a guru.

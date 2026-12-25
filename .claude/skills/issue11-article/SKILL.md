@@ -66,6 +66,9 @@ Warm, honest and plain. A friend who's been there and tells you what actually he
 - **Ideas list ("X ideas"):** group ideas by situation (about you, for the life you want, as a gift), one line each with a concrete detail, numbers continue across groups, a "how to start tonight" section.
 - **Explainer ("what is X"):** definition in one line, how it works, an example, what the research says (real sources only), how to try it this week.
 
+### Visual storytelling (Megan, Dec 25, word for word)
+"Also if you can do some visual storytelling between images and text feel free to do it... / And if you can't or need me to generate an image just ask". So an article can carry 1 to 3 images inside the text that tell the same small story as the words (before, the step, after), with a short caption. Cover Studio covers, simple diagrams and her photos all work. Same rules as covers: unique photo, dupe check, no readable brand names, alt text, looks good on a phone. No fitting photo → ask Megan with one clear image idea.
+
 ## 5. Break the template (humanizing)
 
 These read as machine-made. Avoid them:

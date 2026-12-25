@@ -235,7 +235,7 @@ Megan, Nov 13: "I also would like you to give me a projection daily" · "Time pr
 - 2026-12-02 18:40Z block (ISSUE11) · Queue 3, but the next bank row (W1c 🎄 winter arc 30-day workout plan) has no fitting cover: all 15 unused Drive photos are couture/portrait, and a workout article with a couture cover fails Visual QA. Asked OPS (Freyja Inbox, new item at top) for 1 winter training photo; article must be live before Dec 20. Lever instead: GSC Nov 18 to Dec 2 shows best-manifestation-apps rising (#47 on Nov 26 to #26 'best manifesting apps', #40 'best manifestation apps', #58 'manifestation app'; launch-week money page). Added keyword-anchor 'Keep reading' links into it from scripting-manifestation, law-of-assumption (20k-volume page, 30 impressions), manifestation-examples (live) and the manifestation-methods draft: inbound now 10. Published 66aa50668 (no page changes pending), IndexNow 202. Next: in the Dec 26 block refresh its title year (2026 to 2027) for the January peak.
 - 2026-12-02 16:00Z daily run (research + action) · Lever: manifestation cluster is our widest topic (best-manifestation-books now shows for 26k-volume queries at ~#60) but had no "methods" hub; wrote manifestation-methods to link scripting, law-of-assumption, mirror-work, gratitude prompts and does-manifestation-work from one evidence-ranked page. AI monitor Dec 1: brand prompts answer us, category prompts do not yet.
 ## 📅 Publishing schedule (Megan, Dec 24, word for word: "And schedule the articles")
-The dates are set on the CMS drafts. The daily run (7:56am Los Angeles) publishes the oldest date first, two a day. Don't reorder without a reason; new drafts get Dec 29 or later. Megan, Dec 25: "you can schedule more if you need to", so keep filling the days ahead (still 2 a day).
+The dates are set on the CMS drafts. The daily run (7:56am Los Angeles) publishes the oldest date first, two a day. Don't reorder without a reason; new drafts get Dec 31 or later. Megan, Dec 25: "you can schedule more if you need to", so keep filling the days ahead (still 2 a day).
 
 | Day | Article 1 | Article 2 | Day-one links from |
 |---|---|---|---|
@@ -244,6 +244,8 @@ The dates are set on the CMS drafts. The daily run (7:56am Los Angeles) publishe
 | Sat Dec 26 | reward-ideas-for-adults | things-to-manifest | goal-ideas, fun-ways-to-set-goals, how-to-build-good-habits · how-to-manifest, manifestation-methods |
 | Sun Dec 27 | apps-like-finch | self-improvement-apps | self-care-app, best-habit-tracker-apps, reward-ideas-for-adults · goal-setting-apps, glow-up-app |
 | Mon Dec 28 | digital-scrapbook-app | zine-ideas | magazine-collage, personal-magazine · how-to-fold-a-zine, how-to-make-a-magazine |
+| Tue Dec 29 | galentines-day-ideas | limiting-beliefs | vision-board-party, magazine-cover-ideas, birthday-magazine · why-is-my-manifestation-not-working, shadow-work-journaling, how-to-manifest, does-manifestation-work |
+| Wed Dec 30 | diy-valentines-gifts | inspired-action | couples-vision-board, wedding-newspaper, love-affirmations, galentines-day-ideas · why-is-my-manifestation-not-working, manifestation-methods, limiting-beliefs, how-to-manifest |
 
 Re-check App Store ratings in the app articles if they slip past their week.
 

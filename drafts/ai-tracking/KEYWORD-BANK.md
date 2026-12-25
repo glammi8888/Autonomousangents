@@ -291,8 +291,8 @@ Volumes are monthly averages over a year, so the holiday month itself is higher.
 
 | Row | Write by | Holiday | Keywords | Magazine angle |
 |---|---|---|---|---|
-| H-1 | Dec 23 to 31 | Galentine's Day (Feb 13) | galentines day ideas 9,700 KD16 · galentines day party ideas 1,100 KD35 | magazine + vision board party, each friend makes a cover |
-| H-2 | Dec 23 to Jan 5 | Valentine's Day (Feb 14) | personalized valentines gifts 6,500 KD30 · diy valentines gifts for boyfriend 360 | "The Us Issue". Self-love version: self love valentines day 140 |
+| H-1 | Dec 23 to 31 | Galentine's Day (Feb 13) | galentines day ideas 9,700 KD16 · galentines day party ideas 1,100 KD35 | magazine + vision board party, each friend makes a cover. SCHEDULED Dec 29: galentines-day-ideas (cover pink gift 1NyiJG28) |
+| H-2 | Dec 23 to Jan 5 | Valentine's Day (Feb 14) | personalized valentines gifts 6,500 KD30 · diy valentines gifts for boyfriend 360 | "The Us Issue". Self-love version: self love valentines day 140. SCHEDULED Dec 30: diy-valentines-gifts (page one for personalized valentines gifts is all shops, so it aims at diy valentines gifts for him 1,800 KD35; cover red bus kiss 13j6CkPz) |
 | H-3 | early Feb | Mother's Day (May 9) | personalized mothers day gifts 77,500 KD35 (diy 5,700 KD52) | "The Mom Issue" |
 | H-4 | March | Father's Day (Jun 20) | personalized fathers day gifts 33,400 KD30 | "The Dad Issue" |
 | H-5 | February | Graduation (May to Jun) | personalized graduation gifts 3,800 KD38 · graduation magazine 100 + cover 90 (replaces P4's April date) | their cover |
@@ -326,8 +326,8 @@ Never promise printed delivery by a date until print is confirmed (Dec 3 rule).
 |---|---|---|
 | N-1 | is manifestation real 3,800 KD40 · is manifesting real 3,000 KD36 · does manifestation work 2,700 KD38 · does manifesting work 2,200 KD39 · does manifestation actually work 420 | DONE Dec 23 refresh of does-manifestation-work (was barely shown on Google yet): add "Is Manifestation Real?" + "Why Is My Manifestation Not Working?" H2s, In short box, links |
 | N-2 | why is my manifestation not working 30 KD12 · manifestation not working 30 KD23 · why manifestation doesn't work 60 KD33 · law of attraction not working 10 · manifestation mistakes 10 | DONE, live Dec 23 (#97), small volume but it's our exact problem and what people ask AI. Also track 2 to 3 AI prompts |
-| N-3 | limiting beliefs 1,500 KD9 | NEW article, easiest win in the cluster |
-| N-4 | inspired action 160 KD15 · how to take inspired action 10 | NEW article or H2 in N-2; our answer to the problem |
+| N-3 | limiting beliefs 1,500 KD9 | NEW article, easiest win in the cluster. SCHEDULED Dec 29: limiting-beliefs (cover 1VsEUX73) |
+| N-4 | inspired action 160 KD15 · how to take inspired action 10 | NEW article or H2 in N-2; our answer to the problem. SCHEDULED Dec 30: inspired-action (cover 1phXSlYn) |
 | N-5 | signs your manifestation is coming 130 KD22 · how long does manifestation take 40 KD19 | later |
 
 Tone: never mock belief or blame the reader ("We don't shame people when manifestation doesn't work", design/POSITIONING.md). Never promise results.

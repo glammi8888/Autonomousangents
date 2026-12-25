@@ -335,7 +335,7 @@ Tone: never mock belief or blame the reader ("We don't shame people when manifes
 ### J-1 "X apps we are jealous of" (Megan Dec 23, word for word: "I also want to write an article of "X apps we are jealous of" lol")
 A share + backlink piece, not a search piece (volume not checked). Publish once ISSUE11 is on the App Store, then send it to each app we praise. Needs Megan's own picks and reasons: never invent them. Candidates to offer: Finch, Duolingo, Letterboxd, Co-Star, Spotify (Wrapped), Pinterest. Verify every fact before publishing. Warm, no digs.
 
-| C-1 | magazine cover lines (+ cover line ideas, magazine headline ideas) | 120 | n/a (page one has DA 14, DA 5 and DA 15 sites, Dec 23) | QUEUED Dec 24 as magazine-cover-ideas (PUBLISH FIRST, Dec 24 daily run; day-one links from how-to-make-a-magazine-cover, birthday-magazine, magazine-maker, personal-magazine). Was: "Magazine Cover Lines" ideas article that sends readers to issue11.app/cover-studio (Megan Dec 23: "now let's create ways to bring traffic to it"). Plan: drafts/lead-magnets/magazine-cover/TRAFFIC-PLAN.md. All "cover maker" keywords belong to /cover-studio itself |
+| C-1 | magazine cover lines (+ cover line ideas, magazine headline ideas) | 120 | n/a (page one has DA 14, DA 5 and DA 15 sites, Dec 23) | LIVE Dec 24 as magazine-cover-ideas ( day-one links from how-to-make-a-magazine-cover, birthday-magazine, magazine-maker, personal-magazine). Was: "Magazine Cover Lines" ideas article that sends readers to issue11.app/cover-studio (Megan Dec 23: "now let's create ways to bring traffic to it"). Plan: drafts/lead-magnets/magazine-cover/TRAFFIC-PLAN.md. All "cover maker" keywords belong to /cover-studio itself |
 
 ## 🎯 Fun and creative goal setting (Megan, Dec 24, word for word: "We should also look for "creative way to do goal setting" "fun way to set goals" or keywords like that too")
 Mangools US, Dec 24. The exact phrases are tiny (fun ways to set goals 10, creative goal setting 10 KD6, make goal setting fun 10), but nobody on page one for "fun ways to set goals" is actually about fun, and it is our exact angle. Bigger family around them below. **Write both before any other new article; January is goal season.**
@@ -351,3 +351,20 @@ Mangools US, Dec 24. The exact phrases are tiny (fun ways to set goals 10, creat
 Day-one links: goal-ideas from monthly-goals, how-to-set-goals, bucket-list-ideas, new-year-resolution-ideas · fun-ways-to-set-goals from goal-setting-vision-board, how-to-set-goals, goal-setting-apps, habit-tracker-ideas · reward-ideas-for-adults from habit-tracker-ideas, how-to-build-good-habits, goal-ideas, fun-ways-to-set-goals.
 
 Angle for both: goals you can see and enjoy. ISSUE11 = pick what you want, take a small weekly action, earn rewards for your magazine. No result promises.
+
+### AI vision board (Megan, Dec 24: "Are there searches for al visionboard and ai magazine maker")
+- US, Dec 24: ai vision board generator 100 · ai vision board 80 KD41 · ai vision board generator free 60 · vision board ai 50 · ai magazine generator 50 · ai magazine cover generator 60 · ai magazine cover 50 · ai magazine maker 20. Head words: magazine generator 3,400 KD29 (covered by live magazine-maker) · vision board generator / maker / creator 2,500 (one shared number).
+- Page one for "vision board generator" is all working tools (Venngage, Canva, Adobe, Kittl), but ai-visionboard.com (DA 7) and storyflow.so (DA 19) are on it: a real free tool can rank, an article can't. IDEA for after launch, needs Megan's OK and logic first: a free vision board maker page in the Cover Studio style.
+- DONE live Dec 24 (Megan: "add the AI vision board generators section now"): best-vision-board-apps has "AI Vision Board Generators: 4 to Try" (Adobe Firefly Boards, Genspark, Venngage, AI VisionBoard; facts from each tool's page or Adobe search results, Dec 24), a prompt to copy, 2 FAQs, In short, new search title. Position before: ~55.
+
+### 🔥 "Alternative to X" pages (Megan, Dec 24, shared a screenshot suggesting Canva vision board / Perfectly Happy / Stoic app alternatives). Mangools US, Dec 24
+The three suggested phrases have no measured searches. These do:
+
+| Row | Page | Keywords | Page one | Status |
+|---|---|---|---|---|
+| ALT-1 | Apps Like Pinterest: honest alternatives by what you use it for (slug apps-like-pinterest) | apps like pinterest 4,800 KD33 · pinterest alternative 4,400 KD30 · pinterest alternatives 4,000 KD28 (overlapping searchers, don't add up) | jodu.app DA 9 at #2, save.design DA 11 at #10; alternatives: DA 26 at #2, DA 15 at #6 | TOP. Same page covers cosmos app 3,500, shuffles, Landing, Polyvore mentions. ISSUE11 = what to do with your saves; it works WITH Pinterest, so never attack Pinterest. LIVE Dec 24, cover phone + rings 1zTOSerB |
+| ALT-2 | Apps Like Finch (slug apps-like-finch) | apps like finch 410 | 6 of 8 are small app blogs, DA 6 to 23 | After ALT-1. Rewards for small actions is our honest angle. QUEUED: publishes Dec 27, cover silver gift 1pNj2LET |
+| ALT-3 | Apps like Polyvore | polyvore alternative 240 KD34 · apps like polyvore 110 KD29 | not checked | Later; collage and fashion fit |
+| SKIP | Notion alternative 2,400, Goodnotes, Habitica, Canva alternative 720 KD35 | | | Wrong fit: productivity or design tools |
+
+Rules: try or fact-check every app the same day, name ISSUE11 as ours, say who should pick the other app, no competitor logos.

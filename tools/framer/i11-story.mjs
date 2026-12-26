@@ -10,6 +10,6 @@ for(const o of L){its=await bp.getItems();const it=its.find(i=>i.slug===o.slug);
 const a=await f.uploadImage({image:{bytes:new Uint8Array(fs.readFileSync(dir+"/"+o.img)),mimeType:"image/jpeg"},name:o.img,altText:o.alt});
 const html=`<img src="${a.url}" alt="${o.alt}"><p><em>${o.cap}</em></p>`;v=put(v,o,html);
 await bp.addItems([{id:it.id,slug:o.slug,draft:it.draft,fieldData:{[b.id]:{type:"formattedText",value:v}}}]);
-const p=hd+"/"+fs.readdirSync(hd).find(x=>x.startsWith(o.n+"-")&&x.endsWith(".html"));fs.writeFileSync(p,put(fs.readFileSync(p,"utf8"),o,"\n"+html+"\n"));
+const p=hd+"/"+fs.readdirSync(hd).find(x=>x.startsWith(o.n+"-")&&x.endsWith(".html"));try{fs.writeFileSync(p,put(fs.readFileSync(p,"utf8"),o,"\n"+html+"\n"));}catch(e){console.log("local html older than CMS, skipped",o.slug);}
 const n=(await bp.getItems()).find(i=>i.slug===o.slug);const nv=String(n.fieldData[b.id].value);console.log(o.slug,"draft",n.draft,"img",(nv.match(/<img[^>]*>/g)||[]).join(" ").slice(0,200),"cap",nv.includes(o.cap));}
 }finally{await f.disconnect();}

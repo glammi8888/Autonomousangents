@@ -329,6 +329,7 @@ Never promise printed delivery by a date until print is confirmed (Dec 3 rule).
 | N-3 | limiting beliefs 1,500 KD9 | NEW article, easiest win in the cluster. SCHEDULED Dec 29: limiting-beliefs (cover 1VsEUX73) |
 | N-4 | inspired action 160 KD15 · how to take inspired action 10 | NEW article or H2 in N-2; our answer to the problem. SCHEDULED Dec 30: inspired-action (cover 1phXSlYn) |
 | N-5 | signs your manifestation is coming 130 KD22 · how long does manifestation take 40 KD19 | later |
+| N-6 | how to stop overthinking in a relationship: own article (section already live on how-to-stop-overthinking) 2,200 KD12 + 1,700 KD22 + 390 KD30 | NEXT after Dec 30: check first if the live section starts ranking, then write the full article and link both ways |
 
 Tone: never mock belief or blame the reader ("We don't shame people when manifestation doesn't work", design/POSITIONING.md). Never promise results.
 

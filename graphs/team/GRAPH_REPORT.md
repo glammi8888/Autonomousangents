@@ -1,34 +1,36 @@
-# Graph Report - Autonomousangents  (2026-12-25)
+# Graph Report - Autonomousangents  (2026-12-28)
 
 ## Corpus Check
 - 22 files · ~0 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 330 nodes · 542 edges · 24 communities (8 shown, 16 thin omitted)
-- Extraction: 82% EXTRACTED · 18% INFERRED · 1% AMBIGUOUS · INFERRED: 97 edges (avg confidence: 0.85)
+- 340 nodes · 574 edges · 24 communities (8 shown, 16 thin omitted)
+- Extraction: 80% EXTRACTED · 19% INFERRED · 1% AMBIGUOUS · INFERRED: 111 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
 - Pipeline Planner / Architect
 - App Store readiness checklist
-- Lessons archive (older ordinary lessons 
 - Installed / scanned skills and connector
 - CLAUDE.md — Rules for every Claude sessi
 - Pipeline lessons learned (lessons.md)
-- Positioning correction Dec 24: vision bo
+- Lessons archive (older ordinary lessons 
+- ISSUE11/Glammi blog publishing cadence a
+- Growth Backlink Outreach agent
 - Fact Dec 17–18: Megan redesigned app + o
-- Growth Media Buyer agent
+- Media Buyer lessons (Meta ads, break-eve
+- Positioning correction Dec 24: vision bo
 - Animated chrome ISSUE11 logo (page brand
 - Customer Panel (synthetic customer teste
 - Growth Reddit Specialist agent
 - Anti-slop checklist doc
 
 ## God Nodes (most connected - your core abstractions)
-1. `Pipeline lessons learned (lessons.md)` - 150 edges
+1. `Pipeline lessons learned (lessons.md)` - 160 edges
 2. `Installed / scanned skills and connectors log (INSTALLED-SKILLS.md)` - 38 edges
-3. `Lessons archive (older ordinary lessons moved Dec 19)` - 23 edges
-4. `App Store readiness checklist` - 22 edges
+3. `App Store readiness checklist` - 22 edges
+4. `Lessons archive (older ordinary lessons moved Dec 19)` - 22 edges
 5. `CLAUDE.md — Rules for every Claude session (ISSUE11)` - 18 edges
 6. `Pipeline Planner / Architect` - 17 edges
 7. `Pipeline Reviewer / Gatekeeper` - 16 edges
@@ -70,27 +72,27 @@ Nodes (35): Pipeline Builder (agent file), Pipeline Builder, Graphify note: load
 Cohesion: 0.07
 Nodes (40): Acceptance criteria: Core loop 1 (AC-1..AC-68), Auth criteria AC-13..AC-24, Core loop 1 acceptance criteria, Process criteria AC-67..AC-68 (feature branch, no live migration), Scribe criteria AC-25..AC-43, Database/security criteria AC-55..AC-63 (RLS isolation, no secrets), Your World criteria AC-44..AC-54, 5.1.1(v) in-app account deletion (+32 more)
 
-### Community 2 - "Lessons archive (older ordinary lessons "
-Cohesion: 0.06
-Nodes (22): Lessons archive (older ordinary lessons moved Dec 19), AEO room lessons (17MedSpa, Glammi articles, Framer CMS), Megan photo library (editorial, chrome) and duplicate checks, ASO & Opportunity Scout owns all ASO (App Masters framework), ASO listing v15: Applyra + ASOMobile merge lessons, Design Room lessons Oct–Nov (onboarding, Lucky Star, Home, journal, widgets), Framer gotchas (branches, publish stale, CMS draft flag, replicas), Glammi daily article publishing and chrome covers (+14 more)
-
-### Community 3 - "Installed / scanned skills and connector"
+### Community 2 - "Installed / scanned skills and connector"
 Cohesion: 0.06
 Nodes (34): Installed / scanned skills and connectors log (INSTALLED-SKILLS.md), AEO skill packs (AEOTester, SEO-AEO-GEO Ultimate, SearchFit, AEO advisor) Oct 5, Apify actor apt_marble/pinterest-trends-scraper (PASS), app-store-review, react-native-best-practices, review-ready-scan/precheck, asc-submission-health, Applyra connector (scan passed; never connect App Store Connect), appstore-screenshots + Sonar ASO scans (Oct 15), asodev + sentry plugins scanned (install with limits; Megan later declined), ASOMobile connector (pass with rules; tokens) (+26 more)
 
-### Community 4 - "CLAUDE.md — Rules for every Claude sessi"
+### Community 3 - "CLAUDE.md — Rules for every Claude sessi"
 Cohesion: 0.08
 Nodes (19): GROWTH Pinterest SEO agent (agent file), Apify lergassy~pinterest-search-scraper research, Per-pin SEO row (title, description, board, alt text, link), GROWTH Pinterest SEO agent, The Editor (art direction + mise en page) (agent file), MISE-EN-PAGE.md magazine rules (US Letter, Inter Tight), The Editor (art direction + mise en page), /decision-brief command (+11 more)
 
-### Community 6 - "Positioning correction Dec 24: vision bo"
-Cohesion: 0.10
+### Community 5 - "Lessons archive (older ordinary lessons "
+Cohesion: 0.08
+Nodes (18): Lessons archive (older ordinary lessons moved Dec 19), AEO room lessons (17MedSpa, Glammi articles, Framer CMS), Megan photo library (editorial, chrome) and duplicate checks, ASO & Opportunity Scout owns all ASO (App Masters framework), ASO listing v15: Applyra + ASOMobile merge lessons, Design Room lessons Oct–Nov (onboarding, Lucky Star, Home, journal, widgets), Glammi daily article publishing and chrome covers, Landing Room lessons (calm design, outcome-focused copy) (+10 more)
+
+### Community 7 - "Growth Backlink Outreach agent"
+Cohesion: 0.15
 Nodes (4): Growth Backlink Outreach agent, Ownership split: PR Lead owns press/directories, Backlink agent owns resource pages and unlinked mentions, Backlink loop: find, qualify (max 15/wk), contact (verified email), draft (<120 words), report, Dec 11 beta vs launch date confusion (Nov 5–6)
 
-### Community 11 - "Growth Media Buyer agent"
-Cohesion: 0.29
-Nodes (4): Growth Media Buyer agent, Monday competitor watch via Meta Ad Library (Stella, Activations, Rewire, I Am...), Media buyer weekly loop: monitor, optimize draft, max 3 changes + 1 test, claude-ads installed Nov 5 (12 ad platforms, read-only ad accounts)
+### Community 10 - "Media Buyer lessons (Meta ads, break-eve"
+Cohesion: 0.18
+Nodes (5): Growth Media Buyer agent, Monday competitor watch via Meta Ad Library (Stella, Activations, Rewire, I Am...), Media buyer weekly loop: monitor, optimize draft, max 3 changes + 1 test, claude-ads installed Nov 5 (12 ad platforms, read-only ad accounts), Pinterest lessons Nov 14–18 (Notes pins, BANK lines, viral replicas)
 
-### Community 19 - "Customer Panel (synthetic customer teste"
+### Community 18 - "Customer Panel (synthetic customer teste"
 Cohesion: 0.67
 Nodes (3): Customer Panel (synthetic customer tester) (agent file), Customer Panel (synthetic customer tester), synthetic-crowd panel test (same seed, A vs B)
 
@@ -104,20 +106,20 @@ Nodes (3): Customer Panel (synthetic customer tester) (agent file), Customer Pan
 
 ## Knowledge Gaps
 - **78 isolated node(s):** `/pipeline command`, `Customer Panel (synthetic customer tester) (agent file)`, `GROWTH Pinterest SEO agent (agent file)`, `The Editor (art direction + mise en page) (agent file)`, `Per-pin SEO row (title, description, board, alt text, link)` (+73 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 95 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 94 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **16 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Pipeline lessons learned (lessons.md)` connect `Pipeline lessons learned (lessons.md)` to `Pipeline Planner / Architect`, `Lessons archive (older ordinary lessons `, `CLAUDE.md — Rules for every Claude sessi`, `Positioning correction Dec 24: vision bo`, `Fact Dec 17–18: Megan redesigned app + o`, `Correction Dec 16: Framer forms only ema`, `ISSUE11/Glammi blog publishing cadence a`, `Rule Dec 19: Pinterest focus on MOFU con`, `Growth Media Buyer agent`, `Animated chrome ISSUE11 logo (page brand`, `Rule 7: scan every skill or plugin befor`, `The Editor (now Lucky Star): contextual `, `Friday retro Dec 18 scorecard (4 Megan c`, `Carousel rules (teach first, 5 slides, o`, `Decision Dec 19: keep $39.99 founding ye`, `Printed Issue $29.99 via Stripe Checkout`, `Growth Reddit Specialist agent`, `Goals: $20K MRR current; ladder 100 → 50`, `Rule: Replit replicates Megan designs 1:`?**
-  _High betweenness centrality (0.728) - this node is a cross-community bridge._
+- **Why does `Pipeline lessons learned (lessons.md)` connect `Pipeline lessons learned (lessons.md)` to `Pipeline Planner / Architect`, `CLAUDE.md — Rules for every Claude sessi`, `Lessons archive (older ordinary lessons `, `ISSUE11/Glammi blog publishing cadence a`, `Growth Backlink Outreach agent`, `Fact Dec 17–18: Megan redesigned app + o`, `Rule Dec 19: Pinterest focus on MOFU con`, `Media Buyer lessons (Meta ads, break-eve`, `Friday retro Dec 25 scorecard (app not s`, `Positioning correction Dec 24: vision bo`, `Printed Issue $29.99 via Stripe Checkout`, `Animated chrome ISSUE11 logo (page brand`, `The Editor (now Lucky Star): contextual `, `Decision Dec 19: keep $39.99 founding ye`, `Friday retro Dec 18 scorecard (4 Megan c`, `Growth Reddit Specialist agent`, `Skill/plugin security scan lessons`, `Goals: $20K MRR current; ladder 100 → 50`, `Hard paywall for v1 (no Close, LimitedPr`?**
+  _High betweenness centrality (0.751) - this node is a cross-community bridge._
 - **What connects `/pipeline command`, `Customer Panel (synthetic customer tester) (agent file)`, `GROWTH Pinterest SEO agent (agent file)` to the rest of the system?**
   _78 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Pipeline Planner / Architect` be split into smaller, more focused modules?**
-  _Cohesion score 0.07053140096618357 - nodes in this community are weakly interconnected._
-- **Why does `CLAUDE.md — Rules for every Claude session (ISSUE11)` connect `CLAUDE.md — Rules for every Claude sessi` to `Pipeline Planner / Architect`, `Rule 7: scan every skill or plugin befor`, `Pipeline lessons learned (lessons.md)`?**
-  _High betweenness centrality (0.374) - this node is a cross-community bridge._
+  _Cohesion score 0.06845513413506013 - nodes in this community are weakly interconnected._
+- **Why does `CLAUDE.md — Rules for every Claude session (ISSUE11)` connect `CLAUDE.md — Rules for every Claude sessi` to `Pipeline Planner / Architect`, `Pipeline lessons learned (lessons.md)`?**
+  _High betweenness centrality (0.398) - this node is a cross-community bridge._
 - **Should `App Store readiness checklist` be split into smaller, more focused modules?**
   _Cohesion score 0.07073170731707316 - nodes in this community are weakly interconnected._
 

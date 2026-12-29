@@ -1,3 +1,10 @@
+> ✅ **LOCKED for every profile, directory and backlink (Megan, Dec 28, 2026, word for word: "Use the same name, the same one-liner and the same link on every profile." + "JUST FYI for every backlinks we are using this everywhere").** Replaces every older tagline, bio and short description.
+> - **Name:** ISSUE11
+> - **One-liner:** Personal magazine app for iPhone: turn your vision board into a manifestation journal with goals, actions and rewards.
+> - **Link:** https://issue11.app
+>
+> Paste it exactly, no rewording and no tracking code on the link. The one-liner is 118 characters. If a field is shorter than that (TikTok bio, Product Hunt tagline), use its opening words: **Personal magazine app for iPhone**
+
 # Product Hunt launch · [launch day] (DRAFT for Megan)
 Nov 26, 2026 · 💚 GROWTH · skills: launch, copywriting, graphify (read graphs/marketing/GRAPH_REPORT.md).
 Megan, Nov 26: "Ok let's definitely do 3 and 2 And 4 too" (2 = Product Hunt on Dec 11).
@@ -18,11 +25,11 @@ Drafts only. Megan creates the account, schedules, posts and replies herself.
 
 ## 1. Listing copy (paste-ready)
 - **Name:** `ISSUE11`
-- **Tagline (60 max):** `Turn your vision board into a personal magazine` (47)
+- **Tagline (60 max):** `Personal magazine app for iPhone` (32)
   - Option B: `Pinterest meets a habit tracker, in a magazine` (46)
   - Why A: it's Megan's approved one-sentence description (Nov 24) and says what it is in one read, which Product Hunt's curators ask for.
 - **Description (500 max):**
-  > ISSUE11 turns your vision board into a personal magazine, with one small step at your own pace. Bring your Pinterest saves and camera-roll screenshots, write a few honest lines about what you want, and watch them become real magazine pages. Each week, pick one manageable action toward something you want, or skip the week. Musical meditations, a journal that writes onto your pages, and an optional printed edition. iPhone only.
+  > Personal magazine app for iPhone: turn your vision board into a manifestation journal with goals, actions and rewards. Picture the life you want, take small steps toward it and earn your own magazine as you go. Each week, pick one manageable action toward something you want, or skip the week. Musical meditations, a journal that writes onto your pages, and an optional printed edition. iPhone only.
   (429 characters, unchanged from Nov 24)
 - **Tags (3):** iOS · Lifestyle · Journaling (never Productivity)
 - **Pricing:** Paid, with a free trial

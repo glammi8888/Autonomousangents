@@ -1,10 +1,17 @@
+> ✅ **LOCKED for every profile, directory and backlink (Megan, Dec 28, 2026, word for word: "Use the same name, the same one-liner and the same link on every profile." + "JUST FYI for every backlinks we are using this everywhere").** Replaces every older tagline, bio and short description.
+> - **Name:** ISSUE11
+> - **One-liner:** Personal magazine app for iPhone: turn your vision board into a manifestation journal with goals, actions and rewards.
+> - **Link:** https://issue11.app
+>
+> Paste it exactly, no rewording and no tracking code on the link. The one-liner is 118 characters. If a field is shorter than that (TikTok bio, Product Hunt tagline), use its opening words: **Personal magazine app for iPhone**
+
 # Easy backlinks for ISSUE11 (Dec 24, 2026)
 
 Megan, word for word: "could you make me a list of easily accessible websites for backlinks? Like I know LinkedIn is great for example (which i will post ISSUE11 on) and others"
 
 **Where we are:** 1 backlink today (from glammi.ai).
 **Two kinds of links:** a *ranking link* passes credit in Google. A *visibility link* is marked "nofollow" or "ugc": it brings people and helps Google and AI connect the name ISSUE11 with the site, with little or no direct ranking credit. We want both.
-**All free.** Skip any site that asks for money. Paste your own words; don't use the same text twice.
+**All free.** Skip any site that asks for money. Name, one-liner and link are always the same (box above). Only longer posts get their own words.
 
 ## 1. Do these now (no App Store link needed)
 | # | Site | What to do | Kind | Checked how |
@@ -58,7 +65,8 @@ BetaList (paid only when checked Nov 24) · Hashnode, about.me and StartupBase (
 The first line is a suggestion. Change it if it isn't true for you.
 
 ## One-line bio for every profile
-ISSUE11 turns your photos, saves and notes into your own personal magazine. Free cover maker: issue11.app/cover-studio
+Personal magazine app for iPhone: turn your vision board into a manifestation journal with goals, actions and rewards.
+Link: https://issue11.app
 
 ## Megan's fit check (Dec 24, word for word)
 "are you sure those are on brand #3 ?" (Fazier, MicroLaunch, TinyLaunch) · "Substack? Why? I don't plan on using it at all". They're founder and tech launch sites, off brand for ISSUE11: skip. Design galleries fit better (One Page Love links to featured sites with clean links).

@@ -1,7 +1,14 @@
+> ✅ **LOCKED for every profile, directory and backlink (Megan, Dec 28, 2026, word for word: "Use the same name, the same one-liner and the same link on every profile." + "JUST FYI for every backlinks we are using this everywhere").** Replaces every older tagline, bio and short description.
+> - **Name:** ISSUE11
+> - **One-liner:** Personal magazine app for iPhone: turn your vision board into a manifestation journal with goals, actions and rewards.
+> - **Link:** https://issue11.app
+>
+> Paste it exactly, no rewording and no tracking code on the link. The one-liner is 118 characters. If a field is shorter than that (TikTok bio, Product Hunt tagline), use its opening words: **Personal magazine app for iPhone**
+
 # ISSUE11: profile copy for App Store, LinkedIn, Crunchbase, Product Hunt and Pinterest (DRAFT for Megan's OK, Nov 4, 2026)
 
-All four use the same core line so AI tools see one consistent ISSUE11:
-**ISSUE11 is a manifestation app for iPhone that turns your vision board into a personal magazine, with one small move a week.**
+All profiles use the same core line so Google and AI tools see one consistent ISSUE11:
+**Personal magazine app for iPhone: turn your vision board into a manifestation journal with goals, actions and rewards.**
 
 Ran through .pipeline/ANTI-SLOP.md. Megan creates the accounts and submits; agents never publish to the App Store (Production Safety Rule). No launch dates in these drafts until Megan confirms the beta vs App Store dates.
 
@@ -34,9 +41,9 @@ Subscription: $9.99 a month, digital magazine included. Printed Issues are optio
 ---
 
 ## 2. LinkedIn company page
-- **Tagline (120 max):** Turn your vision board into a personal magazine, then take one small step a week toward the life on its pages.
+- **Tagline (120 max):** Personal magazine app for iPhone: turn your vision board into a manifestation journal with goals, actions and rewards.
 - **About:**
-ISSUE11 is a manifestation app for iPhone that turns your vision board into a personal magazine, with one small move a week.
+ISSUE11 is a personal magazine app for iPhone. Turn your vision board into a manifestation journal with goals, actions and rewards.
 
 Most vision boards get made in January and forgotten by February. ISSUE11 turns saved images and journal entries into magazine pages people actually look at, then pairs every page with a small, doable action. It's built for women who already collect inspiration and are ready to act on it.
 
@@ -45,17 +52,17 @@ Founded in Los Angeles by Megan Scott Manolova. Coming to the App Store.
 - **Website:** https://issue11.app
 
 ## 3. Crunchbase
-- **Short description:** Manifestation app for iPhone that turns your vision board into a personal magazine, with one small move a week.
+- **Short description:** Personal magazine app for iPhone: turn your vision board into a manifestation journal with goals, actions and rewards.
 - **Full description:** same as the LinkedIn About.
 - **Categories:** Mobile Apps, Consumer Software, Wellness, Publishing
 - **Headquarters:** Los Angeles, California · **Founder:** Megan Scott Manolova
 
 ## 4. Product Hunt (for launch day)
-- **Tagline (60 max):** Turn your vision board into a personal magazine
-- **Description (260 max):** You've saved enough. ISSUE11 turns your pins, screenshots and journal entries into a personal magazine about the life you want, then gives you one small move a week to start living it. Print your Issue when it's full.
+- **Tagline (60 max):** Personal magazine app for iPhone
+- **Description (260 max):** Personal magazine app for iPhone: turn your vision board into a manifestation journal with goals, actions and rewards. One small step at a time toward the life on your board, and your own magazine is the reward.
 - **Maker's first comment:** written closer to launch, in Megan's own words. She tells the real story of why she built it; agents don't invent it.
 
 ## 5. Pinterest business account (bonus)
 - **Name:** ISSUE11
-- **Bio (500 max):** Vision board ideas you'll actually act on. ISSUE11 turns your saves into a personal magazine with one small move a week. Join the waitlist at issue11.app
+- **Bio (500 max):** Personal magazine app for iPhone: turn your vision board into a manifestation journal with goals, actions and rewards.
 - **First boards (match the blog keywords):** Vision Board Ideas 2027 · Manifestation Journal Prompts · Money Vision Board · Career Vision Board · Dream Home Vision Board · Inside ISSUE11

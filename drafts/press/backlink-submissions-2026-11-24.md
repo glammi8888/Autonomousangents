@@ -1,3 +1,10 @@
+> ✅ **LOCKED for every profile, directory and backlink (Megan, Dec 28, 2026, word for word: "Use the same name, the same one-liner and the same link on every profile." + "JUST FYI for every backlinks we are using this everywhere").** Replaces every older tagline, bio and short description.
+> - **Name:** ISSUE11
+> - **One-liner:** Personal magazine app for iPhone: turn your vision board into a manifestation journal with goals, actions and rewards.
+> - **Link:** https://issue11.app
+>
+> Paste it exactly, no rewording and no tracking code on the link. The one-liner is 118 characters. If a field is shorter than that (TikTok bio, Product Hunt tagline), use its opening words: **Personal magazine app for iPhone**
+
 # Backlink + press submissions kit: ISSUE11 and Glammi Studio (Nov 24, 2026)
 
 💜 PR Lead · draft only. Megan copies, pastes and presses every submit and send herself. Nothing here was submitted, signed up for or sent.

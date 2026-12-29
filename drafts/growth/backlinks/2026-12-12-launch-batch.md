@@ -1,3 +1,10 @@
+> ✅ **LOCKED for every profile, directory and backlink (Megan, Dec 28, 2026, word for word: "Use the same name, the same one-liner and the same link on every profile." + "JUST FYI for every backlinks we are using this everywhere").** Replaces every older tagline, bio and short description.
+> - **Name:** ISSUE11
+> - **One-liner:** Personal magazine app for iPhone: turn your vision board into a manifestation journal with goals, actions and rewards.
+> - **Link:** https://issue11.app
+>
+> Paste it exactly, no rewording and no tracking code on the link. The one-liner is 118 characters. If a field is shorter than that (TikTok bio, Product Hunt tagline), use its opening words: **Personal magazine app for iPhone**
+
 > ⛔ Send ONLY after the app is live on the App Store and the real link is pasted in (Megan, Dec 12: no launch-date discrepancies). Say "now on the App Store", never a future date.
 
 # Backlink launch batch: ISSUE11 (launch week to Jan 11, 2027)

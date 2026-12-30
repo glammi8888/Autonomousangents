@@ -2,6 +2,7 @@
 
 > 🗄 Split on 2026-12-19 (Megan approved, Friday retro: "Approve all three"). This file keeps every RULE and DECISION line (any date), the CURRENT FACTS box and all lessons from the last 30 days. Older ordinary lessons moved word for word, nothing deleted, to `.pipeline/lessons-archive.md`. Search it when you need history.
 
+- 2026-12-30 · 💚 SEO · Apps change: when refreshing ratings in an app list, re-read each app's store description too. Glow 75 had added a selfie score, the exact thing our article says we leave out. Also keep tables to 3 columns: a 4th is cut off on a phone.
 - 2026-12-30 · 💚 SEO · A live article invited people for "Saturday, January 10", a Sunday in 2027. Check every weekday + date pair with code before publishing, sample text and images included.
 - 2026-12-29 · 💚 SEO · Changing a number in a title (80 to 100 quotes) means the links on other pages still show the old number: search every article for the old anchor text in the same block.
 - 2026-12-29 · 💚 SEO · When rebuilding a page, look at the related searches with a low difficulty too: "journal ideas" (KD 38) is hard, but its cousin "fun journal prompts" (1,300, KD 23) has a DA 3 site at #1, so it got its own article. Also: call sample entries "sample", never "real-life".

@@ -100,3 +100,6 @@ Jan 3: 07:10 R5 481322896 · 10:20 S4 481322936 · 13:10 S6 481322969 · 16:20 S
 Jan 4: 07:10 S7 481324060 · 10:20 H4 481324094 · 13:10 R7 481324132 · 16:20 S12 481324405 · 19:10 S15 481324441 · 21:40 S16 481324476
 Jan 5: 07:10 S17 (see Metricool)
 Not scheduled: batch 5 (Notes NV19 to NV26 and 16 others) for Dec 31 to Jan 3, and the two black and white cards (Megan removed them).
+
+## Batch 10 (Dec 30): 8 type pins copied from viral scrape, fonts matched to references. Logo top + issue11.app bottom. Glow up kit links. Files in batch10-pins/ (V1 and V8 use the -b copies).
+V1 stretched 494577742 Dec 30 11:35 · V2 repeat 494577798 Dec 30 14:35 · V3 pleas 494577845 Dec 31 11:35 · V4 maroon 494578296 Dec 31 14:35 · V5 two-line 494578349 Jan 1 11:35 · V6 cosmic 494578384 Jan 1 14:35 · V7 2027 me 494578633 Jan 2 11:35 · V8 dear 494578662 Jan 2 14:35 (all PT, board 940/941/943)

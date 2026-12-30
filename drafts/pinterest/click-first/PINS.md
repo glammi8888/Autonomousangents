@@ -108,3 +108,7 @@ V1 stretched 494577742 Dec 30 11:35 · V2 repeat 494577798 Dec 30 14:35 · V3 pl
 W1 494583955 Jan 3 11:35 · W2 494584017 Jan 3 14:35 · W3 494584054 Jan 4 11:35 · W4 494584439 Jan 4 14:35 · W5 494584473 Jan 5 11:35 · W6 494584508 Jan 5 14:35 · W7 494584801 Jan 6 11:35 · W8 494584830 Jan 6 14:35
 
 ## Dec 30 cleanup (Megan: "Yes, earliest first"): every pending pin from Dec 30 10:20 PT through Jan 5 07:10 PT (33 pins) rewritten without the "one small action" line (new unique description per pin) and repointed to rebrand-kit (glow up kit). Ids changed on update; uuids unchanged. Angel-number pins and the Dec 30 12:53 draft were already clean/left alone.
+
+## Batch 12 MOFU (Dec 30): 6 pins showing real pages of the free glow up kit (batch12-pins/M1-M6, gen-mofu.js), 08:50 + 17:20 PT
+M1 494862052 Dec 31 08:50 · M2 494862081 Dec 31 17:20 · M3 494862451 Jan 1 08:50 · M4 494862485 Jan 1 17:20 · M5 494862517 Jan 2 08:50 · M6 Jan 2 17:20 (see Metricool)
+Pace now: Megan "keep posting 10 per day". Covered at 8-10/day through Jan 2; Jan 3-5 at 8/day; Jan 6+ needs new batches.

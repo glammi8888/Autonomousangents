@@ -2,6 +2,7 @@
 
 > 🗄 Split on 2026-12-19 (Megan approved, Friday retro: "Approve all three"). This file keeps every RULE and DECISION line (any date), the CURRENT FACTS box and all lessons from the last 30 days. Older ordinary lessons moved word for word, nothing deleted, to `.pipeline/lessons-archive.md`. Search it when you need history.
 
+- 2026-12-30 · 💚 SEO · A live article invited people for "Saturday, January 10", a Sunday in 2027. Check every weekday + date pair with code before publishing, sample text and images included.
 - 2026-12-29 · 💚 SEO · Changing a number in a title (80 to 100 quotes) means the links on other pages still show the old number: search every article for the old anchor text in the same block.
 - 2026-12-29 · 💚 SEO · When rebuilding a page, look at the related searches with a low difficulty too: "journal ideas" (KD 38) is hard, but its cousin "fun journal prompts" (1,300, KD 23) has a DA 3 site at #1, so it got its own article. Also: call sample entries "sample", never "real-life".
 - 2026-12-29 · 💚 SEO · Day-one links pile up: each run added its own "Keep reading:" line until some articles had 12 in a row. Links now go into ONE Keep reading list (i11-link-publish.mjs does it). Aim for 3 to 6 related links; look at the page on a phone after adding any.

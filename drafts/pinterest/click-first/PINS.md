@@ -132,3 +132,7 @@ Jan 8 (+4): C01 11:35 (495068786), NV21 14:35 (495069057), C08 19:10 (495069098)
 Jan 9: C02 07:10, NV23 08:50, C06 10:20, C09 11:35, C13 13:10, NV24 14:35, C04 16:20, C15 17:20, C11 19:10, NV25 21:40 (ids 495069470 to 495070630)
 Jan 10: C03 07:10, NV26 08:50, C07 10:20, C12 11:35, C14 13:10, NV20 14:35, C05 16:20, C16 17:20, C10 19:10, C17 21:40 (ids 495070659 to 495071455 and later)
 Coverage now: 10 pins a day Dec 31 to Jan 10 (Jan 7 at 10 after batch 15). Nothing from Jan 11.
+
+## Batch 17 (Dec 30, Megan: "Yes, both" = pause carousel ping + build next week): 70 pins for Jan 11-17, 10 a day (slots 07:10 08:50 10:20 11:35 13:10 14:35 16:20 17:20 19:10 21:40 PT), glow up kit links. Images + meta.json (title, desc, board, date, slot per pin) in batch17-pins/. Generator gen-week1.js. Carousel ping trigger paused (trig_01EptYGbtH6dmAyNharSvZrZ, enabled=false).
+SCHEDULING PROGRESS (resume from the first pin in meta.json whose date/slot is not in Metricool): Jan 11 slots 07:10 to 19:10 done (9 of 10). Next: Jan 11 21:40 (p01), then Jan 12.
+Use createScheduledPost per meta.json entry: media = raw.githubusercontent.com/glammi8888/autonomousangents/claude/fervent-volta-fibmd4/drafts/pinterest/batch17-pins/<file> (spell "autonomousangents" exactly), link = https://issue11.app/rebrand-kit?utm_source=pinterest&utm_medium=social&utm_campaign=free_kit&utm_content=<id>.

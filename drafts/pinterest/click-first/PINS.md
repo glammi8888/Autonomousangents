@@ -115,3 +115,10 @@ Pace now: Megan "keep posting 10 per day". Covered at 8-10/day through Jan 2; Ja
 
 ## MOFU redesign (Dec 30, Megan: "i dont like the pages / the pins" then "can you change the designs")
 The 6 kit-page pins (batch12-pins) were replaced in place with designed pins (batch13-pins: M1 Notes, M2 white checklist, M3 Notes, M4 pink serif, M5 handwritten notebook, M6 maroon serif), same days and times. Lesson: no screenshots of the kit pages on pins. New ids: M1 495006371 · M2 495006409 · M3 495006438 · M4 495006815 · M5 495006831 · M6 495006853.
+
+## Batch 14 (Dec 30, Megan: "Build them" / "ok lets try these"): 22 pins, designed look (Notes, checklist, serif, notebook, bold type), glow up kit links. Files: batch14-pins/ (gen-cards-13.js, gen-notes-13.js; RB/D from gen-notes-rb.js, gen-demand.js)
+Jan 3: MF1 love notes 08:50 (495016667), RB1 17:20 (495016694) · Jan 4: MF2 beauty checklist 08:50 (495017081), RB2 17:20 (495017108) · Jan 5: MF3 rebrand 4 steps 08:50 (495017134), RB3 17:20 (495017497)
+Jan 6 (+8): N1 07:10 (495017540), MF4 08:50 (495017572), D1 10:20 (495017965), RB4 13:10 (495017995), N2 16:20 (495018023), MF5 17:20 (495018540), D2 19:10 (495018574), N5 21:40 (495018614)
+Jan 7 (8, short 2 of 10): D3 07:10 (495019140), MF6 08:50 (495019164), N3 10:20 (495019203), RB5 13:10 (495019823), D4 16:20 (495020392), N4 17:20 (495019894), D6 19:10 (495020431), N6 21:40 (495020468)
+Also fixed NV18 image (removed "one small action", glow up kit footer), swapped on its Dec 30 16:20 pin (495016630).
+Coverage: Dec 31-Jan 2 at 10/day, Jan 3-5 at 10/day, Jan 6 at 10/day, Jan 7 at 8/day.

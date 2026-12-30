@@ -126,3 +126,9 @@ Coverage: Dec 31-Jan 2 at 10/day, Jan 3-5 at 10/day, Jan 6 at 10/day, Jan 7 at 8
 ## Batch 15 (Dec 30): 8 viral MOFU copies (batch15-pins/V1-V8, gen-mofu3.js), glow up kit links
 Jan 7: V1 30-day calendar 11:35 (495027881), V5 chatgpt prompt card 14:35 (495027925) · Jan 8: V2 unrecognizable 07:10 (495027962), V3 4 weeks 08:50 (495028464), V4 plan 2027 10:20 (495028497), V6 action board 13:10 (495028536), V7 10 prompts 16:20, V8 romanticize 17:20 (see Metricool)
 Coverage: Jan 7 at 10/day. Jan 8 has 6 (need 4 more). Nothing from Jan 9.
+
+## Batch 16 (Dec 30, Megan: "Build 24 pins"): 17 new cards (C01-C17, gen-batch16.js) + 7 Notes (NV20-NV26, rebuilt with glow up kit footer, files NV2x-v2.png). Files: batch16-pins/. Glow up kit links.
+Jan 8 (+4): C01 11:35 (495068786), NV21 14:35 (495069057), C08 19:10 (495069098), NV22 21:40 (495069134)
+Jan 9: C02 07:10, NV23 08:50, C06 10:20, C09 11:35, C13 13:10, NV24 14:35, C04 16:20, C15 17:20, C11 19:10, NV25 21:40 (ids 495069470 to 495070630)
+Jan 10: C03 07:10, NV26 08:50, C07 10:20, C12 11:35, C14 13:10, NV20 14:35, C05 16:20, C16 17:20, C10 19:10, C17 21:40 (ids 495070659 to 495071455 and later)
+Coverage now: 10 pins a day Dec 31 to Jan 10 (Jan 7 at 10 after batch 15). Nothing from Jan 11.

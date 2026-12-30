@@ -112,3 +112,6 @@ W1 494583955 Jan 3 11:35 · W2 494584017 Jan 3 14:35 · W3 494584054 Jan 4 11:35
 ## Batch 12 MOFU (Dec 30): 6 pins showing real pages of the free glow up kit (batch12-pins/M1-M6, gen-mofu.js), 08:50 + 17:20 PT
 M1 494862052 Dec 31 08:50 · M2 494862081 Dec 31 17:20 · M3 494862451 Jan 1 08:50 · M4 494862485 Jan 1 17:20 · M5 494862517 Jan 2 08:50 · M6 Jan 2 17:20 (see Metricool)
 Pace now: Megan "keep posting 10 per day". Covered at 8-10/day through Jan 2; Jan 3-5 at 8/day; Jan 6+ needs new batches.
+
+## MOFU redesign (Dec 30, Megan: "i dont like the pages / the pins" then "can you change the designs")
+The 6 kit-page pins (batch12-pins) were replaced in place with designed pins (batch13-pins: M1 Notes, M2 white checklist, M3 Notes, M4 pink serif, M5 handwritten notebook, M6 maroon serif), same days and times. Lesson: no screenshots of the kit pages on pins. New ids: M1 495006371 · M2 495006409 · M3 495006438 · M4 495006815 · M5 495006831 · M6 495006853.

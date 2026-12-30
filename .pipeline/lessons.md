@@ -141,6 +141,8 @@ Allowed: better ways of working. Never allowed: weakening tests, the App Store c
 - 2026-10-20 · OPS operating system · Megan approved the upgrade A–E with her adjustments (word for word, key lines): "Keep the existing pipeline limit of up to 3 build/QA rounds. Use 2 attempts for routine non-app tasks." · "Start with instruction-based limits... Do not add hooks unless we find evidence that limits are being exceeded." · "Do not automatically restart rooms at 500K tokens... Preserve a complete handoff summary and task state whenever transitioning to a new room." · "Track API-equivalent cost estimates as indicators of resource consumption, not actual subscription charges." · "Proactively ask me concise questions when important context, requirements, or acceptance criteria are unclear. Check existing documentation first." Rule: CLAUDE.md → "How OPS runs a task"; Done Log Status + Verified by.
 
 ## Lessons
+- 2026-12-30 (Megan: "i dont like the pages / the pins", then "can you change the designs"): do not put screenshots of the kit's PDF pages on pins. Show kit value as designed pins in her viral formats (Notes, checklist, serif card, notebook). Ask before building a big batch in a new look.
+
 
 - 2026-12-24 Megan (word for word): "the 'one small action' sentence is starting to make me allergic lol". Stop writing 'one small action a week' (and 'one goal, one small action, one reward') in pin descriptions, on-pin copy and carousels. It was in nearly every description. Write each description from what the pin is about (the topic, the list, the feeling) in its own words, keyword in the first line, then the free glow up kit line. Never reuse the same sentence across pins in a batch. 'one small action' may stay only where a pin is literally about habits.
 

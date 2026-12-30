@@ -103,3 +103,6 @@ Not scheduled: batch 5 (Notes NV19 to NV26 and 16 others) for Dec 31 to Jan 3, a
 
 ## Batch 10 (Dec 30): 8 type pins copied from viral scrape, fonts matched to references. Logo top + issue11.app bottom. Glow up kit links. Files in batch10-pins/ (V1 and V8 use the -b copies).
 V1 stretched 494577742 Dec 30 11:35 · V2 repeat 494577798 Dec 30 14:35 · V3 pleas 494577845 Dec 31 11:35 · V4 maroon 494578296 Dec 31 14:35 · V5 two-line 494578349 Jan 1 11:35 · V6 cosmic 494578384 Jan 1 14:35 · V7 2027 me 494578633 Jan 2 11:35 · V8 dear 494578662 Jan 2 14:35 (all PT, board 940/941/943)
+
+## Batch 11 (Dec 30): 8 type pins from scrape 2 (batch11-pins/W1-W8), glow up kit links, 11:35 + 14:35 PT
+W1 494583955 Jan 3 11:35 · W2 494584017 Jan 3 14:35 · W3 494584054 Jan 4 11:35 · W4 494584439 Jan 4 14:35 · W5 494584473 Jan 5 11:35 · W6 494584508 Jan 5 14:35 · W7 494584801 Jan 6 11:35 · W8 494584830 Jan 6 14:35

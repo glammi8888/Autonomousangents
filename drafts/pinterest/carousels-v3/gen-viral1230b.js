@@ -1,0 +1,23 @@
+// Dec 30 scrape: copies of top 2027 type formats (stretched type, repeated type, blurry pastel, maroon serif, two-line, cosmic). Output to scratchpad.
+const {chromium}=require('playwright');const path=require('path'),fs=require('fs');
+const D=__dirname,R=path.resolve(D,'../../..'),LOGO='file://'+R+'/drafts/issue11-gift/rebrand-kit/logo-black.png';
+const OUT='/tmp/claude-0/s/219075174928/scratchpad/viral1230/outb';fs.mkdirSync(OUT,{recursive:true});
+const HEAD=`<meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;800&family=Lora:ital,wght@0,400;1,400&family=Playfair+Display:ital,wght@0,500;1,400;1,500&family=Caveat:wght@700&family=Anton&family=Barlow+Condensed:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Dancing+Script:wght@400;700&display=swap"><style>*{margin:0;padding:0;box-sizing:border-box}body{width:1000px;height:1500px;position:relative;overflow:hidden}
+.lg{position:absolute;left:0;right:0;top:34px;text-align:center;z-index:5}.lg img{height:66px}.ft{position:absolute;left:0;right:0;bottom:46px;text-align:center;font:700 38px 'Inter Tight',sans-serif;z-index:5}
+.t{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 70px}
+.j{font:500 205px/1.0 'Barlow Condensed',sans-serif;letter-spacing:-.02em;text-align:justify;text-align-last:justify;width:860px}</style>`;
+const lg=c=>`<div class="lg"><img src="${LOGO}" style="${c?'filter:invert(1)':''}"></div>`,ft=c=>`<div class="ft" style="color:${c}">issue11.app</div>`;
+const page=(bg,c,html)=>`<div class="t" style="background:${bg};color:${c}">${html}</div>`+lg(c==='#fff'||c==='#ff7ac8'||c==='#ff8fbf'||c==='#f3f3f3')+ft(c);
+const PINS={
+'W1-she-can':page('#fdeaf0','#111',`<div style="font:500 128px/1.08 'Playfair Display',serif;text-align:left;width:860px">She <i>can.</i><br>She <i>will.</i><br>She <i>did.</i><br>She <i>glowed up.</i><br>She is me.</div>`),
+'W2-spark':`<div class="t" style="background:radial-gradient(circle at 20% 25%,#fff7c9 0,transparent 18%),radial-gradient(circle at 75% 60%,#ffd1f0 0,transparent 22%),radial-gradient(circle at 35% 85%,#fff 0,transparent 15%),linear-gradient(135deg,#b9a4d9,#e9d9a8 50%,#c9b2e6);color:#c4125f"><div style="font:700 150px/1.02 'Inter Tight',sans-serif;letter-spacing:-.05em;text-shadow:0 0 6px #fff8">the year i get<br>my glow back</div></div>`+lg()+ft('#4a1d3a'),
+'W3-pink-script':page('#000','#ff8fbf',`<div style="font:400 330px/0.9 'Barlow Condensed',sans-serif;font-weight:500;transform:scaleX(.95)">2027</div><div style="font:italic 400 118px 'Playfair Display',serif;margin-top:20px;white-space:nowrap">is my glow up</div>`),
+'W4-will-be':page('#fff','#111',`<div style="font:400 60px/1.45 'Lora',serif">${['glowing','fabulous','winning','wonderful','lovely','fun'].map(x=>`2027 will be a ${x} year`).join('<br>')}</div>`),
+'W5-obsessed':page('#fff0f6','#111',`<div style="font:400 150px/1 'Dancing Script',cursive;color:#e0679a">stay</div><div style="font:400 150px/1.0 'Anton',sans-serif;color:#9a9aa3;text-shadow:2px 2px 0 #fff,4px 4px 0 #cfcfd6;margin:10px 0">OBSESSED</div><div style="font:400 120px/1 'Dancing Script',cursive;color:#e0679a">with your</div><div style="font:400 170px/1 'Anton',sans-serif;color:#9a9aa3;text-shadow:2px 2px 0 #fff,4px 4px 0 #cfcfd6">GLOW UP</div>`),
+'W6-eyes':page('#050505','#f3f3f3',`<div style="font:400 120px/1.1 'Cormorant Garamond',serif">all eyes<br>on me.</div><div style="font:italic 300 60px 'Cormorant Garamond',serif;margin-top:60px;color:#bbb">2027 glow up era</div>`),
+'W7-dream-girl':`<div class="t" style="background:linear-gradient(160deg,#3d1226,#8a2f5a 55%,#c45a86);color:#fff"><div style="font:500 112px/1.1 'Lora',serif">my dream girl<br>is ME<br>at my full potential.</div></div>`+lg(true)+ft('#fff'),
+'W8-exactly':`<div class="t" style="background:linear-gradient(180deg,#1a0b10,#5c1a2a 60%,#9b3550);color:#fff"><div style="font:600 118px/1.12 'Inter Tight',sans-serif;letter-spacing:-.04em">i am exactly<br>who i think<br>i am.</div></div>`+lg(true)+ft('#fff')
+};
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1000,height:1500}});
+for(const [id,body] of Object.entries(PINS)){const fl=path.join(D,'tv.html');fs.writeFileSync(fl,`<html><head>${HEAD}</head><body>${body}</body></html>`);await p.goto('file://'+fl);await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(500);await p.screenshot({path:path.join(OUT,id+'.png')});}
+fs.unlinkSync(path.join(D,'tv.html'));await b.close()})();

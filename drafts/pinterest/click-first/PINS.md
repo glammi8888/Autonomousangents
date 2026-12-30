@@ -122,3 +122,7 @@ Jan 6 (+8): N1 07:10 (495017540), MF4 08:50 (495017572), D1 10:20 (495017965), R
 Jan 7 (8, short 2 of 10): D3 07:10 (495019140), MF6 08:50 (495019164), N3 10:20 (495019203), RB5 13:10 (495019823), D4 16:20 (495020392), N4 17:20 (495019894), D6 19:10 (495020431), N6 21:40 (495020468)
 Also fixed NV18 image (removed "one small action", glow up kit footer), swapped on its Dec 30 16:20 pin (495016630).
 Coverage: Dec 31-Jan 2 at 10/day, Jan 3-5 at 10/day, Jan 6 at 10/day, Jan 7 at 8/day.
+
+## Batch 15 (Dec 30): 8 viral MOFU copies (batch15-pins/V1-V8, gen-mofu3.js), glow up kit links
+Jan 7: V1 30-day calendar 11:35 (495027881), V5 chatgpt prompt card 14:35 (495027925) · Jan 8: V2 unrecognizable 07:10 (495027962), V3 4 weeks 08:50 (495028464), V4 plan 2027 10:20 (495028497), V6 action board 13:10 (495028536), V7 10 prompts 16:20, V8 romanticize 17:20 (see Metricool)
+Coverage: Jan 7 at 10/day. Jan 8 has 6 (need 4 more). Nothing from Jan 9.

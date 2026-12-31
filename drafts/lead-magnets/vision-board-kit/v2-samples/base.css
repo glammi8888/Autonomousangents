@@ -1,0 +1,11 @@
+@font-face{font-family:'Inter Tight';src:url('../../../issue11-gift/rebrand-kit/InterTight.ttf');font-weight:100 900;font-style:normal}
+:root{--ink:#0D0D0D;--pink:#FFC6D8;--cream:#F7F6F2;--pinktxt:#C2207E;--f:'Inter Tight',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:816px;height:1056px;background:#ddd}
+.page{width:816px;height:1056px;position:relative;overflow:hidden;font-family:var(--f);color:var(--ink);-webkit-font-smoothing:antialiased}
+.label{font-size:10px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;line-height:1}
+.photo{position:absolute;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block;filter:contrast(1.04) saturate(.9)}
+.grain{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.16;z-index:50}
+.spine{position:absolute;top:0;bottom:0;left:0;width:50px;pointer-events:none;z-index:49;background:linear-gradient(90deg,rgba(0,0,0,.10),rgba(0,0,0,0))}
+@page{size:8.5in 11in;margin:0}

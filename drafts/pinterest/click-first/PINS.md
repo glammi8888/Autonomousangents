@@ -138,4 +138,4 @@ SCHEDULING PROGRESS (resume from the first pin in meta.json whose date/slot is n
 Use createScheduledPost per meta.json entry: media = raw.githubusercontent.com/glammi8888/autonomousangents/claude/fervent-volta-fibmd4/drafts/pinterest/batch17-pins/<file> (spell "autonomousangents" exactly), link = https://issue11.app/rebrand-kit?utm_source=pinterest&utm_medium=social&utm_campaign=free_kit&utm_content=<id>.
 
 ## Batch 18 (Dec 31, Megan: "Yes, next week"): 70 pins for Jan 18-24, 10 a day, same slots, glow up kit links. Images + meta.json in batch18-pins/ (generator gen-week2.js, trends from drafts/pinterest/viral/2026-12-31-viral-pins.json: winter arc, self love, self care checklists, journal prompts).
-SCHEDULING PROGRESS: 0 of 70. Resume from the first meta.json entry (01-18-0710-a02) not yet in Metricool. Same call format as batch 17 (media URL spelled "autonomousangents").
+SCHEDULING PROGRESS: 21 of 70 done (Jan 18, Jan 19 and Jan 20 07:10). Resume from meta.json entry 01-20-0850-u03; original start was (01-18-0710-a02) not yet in Metricool. Same call format as batch 17 (media URL spelled "autonomousangents").

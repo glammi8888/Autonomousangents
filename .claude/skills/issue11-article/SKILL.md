@@ -68,6 +68,9 @@ Warm, honest and plain. A friend who's been there and tells you what actually he
 - **Ideas list ("X ideas"):** group ideas by situation (about you, for the life you want, as a gift), one line each with a concrete detail, numbers continue across groups, a "how to start tonight" section.
 - **Explainer ("what is X"):** definition in one line, how it works, an example, what the research says (real sources only), how to try it this week.
 
+### Image style (Brand Guide Vol. 01, Megan, Dec 31)
+Story images use Inter Tight (design/app-store/screenshots-v4/assets/InterTight.ttf), titles bold and tight ending with a period, small uppercase labels at 600. Colors only: ink #0D0D0D, warm paper #FCFAF6, white, studio pink #FFD3E0, navy #1C2C45 with pink letters #FFCADC. No red, magenta or old pink #F7C6D9. Logo: ink on paper or pink, pink on navy, white on ink. One real detail beats a claim ("I even put my shoes by the door"). Full digest: brand/BRAND-GUIDE-VOL1-DEC-2026.md.
+
 ### Visual storytelling (Megan, Dec 25, word for word)
 "Also if you can do some visual storytelling between images and text feel free to do it... / And if you can't or need me to generate an image just ask". So an article can carry 1 to 3 images inside the text that tell the same small story as the words (before, the step, after), with a short caption. Cover Studio covers, simple diagrams and her photos all work. Same rules as covers: unique photo, dupe check, no readable brand names, alt text, looks good on a phone. No fitting photo → ask Megan with one clear image idea.
 

@@ -2,6 +2,7 @@
 
 > 🗄 Split on 2026-12-19 (Megan approved, Friday retro: "Approve all three"). This file keeps every RULE and DECISION line (any date), the CURRENT FACTS box and all lessons from the last 30 days. Older ordinary lessons moved word for word, nothing deleted, to `.pipeline/lessons-archive.md`. Search it when you need history.
 
+- 2026-12-31 · 💚 SEO · Megan sent the new ISSUE11 Brand Guide, Vol. 01 (PDF, no message). Digest for all agents: brand/BRAND-GUIDE-VOL1-DEC-2026.md. Changes to use now: Inter Tight, ink + warm paper + studio pink #FFD3E0 + navy, no red, "A soft voice. A radical mind.", one real detail over a claim, no guarantees, guilt or invented urgency.
 - 2026-12-30 · 💚 SEO · In tool comparisons read the pricing page, never the slogan: a site titled "free magazine maker" listed no free plan. A "what's really free, checked on <date>" table is also something bigger sites don't have.
 - 2026-12-30 · 💚 SEO · Apps change: when refreshing ratings in an app list, re-read each app's store description too. Glow 75 had added a selfie score, the exact thing our article says we leave out. Also prefer 3 columns in tables: a 4th is hidden on a phone until you scroll sideways.
 - 2026-12-30 · 💚 SEO · A live article invited people for "Saturday, January 10", a Sunday in 2027. Check every weekday + date pair with code before publishing, sample text and images included.

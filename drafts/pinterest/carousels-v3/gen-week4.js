@@ -70,7 +70,7 @@ A('p24','G','#fff','my dream life is already mine','🏡','My dream life is alre
 A('p25',W,K,'i give myself permission to rest','🛁','I give myself permission to rest: rest affirmation','i give myself permission to rest: a rest affirmation.','941'),
 A('p26',O,W,'i earn more than i spend','💳','I earn more than I spend: money affirmation','i earn more than i spend: a money affirmation.','942'),
 A('p27','G','#fff','i am enough just as i am','💗','I am enough just as I am: self worth affirmation','i am enough just as i am: a self worth affirmation.','941'),
-A('p28',P,K,'life is happening for me, not to me','🌈','Life is happening for me: positive affirmation','life is happening for me, not to me: a positive affirmation.'),
+A('p28',P,K,'life is always happening for me','🌈','Life is happening for me: positive affirmation','life is always happening for me: a positive affirmation.'),
 N('q01',C,K,'222','trust','everything is aligning.','be patient, it is on its way.','222 angel number meaning: trust, balance and patience.'),
 N('q02',P,K,'444','protection','you are supported.','keep building, you are on track.','444 angel number meaning: protection, stability and support.'),
 N('q03',W,K,'666','balance','come back to center.','focus on your own peace.','666 angel number meaning: balance and coming back to center.'),

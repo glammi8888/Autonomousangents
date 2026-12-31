@@ -1,0 +1,5 @@
+# Chrome pieces to ask ChatGPT for (Megan makes them; we never render our own chrome)
+Attach the Lucky Star picture to each so the metal matches. Ask for a transparent PNG, as large as possible.
+1. Scissors (page 2): "Make a pair of open scissors in the same chrome as this star. Soft, puffy liquid metal, silver with deep black reflections and a hint of pink. Seen straight from above, blades up. Nothing else in the picture. Transparent background, high resolution PNG."
+2. Heart frame (page 4): "Make a large empty heart-shaped picture frame in the same chrome as this star. A smooth rounded tube outline, the inside completely empty and transparent. Seen straight on, perfectly symmetrical. Transparent background, high resolution PNG."
+3. Nine-box frame (page 3): "Make an empty picture frame with nine equal windows, three rows of three, in the same chrome as this star. Thin smooth rounded tubes, every window completely empty and transparent. Seen straight on, perfectly square and even. Transparent background, high resolution PNG."

@@ -7,7 +7,7 @@ def ft(t,n,col='#0D0D0D'): return c(t,40,30,col,'left','bottom')+c(str(n),40,30,
 def T(t,y,w=736,col='#0D0D0D',x=36,s=150): return f'<div class=T data-fit={w} style="left:{x}px;top:{y}px;font-size:{s}px;color:{col}">{t}</div>'
 def T2(t,y,s,x=36): return f'<div class=T style="left:{x}px;top:{y}px;font-size:{s}px">{t}</div>'
 def say(t,x,y,w,s=39): return f'<p style="left:{x}px;top:{y}px;width:{w}px;font-family:SR;font-size:{s}px;line-height:1.02;letter-spacing:-.025em">{t}</p>'
-def im(n,x,y,w,r=0): return f'<img class=sh src=a/{n}.png style="left:{x}px;top:{y}px;width:{w}px;transform:rotate({r}deg)">'
+def im(n,x,y,w,r=0): return f'<img class=sh src=gpt/{n}.png style="left:{x}px;top:{y}px;width:{w}px;transform:rotate({r}deg)">'
 def f(n,x,y,w,h,pos,cap): return f'<div class=cv style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;background-image:url(img/{n}.jpg);background-position:{pos}"></div>'+c(cap,x,y+h+9)
 def pg(s,bg=PAPER): P.append(f'<div class=pg style="background:{bg}">{s}</div>')
 def hero(n,pos,title,cap,num,bottom=False):
@@ -19,16 +19,16 @@ P.append('''<div class="pg gr"><div class=cv style="inset:0;background-image:url
 <img class=sh src=a/logo.png style="left:34px;top:36px;width:372px"><div class=T data-fit=744 style="left:30px;bottom:92px;font-size:140px;color:#fff">Vision Board Kit</div>'''+c('Pictures, words and one small thing to do this week.',40,38,'#fff','left','bottom')+c('2027',40,38,'#fff','right','bottom')+'</div>')
 # 2 how to
 st=[("Print the pages you want.","US Letter, 100%. Normal paper is fine."),("Pick a board.","Nine boxes on page 3, or one big heart on page 4."),("Cut out what feels like you.","Pictures, words, little treats. Skip the rest."),("Add your own photos.","You should be on your own board."),("Do page 13 before you put the scissors away.","It’s the page that gets you off the couch.")]
-pg(T2('Grab<br>some<br>scissors',40,186)+im('scissors',530,54,250,10)
+pg(T2('Grab<br>some<br>scissors',40,186)+im('hardware-star-safety-pin',560,150,196,0)
 +'<div style="left:40px;right:40px;top:590px">'+"".join(f'<div style="display:grid;grid-template-columns:64px 1fr 1fr;align-items:baseline;border-top:1px solid #0D0D0D;padding:15px 0 17px"><span style="font-family:SR;font-size:38px;line-height:.9">{i+1}</span><b style="font-size:18px;font-weight:600;letter-spacing:-.025em;padding-right:24px;line-height:1.2">{a}</b><span style="font-size:16px;line-height:1.3;letter-spacing:-.01em">{b}</span></div>' for i,(a,b) in enumerate(st))+'</div>'+ft('Start here',2))
 # 3 nine boxes
 L=["Body","Money","Home","Love","My word","Work","Style","Travel","Rest"]
 pg(T2('Nine boxes',36,132)+c('One picture for each part of your life. Your word for the year goes in the middle.',40,170)
-+'<div style="left:36px;top:222px;width:744px;height:762px;padding:12px;display:grid;grid:repeat(3,1fr)/repeat(3,1fr);gap:9px">'+"".join(f'<div style="background:{PINK if i==4 else "#fff"};padding:16px 17px" class=cc>{l}</div>' for i,l in enumerate(L))+'</div>'+im('grid',36,222,744)+ft('',3))
++'<div style="left:36px;top:222px;width:744px;height:762px;display:grid;grid:repeat(3,1fr)/repeat(3,1fr);gap:0;border:1.3px solid #0D0D0D">'+"".join(f'<div style="background:{PINK if i==4 else "#fff"};padding:16px 17px;border:.65px solid #0D0D0D" class=cc>{l}</div>' for i,l in enumerate(L))+'</div>'+ft('',3))
 # 4 heart
-h='M'+' L'.join(f'{500+448*math.sin(t/50)**3:.0f} {420-28*(13*math.cos(t/50)-5*math.cos(2*t/50)-2*math.cos(3*t/50)-math.cos(4*t/50)):.0f}' for t in range(315))+'Z'
+h='M'+' L'.join(f'{500+448*math.sin(t/200)**3:.1f} {420-28*(13*math.cos(t/200)-5*math.cos(2*t/200)-2*math.cos(3*t/200)-math.cos(4*t/200)):.1f}' for t in range(1257))+'Z'
 pg(T2('One big picture',36,132)+c('The thing you want most goes in the heart.',40,170)
-+f'<svg viewBox="0 0 1000 930" style="left:28px;top:222px;width:760px"><path d="{h}" fill="#fff"/></svg><img class=sh src=a/hframe.png style="left:37.500px;top:236px;width:738px">'
++f'<svg viewBox="0 0 1000 930" style="left:28px;top:222px;width:760px"><path d="{h}" fill="#fff" stroke="#0D0D0D" stroke-width="2"/></svg>'
 +'<div class=c style="left:40px;right:40px;bottom:72px;display:flex;gap:18px;align-items:end">Three words for my year'+'<i style="flex:1;border-bottom:1.3px solid #0D0D0D;height:24px"></i>'*3+'</div>'+ft('',4))
 # 5 treats
 I=[1,176,215,163,177,109,216,172,90,225,183,31,107,180,220,209,158,227,217,50]
@@ -36,13 +36,13 @@ pg(T2('Little treats',36,132)+c('Pick one, stick it next to a goal, and get it w
 +"".join(f'<div style="left:{36+i%4*186}px;top:{216+i//4*156}px;width:186px;height:156px;display:grid;place-items:center"><img src=a/i{n}.png style="max-width:138px;max-height:138px;filter:drop-shadow(0 1px 1px rgba(60,10,30,.25)) drop-shadow(3px 6px 7px rgba(60,10,30,.16))"></div>' for i,n in enumerate(I))+ft('Cut around the white edge.',5),PINK)
 # 6-7 glow up
 hero('hair','50% 12%','Glow up','I went pink.',6)
-pg(f('red',40,40,356,474,'50% 40%','Red liner on a Monday.')+f('shoulder',420,40,356,474,'36% 0','Look at that posture.')+f('rollers',40,566,356,382,'60% 26%','Getting ready is the best part.')+im('heart',478,596,240,8)+say('For the girl who’s finally booking the appointment.',420,880,340)+ft('Cut out the ones you like.',7))
+pg(f('red',40,40,356,474,'50% 40%','Red liner on a Monday.')+f('shoulder',420,40,356,474,'36% 0','Look at that posture.')+f('rollers',40,566,356,382,'60% 26%','Getting ready is the best part.')+im('chrome-ink-melting-heart',500,584,190,0)+say('For the girl who’s finally booking the appointment.',420,880,340)+ft('Cut out the ones you like.',7))
 # 8-9 money
 hero('founder','50% 34%','Money','We sold out again.',8,True)
-pg(im('star',92,72,250,-10)+say('For the year you stop checking your balance before brunch.',40,384,340)+f('sofa',420,40,356,474,'50% 12%','Nowhere to be until noon.')+f('bags',40,566,356,382,'50% 0','Rent’s paid. So is the bag.')+f('car',420,566,356,382,'62% 50%','Yes, it’s mine.')+ft('Cut out the ones you like.',9))
+pg(im('luckystar',100,84,228,-6)+say('For the year you stop checking your balance before brunch.',40,384,340)+f('sofa',420,40,356,474,'50% 12%','Nowhere to be until noon.')+f('bags',40,566,356,382,'50% 0','Rent’s paid. So is the bag.')+f('car',420,566,356,382,'62% 50%','Yes, it’s mine.')+ft('Cut out the ones you like.',9))
 # 10-11 life
 hero('friends','50% 100%','My life','We asked for this.',10)
-pg(f('family',40,40,736,474,'50% 42%','My favorite person.')+f('window',40,566,356,382,'40% 24%','No alarm.')+im('cherry',494,584,214,6)+say('Family, friends, and mornings with no plans.',420,880,340)+ft('Cut out the ones you like.',11))
+pg(f('family',40,40,736,474,'50% 42%','My favorite person.')+f('window',40,566,356,382,'40% 24%','No alarm.')+im('make-a-wish-shooting-star',474,610,236,0)+say('Family, friends, and mornings with no plans.',420,880,340)+ft('Cut out the ones you like.',11))
 # 12 words
 W=[('2027',5,3,'SR',150,PINK),('soft life',7,3,'S',112,0),('Lock in',6,2,'I',62,0),('I have big plans.',6,2,'SR',58,0),('It all worked out',7,2,'SR',74,'#0D0D0D'),('Yes',5,2,'S',104,0),('I am my own dream girl',4,2,'I',30,0),('Same girl, bigger dreams',4,2,'SR',42,PINK),('My building era',4,2,'I',30,0),('Protect my peace',5,2,'S',50,0),('I’m the girl who always makes it work',7,2,'SR',42,0),('Glow up',4,1,'SR',44,0),('My nervous system is calm',5,1,'I',21,0),('New chapter',3,1,'S',33,0)]
 def w(t,cs,rs,fam,s,bg):

@@ -24,7 +24,7 @@ def wall(ids,n):
 P.append('''<div class="pg gr"><div class=cv style="inset:0;background-image:url(img/jet.jpg);background-position:50% 0"></div><div style="inset:58% 0 0;background:linear-gradient(transparent,rgba(12,16,30,.82))"></div>
 <img class=sh src=a/logo.png style="left:34px;top:36px;width:372px"><div class=T data-fit=744 style="left:30px;bottom:92px;font-size:140px;color:#fff">Vision Board Kit</div>'''+c('Pictures, words and one small thing to do this week.',40,38,'#fff','left','bottom')+c('2027',40,38,'#fff','right','bottom')+'</div>')
 # 2 how to
-st=[("Print the pages you want.","US Letter, 100%. Normal paper is fine."),("Pick a board.","Nine boxes on page 3, or one big heart on page 4."),("Cut out what feels like you.","Pictures, words, little treats. Skip the rest."),("Add your own photos.","You should be on your own board."),("Do page 16 before you put the scissors away.","It’s the page that gets you off the couch.")]
+st=[("Print the pages you want.","US Letter, 100%. Normal paper is fine."),("Pick a board.","Nine boxes on page 3, or one big heart on page 4."),("Cut out what feels like you.","Pictures, words, little treats. Skip the rest."),("Add your own photos.","You should be on your own board."),("Do page 19 before you put the scissors away.","It’s the page that gets you off the couch.")]
 pg(T2('Grab<br>some<br>scissors',40,186)+im('hardware-star-safety-pin',560,150,196,0)
 +'<div style="left:40px;right:40px;top:590px">'+"".join(f'<div style="display:grid;grid-template-columns:64px 1fr 1fr;align-items:baseline;border-top:1px solid #0D0D0D;padding:15px 0 17px"><span style="font-family:SR;font-size:38px;line-height:.9">{i+1}</span><b style="font-size:18px;font-weight:600;letter-spacing:-.025em;padding-right:24px;line-height:1.2">{a}</b><span style="font-size:16px;line-height:1.3;letter-spacing:-.01em">{b}</span></div>' for i,(a,b) in enumerate(st))+'</div>'+ft('Start here',2))
 # 3 nine boxes
@@ -40,39 +40,42 @@ pg(T2('One big picture',36,132)+c('The thing you want most goes in the heart.',4
 I=[1,176,215,163,177,109,216,172,90,225,183,31,107,180,220,209,158,227,217,50]
 pg(T2('Little treats',36,132)+c('Pick one, stick it next to a goal, and get it when you’re done.',40,170)
 +"".join(f'<div style="left:{36+i%4*186}px;top:{216+i//4*156}px;width:186px;height:156px;display:grid;place-items:center"><img src=a/i{n}.png style="max-width:138px;max-height:138px;filter:drop-shadow(0 1px 1px rgba(60,10,30,.25)) drop-shadow(3px 6px 7px rgba(60,10,30,.16))"></div>' for i,n in enumerate(I))+ft('Cut around the white edge.',5),PINK)
-# 6-7 glow up
+# Each theme: a full-page photo, a photo story in order (wish, step, step, there), then pictures to cut out
+def story(title,line,L,R,n):
+    s=T2(title,34,104)+f'<div class=c style="right:40px;top:74px;width:300px;text-align:right;line-height:1.3">{line}</div>';k=0
+    for x,col in ((40,L),(416,R)):
+        y=164
+        for im_,h,pos,cap,num in col:
+            s+=f'<div class=cv style="left:{x}px;top:{y}px;width:360px;height:{h}px;background-image:url(img/{im_}.jpg);background-position:{pos}"></div><div class=c style="left:{x}px;top:{y+h+7}px;width:360px"><span style="font-family:SR;font-size:21px;margin-right:9px">{num}</span>{cap}</div>';y+=h+42
+    pg(s+c(str(n),40,24,'#0D0D0D','right','bottom'))
 hero('hair','50% 12%','Glow up','I went pink.',6)
-pg(f('red',40,40,356,474,'50% 40%','Red liner on a Monday.')+f('shoulder',420,40,356,474,'36% 0','Look at that posture.')+f('rollers',40,566,356,382,'60% 26%','Getting ready is the best part.')+im('chrome-ink-melting-heart',500,584,190,0)+say('For the girl who’s finally booking the appointment.',420,880,340)+ft('Cut out the ones you like.',7))
-wall([('robe','50% 6%'),('pink','50% 36%'),('blue','50% 60%'),('coat','50% 40%'),('denim','50% 2%'),('bighair','50% 30%')],8)
-# 9-11 money
-hero('founder','50% 34%','Money','We sold out again.',9,True)
-pg(im('luckystar',100,84,228,-6)+say('For the year you stop checking your balance before brunch.',40,384,340)+f('sofa',420,40,356,474,'50% 12%','Nowhere to be until noon.')+f('bags',40,566,356,382,'50% 0','Rent’s paid. So is the bag.')+f('car',420,566,356,382,'62% 50%','Yes, it’s mine.')+ft('Cut out the ones you like.',10))
-wall([('jetmini','50% 12%'),('ring','50% 52%'),('champagne','60% 40%'),('founder2','50% 38%'),('closet','50% 50%'),('corridor','50% 36%')],11)
-# 12-14 life
-hero('friends','50% 100%','My life','We asked for this.',12)
-pg(f('momkid',40,40,736,474,'50% 62%','My favorite person.')+f('window',40,566,356,382,'40% 24%','No alarm.')+im('make-a-wish-shooting-star',474,610,236,0)+say('Family, friends, and mornings with no plans.',420,880,340)+ft('Cut out the ones you like.',13))
-wall([('friends2','50% 26%'),('walk','36% 0'),('write','50% 40%'),('family','40% 50%'),('palm','50% 4%'),('windhair','60% 14%')],14)
+story('Getting ready','Saturday night, from the robe<br>to the front door.',[('robe',470,'46% 8%','Mask on. Phone off.',1),('denim',310,'50% 3%','One last look.',3)],[('rollers',310,'60% 22%','Strawberries count as dinner.',2),('coat',470,'52% 50%','Out the door.',4)],7)
+hero('closetpink','50% 100%','Dream closet','Everything in here still has room to breathe.',8,True)
+pg(f('closet',40,40,356,474,'50% 60%','I used to save pictures of this.')+f('coats',420,40,356,474,'48% 50%','One for every mood.')+f('closetfur',40,566,356,382,'50% 50%','Yes, the coat gets its own case.')+im('luckystar',484,606,228,-6)+say('For the girl with nothing to wear and nowhere to put it.',420,880,340)+ft('Cut out the ones you like.',9))
+hero('newcar','42% 100%','New car','No co-signer.',10)
+story('How I got here','It started with one number<br>in a notebook.',[('write',470,'50% 34%','I wrote the number down.',1),('founder',310,'70% 32%','We sold out.',3)],[('founder2',310,'44% 38%','I packed every box myself.',2),('car',470,'62% 50%','I picked the color.',4)],11)
+hero('skyline','50% 60%','Dream home','Breakfast at my place.',12)
+story('Moving in','One suitcase, great light<br>and nobody else’s dishes.',[('apartment',470,'4% 50%','The keys are mine.',1),('sofa',310,'50% 26%','The dog picked the sofa.',3)],[('window',310,'40% 22%','First morning.',2),('grapes',470,'34% 50%','Sunday, all day.',4)],13)
+hero('maldives','50% 70%','The trip','We finally picked a date.',14)
+story('How we got there','We talked about it for years.<br>This time we wrote it down.',[('friends2',470,'50% 60%','We wished for it in January.',1),('corridor',310,'50% 32%','We got in late.',3)],[('jetmini',310,'50% 12%','We booked it in March.',2),('palm',470,'50% 0','Out of office.',4)],15)
+hero('momkid','50% 100%','My life','My favorite person.',16)
+wall([('red','50% 40%'),('friends','50% 66%'),('ring','50% 52%'),('family','40% 50%'),('bighair','50% 30%'),('memories','40% 20%')],17)
 # 15 words
 W=[('2027',5,3,'SR',150,PINK),('soft life',7,3,'S',112,0),('Lock in',6,2,'I',62,0),('I have big plans.',6,2,'SR',58,0),('It all worked out',7,2,'SR',74,'#0D0D0D'),('Yes',5,2,'S',104,0),('I am my own dream girl',4,2,'I',30,0),('Same girl, bigger dreams',4,2,'SR',42,PINK),('My building era',4,2,'I',30,0),('Protect my peace',5,2,'S',50,0),('I’m the girl who always makes it work',7,2,'SR',42,0),('Glow up',4,1,'SR',44,0),('My nervous system is calm',5,1,'I',21,0),('New chapter',3,1,'S',33,0)]
 def w(t,cs,rs,fam,s,bg):
     q=dict(SR='font-family:SR;letter-spacing:-.035em',S='font-family:S;font-style:italic;letter-spacing:-.03em',I='font-family:I;font-weight:700;letter-spacing:-.05em')[fam]
     k=bg=='#0D0D0D';return f'<div style="grid-column:span {cs};grid-row:span {rs};{q};font-size:{s}px;line-height:.98;background:{bg or "transparent"};color:{PAPER if k else "#0D0D0D"};outline:1px dashed #0D0D0D;display:grid;place-items:center;text-align:center;padding:0 18px 6px">{t}</div>'
-pg(T2('Words',36,132)+c('Cut out the ones you’d actually say out loud.',40,170)+'<div style="left:40px;right:40px;top:216px;height:772px;display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:repeat(12,1fr);gap:1px">'+"".join(w(*x) for x in W)+'</div>'+ft('',15))
+pg(T2('Words',36,132)+c('Cut out the ones you’d actually say out loud.',40,170)+'<div style="left:40px;right:40px;top:216px;height:772px;display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:repeat(12,1fr);gap:1px">'+"".join(w(*x) for x in W)+'</div>'+ft('',18))
 # 13 this week
 P.append(f'<div class=pg style="background:{PAPER}"><div class=cv style="left:0;right:0;top:0;height:560px;background-image:url(img/wish.jpg);background-position:0 0;background-size:816px auto"></div><div style="left:40px;top:38px;color:#fff;font-family:SR;font-size:47px;line-height:.98;letter-spacing:-.03em">What can<br>you do</div><div class=T data-fit=744 style="left:30px;top:300px;font-size:216px;color:#fff;text-shadow:0 4px 26px rgba(20,25,50,.4)">this week?</div>'
 +'<div class=cv style="left:40px;top:590px;width:176px;height:176px;background-image:url(img/monday.jpg);background-position:50% 75%"></div><div class=cv style="left:420px;top:590px;width:176px;height:176px;background-image:url(img/gym.jpg);background-position:45% 6%"></div>'
 +'<div class=c style="left:234px;top:590px;width:168px;line-height:1.32">6am<b class=h>Pack the bag</b>Socks, headphones, and a matcha so there’s a reason to leave the house.</div><div class=c style="left:614px;top:590px;width:164px;line-height:1.32">7am<b class=h>Go to the gym</b>I only stayed 30 minutes. It still counts.</div>'
 +f'<div style="left:0;right:0;bottom:0;height:258px;background:{PINK}"></div><div style="left:40px;top:830px;width:176px;height:176px;background:{PAPER};padding:14px" class=c>Your picture</div><div class=T style="left:232px;top:830px;font-size:64px;line-height:.9">Your turn</div>'
-+'<div class=c style="left:236px;top:904px;width:540px">One small thing I can do<i style="display:block;border-bottom:1.3px solid #0D0D0D;height:26px"></i></div><div style="left:236px;top:972px;width:540px;display:flex;justify-content:space-between">'+"".join(f'<span class=c style="border:1.3px solid #0D0D0D;border-radius:30px;width:70px;text-align:center;padding:6px 0 7px">{d}</span>' for d in "Mon Tue Wed Thu Fri Sat Sun".split())+'</div>'+ft('Print one for every picture.',16).replace('bottom:30px','bottom:18px')+'</div>')
-# 17 back: a wall of covers, the last one is hers
-C=[('jet','72% 6%','Jolie','She booked the trip'),('momkid','34% 60%','Nina','Mom, but make it fun'),('gym','36% 4%','Cleo','30 minutes still counts'),('founder2','38% 34%','Jade','Sold out, again'),('palm','50% 0','Ava','Out of office'),None]
-o=''
-for i,k in enumerate(C):
-    x=i%3*274;y=i//3*352
-    if k: im_,pos,nm,ln=k;o+=f'<div style="left:{x}px;top:{y}px;width:268px;height:346px;overflow:hidden"><div class="cv x" style="inset:0;background-image:linear-gradient(transparent 52%,rgba(8,6,10,.7)),url(img/{im_}.jpg);background-position:0 0,{pos}"></div><img class=x src=a/logo-light.png style="left:14px;top:14px;width:78px"><div class="T x" style="left:12px;bottom:52px;font-size:84px;color:#fff">{nm}</div><div class="c x" style="left:16px;bottom:14px;color:#fff;font-size:13px">{ln}</div></div>'
-    else: o+=f'<div style="left:{x}px;top:{y}px;width:268px;height:346px;background:{PINK}"><img class=x src=a/logo.png style="left:14px;top:14px;width:78px"><div class="T x" style="left:12px;bottom:44px;font-size:134px">You</div><div class="c x" style="left:16px;bottom:14px;font-size:13px">Whatever you do next</div></div>'
-pg(o+T2('The next one’s yours',752,112)
-+'<p class=c style="left:40px;bottom:40px;width:400px;font-size:17px;line-height:1.36">ISSUE11 is an iPhone app. You add your vision board, do one small thing at a time, and it turns into a magazine about your life.</p><div style="right:40px;bottom:40px;text-align:right" class=c><span style="font-size:17px">Coming soon to the App Store.</span><br><span style="display:inline-block;margin-top:12px;background:#0D0D0D;color:#fff;border-radius:50px;padding:15px 24px 16px;font-size:16px;font-weight:600">Get on the guest list at issue11.app</span></div>')
++'<div class=c style="left:236px;top:904px;width:540px">One small thing I can do<i style="display:block;border-bottom:1.3px solid #0D0D0D;height:26px"></i></div><div style="left:236px;top:972px;width:540px;display:flex;justify-content:space-between">'+"".join(f'<span class=c style="border:1.3px solid #0D0D0D;border-radius:30px;width:70px;text-align:center;padding:6px 0 7px">{d}</span>' for d in "Mon Tue Wed Thu Fri Sat Sun".split())+'</div>'+ft('Print one for every picture.',19).replace('bottom:30px','bottom:18px')+'</div>')
+# 20 back: Megan's photo of a woman reading the magazine she is on the cover of
+P.append('<div class="pg gr"><div class=cv style="inset:0;background-image:url(img/reader.jpg);background-position:50% 0"></div><div style="inset:58% 0 0;background:linear-gradient(transparent,rgba(8,4,8,.78) 45%,rgba(8,4,8,.95))"></div><img class=sh src=a/logo-light.png style="left:34px;top:34px;width:150px">'
++'<div class=T data-fit=560 style="left:33px;bottom:146px;font-size:100px;line-height:.86;color:#fff">That’s you<br>on the cover</div>'
++'<p class=c style="left:40px;bottom:42px;width:390px;font-size:18px;line-height:1.35;color:#fff">Turn this board into your own magazine. ISSUE11 is coming soon to the App Store, and the guest list hears first.</p><div style="right:40px;bottom:42px;background:#FFD3E0;color:#0D0D0D;border-radius:60px;padding:21px 30px 23px;font-size:21px;font-weight:700;letter-spacing:-.03em">Save my spot at issue11.app</div></div>')
 FIT='<script>document.fonts.ready.then(()=>document.querySelectorAll("[data-fit]").forEach(e=>{e.style.fontSize=parseFloat(getComputedStyle(e).fontSize)*e.dataset.fit/e.scrollWidth+"px"}))</script>'
 H='<!doctype html><meta charset=utf-8><link rel=stylesheet href=base.css>'
 open('kit.html','w').write(H+"".join(P)+FIT)

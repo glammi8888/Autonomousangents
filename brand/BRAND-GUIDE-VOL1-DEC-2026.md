@@ -1,5 +1,5 @@
 # ISSUE11 Brand Guide, Vol. 01 (12.26)
-Megan sent the 18-page PDF "ISSUE11-Brand-Guide.pdf" to the SEO chat on Dec 31, 2026, with no message. This is a digest. The PDF (14.8 MB) is not in the repo: ask Megan for it before doing layout work. Where it differs from brand/BRAND-GUIDE.md (Sep 30), this one is newer.
+Megan sent the 18-page PDF "ISSUE11-Brand-Guide.pdf" to the SEO chat on Dec 31, 2026, meant for another chat, then confirmed it for use (word for word: "Keep the new guide"). This is a digest. The PDF (14.8 MB) is not in the repo: ask Megan for it before doing layout work. Where it differs from brand/BRAND-GUIDE.md (Sep 30), this one is newer.
 
 ## Positioning (p. 2, 3)
 - "Be your own dream girl." · "The new way of manifestation."

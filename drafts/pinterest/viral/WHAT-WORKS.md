@@ -30,4 +30,5 @@ Clicks to the site are rare (about 1 per 1,000 impressions) so the lever is reac
 6. Tell Megan in 5 lines: what won, what lost, what we build next.
 
 ## Test log
+- Dec 31: batch 20 (Feb 1-7) adds a TEXT-ONLY note format (7 pins, ids t07-t10,t12-t14; Megan asked). Check Feb 15: saves per 1,000 impressions vs affirmation cards.
 - Dec 31: batch 19 (Jan 25-31) built from this playbook. Test: 14 pink gradient sparkle cards (Megan's winner) vs 14 bold type cards. Check Feb 8 which gets more saves per 1,000 impressions.

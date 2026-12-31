@@ -24,14 +24,14 @@ Ran through .pipeline/ANTI-SLOP.md. Megan creates the accounts and submits; agen
 
 You've saved hundreds of pins. Kitchens you'll cook in, cities you'll wake up in, the version of your life you keep coming back to. ISSUE11 gives them somewhere to go.
 
-Bring your vision board or your Pinterest saves, write a few honest lines, and the Editor turns them into real magazine pages about your life. Then pick one small move for the week. Do it, and add the proof to your Issue.
+Bring your vision board or your Pinterest saves, write a few honest lines, and Lucky Star turns them into real magazine pages about your life. Then pick one small move for the week. Do it, and add the proof to your Issue.
 
 WHAT'S INSIDE
 • Your saves become pages. Upload your own images or pick curated editorial ones.
 • Write straight into your Issue. Your journal entries land on a page as you type.
 • Immersive meditations that rehearse the steps, not just the finish line. They keep playing with your phone locked.
 • One small move a week. Missed a week? Pick up where you left off.
-• The Editor, your way. An optional AI helper that lays out your pages and never rewrites your words. Switch it off anytime.
+• Lucky Star, your way. An optional AI helper that lays out your pages and never rewrites your words. Switch it off anytime.
 • Hold it in your hands. When your Issue reaches 40 pages, order it printed.
 
 ISSUE11 doesn't promise results. It gives you a process: a clear picture of what you want, a small step every week and a place to keep proof when something shifts.

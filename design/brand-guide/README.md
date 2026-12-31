@@ -1,4 +1,5 @@
 # ISSUE11 Brand Guide, Vol. 01 (12.26), sent by Megan Dec 30-31, 2026
+Longer digest of the same guide: `brand/BRAND-GUIDE-VOL1-DEC-2026.md`. The one-liner stays the Dec 28 one (Megan, Dec 31: "Keep the Dec 28 line").
 The current brand source for new visual work. Full guide: `ISSUE11-Brand-Guide-Vol-01.pdf` (18 pages). If older design docs disagree on look or colour, check here first.
 - **Colours (p6):** ink #0D0D0D · warm paper #FCFAF6 · white #FFFFFF · navy #1C2C45. Pinks: splash #FEC5D7 · masthead #FFCADC · studio #FFD3E0 · campaign #FFC6DB. Start with ink and paper, add one pink, let photos bring the other colours. Pink lettering goes on navy.
 - **Logo (p5):** wavy masthead as artwork, never stretched, retyped or redrawn. Ink on light paper, kit covers and documents; pink on navy photo; white on dark photo; chrome when the mark leads. Clear space = 1/4 of its height.

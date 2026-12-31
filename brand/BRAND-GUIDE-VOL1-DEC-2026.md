@@ -36,5 +36,5 @@ Pin 1000×1500 (photo fills the frame, the wish in her own words) · Feed 1080×
 ## Before it goes out (p. 18)
 1. Hide the logo: does it still feel personal? 2. Main line readable at phone size? 3. Does every star, number and reward mean something? 4. Her wording intact, with permission? 5. One clear next step?
 
-## Open question for Megan
-The locked one-liner for profiles and backlinks (Dec 28) says "Personal magazine app for iPhone: turn your vision board into a manifestation journal with goals, actions and rewards." The guide's line is different. Until she decides, the Dec 28 line stays.
+## Decided: the one-liner (Megan, Dec 31, 2026, word for word: "Keep the Dec 28 line")
+Website, profiles, directories and backlinks keep: "Personal magazine app for iPhone: turn your vision board into a manifestation journal with goals, actions and rewards." Do not replace it with the guide's positioning sentence.

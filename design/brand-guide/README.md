@@ -7,6 +7,6 @@ The current brand source for new visual work. Full guide: `ISSUE11-Brand-Guide-V
 - **Photos (p9):** adults in the middle of doing something, direct flash at dusk or hard daylight, skin and fabric texture, one calm area for the line.
 - **Voice (p4):** "A soft voice. A radical mind." Her words, first person, one useful next step. No guarantees, guilt or invented urgency.
 - **Story (p3):** Desire, Imagine, Action, Evolve: a wish becomes a picture, a plan and a page. One piece tells one part.
-- **Vision Board Kit (p17):** "What does it look like on Tuesday?" Show a finished example, then generous room for one image, one action and the day she'll do it.
+- **Vision Board Kit (p17):** (The "Tuesday" line was dropped by Megan on Dec 31; use "What can you do this week?") Show a finished example, then generous room for one image, one action and the day she'll do it.
 - **Before it goes out (p18):** hide the logo, is it still personal? Main line readable at phone size? Does every star, number and reward mean something? Her wording intact, with permission? One clear next step?
 - **Megan, Dec 31, word for word:** "ALSO ! VISUAL STORYTELLING IS REALLY IMPORTANT". Pictures should tell a sequence (wish, then the small action, then her doing it), not sit as decoration.

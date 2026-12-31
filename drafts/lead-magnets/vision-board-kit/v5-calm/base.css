@@ -1,0 +1,13 @@
+@font-face{font-family:SR;src:url(serif-regular.woff2)}.T{font-family:SR;font-weight:400;letter-spacing:-.045em;line-height:.82;white-space:nowrap}.c{font-size:15px;font-weight:500;letter-spacing:-.015em}
+@font-face{font-family:A;src:url(anton.ttf)}@font-face{font-family:I;src:url(inter.ttf);font-weight:100 900}@font-face{font-family:S;src:url(serif.ttf);font-style:italic}
+*{box-sizing:border-box;margin:0;padding:0}body{background:#888}
+.pg{width:816px;height:1056px;position:relative;overflow:hidden;font-family:I;color:#0D0D0D;-webkit-font-smoothing:antialiased}
+.pg>*,.x{position:absolute}img{display:block}
+.A{font-family:A;text-transform:uppercase;line-height:.98;letter-spacing:-.01em;font-weight:400}
+.sh{filter:drop-shadow(0 2px 2px rgba(30,5,15,.35)) drop-shadow(8px 16px 14px rgba(40,5,20,.34))}
+.lb{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;line-height:1}
+.cv{background-size:cover;background-position:50% 50%}
+.st{border:7px solid #fff;filter:drop-shadow(0 1px 1px rgba(20,0,10,.4)) drop-shadow(5px 9px 9px rgba(30,0,15,.3))}
+.cap{background:#fff;font-size:15.5px;font-weight:700;letter-spacing:-.03em;padding:6px 11px 7px;white-space:nowrap;filter:drop-shadow(2px 4px 4px rgba(30,0,15,.28))}
+.cap.k{background:#0D0D0D;color:#FFCADC}
+.gr:after{content:"";position:absolute;inset:0;z-index:99;pointer-events:none;opacity:.13;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}

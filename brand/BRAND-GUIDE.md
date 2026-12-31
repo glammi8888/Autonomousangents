@@ -1,4 +1,5 @@
 # ISSUE11 Brand Guide v1 (approved by Megan, Sep 30, 2026)
+> Newer: Megan sent Brand Guide Vol. 01 on Dec 31, 2026. Digest in brand/BRAND-GUIDE-VOL1-DEC-2026.md (Inter Tight, new pinks, navy, voice). Where the two differ, that one is newer.
 Source of truth: Megan's Canva identity kit: https://canva.link/pk44pxqmgmmqnol (also in Notion: ISSUE11 / Brand).
 
 ## 🧭 Positioning (Megan, Oct 2, 2026): read before ANY copy, campaign, listing or pitch

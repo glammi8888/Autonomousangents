@@ -1,0 +1,3589 @@
+[
+  {
+    "id": "001",
+    "name": "Strawberry iced matcha latte",
+    "category": "The Little Treat",
+    "path": "issue11-icons/001-strawberry-iced-matcha-latte.png",
+    "width": 332,
+    "height": 332,
+    "guidePage": 1,
+    "reward": {
+      "title": "Strawberry matcha",
+      "description": "Try the strawberry matcha at the café I keep saving."
+    }
+  },
+  {
+    "id": "002",
+    "name": "Banana cream matcha",
+    "category": "The Little Treat",
+    "path": "issue11-icons/002-banana-cream-matcha.png",
+    "width": 325,
+    "height": 325,
+    "guidePage": 5
+  },
+  {
+    "id": "003",
+    "name": "Community Goods cream-top matcha",
+    "category": "The Little Treat",
+    "path": "issue11-icons/003-community-goods-cream-top-matcha.png",
+    "width": 276,
+    "height": 276,
+    "guidePage": 5
+  },
+  {
+    "id": "004",
+    "name": "Erewhon Strawberry Glaze Skin Smoothie",
+    "category": "The Little Treat",
+    "path": "issue11-icons/004-erewhon-strawberry-glaze-skin-smoothie.png",
+    "width": 330,
+    "height": 330,
+    "guidePage": 1,
+    "reward": {
+      "title": "Erewhon smoothie",
+      "description": "Get the Erewhon smoothie with all the extras."
+    }
+  },
+  {
+    "id": "005",
+    "name": "Iced vanilla latte with cold foam",
+    "category": "The Little Treat",
+    "path": "issue11-icons/005-iced-vanilla-latte-with-cold-foam.png",
+    "width": 299,
+    "height": 299,
+    "guidePage": 5
+  },
+  {
+    "id": "006",
+    "name": "Hojicha soft serve",
+    "category": "The Little Treat",
+    "path": "issue11-icons/006-hojicha-soft-serve.png",
+    "width": 330,
+    "height": 330,
+    "guidePage": 5
+  },
+  {
+    "id": "007",
+    "name": "Fresh coconut water",
+    "category": "The Little Treat",
+    "path": "issue11-icons/007-fresh-coconut-water.png",
+    "width": 325,
+    "height": 325,
+    "guidePage": 5
+  },
+  {
+    "id": "008",
+    "name": "Diet Coke with lime and extra ice",
+    "category": "The Little Treat",
+    "path": "issue11-icons/008-diet-coke-with-lime-and-extra-ice.png",
+    "width": 318,
+    "height": 318,
+    "guidePage": 5
+  },
+  {
+    "id": "009",
+    "name": "Poppi Strawberry Lemon",
+    "category": "The Little Treat",
+    "path": "issue11-icons/009-poppi-strawberry-lemon.png",
+    "width": 328,
+    "height": 328,
+    "guidePage": 5
+  },
+  {
+    "id": "010",
+    "name": "Olipop Vintage Cola",
+    "category": "The Little Treat",
+    "path": "issue11-icons/010-olipop-vintage-cola.png",
+    "width": 325,
+    "height": 325,
+    "guidePage": 5
+  },
+  {
+    "id": "011",
+    "name": "Saratoga water",
+    "category": "The Little Treat",
+    "path": "issue11-icons/011-saratoga-water.png",
+    "width": 340,
+    "height": 340,
+    "guidePage": 5
+  },
+  {
+    "id": "012",
+    "name": "Ginger and turmeric shot",
+    "category": "The Little Treat",
+    "path": "issue11-icons/012-ginger-and-turmeric-shot.png",
+    "width": 323,
+    "height": 323,
+    "guidePage": 5
+  },
+  {
+    "id": "013",
+    "name": "Japanese matcha tin and bamboo whisk",
+    "category": "The Little Treat",
+    "path": "issue11-icons/013-japanese-matcha-tin-and-bamboo-whisk.png",
+    "width": 295,
+    "height": 295,
+    "guidePage": 5
+  },
+  {
+    "id": "014",
+    "name": "Hot honey beef and sweet potato bowl",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/014-hot-honey-beef-and-sweet-potato-bowl.png",
+    "width": 346,
+    "height": 346,
+    "guidePage": 6
+  },
+  {
+    "id": "015",
+    "name": "Caesar salad, skinny fries and dirty martini",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/015-caesar-salad-skinny-fries-and-dirty-martini.png",
+    "width": 335,
+    "height": 335,
+    "guidePage": 4,
+    "reward": {
+      "title": "Dinner in heels",
+      "description": "Get dressed up for a Caesar, fries and a dirty martini."
+    }
+  },
+  {
+    "id": "016",
+    "name": "Spicy rigatoni alla vodka",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/016-spicy-rigatoni-alla-vodka.png",
+    "width": 352,
+    "height": 352,
+    "guidePage": 3,
+    "reward": {
+      "title": "Pasta with my bestie",
+      "description": "Make spicy rigatoni and invite my best friend over."
+    }
+  },
+  {
+    "id": "017",
+    "name": "Japanese sweet potato with butter",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/017-japanese-sweet-potato-with-butter.png",
+    "width": 296,
+    "height": 296,
+    "guidePage": 6
+  },
+  {
+    "id": "018",
+    "name": "Smoked salmon cucumber salad",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/018-smoked-salmon-cucumber-salad.png",
+    "width": 308,
+    "height": 308,
+    "guidePage": 6
+  },
+  {
+    "id": "019",
+    "name": "Crispy rice spicy tuna",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/019-crispy-rice-spicy-tuna.png",
+    "width": 294,
+    "height": 294,
+    "guidePage": 3,
+    "reward": {
+      "title": "Sushi for one",
+      "description": "Take myself out for spicy tuna crispy rice."
+    }
+  },
+  {
+    "id": "020",
+    "name": "Chocolate peanut butter dates",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/020-chocolate-peanut-butter-dates.png",
+    "width": 305,
+    "height": 305,
+    "guidePage": 6
+  },
+  {
+    "id": "021",
+    "name": "Raspberry cheesecake overnight oats",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/021-raspberry-cheesecake-overnight-oats.png",
+    "width": 324,
+    "height": 324,
+    "guidePage": 6
+  },
+  {
+    "id": "022",
+    "name": "Biscoff Greek yogurt Japanese cheesecake",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/022-biscoff-greek-yogurt-japanese-cheesecake.png",
+    "width": 315,
+    "height": 315,
+    "guidePage": 6
+  },
+  {
+    "id": "023",
+    "name": "Ninja Creami protein ice cream",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/023-ninja-creami-protein-ice-cream.png",
+    "width": 329,
+    "height": 329,
+    "guidePage": 6
+  },
+  {
+    "id": "024",
+    "name": "Dubai chocolate strawberries",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/024-dubai-chocolate-strawberries.png",
+    "width": 314,
+    "height": 314,
+    "guidePage": 6
+  },
+  {
+    "id": "025",
+    "name": "Avocado sourdough toast",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/025-avocado-sourdough-toast.png",
+    "width": 316,
+    "height": 316,
+    "guidePage": 6
+  },
+  {
+    "id": "026",
+    "name": "Jammy eggs with chili crisp",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/026-jammy-eggs-with-chili-crisp.png",
+    "width": 317,
+    "height": 317,
+    "guidePage": 6
+  },
+  {
+    "id": "027",
+    "name": "Community Goods breakfast sliders",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/027-community-goods-breakfast-sliders.png",
+    "width": 332,
+    "height": 332,
+    "guidePage": 6
+  },
+  {
+    "id": "028",
+    "name": "Japanese butter salt bread",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/028-japanese-butter-salt-bread.png",
+    "width": 315,
+    "height": 315,
+    "guidePage": 6
+  },
+  {
+    "id": "029",
+    "name": "Açaí bowl with extra almond butter",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/029-acai-bowl-with-extra-almond-butter.png",
+    "width": 300,
+    "height": 300,
+    "guidePage": 1,
+    "reward": {
+      "title": "Sunday açaí bowl",
+      "description": "Go for a slow Sunday walk and get an açaí bowl."
+    }
+  },
+  {
+    "id": "030",
+    "name": "Pickle, olive, cheese and prosciutto plate",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/030-pickle-olive-cheese-and-prosciutto-plate.png",
+    "width": 329,
+    "height": 329,
+    "guidePage": 6
+  },
+  {
+    "id": "031",
+    "name": "Farmers market strawberries",
+    "category": "Hot Girl Food",
+    "path": "issue11-icons/031-farmers-market-strawberries.png",
+    "width": 318,
+    "height": 318,
+    "guidePage": 1,
+    "reward": {
+      "title": "Market strawberries",
+      "description": "Take myself to the farmers market for a carton of berries."
+    }
+  },
+  {
+    "id": "032",
+    "name": "Rhode Lip Case and Peptide Lip Treatment",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/032-rhode-lip-case-and-peptide-lip-treatment.png",
+    "width": 324,
+    "height": 324,
+    "guidePage": 7
+  },
+  {
+    "id": "033",
+    "name": "Rhode Glazing Milk",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/033-rhode-glazing-milk.png",
+    "width": 328,
+    "height": 328,
+    "guidePage": 7
+  },
+  {
+    "id": "034",
+    "name": "Rhode Pocket Blush",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/034-rhode-pocket-blush.png",
+    "width": 312,
+    "height": 312,
+    "guidePage": 7
+  },
+  {
+    "id": "035",
+    "name": "Rhode Spotwear",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/035-rhode-spotwear.png",
+    "width": 287,
+    "height": 287,
+    "guidePage": 7
+  },
+  {
+    "id": "036",
+    "name": "Summer Fridays Pink Sugar",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/036-summer-fridays-pink-sugar.png",
+    "width": 335,
+    "height": 335,
+    "guidePage": 1,
+    "reward": {
+      "title": "A new lip balm",
+      "description": "Pick a new lip balm just for my favorite handbag."
+    }
+  },
+  {
+    "id": "037",
+    "name": "Dior Lip Glow Oil",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/037-dior-lip-glow-oil.png",
+    "width": 336,
+    "height": 336,
+    "guidePage": 7
+  },
+  {
+    "id": "038",
+    "name": "MAC Chestnut lip liner",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/038-mac-chestnut-lip-liner.png",
+    "width": 322,
+    "height": 322,
+    "guidePage": 7
+  },
+  {
+    "id": "039",
+    "name": "MAC Frost lipstick",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/039-mac-frost-lipstick.png",
+    "width": 334,
+    "height": 334,
+    "guidePage": 7
+  },
+  {
+    "id": "040",
+    "name": "Charlotte Tilbury Hollywood Flawless Filter",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/040-charlotte-tilbury-hollywood-flawless-filter.png",
+    "width": 334,
+    "height": 334,
+    "guidePage": 7
+  },
+  {
+    "id": "041",
+    "name": "Chanel La Crème Main",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/041-chanel-la-creme-main.png",
+    "width": 322,
+    "height": 322,
+    "guidePage": 7
+  },
+  {
+    "id": "042",
+    "name": "Chanel double-sided compact mirror",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/042-chanel-double-sided-compact-mirror.png",
+    "width": 328,
+    "height": 328,
+    "guidePage": 2,
+    "reward": {
+      "title": "An engraved compact",
+      "description": "Get a compact engraved with my initials."
+    }
+  },
+  {
+    "id": "043",
+    "name": "Laneige Lip Sleeping Mask",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/043-laneige-lip-sleeping-mask.png",
+    "width": 317,
+    "height": 317,
+    "guidePage": 7
+  },
+  {
+    "id": "044",
+    "name": "Biodance collagen face mask",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/044-biodance-collagen-face-mask.png",
+    "width": 310,
+    "height": 310,
+    "guidePage": 7
+  },
+  {
+    "id": "045",
+    "name": "Medicube pink Booster Pro",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/045-medicube-pink-booster-pro.png",
+    "width": 334,
+    "height": 334,
+    "guidePage": 7
+  },
+  {
+    "id": "046",
+    "name": "Red light LED face mask",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/046-red-light-led-face-mask.png",
+    "width": 327,
+    "height": 327,
+    "guidePage": 7
+  },
+  {
+    "id": "047",
+    "name": "Pink gua sha",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/047-pink-gua-sha.png",
+    "width": 304,
+    "height": 304,
+    "guidePage": 7
+  },
+  {
+    "id": "048",
+    "name": "Under-eye patches",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/048-under-eye-patches.png",
+    "width": 323,
+    "height": 323,
+    "guidePage": 7
+  },
+  {
+    "id": "049",
+    "name": "Dyson Airwrap",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/049-dyson-airwrap.png",
+    "width": 342,
+    "height": 342,
+    "guidePage": 7
+  },
+  {
+    "id": "050",
+    "name": "Giant Velcro rollers",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/050-giant-velcro-rollers.png",
+    "width": 334,
+    "height": 334,
+    "guidePage": 3,
+    "reward": {
+      "title": "Glam at home",
+      "description": "Set my hair in rollers and get ready to go absolutely nowhere."
+    }
+  },
+  {
+    "id": "051",
+    "name": "Heatless curling rod",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/051-heatless-curling-rod.png",
+    "width": 327,
+    "height": 327,
+    "guidePage": 7
+  },
+  {
+    "id": "052",
+    "name": "Kérastase pink hair oil",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/052-kerastase-pink-hair-oil.png",
+    "width": 337,
+    "height": 337,
+    "guidePage": 7
+  },
+  {
+    "id": "053",
+    "name": "Tortoiseshell claw clip",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/053-tortoiseshell-claw-clip.png",
+    "width": 315,
+    "height": 315,
+    "guidePage": 7
+  },
+  {
+    "id": "054",
+    "name": "Milky pink chrome manicure",
+    "category": "Beauty Essentials",
+    "path": "issue11-icons/054-milky-pink-chrome-manicure.png",
+    "width": 335,
+    "height": 335,
+    "guidePage": 7
+  },
+  {
+    "id": "055",
+    "name": "Louis Vuitton x Murakami Cherry Speedy with ISSUE11 charm",
+    "category": "Designer Archives",
+    "path": "issue11-icons/055-louis-vuitton-x-murakami-cherry-speedy-with-issue11-charm.png",
+    "width": 1254,
+    "height": 1254,
+    "guidePage": 4,
+    "reward": {
+      "title": "A Cherry Speedy",
+      "description": "Find my vintage Cherry Speedy."
+    }
+  },
+  {
+    "id": "056",
+    "name": "Louis Vuitton white Multicolore Speedy",
+    "category": "Designer Archives",
+    "path": "issue11-icons/056-louis-vuitton-white-multicolore-speedy.png",
+    "width": 318,
+    "height": 318,
+    "guidePage": 8
+  },
+  {
+    "id": "057",
+    "name": "Vintage pink Chanel heart bag",
+    "category": "Designer Archives",
+    "path": "issue11-icons/057-vintage-pink-chanel-heart-bag.png",
+    "width": 325,
+    "height": 325,
+    "guidePage": 8
+  },
+  {
+    "id": "058",
+    "name": "Chanel quilted vanity case",
+    "category": "Designer Archives",
+    "path": "issue11-icons/058-chanel-quilted-vanity-case.png",
+    "width": 305,
+    "height": 305,
+    "guidePage": 8
+  },
+  {
+    "id": "059",
+    "name": "Chanel black Maxi Flap",
+    "category": "Designer Archives",
+    "path": "issue11-icons/059-chanel-black-maxi-flap.png",
+    "width": 343,
+    "height": 343,
+    "guidePage": 4,
+    "reward": {
+      "title": "My dream bag",
+      "description": "Buy the Chanel bag I’ve wanted for years."
+    }
+  },
+  {
+    "id": "060",
+    "name": "Dior pink Trotter Saddle",
+    "category": "Designer Archives",
+    "path": "issue11-icons/060-dior-pink-trotter-saddle.png",
+    "width": 334,
+    "height": 334,
+    "guidePage": 8
+  },
+  {
+    "id": "061",
+    "name": "Fendi purple sequin Baguette",
+    "category": "Designer Archives",
+    "path": "issue11-icons/061-fendi-purple-sequin-baguette.png",
+    "width": 313,
+    "height": 313,
+    "guidePage": 8
+  },
+  {
+    "id": "062",
+    "name": "Fendi Spy",
+    "category": "Designer Archives",
+    "path": "issue11-icons/062-fendi-spy.png",
+    "width": 323,
+    "height": 323,
+    "guidePage": 8
+  },
+  {
+    "id": "063",
+    "name": "Balenciaga City",
+    "category": "Designer Archives",
+    "path": "issue11-icons/063-balenciaga-city.png",
+    "width": 336,
+    "height": 336,
+    "guidePage": 2,
+    "reward": {
+      "title": "Vintage shopping",
+      "description": "Book a Saturday for vintage shopping with my best friend."
+    }
+  },
+  {
+    "id": "064",
+    "name": "Chloé Paddington",
+    "category": "Designer Archives",
+    "path": "issue11-icons/064-chloe-paddington.png",
+    "width": 330,
+    "height": 330,
+    "guidePage": 8
+  },
+  {
+    "id": "065",
+    "name": "Prada nylon Re-Edition",
+    "category": "Designer Archives",
+    "path": "issue11-icons/065-prada-nylon-re-edition.png",
+    "width": 314,
+    "height": 314,
+    "guidePage": 8
+  },
+  {
+    "id": "066",
+    "name": "Prada electric-blue Wish",
+    "category": "Designer Archives",
+    "path": "issue11-icons/066-prada-electric-blue-wish.png",
+    "width": 267,
+    "height": 267,
+    "guidePage": 8
+  },
+  {
+    "id": "067",
+    "name": "Miu Miu brown suede bag",
+    "category": "Designer Archives",
+    "path": "issue11-icons/067-miu-miu-brown-suede-bag.png",
+    "width": 285,
+    "height": 285,
+    "guidePage": 8
+  },
+  {
+    "id": "068",
+    "name": "Hermès Birkin with charms",
+    "category": "Designer Archives",
+    "path": "issue11-icons/068-hermes-birkin-with-charms.png",
+    "width": 284,
+    "height": 284,
+    "guidePage": 8
+  },
+  {
+    "id": "069",
+    "name": "Goyard Saint Louis",
+    "category": "Designer Archives",
+    "path": "issue11-icons/069-goyard-saint-louis.png",
+    "width": 285,
+    "height": 285,
+    "guidePage": 8
+  },
+  {
+    "id": "070",
+    "name": "The Row Margaux",
+    "category": "Designer Archives",
+    "path": "issue11-icons/070-the-row-margaux.png",
+    "width": 300,
+    "height": 300,
+    "guidePage": 8
+  },
+  {
+    "id": "071",
+    "name": "Coach Tabby",
+    "category": "Designer Archives",
+    "path": "issue11-icons/071-coach-tabby.png",
+    "width": 299,
+    "height": 299,
+    "guidePage": 8
+  },
+  {
+    "id": "072",
+    "name": "Juicy Couture pink Daydreamer",
+    "category": "Designer Archives",
+    "path": "issue11-icons/072-juicy-couture-pink-daydreamer.png",
+    "width": 310,
+    "height": 310,
+    "guidePage": 8
+  },
+  {
+    "id": "073",
+    "name": "Chanel two-tone ballet flats",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/073-chanel-two-tone-ballet-flats.png",
+    "width": 287,
+    "height": 287,
+    "guidePage": 9
+  },
+  {
+    "id": "074",
+    "name": "Miu Miu ballet slippers",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/074-miu-miu-ballet-slippers.png",
+    "width": 289,
+    "height": 289,
+    "guidePage": 9
+  },
+  {
+    "id": "075",
+    "name": "Adidas Sambas",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/075-adidas-sambas.png",
+    "width": 318,
+    "height": 318,
+    "guidePage": 9
+  },
+  {
+    "id": "076",
+    "name": "Onitsuka Tiger Mexico 66",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/076-onitsuka-tiger-mexico-66.png",
+    "width": 303,
+    "height": 303,
+    "guidePage": 9
+  },
+  {
+    "id": "077",
+    "name": "Leopard ballet flats",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/077-leopard-ballet-flats.png",
+    "width": 302,
+    "height": 302,
+    "guidePage": 9
+  },
+  {
+    "id": "078",
+    "name": "Brown suede loafers",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/078-brown-suede-loafers.png",
+    "width": 316,
+    "height": 316,
+    "guidePage": 3,
+    "reward": {
+      "title": "A solo museum date",
+      "description": "Take myself on a solo museum date."
+    }
+  },
+  {
+    "id": "079",
+    "name": "Red patent kitten heels",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/079-red-patent-kitten-heels.png",
+    "width": 315,
+    "height": 315,
+    "guidePage": 9
+  },
+  {
+    "id": "080",
+    "name": "UGG Ultra Minis",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/080-ugg-ultra-minis.png",
+    "width": 313,
+    "height": 313,
+    "guidePage": 9
+  },
+  {
+    "id": "081",
+    "name": "Fold-over yoga pants",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/081-fold-over-yoga-pants.png",
+    "width": 312,
+    "height": 312,
+    "guidePage": 9
+  },
+  {
+    "id": "082",
+    "name": "Alo matching workout set",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/082-alo-matching-workout-set.png",
+    "width": 305,
+    "height": 305,
+    "guidePage": 2,
+    "reward": {
+      "title": "A matching set",
+      "description": "Pick a matching set for my next class."
+    }
+  },
+  {
+    "id": "083",
+    "name": "Vintage leather bomber",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/083-vintage-leather-bomber.png",
+    "width": 320,
+    "height": 320,
+    "guidePage": 9
+  },
+  {
+    "id": "084",
+    "name": "Leather racing jacket",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/084-leather-racing-jacket.png",
+    "width": 293,
+    "height": 293,
+    "guidePage": 9
+  },
+  {
+    "id": "085",
+    "name": "Low-rise baggy jeans",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/085-low-rise-baggy-jeans.png",
+    "width": 308,
+    "height": 308,
+    "guidePage": 9
+  },
+  {
+    "id": "086",
+    "name": "White ribbed tank",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/086-white-ribbed-tank.png",
+    "width": 303,
+    "height": 303,
+    "guidePage": 9
+  },
+  {
+    "id": "087",
+    "name": "Tiny oval sunglasses",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/087-tiny-oval-sunglasses.png",
+    "width": 313,
+    "height": 313,
+    "guidePage": 9
+  },
+  {
+    "id": "088",
+    "name": "Oversized paparazzi sunglasses",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/088-oversized-paparazzi-sunglasses.png",
+    "width": 304,
+    "height": 304,
+    "guidePage": 2,
+    "reward": {
+      "title": "Designer shades",
+      "description": "Try on the sunglasses I’ve been eyeing."
+    }
+  },
+  {
+    "id": "089",
+    "name": "Tortoiseshell headband",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/089-tortoiseshell-headband.png",
+    "width": 280,
+    "height": 280,
+    "guidePage": 9
+  },
+  {
+    "id": "090",
+    "name": "Silk headscarf",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/090-silk-headscarf.png",
+    "width": 287,
+    "height": 287,
+    "guidePage": 9
+  },
+  {
+    "id": "091",
+    "name": "Vintage fur coat",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/091-vintage-fur-coat.png",
+    "width": 337,
+    "height": 337,
+    "guidePage": 9
+  },
+  {
+    "id": "092",
+    "name": "Pink velour tracksuit",
+    "category": "Model Off Duty",
+    "path": "issue11-icons/092-pink-velour-tracksuit.png",
+    "width": 323,
+    "height": 323,
+    "guidePage": 3,
+    "reward": {
+      "title": "A day in bed",
+      "description": "Stay in bed all day, guilt-free."
+    }
+  },
+  {
+    "id": "093",
+    "name": "Cartier Tank",
+    "category": "Rich Girl Little Things",
+    "path": "issue11-icons/093-cartier-tank.png",
+    "width": 327,
+    "height": 327,
+    "guidePage": 4,
+    "reward": {
+      "title": "My first Cartier",
+      "description": "Mark a milestone with my first Cartier watch."
+    }
+  },
+  {
+    "id": "094",
+    "name": "Cartier Panthère",
+    "category": "Rich Girl Little Things",
+    "path": "issue11-icons/094-cartier-panthere.png",
+    "width": 324,
+    "height": 324,
+    "guidePage": 10
+  },
+  {
+    "id": "095",
+    "name": "Cartier Love stack",
+    "category": "Rich Girl Little Things",
+    "path": "issue11-icons/095-cartier-love-stack.png",
+    "width": 312,
+    "height": 312,
+    "guidePage": 10
+  },
+  {
+    "id": "096",
+    "name": "Van Cleef & Arpels Alhambra bracelet",
+    "category": "Rich Girl Little Things",
+    "path": "issue11-icons/096-van-cleef-arpels-alhambra-bracelet.png",
+    "width": 312,
+    "height": 312,
+    "guidePage": 10
+  },
+  {
+    "id": "097",
+    "name": "Tiffany Return to Tiffany heart necklace",
+    "category": "Rich Girl Little Things",
+    "path": "issue11-icons/097-tiffany-return-to-tiffany-heart-necklace.png",
+    "width": 315,
+    "height": 315,
+    "guidePage": 10
+  },
+  {
+    "id": "098",
+    "name": "Diamond tennis bracelet",
+    "category": "Rich Girl Little Things",
+    "path": "issue11-icons/098-diamond-tennis-bracelet.png",
+    "width": 300,
+    "height": 300,
+    "guidePage": 10
+  },
+  {
+    "id": "099",
+    "name": "Bottega Veneta Drop earrings",
+    "category": "Rich Girl Little Things",
+    "path": "issue11-icons/099-bottega-veneta-drop-earrings.png",
+    "width": 275,
+    "height": 275,
+    "guidePage": 10
+  },
+  {
+    "id": "100",
+    "name": "Chunky vintage gold hoops",
+    "category": "Rich Girl Little Things",
+    "path": "issue11-icons/100-chunky-vintage-gold-hoops.png",
+    "width": 309,
+    "height": 309,
+    "guidePage": 10
+  },
+  {
+    "id": "101",
+    "name": "Chrome Hearts rings",
+    "category": "Rich Girl Little Things",
+    "path": "issue11-icons/101-chrome-hearts-rings.png",
+    "width": 299,
+    "height": 299,
+    "guidePage": 10
+  },
+  {
+    "id": "102",
+    "name": "Mother-of-pearl vintage watch",
+    "category": "Rich Girl Little Things",
+    "path": "issue11-icons/102-mother-of-pearl-vintage-watch.png",
+    "width": 315,
+    "height": 315,
+    "guidePage": 10
+  },
+  {
+    "id": "103",
+    "name": "Gold nameplate necklace",
+    "category": "Rich Girl Little Things",
+    "path": "issue11-icons/103-gold-nameplate-necklace.png",
+    "width": 297,
+    "height": 297,
+    "guidePage": 2,
+    "reward": {
+      "title": "A nameplate necklace",
+      "description": "Get a gold necklace with my name on it."
+    }
+  },
+  {
+    "id": "104",
+    "name": "Gold ring dish",
+    "category": "Rich Girl Little Things",
+    "path": "issue11-icons/104-gold-ring-dish.png",
+    "width": 323,
+    "height": 323,
+    "guidePage": 10
+  },
+  {
+    "id": "105",
+    "name": "Vintage gold lighter",
+    "category": "Rich Girl Little Things",
+    "path": "issue11-icons/105-vintage-gold-lighter.png",
+    "width": 322,
+    "height": 322,
+    "guidePage": 10
+  },
+  {
+    "id": "106",
+    "name": "Lipstick-stained champagne coupe",
+    "category": "Rich Girl Little Things",
+    "path": "issue11-icons/106-lipstick-stained-champagne-coupe.png",
+    "width": 298,
+    "height": 298,
+    "guidePage": 10
+  },
+  {
+    "id": "107",
+    "name": "Pink Pilates reformer",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/107-pink-pilates-reformer.png",
+    "width": 315,
+    "height": 315,
+    "guidePage": 2,
+    "reward": {
+      "title": "Reformer Pilates",
+      "description": "Try the reformer studio I saved."
+    }
+  },
+  {
+    "id": "108",
+    "name": "Bala Bangles",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/108-bala-bangles.png",
+    "width": 309,
+    "height": 309,
+    "guidePage": 11
+  },
+  {
+    "id": "109",
+    "name": "Bow grip socks",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/109-bow-grip-socks.png",
+    "width": 299,
+    "height": 299,
+    "guidePage": 1,
+    "reward": {
+      "title": "Bow grip socks",
+      "description": "Pick out a pair of bow grip socks."
+    }
+  },
+  {
+    "id": "110",
+    "name": "Pink Pilates ball",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/110-pink-pilates-ball.png",
+    "width": 295,
+    "height": 295,
+    "guidePage": 11
+  },
+  {
+    "id": "111",
+    "name": "Alo yoga mat",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/111-alo-yoga-mat.png",
+    "width": 300,
+    "height": 300,
+    "guidePage": 11
+  },
+  {
+    "id": "112",
+    "name": "Gold Oura Ring",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/112-gold-oura-ring.png",
+    "width": 280,
+    "height": 280,
+    "guidePage": 11
+  },
+  {
+    "id": "113",
+    "name": "Apple Watch with gold band",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/113-apple-watch-with-gold-band.png",
+    "width": 317,
+    "height": 317,
+    "guidePage": 11
+  },
+  {
+    "id": "114",
+    "name": "Silver AirPods Max",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/114-silver-airpods-max.png",
+    "width": 317,
+    "height": 317,
+    "guidePage": 3,
+    "reward": {
+      "title": "A day to myself",
+      "description": "Keep one entire day free just for me."
+    }
+  },
+  {
+    "id": "115",
+    "name": "Owala water bottle",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/115-owala-water-bottle.png",
+    "width": 333,
+    "height": 333,
+    "guidePage": 11
+  },
+  {
+    "id": "116",
+    "name": "Pink Stanley tumbler",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/116-pink-stanley-tumbler.png",
+    "width": 338,
+    "height": 338,
+    "guidePage": 11
+  },
+  {
+    "id": "117",
+    "name": "Walking pad",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/117-walking-pad.png",
+    "width": 323,
+    "height": 323,
+    "guidePage": 11
+  },
+  {
+    "id": "118",
+    "name": "Infrared sauna",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/118-infrared-sauna.png",
+    "width": 332,
+    "height": 332,
+    "guidePage": 11
+  },
+  {
+    "id": "119",
+    "name": "Dry body brush",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/119-dry-body-brush.png",
+    "width": 309,
+    "height": 309,
+    "guidePage": 2,
+    "reward": {
+      "title": "Korean spa day",
+      "description": "Spend the afternoon at a Korean spa."
+    }
+  },
+  {
+    "id": "120",
+    "name": "Shower eucalyptus",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/120-shower-eucalyptus.png",
+    "width": 333,
+    "height": 333,
+    "guidePage": 11
+  },
+  {
+    "id": "121",
+    "name": "White spa headband",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/121-white-spa-headband.png",
+    "width": 316,
+    "height": 316,
+    "guidePage": 11
+  },
+  {
+    "id": "122",
+    "name": "Hotel robe and slippers",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/122-hotel-robe-and-slippers.png",
+    "width": 333,
+    "height": 333,
+    "guidePage": 4,
+    "reward": {
+      "title": "A late checkout",
+      "description": "Order breakfast in bed and ask for late checkout."
+    }
+  },
+  {
+    "id": "123",
+    "name": "Pink tennis racket",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/123-pink-tennis-racket.png",
+    "width": 336,
+    "height": 336,
+    "guidePage": 2,
+    "reward": {
+      "title": "A tennis lesson",
+      "description": "Book a tennis lesson."
+    }
+  },
+  {
+    "id": "124",
+    "name": "Lipstick-kissed tennis ball",
+    "category": "Pilates Princess",
+    "path": "issue11-icons/124-lipstick-kissed-tennis-ball.png",
+    "width": 293,
+    "height": 293,
+    "guidePage": 11
+  },
+  {
+    "id": "125",
+    "name": "Parfums de Marly Delina",
+    "category": "Signature Scents",
+    "path": "issue11-icons/125-parfums-de-marly-delina.png",
+    "width": 336,
+    "height": 336,
+    "guidePage": 2,
+    "reward": {
+      "title": "A signature perfume",
+      "description": "Pick a signature perfume for this chapter."
+    }
+  },
+  {
+    "id": "126",
+    "name": "Baccarat Rouge 540",
+    "category": "Signature Scents",
+    "path": "issue11-icons/126-baccarat-rouge-540.png",
+    "width": 329,
+    "height": 329,
+    "guidePage": 12
+  },
+  {
+    "id": "127",
+    "name": "Glossier You",
+    "category": "Signature Scents",
+    "path": "issue11-icons/127-glossier-you.png",
+    "width": 337,
+    "height": 337,
+    "guidePage": 12
+  },
+  {
+    "id": "128",
+    "name": "Byredo Blanche",
+    "category": "Signature Scents",
+    "path": "issue11-icons/128-byredo-blanche.png",
+    "width": 332,
+    "height": 332,
+    "guidePage": 12
+  },
+  {
+    "id": "129",
+    "name": "Le Labo Santal 33",
+    "category": "Signature Scents",
+    "path": "issue11-icons/129-le-labo-santal-33.png",
+    "width": 338,
+    "height": 338,
+    "guidePage": 12
+  },
+  {
+    "id": "130",
+    "name": "Diptyque Fleur de Peau",
+    "category": "Signature Scents",
+    "path": "issue11-icons/130-diptyque-fleur-de-peau.png",
+    "width": 328,
+    "height": 328,
+    "guidePage": 12
+  },
+  {
+    "id": "131",
+    "name": "Kayali Vanilla 28",
+    "category": "Signature Scents",
+    "path": "issue11-icons/131-kayali-vanilla-28.png",
+    "width": 330,
+    "height": 330,
+    "guidePage": 12
+  },
+  {
+    "id": "132",
+    "name": "Kayali Yum Boujee Marshmallow",
+    "category": "Signature Scents",
+    "path": "issue11-icons/132-kayali-yum-boujee-marshmallow.png",
+    "width": 328,
+    "height": 328,
+    "guidePage": 12
+  },
+  {
+    "id": "133",
+    "name": "Sol de Janeiro 62",
+    "category": "Signature Scents",
+    "path": "issue11-icons/133-sol-de-janeiro-62.png",
+    "width": 329,
+    "height": 329,
+    "guidePage": 12
+  },
+  {
+    "id": "134",
+    "name": "Phlur Vanilla Skin",
+    "category": "Signature Scents",
+    "path": "issue11-icons/134-phlur-vanilla-skin.png",
+    "width": 339,
+    "height": 339,
+    "guidePage": 12
+  },
+  {
+    "id": "135",
+    "name": "Chanel Chance Eau Tendre",
+    "category": "Signature Scents",
+    "path": "issue11-icons/135-chanel-chance-eau-tendre.png",
+    "width": 335,
+    "height": 335,
+    "guidePage": 12
+  },
+  {
+    "id": "136",
+    "name": "Vintage perfume atomizer",
+    "category": "Signature Scents",
+    "path": "issue11-icons/136-vintage-perfume-atomizer.png",
+    "width": 312,
+    "height": 312,
+    "guidePage": 12
+  },
+  {
+    "id": "137",
+    "name": "Diptyque Baies candle",
+    "category": "Signature Scents",
+    "path": "issue11-icons/137-diptyque-baies-candle.png",
+    "width": 330,
+    "height": 330,
+    "guidePage": 3,
+    "reward": {
+      "title": "The good candle",
+      "description": "Light the good candle I keep saving."
+    }
+  },
+  {
+    "id": "138",
+    "name": "Pink satin pillowcase",
+    "category": "Signature Scents",
+    "path": "issue11-icons/138-pink-satin-pillowcase.png",
+    "width": 327,
+    "height": 327,
+    "guidePage": 3,
+    "reward": {
+      "title": "A reading afternoon",
+      "description": "Put on clean sheets and read all afternoon."
+    }
+  },
+  {
+    "id": "139",
+    "name": "Silver Canon G7 X",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/139-silver-canon-g7-x.png",
+    "width": 332,
+    "height": 332,
+    "guidePage": 3,
+    "reward": {
+      "title": "A photo walk",
+      "description": "Take a camera out for a day with no plans."
+    }
+  },
+  {
+    "id": "140",
+    "name": "Pink Sony Cyber-shot",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/140-pink-sony-cyber-shot.png",
+    "width": 318,
+    "height": 318,
+    "guidePage": 4,
+    "reward": {
+      "title": "A digital camera",
+      "description": "Buy the pink digicam on my wish list."
+    }
+  },
+  {
+    "id": "141",
+    "name": "Vintage camcorder",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/141-vintage-camcorder.png",
+    "width": 319,
+    "height": 319,
+    "guidePage": 13
+  },
+  {
+    "id": "142",
+    "name": "White wired Apple earphones",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/142-white-wired-apple-earphones.png",
+    "width": 308,
+    "height": 308,
+    "guidePage": 13
+  },
+  {
+    "id": "143",
+    "name": "Pink iPod Nano",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/143-pink-ipod-nano.png",
+    "width": 329,
+    "height": 329,
+    "guidePage": 13
+  },
+  {
+    "id": "144",
+    "name": "Best friend photo booth strips",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/144-best-friend-photo-booth-strips.png",
+    "width": 333,
+    "height": 333,
+    "guidePage": 1,
+    "reward": {
+      "title": "Photo booth strips",
+      "description": "Make a photo booth strip with my best friend."
+    }
+  },
+  {
+    "id": "145",
+    "name": "Handwritten Polaroids",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/145-handwritten-polaroids.png",
+    "width": 340,
+    "height": 340,
+    "guidePage": 1,
+    "reward": {
+      "title": "Photo prints",
+      "description": "Print my favorite photos from this month."
+    }
+  },
+  {
+    "id": "146",
+    "name": "Kodak disposable camera",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/146-kodak-disposable-camera.png",
+    "width": 315,
+    "height": 315,
+    "guidePage": 13
+  },
+  {
+    "id": "147",
+    "name": "Sticker-covered MacBook",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/147-sticker-covered-macbook.png",
+    "width": 332,
+    "height": 332,
+    "guidePage": 13
+  },
+  {
+    "id": "148",
+    "name": "Clear phone case with photos",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/148-clear-phone-case-with-photos.png",
+    "width": 315,
+    "height": 315,
+    "guidePage": 13
+  },
+  {
+    "id": "149",
+    "name": "Vogue 2003",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/149-vogue-2003.png",
+    "width": 308,
+    "height": 308,
+    "guidePage": 1,
+    "reward": {
+      "title": "Birth-month Vogue",
+      "description": "Hunt for a vintage magazine from my birth month."
+    }
+  },
+  {
+    "id": "150",
+    "name": "Dazed and i-D magazines",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/150-dazed-and-i-d-magazines.png",
+    "width": 335,
+    "height": 335,
+    "guidePage": 1,
+    "reward": {
+      "title": "Coffee & magazines",
+      "description": "Buy a print magazine and read it at a café."
+    }
+  },
+  {
+    "id": "151",
+    "name": "Pink Motorola Razr",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/151-pink-motorola-razr.png",
+    "width": 338,
+    "height": 338,
+    "guidePage": 3,
+    "reward": {
+      "title": "A day offline",
+      "description": "Log off social media for the day."
+    }
+  },
+  {
+    "id": "152",
+    "name": "Lipstick-kissed vinyl record",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/152-lipstick-kissed-vinyl-record.png",
+    "width": 318,
+    "height": 318,
+    "guidePage": 3,
+    "reward": {
+      "title": "A full album",
+      "description": "Spend an evening listening to an album from beginning to end."
+    }
+  },
+  {
+    "id": "153",
+    "name": "Portable CD player",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/153-portable-cd-player.png",
+    "width": 337,
+    "height": 337,
+    "guidePage": 13
+  },
+  {
+    "id": "154",
+    "name": "Moleskine fashion scrapbook",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/154-moleskine-fashion-scrapbook.png",
+    "width": 332,
+    "height": 332,
+    "guidePage": 13
+  },
+  {
+    "id": "155",
+    "name": "Louise Carmen charm journal",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/155-louise-carmen-charm-journal.png",
+    "width": 319,
+    "height": 319,
+    "guidePage": 1,
+    "reward": {
+      "title": "A journal charm",
+      "description": "Add a charm to my journal for this milestone."
+    }
+  },
+  {
+    "id": "156",
+    "name": "Handwritten manifestation list",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/156-handwritten-manifestation-list.png",
+    "width": 308,
+    "height": 308,
+    "guidePage": 13
+  },
+  {
+    "id": "157",
+    "name": "Personal vision board",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/157-personal-vision-board.png",
+    "width": 325,
+    "height": 325,
+    "guidePage": 13
+  },
+  {
+    "id": "158",
+    "name": "Lipstick-sealed letter",
+    "category": "The Creative Girl",
+    "path": "issue11-icons/158-lipstick-sealed-letter.png",
+    "width": 316,
+    "height": 316,
+    "guidePage": 13
+  },
+  {
+    "id": "159",
+    "name": "Extra dirty martini",
+    "category": "Girls’ Night Out",
+    "path": "issue11-icons/159-extra-dirty-martini.png",
+    "width": 323,
+    "height": 323,
+    "guidePage": 14
+  },
+  {
+    "id": "160",
+    "name": "Espresso martini",
+    "category": "Girls’ Night Out",
+    "path": "issue11-icons/160-espresso-martini.png",
+    "width": 315,
+    "height": 315,
+    "guidePage": 14
+  },
+  {
+    "id": "161",
+    "name": "Spicy skinny margarita",
+    "category": "Girls’ Night Out",
+    "path": "issue11-icons/161-spicy-skinny-margarita.png",
+    "width": 304,
+    "height": 304,
+    "guidePage": 14
+  },
+  {
+    "id": "162",
+    "name": "Aperol spritz",
+    "category": "Girls’ Night Out",
+    "path": "issue11-icons/162-aperol-spritz.png",
+    "width": 312,
+    "height": 312,
+    "guidePage": 14
+  },
+  {
+    "id": "163",
+    "name": "Lipstick-kissed champagne flute",
+    "category": "Girls’ Night Out",
+    "path": "issue11-icons/163-lipstick-kissed-champagne-flute.png",
+    "width": 316,
+    "height": 316,
+    "guidePage": 14
+  },
+  {
+    "id": "164",
+    "name": "Oysters on ice",
+    "category": "Girls’ Night Out",
+    "path": "issue11-icons/164-oysters-on-ice.png",
+    "width": 327,
+    "height": 327,
+    "guidePage": 14
+  },
+  {
+    "id": "165",
+    "name": "Caviar and potato chips",
+    "category": "Girls’ Night Out",
+    "path": "issue11-icons/165-caviar-and-potato-chips.png",
+    "width": 317,
+    "height": 317,
+    "guidePage": 14
+  },
+  {
+    "id": "166",
+    "name": "Chocolate cake with two forks",
+    "category": "Girls’ Night Out",
+    "path": "issue11-icons/166-chocolate-cake-with-two-forks.png",
+    "width": 324,
+    "height": 324,
+    "guidePage": 1,
+    "reward": {
+      "title": "Cake for two",
+      "description": "Split a slice of chocolate cake with my favorite person."
+    }
+  },
+  {
+    "id": "167",
+    "name": "Coquette birthday cake",
+    "category": "Girls’ Night Out",
+    "path": "issue11-icons/167-coquette-birthday-cake.png",
+    "width": 324,
+    "height": 324,
+    "guidePage": 14
+  },
+  {
+    "id": "168",
+    "name": "Restaurant matchbooks",
+    "category": "Girls’ Night Out",
+    "path": "issue11-icons/168-restaurant-matchbooks.png",
+    "width": 303,
+    "height": 303,
+    "guidePage": 14
+  },
+  {
+    "id": "169",
+    "name": "Restaurant receipt",
+    "category": "Girls’ Night Out",
+    "path": "issue11-icons/169-restaurant-receipt.png",
+    "width": 305,
+    "height": 305,
+    "guidePage": 14
+  },
+  {
+    "id": "170",
+    "name": "Hotel key card",
+    "category": "Girls’ Night Out",
+    "path": "issue11-icons/170-hotel-key-card.png",
+    "width": 302,
+    "height": 302,
+    "guidePage": 14
+  },
+  {
+    "id": "171",
+    "name": "Velvet nightclub rope",
+    "category": "Girls’ Night Out",
+    "path": "issue11-icons/171-velvet-nightclub-rope.png",
+    "width": 317,
+    "height": 317,
+    "guidePage": 14
+  },
+  {
+    "id": "172",
+    "name": "Disco ball",
+    "category": "Girls’ Night Out",
+    "path": "issue11-icons/172-disco-ball.png",
+    "width": 306,
+    "height": 306,
+    "guidePage": 3,
+    "reward": {
+      "title": "Girls’ night out",
+      "description": "Get dressed up and go dancing with my friends."
+    }
+  },
+  {
+    "id": "173",
+    "name": "Hand-carried heels",
+    "category": "Girls’ Night Out",
+    "path": "issue11-icons/173-hand-carried-heels.png",
+    "width": 312,
+    "height": 312,
+    "guidePage": 14
+  },
+  {
+    "id": "174",
+    "name": "Paparazzi photo",
+    "category": "Girls’ Night Out",
+    "path": "issue11-icons/174-paparazzi-photo.png",
+    "width": 297,
+    "height": 297,
+    "guidePage": 4,
+    "reward": {
+      "title": "A bestie photoshoot",
+      "description": "Book a flash photography shoot with my best friend."
+    }
+  },
+  {
+    "id": "175",
+    "name": "Silver Rimowa suitcase",
+    "category": "The Jet Setter",
+    "path": "issue11-icons/175-silver-rimowa-suitcase.png",
+    "width": 326,
+    "height": 326,
+    "guidePage": 15
+  },
+  {
+    "id": "176",
+    "name": "Pink passport holder",
+    "category": "The Jet Setter",
+    "path": "issue11-icons/176-pink-passport-holder.png",
+    "width": 310,
+    "height": 310,
+    "guidePage": 15
+  },
+  {
+    "id": "177",
+    "name": "First-class boarding pass",
+    "category": "The Jet Setter",
+    "path": "issue11-icons/177-first-class-boarding-pass.png",
+    "width": 339,
+    "height": 339,
+    "guidePage": 15
+  },
+  {
+    "id": "178",
+    "name": "Chanel sunglasses on airplane tray",
+    "category": "The Jet Setter",
+    "path": "issue11-icons/178-chanel-sunglasses-on-airplane-tray.png",
+    "width": 303,
+    "height": 303,
+    "guidePage": 4,
+    "reward": {
+      "title": "Business class",
+      "description": "Upgrade my flight to business class."
+    }
+  },
+  {
+    "id": "179",
+    "name": "Hotel room service breakfast",
+    "category": "The Jet Setter",
+    "path": "issue11-icons/179-hotel-room-service-breakfast.png",
+    "width": 328,
+    "height": 328,
+    "guidePage": 4,
+    "reward": {
+      "title": "Solo hotel stay",
+      "description": "Book a solo hotel night and order room service."
+    }
+  },
+  {
+    "id": "180",
+    "name": "Paris balcony breakfast",
+    "category": "The Jet Setter",
+    "path": "issue11-icons/180-paris-balcony-breakfast.png",
+    "width": 302,
+    "height": 302,
+    "guidePage": 15
+  },
+  {
+    "id": "181",
+    "name": "Striped beach umbrella",
+    "category": "The Jet Setter",
+    "path": "issue11-icons/181-striped-beach-umbrella.png",
+    "width": 310,
+    "height": 310,
+    "guidePage": 4,
+    "reward": {
+      "title": "Dream vacation",
+      "description": "Take the vacation on my vision board."
+    }
+  },
+  {
+    "id": "182",
+    "name": "Italian lemon gelato",
+    "category": "The Jet Setter",
+    "path": "issue11-icons/182-italian-lemon-gelato.png",
+    "width": 305,
+    "height": 305,
+    "guidePage": 1,
+    "reward": {
+      "title": "After-dinner gelato",
+      "description": "Go out for gelato after dinner."
+    }
+  },
+  {
+    "id": "183",
+    "name": "Vintage convertible",
+    "category": "The Jet Setter",
+    "path": "issue11-icons/183-vintage-convertible.png",
+    "width": 330,
+    "height": 330,
+    "guidePage": 15
+  },
+  {
+    "id": "184",
+    "name": "Vespa",
+    "category": "The Jet Setter",
+    "path": "issue11-icons/184-vespa.png",
+    "width": 324,
+    "height": 324,
+    "guidePage": 15
+  },
+  {
+    "id": "185",
+    "name": "Striped towel yacht",
+    "category": "The Jet Setter",
+    "path": "issue11-icons/185-striped-towel-yacht.png",
+    "width": 314,
+    "height": 314,
+    "guidePage": 15
+  },
+  {
+    "id": "186",
+    "name": "Red Ferrari",
+    "category": "The Jet Setter",
+    "path": "issue11-icons/186-red-ferrari.png",
+    "width": 334,
+    "height": 334,
+    "guidePage": 15
+  },
+  {
+    "id": "187",
+    "name": "Vintage Porsche 911",
+    "category": "The Jet Setter",
+    "path": "issue11-icons/187-vintage-porsche-911.png",
+    "width": 333,
+    "height": 333,
+    "guidePage": 4,
+    "reward": {
+      "title": "My dream car",
+      "description": "Pick up the keys to my dream car."
+    }
+  },
+  {
+    "id": "188",
+    "name": "Black G-Wagon",
+    "category": "The Jet Setter",
+    "path": "issue11-icons/188-black-g-wagon.png",
+    "width": 326,
+    "height": 326,
+    "guidePage": 15
+  },
+  {
+    "id": "189",
+    "name": "Range Rover keys",
+    "category": "The Jet Setter",
+    "path": "issue11-icons/189-range-rover-keys.png",
+    "width": 304,
+    "height": 304,
+    "guidePage": 15
+  },
+  {
+    "id": "190",
+    "name": "Sonny Angels",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/190-sonny-angels.png",
+    "width": 315,
+    "height": 315,
+    "guidePage": 1,
+    "reward": {
+      "title": "A blind box",
+      "description": "Pick one blind box and open it on my walk home."
+    }
+  },
+  {
+    "id": "191",
+    "name": "Labubus",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/191-labubus.png",
+    "width": 324,
+    "height": 324,
+    "guidePage": 16
+  },
+  {
+    "id": "192",
+    "name": "Smiskis",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/192-smiskis.png",
+    "width": 293,
+    "height": 293,
+    "guidePage": 16
+  },
+  {
+    "id": "193",
+    "name": "Jellycat croissant",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/193-jellycat-croissant.png",
+    "width": 323,
+    "height": 323,
+    "guidePage": 16
+  },
+  {
+    "id": "194",
+    "name": "Miffy",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/194-miffy.png",
+    "width": 314,
+    "height": 314,
+    "guidePage": 16
+  },
+  {
+    "id": "195",
+    "name": "Hello Kitty accessories",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/195-hello-kitty-accessories.png",
+    "width": 307,
+    "height": 307,
+    "guidePage": 16
+  },
+  {
+    "id": "196",
+    "name": "Tamagotchis",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/196-tamagotchis.png",
+    "width": 315,
+    "height": 315,
+    "guidePage": 16
+  },
+  {
+    "id": "197",
+    "name": "Blind boxes",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/197-blind-boxes.png",
+    "width": 319,
+    "height": 319,
+    "guidePage": 16
+  },
+  {
+    "id": "198",
+    "name": "Cherry bag charms",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/198-cherry-bag-charms.png",
+    "width": 315,
+    "height": 315,
+    "guidePage": 1,
+    "reward": {
+      "title": "A new bag charm",
+      "description": "Clip a pair of cherries to my favorite bag."
+    }
+  },
+  {
+    "id": "199",
+    "name": "Mini perfume bottles",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/199-mini-perfume-bottles.png",
+    "width": 316,
+    "height": 316,
+    "guidePage": 16
+  },
+  {
+    "id": "200",
+    "name": "Miniature book bag charms",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/200-miniature-book-bag-charms.png",
+    "width": 307,
+    "height": 307,
+    "guidePage": 16
+  },
+  {
+    "id": "201",
+    "name": "Mini hairbrush bag charms",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/201-mini-hairbrush-bag-charms.png",
+    "width": 308,
+    "height": 308,
+    "guidePage": 16
+  },
+  {
+    "id": "202",
+    "name": "Beaded phone straps",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/202-beaded-phone-straps.png",
+    "width": 305,
+    "height": 305,
+    "guidePage": 16
+  },
+  {
+    "id": "203",
+    "name": "Rhinestone digital camera",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/203-rhinestone-digital-camera.png",
+    "width": 325,
+    "height": 325,
+    "guidePage": 16
+  },
+  {
+    "id": "204",
+    "name": "Trader Joe’s pastel mini tote",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/204-trader-joes-pastel-mini-tote.png",
+    "width": 315,
+    "height": 315,
+    "guidePage": 16
+  },
+  {
+    "id": "205",
+    "name": "Baggu reusable bag",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/205-baggu-reusable-bag.png",
+    "width": 309,
+    "height": 309,
+    "guidePage": 16
+  },
+  {
+    "id": "206",
+    "name": "Monogrammed L.L.Bean Boat and Tote",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/206-monogrammed-l-l-bean-boat-and-tote.png",
+    "width": 314,
+    "height": 314,
+    "guidePage": 16
+  },
+  {
+    "id": "207",
+    "name": "Strawberry trinket dish",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/207-strawberry-trinket-dish.png",
+    "width": 289,
+    "height": 289,
+    "guidePage": 16
+  },
+  {
+    "id": "208",
+    "name": "Mini collectible food replicas",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/208-mini-collectible-food-replicas.png",
+    "width": 322,
+    "height": 322,
+    "guidePage": 16
+  },
+  {
+    "id": "209",
+    "name": "Vintage heart locket",
+    "category": "Tiny Obsessions",
+    "path": "issue11-icons/209-vintage-heart-locket.png",
+    "width": 309,
+    "height": 309,
+    "guidePage": 4,
+    "reward": {
+      "title": "A vintage locket",
+      "description": "Put a favorite photo inside a vintage locket."
+    }
+  },
+  {
+    "id": "210",
+    "name": "ISSUE11 magazine with Lucky Star",
+    "category": "Designer Archives",
+    "path": "issue11-icons/210-issue11-magazine-with-lucky-star.png",
+    "width": 1024,
+    "height": 1536,
+    "guidePage": 4,
+    "reward": {
+      "title": "My printed ISSUE11",
+      "description": "Print my first ISSUE11 magazine."
+    }
+  },
+  {
+    "id": "211",
+    "name": "Morning off",
+    "category": "Treat Myself",
+    "path": "issue11-icons/211-morning-off.png",
+    "width": 334,
+    "height": 334,
+    "guidePage": 3,
+    "reward": {
+      "title": "No alarms",
+      "description": "Turn off my alarm and leave the morning empty."
+    }
+  },
+  {
+    "id": "212",
+    "name": "Bubble bath",
+    "category": "Treat Myself",
+    "path": "issue11-icons/212-bubble-bath.png",
+    "width": 314,
+    "height": 314,
+    "guidePage": 3,
+    "reward": {
+      "title": "A bubble bath",
+      "description": "Take a long bubble bath with my favorite album on."
+    }
+  },
+  {
+    "id": "213",
+    "name": "Movie night",
+    "category": "Treat Myself",
+    "path": "issue11-icons/213-movie-night.png",
+    "width": 273,
+    "height": 273,
+    "guidePage": 3,
+    "reward": {
+      "title": "Solo movie date",
+      "description": "Catch a matinee on my own."
+    }
+  },
+  {
+    "id": "214",
+    "name": "Beach day",
+    "category": "Treat Myself",
+    "path": "issue11-icons/214-beach-day.png",
+    "width": 290,
+    "height": 290,
+    "guidePage": 3,
+    "reward": {
+      "title": "Sunset at the beach",
+      "description": "Take my book to the beach and stay for sunset."
+    }
+  },
+  {
+    "id": "215",
+    "name": "Fresh flowers",
+    "category": "Treat Myself",
+    "path": "issue11-icons/215-fresh-flowers.png",
+    "width": 332,
+    "height": 332,
+    "guidePage": 1,
+    "reward": {
+      "title": "Fresh peonies",
+      "description": "Buy myself the peonies I always stop to smell."
+    }
+  },
+  {
+    "id": "216",
+    "name": "Cake for one",
+    "category": "Treat Myself",
+    "path": "issue11-icons/216-cake-for-one.png",
+    "width": 322,
+    "height": 322,
+    "guidePage": 1,
+    "reward": {
+      "title": "Cake for one",
+      "description": "Order one beautiful slice of cake and put a candle in it."
+    }
+  },
+  {
+    "id": "217",
+    "name": "Book haul",
+    "category": "Treat Myself",
+    "path": "issue11-icons/217-book-haul.png",
+    "width": 326,
+    "height": 326,
+    "guidePage": 1,
+    "reward": {
+      "title": "Bookstore date",
+      "description": "Spend an hour in a bookstore and take home the book I keep picking up."
+    }
+  },
+  {
+    "id": "218",
+    "name": "Paint date",
+    "category": "Treat Myself",
+    "path": "issue11-icons/218-paint-date.png",
+    "width": 305,
+    "height": 305,
+    "guidePage": 3,
+    "reward": {
+      "title": "Paint night",
+      "description": "Invite a friend over for a paint night."
+    }
+  },
+  {
+    "id": "219",
+    "name": "Manicure",
+    "category": "Treat Myself",
+    "path": "issue11-icons/219-manicure.png",
+    "width": 318,
+    "height": 318,
+    "guidePage": 2,
+    "reward": {
+      "title": "Fresh nails",
+      "description": "Get the nail art I saved on Pinterest."
+    }
+  },
+  {
+    "id": "220",
+    "name": "Salon blowout",
+    "category": "Treat Myself",
+    "path": "issue11-icons/220-salon-blowout.png",
+    "width": 324,
+    "height": 324,
+    "guidePage": 2,
+    "reward": {
+      "title": "A bouncy blowout",
+      "description": "Book a bouncy blowout before girls’ night."
+    }
+  },
+  {
+    "id": "221",
+    "name": "Hot stone massage",
+    "category": "Treat Myself",
+    "path": "issue11-icons/221-hot-stone-massage.png",
+    "width": 336,
+    "height": 336,
+    "guidePage": 2,
+    "reward": {
+      "title": "Hot stone massage",
+      "description": "Book a 90-minute hot stone massage."
+    }
+  },
+  {
+    "id": "222",
+    "name": "Omakase",
+    "category": "Treat Myself",
+    "path": "issue11-icons/222-omakase.png",
+    "width": 336,
+    "height": 336,
+    "guidePage": 4,
+    "reward": {
+      "title": "Omakase",
+      "description": "Get a seat at the omakase counter."
+    }
+  },
+  {
+    "id": "223",
+    "name": "Concert tickets",
+    "category": "Treat Myself",
+    "path": "issue11-icons/223-concert-tickets.png",
+    "width": 309,
+    "height": 309,
+    "guidePage": 4,
+    "reward": {
+      "title": "Concert tickets",
+      "description": "See my favorite artist live."
+    }
+  },
+  {
+    "id": "224",
+    "name": "New heels",
+    "category": "Treat Myself",
+    "path": "issue11-icons/224-new-heels.png",
+    "width": 324,
+    "height": 324,
+    "guidePage": 2,
+    "reward": {
+      "title": "The red heels",
+      "description": "Buy the red heels that have been sitting in my cart."
+    }
+  },
+  {
+    "id": "225",
+    "name": "Milestone ring",
+    "category": "Treat Myself",
+    "path": "issue11-icons/225-milestone-ring.png",
+    "width": 307,
+    "height": 307,
+    "guidePage": 4,
+    "reward": {
+      "title": "A milestone ring",
+      "description": "Engrave the date inside a ring."
+    }
+  },
+  {
+    "id": "226",
+    "name": "Palm Springs getaway",
+    "category": "Treat Myself",
+    "path": "issue11-icons/226-palm-springs-getaway.png",
+    "width": 310,
+    "height": 310,
+    "guidePage": 4,
+    "reward": {
+      "title": "Palm Springs weekend",
+      "description": "Take a weekend in Palm Springs and book the room with a private patio."
+    }
+  },
+  {
+    "id": "227",
+    "name": "Box of roses",
+    "category": "More rewards",
+    "path": "issue11-icons/227-box-of-roses.png",
+    "width": 312,
+    "height": 312,
+    "guidePage": 1,
+    "reward": {
+      "title": "Flower delivery",
+      "description": "Send myself roses with a handwritten note."
+    }
+  },
+  {
+    "id": "228",
+    "name": "Raspberry tart",
+    "category": "More rewards",
+    "path": "issue11-icons/228-raspberry-tart.png",
+    "width": 314,
+    "height": 314,
+    "guidePage": 1,
+    "reward": {
+      "title": "A fancy pastry",
+      "description": "Try the raspberry tart in the bakery window."
+    }
+  },
+  {
+    "id": "229",
+    "name": "Lip liner and gloss",
+    "category": "More rewards",
+    "path": "issue11-icons/229-lip-liner-and-gloss.png",
+    "width": 315,
+    "height": 315,
+    "guidePage": 2,
+    "reward": {
+      "title": "A new lip combo",
+      "description": "Find my perfect liner and gloss."
+    }
+  },
+  {
+    "id": "230",
+    "name": "Takeout noodles",
+    "category": "More rewards",
+    "path": "issue11-icons/230-takeout-noodles.png",
+    "width": 326,
+    "height": 326,
+    "guidePage": 3,
+    "reward": {
+      "title": "Takeout night",
+      "description": "Order my favorite takeout and do absolutely nothing."
+    }
+  },
+  {
+    "id": "231",
+    "name": "Head spa",
+    "category": "More rewards",
+    "path": "issue11-icons/231-head-spa.png",
+    "width": 334,
+    "height": 334,
+    "guidePage": 2,
+    "reward": {
+      "title": "Japanese head spa",
+      "description": "Book a Japanese head spa with a scalp massage."
+    }
+  },
+  {
+    "id": "232",
+    "name": "Facial treatment",
+    "category": "More rewards",
+    "path": "issue11-icons/232-facial-treatment.png",
+    "width": 336,
+    "height": 336,
+    "guidePage": 2,
+    "reward": {
+      "title": "A luxury facial",
+      "description": "Choose the facial with the extra massage."
+    }
+  },
+  {
+    "id": "233",
+    "name": "Salon shears",
+    "category": "More rewards",
+    "path": "issue11-icons/233-salon-shears.png",
+    "width": 315,
+    "height": 315,
+    "guidePage": 2,
+    "reward": {
+      "title": "A hair transformation",
+      "description": "Get the cut or color I keep saving."
+    }
+  },
+  {
+    "id": "234",
+    "name": "Makeup artist’s kit",
+    "category": "More rewards",
+    "path": "issue11-icons/234-makeup-artists-kit.png",
+    "width": 329,
+    "height": 329,
+    "guidePage": 2,
+    "reward": {
+      "title": "Professional makeup",
+      "description": "Let a makeup artist do my dream look."
+    }
+  },
+  {
+    "id": "235",
+    "name": "Sephora bag",
+    "category": "More rewards",
+    "path": "issue11-icons/235-sephora-bag.png",
+    "width": 326,
+    "height": 326,
+    "guidePage": 2,
+    "reward": {
+      "title": "A Sephora spree",
+      "description": "Pick a few things from my Sephora favorites."
+    }
+  },
+  {
+    "id": "236",
+    "name": "Lingerie set",
+    "category": "More rewards",
+    "path": "issue11-icons/236-lingerie-set.png",
+    "width": 318,
+    "height": 318,
+    "guidePage": 2,
+    "reward": {
+      "title": "New lingerie",
+      "description": "Choose a matching lace set just for me."
+    }
+  },
+  {
+    "id": "237",
+    "name": "Clothing rack",
+    "category": "More rewards",
+    "path": "issue11-icons/237-clothing-rack.png",
+    "width": 322,
+    "height": 322,
+    "guidePage": 4,
+    "reward": {
+      "title": "Wardrobe makeover",
+      "description": "Build a wardrobe around the pieces I love most."
+    }
+  },
+  {
+    "id": "238",
+    "name": "Heart television",
+    "category": "More rewards",
+    "path": "issue11-icons/238-heart-television.png",
+    "width": 328,
+    "height": 328,
+    "guidePage": 3,
+    "reward": {
+      "title": "Rom-com marathon",
+      "description": "Make popcorn and watch a 2000s rom-com in bed."
+    }
+  },
+  {
+    "id": "239",
+    "name": "Pottery wheel",
+    "category": "More rewards",
+    "path": "issue11-icons/239-pottery-wheel.png",
+    "width": 308,
+    "height": 308,
+    "guidePage": 3,
+    "reward": {
+      "title": "A pottery class",
+      "description": "Learn to throw a vase on the wheel."
+    }
+  },
+  {
+    "id": "240",
+    "name": "Hotel bed",
+    "category": "More rewards",
+    "path": "issue11-icons/240-hotel-bed.png",
+    "width": 348,
+    "height": 348,
+    "guidePage": 4,
+    "reward": {
+      "title": "Bedroom makeover",
+      "description": "Give my room the hotel treatment with new bedding."
+    }
+  },
+  {
+    "id": "241",
+    "name": "Eiffel Tower",
+    "category": "More rewards",
+    "path": "issue11-icons/241-eiffel-tower.png",
+    "width": 326,
+    "height": 326,
+    "guidePage": 4,
+    "reward": {
+      "title": "Paris on a whim",
+      "description": "Book a last-minute trip to Paris."
+    }
+  },
+  {
+    "id": "242",
+    "name": "Camera pouch",
+    "category": "More rewards",
+    "path": "issue11-icons/242-camera-pouch.png",
+    "width": 333,
+    "height": 333,
+    "guidePage": 13
+  },
+  {
+    "id": "243",
+    "name": "Melting Heart",
+    "category": "Chrome Ink",
+    "path": "issue11-icons/243-chrome-ink-melting-heart.png",
+    "width": 417,
+    "height": 500,
+    "guidePage": 17
+  },
+  {
+    "id": "244",
+    "name": "Mercury Splash",
+    "category": "Chrome Ink",
+    "path": "issue11-icons/244-chrome-ink-mercury-splash.png",
+    "width": 502,
+    "height": 484,
+    "guidePage": 17
+  },
+  {
+    "id": "245",
+    "name": "Silver Streak",
+    "category": "Chrome Ink",
+    "path": "issue11-icons/245-chrome-ink-silver-streak.png",
+    "width": 498,
+    "height": 290,
+    "guidePage": 17
+  },
+  {
+    "id": "246",
+    "name": "Fingers Crossed",
+    "category": "Xerox",
+    "path": "issue11-icons/246-xerox-fingers-crossed.png",
+    "width": 267,
+    "height": 504,
+    "guidePage": 17
+  },
+  {
+    "id": "247",
+    "name": "Tooth Gem",
+    "category": "Xerox",
+    "path": "issue11-icons/247-xerox-tooth-gem.png",
+    "width": 537,
+    "height": 375,
+    "guidePage": 17
+  },
+  {
+    "id": "248",
+    "name": "Thumbprint",
+    "category": "Xerox",
+    "path": "issue11-icons/248-xerox-thumbprint.png",
+    "width": 485,
+    "height": 474,
+    "guidePage": 17
+  },
+  {
+    "id": "249",
+    "name": "Lucky Roll",
+    "category": "Airbrush",
+    "path": "issue11-icons/249-airbrush-lucky-roll.png",
+    "width": 427,
+    "height": 237,
+    "guidePage": 17
+  },
+  {
+    "id": "250",
+    "name": "Angel Heart",
+    "category": "Airbrush",
+    "path": "issue11-icons/250-airbrush-angel-heart.png",
+    "width": 459,
+    "height": 260,
+    "guidePage": 17
+  },
+  {
+    "id": "251",
+    "name": "Hibiscus",
+    "category": "Airbrush",
+    "path": "issue11-icons/251-airbrush-hibiscus.png",
+    "width": 423,
+    "height": 343,
+    "guidePage": 17
+  },
+  {
+    "id": "252",
+    "name": "More",
+    "category": "Distorted Type",
+    "path": "issue11-icons/252-distorted-type-more.png",
+    "width": 425,
+    "height": 234,
+    "guidePage": 17
+  },
+  {
+    "id": "253",
+    "name": "Lucky",
+    "category": "Distorted Type",
+    "path": "issue11-icons/253-distorted-type-lucky.png",
+    "width": 441,
+    "height": 262,
+    "guidePage": 17
+  },
+  {
+    "id": "254",
+    "name": "Again",
+    "category": "Distorted Type",
+    "path": "issue11-icons/254-distorted-type-again.png",
+    "width": 458,
+    "height": 190,
+    "guidePage": 17
+  },
+  {
+    "id": "255",
+    "name": "Rhinestone M",
+    "category": "Rhinestone Alphabet",
+    "path": "issue11-icons/255-rhinestone-alphabet-rhinestone-m.png",
+    "width": 455,
+    "height": 441,
+    "guidePage": 17
+  },
+  {
+    "id": "256",
+    "name": "Rhinestone S",
+    "category": "Rhinestone Alphabet",
+    "path": "issue11-icons/256-rhinestone-alphabet-rhinestone-s.png",
+    "width": 357,
+    "height": 439,
+    "guidePage": 17
+  },
+  {
+    "id": "257",
+    "name": "Rhinestone 1",
+    "category": "Rhinestone Alphabet",
+    "path": "issue11-icons/257-rhinestone-alphabet-rhinestone-1.png",
+    "width": 320,
+    "height": 439,
+    "guidePage": 17
+  },
+  {
+    "id": "258",
+    "name": "Rose Corner",
+    "category": "Lace",
+    "path": "issue11-icons/258-lace-rose-corner.png",
+    "width": 438,
+    "height": 463,
+    "guidePage": 17
+  },
+  {
+    "id": "259",
+    "name": "Satin Trim",
+    "category": "Lace",
+    "path": "issue11-icons/259-lace-satin-trim.png",
+    "width": 509,
+    "height": 187,
+    "guidePage": 17
+  },
+  {
+    "id": "260",
+    "name": "Cameo",
+    "category": "Lace",
+    "path": "issue11-icons/260-lace-cameo.png",
+    "width": 420,
+    "height": 483,
+    "guidePage": 17
+  },
+  {
+    "id": "261",
+    "name": "Tracking",
+    "category": "Static",
+    "path": "issue11-icons/261-static-tracking.png",
+    "width": 501,
+    "height": 238,
+    "guidePage": 18
+  },
+  {
+    "id": "262",
+    "name": "Film Burn",
+    "category": "Static",
+    "path": "issue11-icons/262-static-film-burn.png",
+    "width": 491,
+    "height": 424,
+    "guidePage": 18
+  },
+  {
+    "id": "263",
+    "name": "Prism",
+    "category": "Static",
+    "path": "issue11-icons/263-static-prism.png",
+    "width": 919,
+    "height": 531,
+    "guidePage": 18
+  },
+  {
+    "id": "264",
+    "name": "Star safety pin",
+    "category": "Hardware",
+    "path": "issue11-icons/264-hardware-star-safety-pin.png",
+    "width": 459,
+    "height": 408,
+    "guidePage": 18
+  },
+  {
+    "id": "265",
+    "name": "Laced Up",
+    "category": "Hardware",
+    "path": "issue11-icons/265-hardware-laced-up.png",
+    "width": 485,
+    "height": 457,
+    "guidePage": 18
+  },
+  {
+    "id": "266",
+    "name": "Chain 11",
+    "category": "Hardware",
+    "path": "issue11-icons/266-hardware-chain-11.png",
+    "width": 463,
+    "height": 422,
+    "guidePage": 18
+  },
+  {
+    "id": "267",
+    "name": "Pink Circle",
+    "category": "Graffiti",
+    "path": "issue11-icons/267-graffiti-pink-circle.png",
+    "width": 493,
+    "height": 403,
+    "guidePage": 18
+  },
+  {
+    "id": "268",
+    "name": "This One",
+    "category": "Graffiti",
+    "path": "issue11-icons/268-graffiti-this-one.png",
+    "width": 492,
+    "height": 381,
+    "guidePage": 18
+  },
+  {
+    "id": "269",
+    "name": "XOXO",
+    "category": "Graffiti",
+    "path": "issue11-icons/269-graffiti-xoxo.png",
+    "width": 492,
+    "height": 362,
+    "guidePage": 18
+  },
+  {
+    "id": "270",
+    "name": "One of One",
+    "category": "Holographic Seals",
+    "path": "issue11-icons/270-holographic-seals-one-of-one.png",
+    "width": 493,
+    "height": 488,
+    "guidePage": 18
+  },
+  {
+    "id": "271",
+    "name": "Star 11",
+    "category": "Holographic Seals",
+    "path": "issue11-icons/271-holographic-seals-star-11.png",
+    "width": 504,
+    "height": 411,
+    "guidePage": 18
+  },
+  {
+    "id": "272",
+    "name": "Serial 0011",
+    "category": "Holographic Seals",
+    "path": "issue11-icons/272-holographic-seals-serial-0011.png",
+    "width": 513,
+    "height": 178,
+    "guidePage": 18
+  },
+  {
+    "id": "273",
+    "name": "Studded Heart",
+    "category": "Double Denim",
+    "path": "issue11-icons/273-double-denim-studded-heart.png",
+    "width": 435,
+    "height": 418,
+    "guidePage": 18
+  },
+  {
+    "id": "274",
+    "name": "Patch 11",
+    "category": "Double Denim",
+    "path": "issue11-icons/274-double-denim-patch-11.png",
+    "width": 447,
+    "height": 362,
+    "guidePage": 18
+  },
+  {
+    "id": "275",
+    "name": "Raw Edge",
+    "category": "Double Denim",
+    "path": "issue11-icons/275-double-denim-raw-edge.png",
+    "width": 437,
+    "height": 424,
+    "guidePage": 18
+  },
+  {
+    "id": "276",
+    "name": "Red Swipe",
+    "category": "Beauty Counter",
+    "path": "issue11-icons/276-beauty-counter-red-swipe.png",
+    "width": 433,
+    "height": 418,
+    "guidePage": 18
+  },
+  {
+    "id": "277",
+    "name": "Blue Crush",
+    "category": "Beauty Counter",
+    "path": "issue11-icons/277-beauty-counter-blue-crush.png",
+    "width": 435,
+    "height": 410,
+    "guidePage": 18
+  },
+  {
+    "id": "278",
+    "name": "Lip Jelly",
+    "category": "Beauty Counter",
+    "path": "issue11-icons/278-beauty-counter-lip-jelly.png",
+    "width": 431,
+    "height": 380,
+    "guidePage": 18
+  },
+  {
+    "id": "279",
+    "name": "Orchid",
+    "category": "Pressed Flowers",
+    "path": "issue11-icons/279-pressed-flowers-orchid.png",
+    "width": 452,
+    "height": 404,
+    "guidePage": 19
+  },
+  {
+    "id": "280",
+    "name": "Poppy",
+    "category": "Pressed Flowers",
+    "path": "issue11-icons/280-pressed-flowers-poppy.png",
+    "width": 455,
+    "height": 439,
+    "guidePage": 19
+  },
+  {
+    "id": "281",
+    "name": "Delphinium",
+    "category": "Pressed Flowers",
+    "path": "issue11-icons/281-pressed-flowers-delphinium.png",
+    "width": 280,
+    "height": 466,
+    "guidePage": 19
+  },
+  {
+    "id": "282",
+    "name": "Heart Clip",
+    "category": "Office Crush",
+    "path": "issue11-icons/282-office-crush-heart-clip.png",
+    "width": 399,
+    "height": 377,
+    "guidePage": 19
+  },
+  {
+    "id": "283",
+    "name": "Private",
+    "category": "Office Crush",
+    "path": "issue11-icons/283-office-crush-private.png",
+    "width": 493,
+    "height": 303,
+    "guidePage": 19
+  },
+  {
+    "id": "284",
+    "name": "Sticky Note",
+    "category": "Office Crush",
+    "path": "issue11-icons/284-office-crush-sticky-note.png",
+    "width": 412,
+    "height": 398,
+    "guidePage": 19
+  },
+  {
+    "id": "285",
+    "name": "Silver Disc",
+    "category": "Pirate Radio",
+    "path": "issue11-icons/285-pirate-radio-silver-disc.png",
+    "width": 400,
+    "height": 405,
+    "guidePage": 19
+  },
+  {
+    "id": "286",
+    "name": "Mixtape",
+    "category": "Pirate Radio",
+    "path": "issue11-icons/286-pirate-radio-mixtape.png",
+    "width": 438,
+    "height": 331,
+    "guidePage": 19
+  },
+  {
+    "id": "287",
+    "name": "Tape Heart",
+    "category": "Pirate Radio",
+    "path": "issue11-icons/287-pirate-radio-tape-heart.png",
+    "width": 415,
+    "height": 423,
+    "guidePage": 19
+  },
+  {
+    "id": "288",
+    "name": "Winged Wheel",
+    "category": "Pole Position",
+    "path": "issue11-icons/288-pole-position-winged-wheel.png",
+    "width": 486,
+    "height": 256,
+    "guidePage": 19
+  },
+  {
+    "id": "289",
+    "name": "No. 11",
+    "category": "Pole Position",
+    "path": "issue11-icons/289-pole-position-no-11.png",
+    "width": 448,
+    "height": 319,
+    "guidePage": 19
+  },
+  {
+    "id": "290",
+    "name": "Hot Rod",
+    "category": "Pole Position",
+    "path": "issue11-icons/290-pole-position-hot-rod.png",
+    "width": 509,
+    "height": 260,
+    "guidePage": 19
+  },
+  {
+    "id": "291",
+    "name": "Sour Twins",
+    "category": "Sugar Rush",
+    "path": "issue11-icons/291-sugar-rush-sour-twins.png",
+    "width": 361,
+    "height": 391,
+    "guidePage": 19
+  },
+  {
+    "id": "292",
+    "name": "Bonbon",
+    "category": "Sugar Rush",
+    "path": "issue11-icons/292-sugar-rush-bonbon.png",
+    "width": 477,
+    "height": 234,
+    "guidePage": 19
+  },
+  {
+    "id": "293",
+    "name": "Sugar Spin",
+    "category": "Sugar Rush",
+    "path": "issue11-icons/293-sugar-rush-sugar-spin.png",
+    "width": 321,
+    "height": 405,
+    "guidePage": 19
+  },
+  {
+    "id": "294",
+    "name": "Do Not Disturb",
+    "category": "Late Checkout",
+    "path": "issue11-icons/294-late-checkout-do-not-disturb.png",
+    "width": 307,
+    "height": 467,
+    "guidePage": 19
+  },
+  {
+    "id": "295",
+    "name": "Desk Bell",
+    "category": "Late Checkout",
+    "path": "issue11-icons/295-late-checkout-desk-bell.png",
+    "width": 424,
+    "height": 360,
+    "guidePage": 19
+  },
+  {
+    "id": "296",
+    "name": "Lily",
+    "category": "Night Vision",
+    "path": "issue11-icons/296-night-vision-lily.png",
+    "width": 428,
+    "height": 416,
+    "guidePage": 20
+  },
+  {
+    "id": "297",
+    "name": "Peace Sign",
+    "category": "Night Vision",
+    "path": "issue11-icons/297-night-vision-peace-sign.png",
+    "width": 202,
+    "height": 455,
+    "guidePage": 20
+  },
+  {
+    "id": "298",
+    "name": "Nautilus",
+    "category": "Night Vision",
+    "path": "issue11-icons/298-night-vision-nautilus.png",
+    "width": 435,
+    "height": 353,
+    "guidePage": 20
+  },
+  {
+    "id": "299",
+    "name": "Negative",
+    "category": "On Film",
+    "path": "issue11-icons/299-on-film-negative.png",
+    "width": 443,
+    "height": 347,
+    "guidePage": 20
+  },
+  {
+    "id": "300",
+    "name": "Slide Mount",
+    "category": "On Film",
+    "path": "issue11-icons/300-on-film-slide-mount.png",
+    "width": 406,
+    "height": 410,
+    "guidePage": 20
+  },
+  {
+    "id": "301",
+    "name": "11:11",
+    "category": "On Film",
+    "path": "issue11-icons/301-on-film-11-11.png",
+    "width": 411,
+    "height": 184,
+    "guidePage": 20
+  },
+  {
+    "id": "302",
+    "name": "Admit One",
+    "category": "Backstage",
+    "path": "issue11-icons/302-backstage-admit-one.png",
+    "width": 452,
+    "height": 218,
+    "guidePage": 20
+  },
+  {
+    "id": "303",
+    "name": "Wristband",
+    "category": "Backstage",
+    "path": "issue11-icons/303-backstage-wristband.png",
+    "width": 420,
+    "height": 235,
+    "guidePage": 20
+  },
+  {
+    "id": "304",
+    "name": "All Access",
+    "category": "Backstage",
+    "path": "issue11-icons/304-backstage-all-access.png",
+    "width": 326,
+    "height": 488,
+    "guidePage": 20
+  },
+  {
+    "id": "305",
+    "name": "Half Shell",
+    "category": "Pearl Diver",
+    "path": "issue11-icons/305-pearl-diver-half-shell.png",
+    "width": 447,
+    "height": 393,
+    "guidePage": 20
+  },
+  {
+    "id": "306",
+    "name": "Pearl Bow",
+    "category": "Pearl Diver",
+    "path": "issue11-icons/306-pearl-diver-pearl-bow.png",
+    "width": 432,
+    "height": 396,
+    "guidePage": 20
+  },
+  {
+    "id": "307",
+    "name": "Seahorse",
+    "category": "Pearl Diver",
+    "path": "issue11-icons/307-pearl-diver-seahorse.png",
+    "width": 240,
+    "height": 419,
+    "guidePage": 20
+  },
+  {
+    "id": "308",
+    "name": "Fragile",
+    "category": "Handle With Care",
+    "path": "issue11-icons/308-handle-with-care-fragile.png",
+    "width": 431,
+    "height": 244,
+    "guidePage": 20
+  },
+  {
+    "id": "309",
+    "name": "This Way Up",
+    "category": "Handle With Care",
+    "path": "issue11-icons/309-handle-with-care-this-way-up.png",
+    "width": 380,
+    "height": 360,
+    "guidePage": 20
+  },
+  {
+    "id": "310",
+    "name": "Love Stamp",
+    "category": "Handle With Care",
+    "path": "issue11-icons/310-handle-with-care-love-stamp.png",
+    "width": 414,
+    "height": 393,
+    "guidePage": 20
+  },
+  {
+    "id": "311",
+    "name": "Star Tunnel",
+    "category": "Optical",
+    "path": "issue11-icons/311-optical-star-tunnel.png",
+    "width": 403,
+    "height": 395,
+    "guidePage": 20
+  },
+  {
+    "id": "312",
+    "name": "Orbit",
+    "category": "Optical",
+    "path": "issue11-icons/312-optical-orbit.png",
+    "width": 467,
+    "height": 314,
+    "guidePage": 20
+  },
+  {
+    "id": "313",
+    "name": "Op Daisy",
+    "category": "Optical",
+    "path": "issue11-icons/313-optical-op-daisy.png",
+    "width": 411,
+    "height": 387,
+    "guidePage": 20
+  },
+  {
+    "id": "314",
+    "name": "Pink question mark",
+    "category": "Faux Fur",
+    "path": "issue11-icons/314-faux-fur-pink-question-mark.png",
+    "width": 345,
+    "height": 456,
+    "guidePage": 21
+  },
+  {
+    "id": "315",
+    "name": "Wild Star",
+    "category": "Faux Fur",
+    "path": "issue11-icons/315-faux-fur-wild-star.png",
+    "width": 423,
+    "height": 380,
+    "guidePage": 21
+  },
+  {
+    "id": "316",
+    "name": "Red exclamation mark",
+    "category": "Faux Fur",
+    "path": "issue11-icons/316-faux-fur-red-exclamation-mark.png",
+    "width": 183,
+    "height": 448,
+    "guidePage": 21
+  },
+  {
+    "id": "317",
+    "name": "Ballet Satin",
+    "category": "Tied Up",
+    "path": "issue11-icons/317-tied-up-ballet-satin.png",
+    "width": 409,
+    "height": 438,
+    "guidePage": 21
+  },
+  {
+    "id": "318",
+    "name": "Tartan",
+    "category": "Tied Up",
+    "path": "issue11-icons/318-tied-up-tartan.png",
+    "width": 442,
+    "height": 391,
+    "guidePage": 21
+  },
+  {
+    "id": "319",
+    "name": "Black Vinyl",
+    "category": "Tied Up",
+    "path": "issue11-icons/319-tied-up-black-vinyl.png",
+    "width": 382,
+    "height": 413,
+    "guidePage": 21
+  },
+  {
+    "id": "320",
+    "name": "Splash Ring",
+    "category": "Wet Look",
+    "path": "issue11-icons/320-wet-look-splash-ring.png",
+    "width": 433,
+    "height": 419,
+    "guidePage": 21
+  },
+  {
+    "id": "321",
+    "name": "Soap Bubble",
+    "category": "Wet Look",
+    "path": "issue11-icons/321-wet-look-soap-bubble.png",
+    "width": 403,
+    "height": 393,
+    "guidePage": 21
+  },
+  {
+    "id": "322",
+    "name": "Water Star",
+    "category": "Wet Look",
+    "path": "issue11-icons/322-wet-look-water-star.png",
+    "width": 426,
+    "height": 420,
+    "guidePage": 21
+  },
+  {
+    "id": "323",
+    "name": "I",
+    "category": "Cut and Paste",
+    "path": "issue11-icons/323-cut-and-paste-i.png",
+    "width": 274,
+    "height": 410,
+    "guidePage": 21
+  },
+  {
+    "id": "324",
+    "name": "WAS",
+    "category": "Cut and Paste",
+    "path": "issue11-icons/324-cut-and-paste-was.png",
+    "width": 447,
+    "height": 393,
+    "guidePage": 21
+  },
+  {
+    "id": "325",
+    "name": "HERE",
+    "category": "Cut and Paste",
+    "path": "issue11-icons/325-cut-and-paste-here.png",
+    "width": 467,
+    "height": 299,
+    "guidePage": 21
+  },
+  {
+    "id": "326",
+    "name": "Cupid",
+    "category": "Open Late",
+    "path": "issue11-icons/326-open-late-cupid.png",
+    "width": 447,
+    "height": 304,
+    "guidePage": 21
+  },
+  {
+    "id": "327",
+    "name": "Open",
+    "category": "Open Late",
+    "path": "issue11-icons/327-open-late-open.png",
+    "width": 464,
+    "height": 258,
+    "guidePage": 21
+  },
+  {
+    "id": "328",
+    "name": "Last Call",
+    "category": "Open Late",
+    "path": "issue11-icons/328-open-late-last-call.png",
+    "width": 290,
+    "height": 387,
+    "guidePage": 21
+  },
+  {
+    "id": "329",
+    "name": "Candle 11",
+    "category": "Make a Wish",
+    "path": "issue11-icons/329-make-a-wish-candle-11.png",
+    "width": 327,
+    "height": 427,
+    "guidePage": 21
+  },
+  {
+    "id": "330",
+    "name": "Shooting Star",
+    "category": "Make a Wish",
+    "path": "issue11-icons/330-make-a-wish-shooting-star.png",
+    "width": 475,
+    "height": 292,
+    "guidePage": 21
+  },
+  {
+    "id": "331",
+    "name": "Diamond Dollar",
+    "category": "Rich Girl",
+    "path": "issue11-icons/331-rich-girl-diamond-dollar.png",
+    "width": 320,
+    "height": 428,
+    "guidePage": 22
+  },
+  {
+    "id": "332",
+    "name": "Black Card",
+    "category": "Rich Girl",
+    "path": "issue11-icons/332-rich-girl-black-card.png",
+    "width": 461,
+    "height": 332,
+    "guidePage": 22
+  },
+  {
+    "id": "333",
+    "name": "Birthday Money",
+    "category": "Rich Girl",
+    "path": "issue11-icons/333-rich-girl-birthday-money.png",
+    "width": 499,
+    "height": 401,
+    "guidePage": 22
+  },
+  {
+    "id": "334",
+    "name": "Silver Runner",
+    "category": "Fit",
+    "path": "issue11-icons/334-fit-silver-runner.png",
+    "width": 495,
+    "height": 372,
+    "guidePage": 22
+  },
+  {
+    "id": "335",
+    "name": "Star Weight",
+    "category": "Fit",
+    "path": "issue11-icons/335-fit-star-weight.png",
+    "width": 449,
+    "height": 414,
+    "guidePage": 22
+  },
+  {
+    "id": "336",
+    "name": "Varsity Patch",
+    "category": "Fit",
+    "path": "issue11-icons/336-fit-varsity-patch.png",
+    "width": 515,
+    "height": 242,
+    "guidePage": 22
+  },
+  {
+    "id": "337",
+    "name": "ISSUE11 Strawberry Glaze",
+    "category": "Smoothie Bar",
+    "path": "issue11-icons/337-smoothie-bar-issue11-strawberry-glaze.png",
+    "width": 471,
+    "height": 865,
+    "guidePage": 22
+  },
+  {
+    "id": "338",
+    "name": "ISSUE11 Blue Cloud",
+    "category": "Smoothie Bar",
+    "path": "issue11-icons/338-smoothie-bar-issue11-blue-cloud.png",
+    "width": 471,
+    "height": 865,
+    "guidePage": 22
+  },
+  {
+    "id": "339",
+    "name": "ISSUE11 Pistachio Matcha",
+    "category": "Smoothie Bar",
+    "path": "issue11-icons/339-smoothie-bar-issue11-pistachio-matcha.png",
+    "width": 469,
+    "height": 870,
+    "guidePage": 22
+  },
+  {
+    "id": "340",
+    "name": "Burgundy croc Birkin",
+    "category": "It Bags",
+    "path": "issue11-icons/340-it-bags-burgundy-croc-birkin.png",
+    "width": 575,
+    "height": 615,
+    "guidePage": 22
+  },
+  {
+    "id": "341",
+    "name": "Pink sequin Baguette",
+    "category": "It Bags",
+    "path": "issue11-icons/341-it-bags-pink-sequin-baguette.png",
+    "width": 588,
+    "height": 555,
+    "guidePage": 22
+  },
+  {
+    "id": "342",
+    "name": "Blue Balenciaga City",
+    "category": "It Bags",
+    "path": "issue11-icons/342-it-bags-blue-balenciaga-city.png",
+    "width": 614,
+    "height": 590,
+    "guidePage": 22
+  },
+  {
+    "id": "343",
+    "name": "ISSUE11 Milk Essence",
+    "category": "Skin Prep",
+    "path": "issue11-icons/343-skin-prep-issue11-milk-essence.png",
+    "width": 248,
+    "height": 483,
+    "guidePage": 23
+  },
+  {
+    "id": "344",
+    "name": "ISSUE11 Barrier Cream",
+    "category": "Skin Prep",
+    "path": "issue11-icons/344-skin-prep-issue11-barrier-cream.png",
+    "width": 297,
+    "height": 483,
+    "guidePage": 23
+  },
+  {
+    "id": "345",
+    "name": "ISSUE11 Pocket Blush",
+    "category": "Touch Up",
+    "path": "issue11-icons/345-touch-up-issue11-pocket-blush.png",
+    "width": 298,
+    "height": 468,
+    "guidePage": 23
+  },
+  {
+    "id": "346",
+    "name": "ISSUE11 Lip Case",
+    "category": "Touch Up",
+    "path": "issue11-icons/346-touch-up-issue11-lip-case.png",
+    "width": 341,
+    "height": 522,
+    "guidePage": 23
+  },
+  {
+    "id": "347",
+    "name": "ISSUE11 Cherry Cola",
+    "category": "Touch Up",
+    "path": "issue11-icons/347-touch-up-issue11-cherry-cola.png",
+    "width": 243,
+    "height": 510,
+    "guidePage": 23
+  },
+  {
+    "id": "348",
+    "name": "ISSUE11 Mini Tote",
+    "category": "Just One Thing",
+    "path": "issue11-icons/348-just-one-thing-issue11-mini-tote.png",
+    "width": 401,
+    "height": 494,
+    "guidePage": 23
+  },
+  {
+    "id": "349",
+    "name": "The $19 strawberry",
+    "category": "Just One Thing",
+    "path": "issue11-icons/349-just-one-thing-the-19-strawberry.png",
+    "width": 442,
+    "height": 479,
+    "guidePage": 23
+  },
+  {
+    "id": "350",
+    "name": "The $19 receipt",
+    "category": "Just One Thing",
+    "path": "issue11-icons/350-just-one-thing-the-19-receipt.png",
+    "width": 417,
+    "height": 495,
+    "guidePage": 23
+  },
+  {
+    "id": "351",
+    "name": "Green brush charm",
+    "category": "Charm School",
+    "path": "issue11-icons/351-charm-school-green-brush-charm.png",
+    "width": 204,
+    "height": 506,
+    "guidePage": 23
+  },
+  {
+    "id": "352",
+    "name": "Cherry gloss charm",
+    "category": "Charm School",
+    "path": "issue11-icons/352-charm-school-cherry-gloss-charm.png",
+    "width": 150,
+    "height": 502,
+    "guidePage": 23
+  },
+  {
+    "id": "353",
+    "name": "Lucky Star charm",
+    "category": "Charm School",
+    "path": "issue11-icons/353-charm-school-lucky-star-charm.png",
+    "width": 343,
+    "height": 492,
+    "guidePage": 23
+  },
+  {
+    "id": "354",
+    "name": "Denim Dior Saddle",
+    "category": "Vintage Bags",
+    "path": "issue11-icons/354-vintage-bags-denim-dior-saddle.png",
+    "width": 574,
+    "height": 753,
+    "guidePage": 23
+  },
+  {
+    "id": "355",
+    "name": "Grillz",
+    "category": "After Hours",
+    "path": "issue11-icons/355-after-hours-grillz.png",
+    "width": 369,
+    "height": 333,
+    "guidePage": 24
+  },
+  {
+    "id": "356",
+    "name": "Chrome Thorns",
+    "category": "After Hours",
+    "path": "issue11-icons/356-after-hours-chrome-thorns.png",
+    "width": 412,
+    "height": 251,
+    "guidePage": 24
+  },
+  {
+    "id": "357",
+    "name": "Copy Eye",
+    "category": "After Hours",
+    "path": "issue11-icons/357-after-hours-copy-eye.png",
+    "width": 385,
+    "height": 345,
+    "guidePage": 24
+  },
+  {
+    "id": "358",
+    "name": "Fast Track",
+    "category": "Fast Lane",
+    "path": "issue11-icons/358-fast-lane-fast-track.png",
+    "width": 379,
+    "height": 280,
+    "guidePage": 24
+  },
+  {
+    "id": "359",
+    "name": "Speed 11",
+    "category": "Fast Lane",
+    "path": "issue11-icons/359-fast-lane-speed-11.png",
+    "width": 422,
+    "height": 284,
+    "guidePage": 24
+  },
+  {
+    "id": "360",
+    "name": "Diamond Halo",
+    "category": "Fast Lane",
+    "path": "issue11-icons/360-fast-lane-diamond-halo.png",
+    "width": 395,
+    "height": 331,
+    "guidePage": 24
+  },
+  {
+    "id": "361",
+    "name": "Fingerprint Heart",
+    "category": "Love Letters",
+    "path": "issue11-icons/361-love-letters-fingerprint-heart.png",
+    "width": 374,
+    "height": 370,
+    "guidePage": 24
+  },
+  {
+    "id": "362",
+    "name": "Lipstick Star",
+    "category": "Love Letters",
+    "path": "issue11-icons/362-love-letters-lipstick-star.png",
+    "width": 377,
+    "height": 385,
+    "guidePage": 24
+  },
+  {
+    "id": "363",
+    "name": "Star Zip",
+    "category": "Love Letters",
+    "path": "issue11-icons/363-love-letters-star-zip.png",
+    "width": 421,
+    "height": 254,
+    "guidePage": 24
+  }
+]

@@ -2,6 +2,7 @@
 
 > 🗄 Split on 2026-12-19 (Megan approved, Friday retro: "Approve all three"). This file keeps every RULE and DECISION line (any date), the CURRENT FACTS box and all lessons from the last 30 days. Older ordinary lessons moved word for word, nothing deleted, to `.pipeline/lessons-archive.md`. Search it when you need history.
 
+- 2026-12-31 · 💚 SEO · Look at the neighbours of a page that already gets clicks: the glow up app article led to "75 soft challenge" (34,100 a month, a DA 10 site at #4), bigger than anything in the bank. Do this for each of our top 5 pages every Monday.
 - 2026-12-31 DECISION (Megan, word for word, asked whether the new brand guide's description replaces the locked one-liner: "Keep the Dec 28 line"): the one-liner stays "Personal magazine app for iPhone: turn your vision board into a manifestation journal with goals, actions and rewards." everywhere.
 - 2026-12-31 · 💚 SEO · Megan sent the new ISSUE11 Brand Guide, Vol. 01 (PDF) and confirmed it, word for word: "Keep the new guide". Digest for all agents: brand/BRAND-GUIDE-VOL1-DEC-2026.md. Changes to use now: Inter Tight, ink + warm paper + studio pink #FFD3E0 + navy, no red, "A soft voice. A radical mind.", one real detail over a claim, no guarantees, guilt or invented urgency.
 - 2026-12-30 · 💚 SEO · In tool comparisons read the pricing page, never the slogan: a site titled "free magazine maker" listed no free plan. A "what's really free, checked on <date>" table is also something bigger sites don't have.

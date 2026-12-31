@@ -138,4 +138,4 @@ SCHEDULING PROGRESS (resume from the first pin in meta.json whose date/slot is n
 Use createScheduledPost per meta.json entry: media = raw.githubusercontent.com/glammi8888/autonomousangents/claude/fervent-volta-fibmd4/drafts/pinterest/batch17-pins/<file> (spell "autonomousangents" exactly), link = https://issue11.app/rebrand-kit?utm_source=pinterest&utm_medium=social&utm_campaign=free_kit&utm_content=<id>.
 
 ## Batch 18 (Dec 31, Megan: "Yes, next week"): 70 pins for Jan 18-24, 10 a day, same slots, glow up kit links. Images + meta.json in batch18-pins/ (generator gen-week2.js, trends from drafts/pinterest/viral/2026-12-31-viral-pins.json: winter arc, self love, self care checklists, journal prompts).
-SCHEDULING PROGRESS: 55 of 70 done (Jan 18 to 22 full, Jan 23 through 11:35). Resume from meta.json entry 01-23-1310-x11.
+ALL 70 SCHEDULED (Jan 18 to 24, 10 a day). Nothing scheduled from Jan 25.

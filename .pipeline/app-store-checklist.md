@@ -1,7 +1,7 @@
 # 🍎 App Store readiness checklist (ISSUE11)
 
 Megan's rule: ISSUE11 must qualify for the Apple App Store. The Planner checks new features against this list, and the Reviewer treats a likely rejection as a blocker.
-**Last checked:** Dec 4, 2026 by 🩶 OPS Friday retro (sources: developer.apple.com/news items Nov 4 – Dec 3, 2026; Upcoming Requirements page; App Review Guidelines live text for 5.1.2(i), 3.1.3(e), 5.1.1(v), 3.1.2, 2.3.14). Previous check Nov 6. Re-verify before every submission.
+**Last checked:** Jan 1, 2027 by 🩶 OPS Friday retro (sources: developer.apple.com/news items Dec 4 – Dec 31, 2026, titles only; Upcoming Requirements page). No App Review Guidelines change since Oct 16, 2026; no new upcoming requirement. New news items not yet read in full: "Age assurance frameworks and updates" (Dec 23), "Scale your subscriptions with Group Purchases" (Dec 14), "App Replacement" (Dec 14); none is a requirement for 1.0. Reminder: new age-rating questions are due for all apps by Jan 12, 2027. Previous check Dec 4. Re-verify before every submission.
 
 ## Build & tooling
 - [ ] Built with **Xcode 26 / iOS 26 SDK or later** (required for uploads since Apr 28, 2026). Check that the Despia or Capacitor output meets this. Current release is iOS 27: build and test with the latest Xcode 27.x.

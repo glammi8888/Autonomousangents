@@ -1,4 +1,4 @@
-# Graph Report - Autonomousangents  (2026-12-31)
+# Graph Report - Autonomousangents  (2027-01-01)
 
 ## Corpus Check
 - 59 files · ~0 words
@@ -69,7 +69,7 @@
 10. `Magazine Templates + Editor Training Logic` - 15 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `The Editor: optional AI helper (App Store draft wording)` --semantically_similar_to--> `Lucky Star: in-app manifesting agent`  [INFERRED] [semantically similar]
+- `Lucky Star optional AI helper (App Store draft wording)` --semantically_similar_to--> `Lucky Star: in-app manifesting agent`  [INFERRED] [semantically similar]
   design/landing/ISSUE11-PROFILES.md → brand/BRAND-GUIDE.md
 - `Landing Copy + Framer Notes` --references--> `ISSUE11 Brand Guide v1`  [EXTRACTED]
   design/landing/COPY-AND-FRAMER-NOTES.md → brand/BRAND-GUIDE.md
@@ -109,7 +109,6 @@
 - **Milestones toward 40 pages (every 5 pages, p.20 cover story, p.40 special cover + Editor's letter)** — design_small_action_game_logic_issue_milestones, design_editor_logic_b6_progress_40, design_v1_1_win_loop_logic_issue_tab, design_v1_2_milestones_month_logic_milestone_labels, design_v1_2_milestones_month_logic_five_page_moment, design_v1_2_milestones_month_logic_cover_story_p20, design_v1_2_milestones_month_logic_special_cover_editors_letter [INFERRED 0.85]
 - **Template selection in the app** — design_magazine_template_logic_layout_step, design_magazine_template_logic_matching_rules, design_magazine_template_logic_template_tags, design_magazine_template_logic_ai_consent_fallback [INFERRED 0.85]
 - **Vol. 01 visual system** — brand_brand_guide_vol1_dec_2026_logo_rules, brand_brand_guide_vol1_dec_2026_color_palette, brand_brand_guide_vol1_dec_2026_typography, brand_brand_guide_vol1_dec_2026_photo_direction, brand_brand_guide_vol1_dec_2026_objects_have_a_job [INFERRED 0.95]
-- **Locked public identity (name, one-liner, link)** — design_landing_issue11_profiles_name_link_lock, design_landing_issue11_profiles_core_line, brand_brand_guide_vol1_dec_2026_one_liner_decision, design_landing_issue11_profiles_linkedin_crunchbase_ph_pinterest [INFERRED 0.95]
 
 ## Communities (45 total, 3 thin omitted)
 

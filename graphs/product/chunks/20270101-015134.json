@@ -1,0 +1,182 @@
+{
+  "nodes": [
+    {
+      "id": "design_landing_issue11_profiles",
+      "label": "ISSUE11 Profile Copy",
+      "file_type": "document",
+      "source_file": "/home/user/Autonomousangents/design/landing/ISSUE11-PROFILES.md",
+      "source_location": "L8",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Name, one-liner and link are locked (Dec 28, 2026); the rest is a Nov 4 draft. Megan creates the accounts and submits."
+    },
+    {
+      "id": "design_landing_issue11_profiles_core_line",
+      "label": "Locked one-liner: Personal magazine app for iPhone",
+      "file_type": "concept",
+      "source_file": "/home/user/Autonomousangents/design/landing/ISSUE11-PROFILES.md",
+      "source_location": "L3",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Same line everywhere so Google and AI tools see one consistent ISSUE11. Paste exactly; short fields use its opening words."
+    },
+    {
+      "id": "design_landing_issue11_profiles_name_link_lock",
+      "label": "Locked name and link for every profile, directory and backlink",
+      "file_type": "rationale",
+      "source_file": "/home/user/Autonomousangents/design/landing/ISSUE11-PROFILES.md",
+      "source_location": "L1",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Megan, Dec 28: 'Use the same name, the same one-liner and the same link on every profile.' No tracking code on the link."
+    },
+    {
+      "id": "design_landing_issue11_profiles_app_store_listing",
+      "label": "App Store listing draft",
+      "file_type": "concept",
+      "source_file": "/home/user/Autonomousangents/design/landing/ISSUE11-PROFILES.md",
+      "source_location": "L17",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "design_landing_issue11_profiles_the_editor",
+      "label": "Lucky Star optional AI helper (App Store draft wording)",
+      "file_type": "concept",
+      "source_file": "/home/user/Autonomousangents/design/landing/ISSUE11-PROFILES.md",
+      "source_location": "L34",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "design_landing_issue11_profiles_pricing",
+      "label": "Subscription $9.99 a month, printed Issues sold separately",
+      "file_type": "concept",
+      "source_file": "/home/user/Autonomousangents/design/landing/ISSUE11-PROFILES.md",
+      "source_location": "L39",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "design_landing_issue11_profiles_linkedin_crunchbase_ph_pinterest",
+      "label": "LinkedIn / Crunchbase / Product Hunt / Pinterest profiles",
+      "file_type": "concept",
+      "source_file": "/home/user/Autonomousangents/design/landing/ISSUE11-PROFILES.md",
+      "source_location": "L43",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "design_landing_issue11_profiles",
+      "target": "design_landing_issue11_profiles_core_line",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/user/Autonomousangents/design/landing/ISSUE11-PROFILES.md",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "design_landing_issue11_profiles",
+      "target": "design_landing_issue11_profiles_name_link_lock",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/user/Autonomousangents/design/landing/ISSUE11-PROFILES.md",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "design_landing_issue11_profiles_name_link_lock",
+      "target": "design_landing_issue11_profiles_core_line",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/user/Autonomousangents/design/landing/ISSUE11-PROFILES.md",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "design_landing_issue11_profiles",
+      "target": "design_landing_issue11_profiles_app_store_listing",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/user/Autonomousangents/design/landing/ISSUE11-PROFILES.md",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "design_landing_issue11_profiles",
+      "target": "design_landing_issue11_profiles_linkedin_crunchbase_ph_pinterest",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/user/Autonomousangents/design/landing/ISSUE11-PROFILES.md",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "design_landing_issue11_profiles_linkedin_crunchbase_ph_pinterest",
+      "target": "design_landing_issue11_profiles_core_line",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/user/Autonomousangents/design/landing/ISSUE11-PROFILES.md",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "design_landing_issue11_profiles_app_store_listing",
+      "target": "design_landing_issue11_profiles_the_editor",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/user/Autonomousangents/design/landing/ISSUE11-PROFILES.md",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "design_landing_issue11_profiles_app_store_listing",
+      "target": "design_landing_issue11_profiles_pricing",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/user/Autonomousangents/design/landing/ISSUE11-PROFILES.md",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "design_landing_issue11_profiles_the_editor",
+      "target": "brand_brand_guide_lucky_star",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/home/user/Autonomousangents/design/landing/ISSUE11-PROFILES.md",
+      "source_location": "L34",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "coverage": {
+    "/home/user/Autonomousangents/design/landing/ISSUE11-PROFILES.md": 68
+  }
+}

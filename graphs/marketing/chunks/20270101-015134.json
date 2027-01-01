@@ -1,0 +1,229 @@
+{
+  "nodes": [
+    {
+      "id": "drafts_lead_magnets_vision_board_kit_v5_calm_chrome_prompts_doc",
+      "label": "Chrome prompts for ChatGPT (scissors, heart frame, nine-box frame)",
+      "file_type": "document",
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/CHROME-PROMPTS.md",
+      "source_location": "L1",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Megan makes these chrome pieces; agents never render their own chrome."
+    },
+    {
+      "id": "drafts_lead_magnets_vision_board_kit_v5_calm_chrome_prompts_scissors",
+      "label": "Scissors chrome piece prompt (page 2)",
+      "file_type": "concept",
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/CHROME-PROMPTS.md",
+      "source_location": "L3",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "drafts_lead_magnets_vision_board_kit_v5_calm_chrome_prompts_heart_frame",
+      "label": "Heart frame chrome piece prompt (page 4)",
+      "file_type": "concept",
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/CHROME-PROMPTS.md",
+      "source_location": "L4",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "drafts_lead_magnets_vision_board_kit_v5_calm_chrome_prompts_nine_box_frame",
+      "label": "Nine-box frame chrome piece prompt (page 3)",
+      "file_type": "concept",
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/CHROME-PROMPTS.md",
+      "source_location": "L5",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_doc",
+      "label": "Vision Board Kit v5: calm, classy 20-page kit (Dec 31, 2026)",
+      "file_type": "document",
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/NOTES.md",
+      "source_location": "L1",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Full kit built on Megan's 'do the whole kit'. Not live yet."
+    },
+    {
+      "id": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_calm_rules",
+      "label": "Calm design rules: one chrome piece per page, serif titles, no overlaps",
+      "file_type": "concept",
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/NOTES.md",
+      "source_location": "L3",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Megan on v4: 'its too much', then 'Make it calmer' and 'more classy'."
+    },
+    {
+      "id": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_chrome_sources",
+      "label": "Chrome limited to Megan's ChatGPT pieces and her chrome logo",
+      "file_type": "concept",
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/NOTES.md",
+      "source_location": "L5",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Own Blender chrome was removed. Missing pieces are listed in CHROME-PROMPTS.md."
+    },
+    {
+      "id": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_dec31_feedback",
+      "label": "Megan Dec 31 feedback: irresistible, aspirational, no 3D mockup",
+      "file_type": "rationale",
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/NOTES.md",
+      "source_location": "L6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Megan: 'it needs to look irresistible', 'more aspirational images'. 3D mockup removed; last page is a wall of covers."
+    },
+    {
+      "id": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_themes",
+      "label": "Kit themes: Glow up, Dream closet, New car, Dream home, The trip, My life",
+      "file_type": "concept",
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/NOTES.md",
+      "source_location": "L7",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_go_live",
+      "label": "Go-live: swap PDF behind /vision-board-kit, keep address and title",
+      "file_type": "rationale",
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/NOTES.md",
+      "source_location": "L9",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Page address and title must not change; update preview image and any page count or old launch date."
+    }
+  ],
+  "edges": [
+    {
+      "source": "drafts_lead_magnets_vision_board_kit_v5_calm_chrome_prompts_doc",
+      "target": "drafts_lead_magnets_vision_board_kit_v5_calm_chrome_prompts_scissors",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/CHROME-PROMPTS.md",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "drafts_lead_magnets_vision_board_kit_v5_calm_chrome_prompts_doc",
+      "target": "drafts_lead_magnets_vision_board_kit_v5_calm_chrome_prompts_heart_frame",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/CHROME-PROMPTS.md",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "drafts_lead_magnets_vision_board_kit_v5_calm_chrome_prompts_doc",
+      "target": "drafts_lead_magnets_vision_board_kit_v5_calm_chrome_prompts_nine_box_frame",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/CHROME-PROMPTS.md",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_doc",
+      "target": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_calm_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/NOTES.md",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_doc",
+      "target": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_chrome_sources",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/NOTES.md",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_doc",
+      "target": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_dec31_feedback",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/NOTES.md",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_doc",
+      "target": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_themes",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/NOTES.md",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_doc",
+      "target": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_go_live",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/NOTES.md",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_chrome_sources",
+      "target": "drafts_lead_magnets_vision_board_kit_v5_calm_chrome_prompts_doc",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/NOTES.md",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_dec31_feedback",
+      "target": "drafts_lead_magnets_vision_board_kit_v5_calm_notes_calm_rules",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/NOTES.md",
+      "source_location": "L6",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "coverage": {
+    "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/CHROME-PROMPTS.md": 5,
+    "/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/NOTES.md": 8
+  }
+}

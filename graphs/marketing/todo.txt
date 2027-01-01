@@ -1,3 +1,2 @@
-/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v2-samples/NOTES.md
-/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v3-guide/NOTES.md
-/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v4-chrome/NOTES.md
+/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/CHROME-PROMPTS.md
+/home/user/Autonomousangents/drafts/lead-magnets/vision-board-kit/v5-calm/NOTES.md

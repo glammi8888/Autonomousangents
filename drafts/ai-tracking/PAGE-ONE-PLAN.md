@@ -659,3 +659,4 @@ Re-check App Store ratings in the app articles if they slip past their week.
 - 2026-12-30 · (Glammi worker, 17:43Z block) AI monitor Dec 29 (arrived late): visibility 1.25% (-0.7), position 1.5. Reviews prompt 41.7% (-58.3, was 100%). Best model id 12 at 3% (+1). Category prompts still 0. Likely week-to-week noise at this size; watch Jan 5. No new Drive images; #48 still waits. No site change.
 - 2026-12-31 · (Glammi worker, 05:43Z block) ~30 new Drive images: flat-lay texture close-ups (latex, cow/cheetah/snake/chameleon leather) + 1 hotel-corridor fashion shot. None interior; #48 still waits. No site change.
 - 2026-12-31 · (Glammi worker, 17:43Z block) 6 new Drive images (hallway makeup, under-eye patches, vanity mirror): beauty, not interior. #48 still waits. No site change.
+- 2027-01-01 · (Glammi worker, 05:43Z block) No new Drive images; #48 still waits for an interior cover. No site change. Next AI monitor readout Jan 5.

@@ -332,6 +332,7 @@ Never promise printed delivery by a date until print is confirmed (Dec 3 rule).
 | N-6 | how to stop overthinking in a relationship 1,700 KD22 | DRAFT Dec 30 how-to-stop-overthinking-in-a-relationship (#109, with cover, dated Jan 3) |
 | N-7 | fun journal prompts 1,300 KD23 + for adults 320 KD21 + creative journal prompts 450 KD16 | DRAFT Dec 29 fun-journal-prompts (#108, with cover, dated Jan 2) |
 | N-8 | 🎄 January: 75 soft challenge 34,100 KD43 + 75 soft 23,300 KD33 + rules 4,200 + 75 day soft challenge 2,000 KD17 + tracker 1,300 + pdf 1,800 | DRAFT Dec 31 75-soft-challenge (#110, with cover and printable, dated Jan 1) |
+| N-9 | 🎄 January, WRITE FIRST: vision board supplies 10,300 KD42 (3,300 average, peaks now) + vision board kits 2,900 KD27 + vision board party supplies 440 KD31 + supplies list 120 + near me 260 | NEW article: what you really need, what you already own, what it costs by store (check live), party amounts per person, no-craft version; link the free /vision-board-kit. SERP Jan 1: shops, but checklists rank #3 (DA41), #6 (DA13), #10 (DA50) |
 
 Tone: never mock belief or blame the reader ("We don't shame people when manifestation doesn't work", design/POSITIONING.md). Never promise results.
 

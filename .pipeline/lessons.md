@@ -1051,3 +1051,4 @@ Format: `- YYYY-MM-DD · <agent> · <what> · why · cost`
 - 2026-12-31 · OPS · Sign-ups: 26 on the list. Dec 31 so far: 1 waitlist (no source), 1 Glow Up Kit from the promoted pin (paid total 4, 3 of them since the page change on Dec 30).
 - 2026-12-31 · OPS · Sign-ups: 27. Another Glow Up Kit download from the promoted pin (paid total 5, 4 since the Dec 30 page change). The same person submitted twice 20 seconds apart with a one-letter typo in the second address: only the likely correct one was added. Always read each address before counting.
 - 2026-12-31 · DECISION (Megan, word for word, on two near-identical addresses from one sign-up: "Add both just to be safe"): when someone submits twice with a possible typo, add both addresses. List = 28 addresses, 27 people.
+- 2027-01-01 · OPS · Sign-ups: 28 people (29 addresses). First of 2027: Journal Prompts from a free pin (utm pinterest / organic / journal-prompts / mx01).

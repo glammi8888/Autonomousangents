@@ -4,7 +4,7 @@
 import json
 D=json.load(open('items.json'));P=[];PAPER='#FCFAF6';PINK='#FFD3E0'
 def c(t,x,y,col='#0D0D0D',side='left',v='top',w=''): return f'<div class=c style="{side}:{x}px;{v}:{y}px;color:{col};{w}">{t}</div>'
-def ft(n): return c('100 Things to Manifest in 2027',40,30,'#0D0D0D','left','bottom')+c(str(n),40,30,'#0D0D0D','right','bottom')
+def ft(n): return c('100 Things to Manifest in 2027 · Make it your magazine at <b>issue11.app</b>',40,30,'#0D0D0D','left','bottom')+c(str(n),40,30,'#0D0D0D','right','bottom')
 def pg(s,bg=PAPER): P.append(f'<div class=pg style="background:{bg}">{s}</div>')
 # 1 cover
 P.append('<div class="pg gr"><div class=cv style="inset:0;background-image:url(img/write.jpg);background-position:62% 30%"></div><div style="inset:0 0 62%;background:linear-gradient(rgba(6,6,10,.5),transparent)"></div><div style="inset:50% 0 0;background:linear-gradient(transparent,rgba(8,6,12,.86))"></div>'
@@ -34,9 +34,9 @@ for k,(key,title,line,ph,pos,_) in enumerate(S):
     +f'<div style="left:40px;right:40px;top:244px;border-bottom:1px solid #0D0D0D">{rows}</div>'+ft(k+3))
 # 10 my three
 B=[("This month","One weekend with zero plans.","Telling the group chat no."),("This year","Three months of expenses in savings.","$20 on Friday."),("The big one","My own place with big windows.","Saving five listings.")]
-blk="".join(f'<div style="border-top:1px solid #0D0D0D;padding:20px 0 0;height:236px;position:relative"><div style="font-family:SR;font-size:58px;letter-spacing:-.04em;line-height:.9">{a}</div><div class=c style="position:absolute;right:0;top:26px;width:300px;text-align:right;line-height:1.3;opacity:.6">Like: {b}<br>I start with: {s}</div><div class=c style="margin-top:40px">I want<i style="display:block;border-bottom:1.3px solid #0D0D0D;height:26px"></i></div><div class=c style="margin-top:22px">I start with<i style="display:block;border-bottom:1.3px solid #0D0D0D;height:26px"></i></div></div>' for a,b,s in B)
+blk="".join(f'<div style="border-top:1px solid #0D0D0D;padding:18px 0 0;height:204px;position:relative"><div style="font-family:SR;font-size:58px;letter-spacing:-.04em;line-height:.9">{a}</div><div class=c style="position:absolute;right:0;top:26px;width:300px;text-align:right;line-height:1.3;opacity:.6">Like: {b}<br>I start with: {s}</div><div class=c style="margin-top:26px">I want<i style="display:block;border-bottom:1.3px solid #0D0D0D;height:26px"></i></div><div class=c style="margin-top:16px">I start with<i style="display:block;border-bottom:1.3px solid #0D0D0D;height:26px"></i></div></div>' for a,b,s in B)
 pg('<div class=T style="left:36px;top:40px;font-size:150px">My three</div><img class=sh src=gpt/luckystar.png style="right:52px;top:52px;width:104px">'+c('Three is plenty. Write each one the way you’d say it to a friend.',40,192)
-+f'<div style="left:40px;right:40px;top:244px;border-bottom:1px solid #0D0D0D">{blk}</div>'+ft(10))
++f'<div style="left:40px;right:40px;top:244px;border-bottom:1px solid #0D0D0D">{blk}</div>'+'<div style="left:40px;right:40px;top:876px;height:104px;background:'+PINK+';border-radius:14px"></div><div style="left:64px;top:894px;width:420px;font-family:SR;font-size:29px;letter-spacing:-.03em;line-height:1">In the <span style="font-family:I;font-weight:700;font-size:.8em;letter-spacing:-.02em">ISSUE11</span> app, your three become a magazine with you on the cover.</div><div style="right:64px;top:902px;background:#0D0D0D;color:#fff;border-radius:60px;padding:15px 24px 17px;font-size:18px;font-weight:700;letter-spacing:-.03em">Save my spot at issue11.app</div>'+ft(10))
 # 11 back
 P.append('<div class="pg gr"><div class=cv style="inset:0;background-image:url(img/reader.jpg);background-position:50% 0"></div><div style="inset:58% 0 0;background:linear-gradient(transparent,rgba(8,4,8,.78) 45%,rgba(8,4,8,.95))"></div><img class=sh src=a/logo-light.png style="left:34px;top:34px;width:150px">'
 +'<div class=T data-fit=600 style="left:33px;bottom:146px;font-size:100px;line-height:.86;color:#fff">Now put it<br>on the cover</div>'

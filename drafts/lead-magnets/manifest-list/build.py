@@ -4,7 +4,7 @@
 import json
 D=json.load(open('items.json'));P=[];PAPER='#FCFAF6';PINK='#FFD3E0'
 def c(t,x,y,col='#0D0D0D',side='left',v='top',w=''): return f'<div class=c style="{side}:{x}px;{v}:{y}px;color:{col};{w}">{t}</div>'
-def ft(n): return c('100 Things to Manifest in 2027 · Make it your magazine at <b>issue11.app</b>',40,30,'#0D0D0D','left','bottom')+c(str(n),40,30,'#0D0D0D','right','bottom')
+def ft(n): return '<img src=logo-ink.png style="left:40px;bottom:24px;width:44px;mix-blend-mode:multiply">'+c('100 Things to Manifest in 2027 · Make it your magazine at <b>issue11.app</b>',98,30,'#0D0D0D','left','bottom')+c(str(n),40,30,'#0D0D0D','right','bottom')
 def pg(s,bg=PAPER): P.append(f'<div class=pg style="background:{bg}">{s}</div>')
 # 1 cover
 P.append('<div class="pg gr"><div class=cv style="inset:0;background-image:url(img/write.jpg);background-position:62% 30%"></div><div style="inset:0 0 62%;background:linear-gradient(rgba(6,6,10,.5),transparent)"></div><div style="inset:50% 0 0;background:linear-gradient(transparent,rgba(8,6,12,.86))"></div>'

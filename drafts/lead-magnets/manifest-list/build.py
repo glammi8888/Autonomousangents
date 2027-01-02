@@ -50,16 +50,16 @@ pg(lb('Pick three / Write them down',40,44)+'<div class=H style="left:36px;top:6
 +'<div class=c style="left:68px;top:866px;width:330px;color:#fff;font-size:14.5px;line-height:1.35">ISSUE11 turns each of your three into small actions for this week. Do them, and you earn rewards for a magazine that’s all about you.</div>'
 +f'<div style="right:64px;top:878px;{BTN}">Get early access at issue11.app</div>'
 +lb('Free to join / The guest list gets the app first',68,962,'#fff','left','top','opacity:.7')+ft(10).replace('bottom:24px','bottom:20px').replace('bottom:36px','bottom:30px'))
-# 11 back cover: the dream outcome first, then one way to get it
-P.append('<div class="pg gr"><div class=cv style="inset:0;background-image:url(img/reader.jpg);background-position:50% 0"></div><div style="inset:38% 0 0;background:linear-gradient(transparent,rgba(8,4,8,.82) 38%,rgba(8,4,8,.97))"></div><img class=sh src=a/logo-light.png style="left:34px;top:34px;width:150px">'
-+lb('Picture next December',40,520,'#FFD3E0','left','top','font-size:15px')
-+'<div class=A data-fit=744 style="left:36px;top:544px;font-size:200px;color:#fff;white-space:nowrap;line-height:.9">You’re reading</div>'
-+'<div class=A data-fit=744 style="left:36px;top:664px;font-size:200px;color:#FFD3E0;white-space:nowrap;line-height:.9">your own year</div>'
-+'<p style="left:40px;top:800px;width:736px;font-size:24px;font-weight:600;letter-spacing:-.035em;line-height:1.18;color:#fff">The trip you took. The keys in your hand. The number in your savings. Everything you ticked today, lived, and laid out in a magazine with you on the cover.</p>'
-+'<div style="left:40px;right:40px;top:906px;border-top:1.5px solid rgba(255,255,255,.55)"></div>'
-+'<p class=c style="left:40px;top:924px;width:330px;font-size:15.5px;line-height:1.35;color:#fff">ISSUE11 is the app that takes you from this list to that magazine, one small action at a time.</p>'
-+lb('Free to join / The guest list gets the app first',40,36,'#fff','left','bottom','opacity:.75')
-+f'<div style="right:40px;top:920px;{BTN};font-size:23px;padding:22px 32px 24px">Get early access at issue11.app</div></div>')
-FIT='<script>document.fonts.ready.then(()=>{document.querySelectorAll("[data-fit]").forEach(e=>{e.style.fontSize=parseFloat(getComputedStyle(e).fontSize)*e.dataset.fit/e.scrollWidth+"px"});document.querySelectorAll("[data-max]").forEach(e=>{if(e.scrollWidth>e.dataset.max)e.style.fontSize=parseFloat(getComputedStyle(e).fontSize)*e.dataset.max/e.scrollWidth+"px"})})</script>'
+# 11 back cover: the USP in Megan's own words, the dream outcome, then the one call-to-action
+# USP (design/POSITIONING.md, Megan Nov 21): "A vision board that makes you actually do things." + "Pinterest meets a habit tracker, with your own magazine as the reward."
+P.append('<div class="pg gr"><div class=cv style="inset:0;background-image:url(img/reader.jpg);background-position:50% 0"></div><div style="inset:26% 0 0;background:linear-gradient(transparent,rgba(8,4,8,.84) 34%,rgba(8,4,8,.97))"></div><img class=sh src=a/logo-light.png style="left:34px;top:34px;width:150px">'
++lb('Most wish lists are forgotten by February / Not this one',40,428,'#FFD3E0','left','top','font-size:15px')
++'<div class=A data-fit=744 style="left:36px;top:452px;font-size:200px;color:#fff;white-space:nowrap;line-height:.9">Make your dreams</div>'
++'<div class=A data-like=1 style="left:36px;top:556px;font-size:200px;color:#FFD3E0;white-space:nowrap;line-height:.9">a reality.</div>'
++'<p style="left:40px;top:700px;width:736px;font-size:23px;font-weight:600;letter-spacing:-.035em;line-height:1.18;color:#fff">ISSUE11 is the vision board that makes you actually do things. Every small action you take earns a piece of your own magazine, so next December you’re reading your own year, with you on the cover.</p>'
++'<div style="left:40px;right:40px;top:822px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;color:#fff">'+"".join(f'<div style="border-top:1.5px solid rgba(255,255,255,.6);padding-top:9px"><div class=lb2 style="color:#FFD3E0">{a}</div><div style="font-size:16.5px;font-weight:600;letter-spacing:-.03em;line-height:1.15;margin-top:5px">{b}</div></div>' for a,b in (("01 / Wish it","Put your three in the app."),("02 / Do it","One small action this week."),("03 / Get the reward","Your magazine fills up.")))+'</div>'
++lb('Free to join / The guest list gets the app first',40,52,'#fff','left','bottom','opacity:.75')
++f'<div style="right:40px;bottom:34px;{BTN};font-size:23px;padding:21px 32px 23px">Get early access at issue11.app</div></div>')
+FIT='<script>document.fonts.ready.then(()=>{document.querySelectorAll("[data-fit]").forEach(e=>{e.style.fontSize=parseFloat(getComputedStyle(e).fontSize)*e.dataset.fit/e.scrollWidth+"px"});document.querySelectorAll("[data-like]").forEach(e=>{e.style.fontSize=getComputedStyle(e.previousElementSibling).fontSize});document.querySelectorAll("[data-max]").forEach(e=>{if(e.scrollWidth>e.dataset.max)e.style.fontSize=parseFloat(getComputedStyle(e).fontSize)*e.dataset.max/e.scrollWidth+"px"})})</script>'
 open('kit.html','w').write('<!doctype html><meta charset=utf-8><link rel=stylesheet href=base.css>'+"".join(P)+FIT)
 print(n-1,'items',len(P),'pages')

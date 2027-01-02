@@ -306,7 +306,7 @@ Never promise printed delivery by a date until print is confirmed (Dec 3 rule).
 ### Year-round occasions (Megan Dec 23, word for word: "Also any other occasions ?!"), Mangools US Dec 23. SERPs NOT checked yet.
 | Row | Occasion | Keywords | Magazine angle |
 |---|---|---|---|
-| O-1 | 40th birthday | 40th birthday ideas 12,200 KD18 · 40th birthday gift ideas for her 520 KD33 | "The 40 Issue"; link birthday-magazine |
+| O-1 | 40th birthday · DRAFT Jan 2 40th-birthday-ideas (#112, with cover, dated Jan 3) | 40th birthday ideas 12,200 KD18 · 40th birthday gift ideas for her 520 KD33 | "The 40 Issue"; link birthday-magazine |
 | O-2 | 30th birthday | 30th birthday ideas 9,100 KD34 · 30th birthday gift ideas for her 960 KD37 | "The 30 Issue"; fits ICP age 30 to 38 |
 | O-3 | Engagement | engagement gift ideas 10,200 KD28 | their story so far |
 | O-4 | Pregnancy + new mom | pregnancy journal 4,700 KD21 · new mom gifts 4,700 KD26 | "The Before You Issue" (no medical advice) |

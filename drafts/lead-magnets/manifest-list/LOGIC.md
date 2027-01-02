@@ -42,3 +42,10 @@ Rebuild: python3 build.py && node render.js && node pdf.js
 - Call-to-action (Megan, Jan 2: "The cta is not compelling at all btw"): page 10 now has a dark block "Don't let this list end up in a drawer." with what the app does and "Get early access at issue11.app"; the back cover says "The next issue is about you" with her own three steps (Megan, Dec 18: "Set the goal, take action and get the reward"). No guarantees, no fake urgency.
 - Last page (Megan, Jan 2, word for word: "No last page cta isnt compelling enough" + "We need to give them dream outcome and cta to get it"): now "Picture next December / You’re reading your own year" + the outcome in pictures (the trip, the keys, the savings, in a magazine with her on the cover) + one line on how ISSUE11 gets her there + "Get early access at issue11.app". RULE for every kit: last page = dream outcome first, then the one call-to-action to get it. Written as a picture, not a promise (brand voice: no guarantees).
 - Last page, final (Megan, Jan 2: "Nooooooo what is issue11 USP ???" then her line, word for word: "Make your dreams a reality"): headline is her line; under it the USP in her Nov 21 words ("the vision board that makes you actually do things", magazine as the reward), the three steps, one button.
+
+## LIVE Jan 2, 2027 (Megan: "Yes", then "Yessss much better" on the last page; "Keep it the same system as our current system with our other kits")
+- Page: https://issue11.app/manifestation-list (Framer page vSMaCMCRJ, copied from /vision-board-kit: same form, same "ready" overlay with the PDF button, same FAQ block). Framer publish cda66195c.
+- PDF asset: https://framerusercontent.com/assets/vMRBafeE4ttE2mhGSngHQymgIcI.pdf (11 pages, links tagged utm_source=manifest-list).
+- Form "Manifestation List form" (xatYxDJWj): notifications to both addresses, subject "New ISSUE11 Manifestation List download". Site-wide source tags apply.
+- Free Kits page: 4th card added (kit-card.jpg, built from card.html in the same style as the other three cards).
+- Not done yet: link from /blog/things-to-manifest, pins, a real test submission of the form.

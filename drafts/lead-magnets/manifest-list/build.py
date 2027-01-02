@@ -50,13 +50,16 @@ pg(lb('Pick three / Write them down',40,44)+'<div class=H style="left:36px;top:6
 +'<div class=c style="left:68px;top:866px;width:330px;color:#fff;font-size:14.5px;line-height:1.35">ISSUE11 turns each of your three into small actions for this week. Do them, and you earn rewards for a magazine that’s all about you.</div>'
 +f'<div style="right:64px;top:878px;{BTN}">Get early access at issue11.app</div>'
 +lb('Free to join / The guest list gets the app first',68,962,'#fff','left','top','opacity:.7')+ft(10).replace('bottom:24px','bottom:20px').replace('bottom:36px','bottom:30px'))
-# 11 back cover
-P.append('<div class="pg gr"><div class=cv style="inset:0;background-image:url(img/reader.jpg);background-position:50% 0"></div><div style="inset:44% 0 0;background:linear-gradient(transparent,rgba(8,4,8,.8) 40%,rgba(8,4,8,.96))"></div><img class=sh src=a/logo-light.png style="left:34px;top:34px;width:150px">'
-+lb('The next issue',40,602,'#FFD3E0','left','top','font-size:14px')
-+'<div class=A data-fit=744 style="left:36px;top:624px;font-size:200px;color:#fff;white-space:nowrap;line-height:.9">is about you</div>'
-+'<div style="left:40px;right:40px;top:800px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;color:#fff">'+"".join(f'<div style="border-top:1.5px solid #fff;padding-top:10px"><div class=lb2 style="color:#FFD3E0">{a}</div><div style="font-size:19px;font-weight:600;letter-spacing:-.03em;line-height:1.15;margin-top:6px">{b}</div></div>' for a,b in (("01 / Set the goal","Put your three in the app."),("02 / Take action","One small thing this week."),("03 / Get the reward","Your magazine grows. You’re on the cover.")))+'</div>'
-+'<p class=c style="left:40px;bottom:50px;width:360px;font-size:16px;line-height:1.35;color:#fff">ISSUE11 is coming to the App Store. Join the guest list and you get it first.</p>'
-+f'<div style="right:40px;bottom:42px;{BTN}">Get early access at issue11.app</div></div>')
+# 11 back cover: the dream outcome first, then one way to get it
+P.append('<div class="pg gr"><div class=cv style="inset:0;background-image:url(img/reader.jpg);background-position:50% 0"></div><div style="inset:38% 0 0;background:linear-gradient(transparent,rgba(8,4,8,.82) 38%,rgba(8,4,8,.97))"></div><img class=sh src=a/logo-light.png style="left:34px;top:34px;width:150px">'
++lb('Picture next December',40,520,'#FFD3E0','left','top','font-size:15px')
++'<div class=A data-fit=744 style="left:36px;top:544px;font-size:200px;color:#fff;white-space:nowrap;line-height:.9">You’re reading</div>'
++'<div class=A data-fit=744 style="left:36px;top:664px;font-size:200px;color:#FFD3E0;white-space:nowrap;line-height:.9">your own year</div>'
++'<p style="left:40px;top:800px;width:736px;font-size:24px;font-weight:600;letter-spacing:-.035em;line-height:1.18;color:#fff">The trip you took. The keys in your hand. The number in your savings. Everything you ticked today, lived, and laid out in a magazine with you on the cover.</p>'
++'<div style="left:40px;right:40px;top:906px;border-top:1.5px solid rgba(255,255,255,.55)"></div>'
++'<p class=c style="left:40px;top:924px;width:330px;font-size:15.5px;line-height:1.35;color:#fff">ISSUE11 is the app that takes you from this list to that magazine, one small action at a time.</p>'
++lb('Free to join / The guest list gets the app first',40,36,'#fff','left','bottom','opacity:.75')
++f'<div style="right:40px;top:920px;{BTN};font-size:23px;padding:22px 32px 24px">Get early access at issue11.app</div></div>')
 FIT='<script>document.fonts.ready.then(()=>{document.querySelectorAll("[data-fit]").forEach(e=>{e.style.fontSize=parseFloat(getComputedStyle(e).fontSize)*e.dataset.fit/e.scrollWidth+"px"});document.querySelectorAll("[data-max]").forEach(e=>{if(e.scrollWidth>e.dataset.max)e.style.fontSize=parseFloat(getComputedStyle(e).fontSize)*e.dataset.max/e.scrollWidth+"px"})})</script>'
 open('kit.html','w').write('<!doctype html><meta charset=utf-8><link rel=stylesheet href=base.css>'+"".join(P)+FIT)
 print(n-1,'items',len(P),'pages')

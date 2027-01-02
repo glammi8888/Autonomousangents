@@ -1,6 +1,6 @@
 # 100 Things to Manifest in 2027: logic (SAMPLE stage, Jan 2, 2027)
 
-Status: 2 sample pages only (cover + Money). Waiting on Megan's OK on the look and this logic before the rest is built. Nothing is live.
+Status: all 11 pages built Jan 2 (Megan: "Ok build the rest but please use data"). PDF: 100-Things-to-Manifest-2027.pdf. Not live; waiting on Megan's OK.
 
 ## Why this one
 - Megan, Jan 2: "We need to find out what else people are searching for and what we can give them for free."
@@ -28,4 +28,11 @@ Status: 2 sample pages only (cover + Money). Waiting on Megan's OK on the look a
 ## Rules followed
 Same look as Vision Board Kit v5: plain paper, serif titles, one chrome piece per page, only Megan's photos and her ChatGPT chrome. Cover photo "write" is also on page 11 of the Vision Board Kit; swap if Megan wants a different one.
 
-Rebuild: python3 build.py write "62% 30%" && node render.js
+Rebuild: python3 build.py && node render.js && node pdf.js
+
+## Data used (Megan, Jan 2: "please use data")
+- Section order follows US monthly Google searches (Mangools, Jan 2): "how to manifest someone / love / a text / a specific person" about 4,000 together · "how to manifest money" about 1,700 with its variants · "how to manifest a job" 420 · the rest under 200 each. So: Small things (matches "what should i manifest today") → Love → Money → Work → Body and mind → Home → Travel. The article's own items are kept as they are; no "get your ex back" items were added.
+- Page 2 is titled "Write it down": "how to manifest something by writing it down" 100/mo at difficulty 15 and "how to manifest on paper" 170/mo are the easiest terms in the set.
+- Cover line uses the words people typed to find the article (Search Console, Nov 1 to Dec 31): "things to manifest for 2027" 142 impressions, "manifestation ideas for 2027" 63, "2027 manifestation list" 31.
+- Channel facts: Glow Up Kit page about 131 US visitors → 5 sign-ups; Google sent about 170 clicks in December with no tagged sign-up; ChatGPT sent at least 4 tagged sign-ups. So the landing page must be written for AI answers too (plain title, "free", what is inside).
+- Not measured: ChatGPT visitor count and Pinterest demand for this exact list (Apify tools were unavailable in this session).
